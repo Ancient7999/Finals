@@ -71,6 +71,36 @@
             "title": "Formulas · Finals",
             "scope": "Chapter 7 · Atomic and Nuclear Physics",
             "draft": true
+          },
+          "study": {
+            "title": "Study Interface",
+            "symbols": "data/symbols-medphys.json",
+            "chapters": [
+              {
+                "id": "ch3",
+                "src": "content/medphys/finals/chapter-3.md",
+                "title": "Chapter 3 · Fluid flow & surface tension",
+                "meta": "Continuity · Bernoulli · viscosity · Poiseuille · Reynolds · Laplace · surface tension"
+              },
+              {
+                "id": "ch4",
+                "src": "content/medphys/finals/chapter-4.md",
+                "title": "Chapter 4 · Waves, sound & temperature",
+                "meta": "Waves · ultrasound · Doppler · Mach · temperature scales"
+              },
+              {
+                "id": "ch5",
+                "src": "content/medphys/finals/chapter-5.md",
+                "title": "Chapter 5 · Ray optics",
+                "meta": "Mirrors · refraction · TIR · fibres · thin lenses · lens combinations"
+              },
+              {
+                "id": "ch6",
+                "src": "content/medphys/finals/chapter-6.md",
+                "title": "Chapter 6 · Optical instruments",
+                "meta": "Lens combinations · magnifier · microscope · eye · vision defects · lasers"
+              }
+            ]
           }
         },
         {

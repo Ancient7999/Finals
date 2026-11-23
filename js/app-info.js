@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.4',
+      date: '23/11/2026',
+      changes: [
+        'Medical Physics Study Interface: chapter notes for Chapters 3 to 6, opened from the main menu or the 📖 Study button on the Medical Physics card.'
+      ]
+    },
+    {
       version: '0.3',
       date: '17/11/2026',
       changes: [
