@@ -10,7 +10,7 @@
 <link rel="icon" type="image/x-icon" href="icons/neutral.ico">
 <link rel="apple-touch-icon" href="icons/neutral.ico">
 
-<script src="js/app-info.js"></script>
+<script src="js/app-info.js?v=1"></script>
 <script src="js/finals-offline.js?v=11"></script>
 <script src="js/finals-dock-stack.js"></script>
 <script src="js/finals-look.js?v=4"></script>
@@ -2139,6 +2139,7 @@ document.addEventListener('keydown', (e)=>{
 });
 
 /* —— Session text above the Pomodoro box (no sound, no modal) —— */
+try{ localStorage.removeItem('finals_pomo_muted'); }catch(e){}
 function pomoPhaseEl(){
   var el = document.getElementById('pomoPhaseMsg');
   if(el) return el;

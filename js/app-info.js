@@ -6,6 +6,21 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.6',
+      date: '23/11/2026',
+      changes: [
+        'Added Medical Physics Practical sections, each with questions, formula practice and a virtual device.',
+        'Added formula practice for every Medical Physics chapter.',
+        'Added study notes for Medical Physics Chapters 1, 2, 7 and 8.',
+        'Added symbol buttons for formula answers.',
+        'Added Medical Terminology content.',
+        'Added ITHS content.',
+        'Added English Units 5 and 6.',
+        'Added English speaking practice with picture descriptions.',
+        'Removed Pomodoro sounds and pop-ups.'
+      ]
+    },
+    {
       version: '0.5',
       date: '23/11/2026',
       changes: [
