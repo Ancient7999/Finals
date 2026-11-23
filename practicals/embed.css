@@ -1,0 +1,8 @@
+/* Finals embed mode: only the practical bench is shown inside the Finals Practical section */
+.finals-embed .rail, .finals-embed .rail-nav, .finals-embed .stage-top, .finals-embed .btn-prev,
+.finals-embed .page-end, .finals-embed [data-next], .finals-embed .disclaimer,
+.finals-embed .topbar, .finals-embed .tabs, .finals-embed .lab-tabs, .finals-embed .site-nav, .finals-embed nav.nav,
+.finals-embed #cursor { display: none !important; }
+.finals-embed body { cursor: auto !important; }
+.finals-embed .app { grid-template-columns: 1fr !important; }
+.finals-embed .stage { margin-left: 0 !important; padding-top: 8px !important; }

@@ -1,0 +1,2203 @@
+{
+ "id": "finals-english-unit5-efm",
+ "subject": "English for Medicine",
+ "subjectId": "engl101",
+ "title": "Unit 5: Causes and Effects of Disease",
+ "formSize": 126,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENM5-001",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is a disease?",
+    "options": [
+     "Variations in normal structure or function",
+     "Normal body processes without change",
+     "External factors that never cause issues",
+     "Internal factors that always improve health"
+    ],
+    "correct": 0,
+    "explain": "Disease is variations in the normal structure or function of the body, causing problems or discomfort. Normal processes, external factors without issues, and internal factors that improve health do not match."
+   },
+   {
+    "id": "FN-ENM5-002",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is a prognosis?",
+    "options": [
+     "Prediction of progress and outcome",
+     "Identification of a disease by name",
+     "Examination of vital signs and history",
+     "Test that confirms a diagnosis"
+    ],
+    "correct": 0,
+    "explain": "A prognosis is a prediction of the progress of a disease and its likely outcome. Identification is diagnosis, examination is physical examination, and tests confirm diagnosis."
+   },
+   {
+    "id": "FN-ENM5-003",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is a diagnosis?",
+    "options": [
+     "Identification of a disease",
+     "Prediction of disease progress",
+     "Variation in body function",
+     "External environmental factor"
+    ],
+    "correct": 0,
+    "explain": "Diagnosis is the identification of a disease. Prognosis is the prediction, variation defines disease, and an external factor is a cause."
+   },
+   {
+    "id": "FN-ENM5-004",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which are possible effects of disease?",
+    "options": [
+     "Discomfort, pain, and disability",
+     "Improved strength and function",
+     "Factors that stop disease",
+     "Factors that renew tissue"
+    ],
+    "correct": 0,
+    "explain": "Possible effects include discomfort, pain, other health problems, and possible disability. Improved strength is not an effect, and factors that stop disease or renew tissue are not effects."
+   },
+   {
+    "id": "FN-ENM5-005",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are external causes of disease also called?",
+    "options": [
+     "Environmental factors",
+     "Genetic factors",
+     "Internal factors",
+     "Hereditary factors"
+    ],
+    "correct": 0,
+    "explain": "External factors are also called environmental. Internal factors are genetic, and hereditary is a type of internal factor."
+   },
+   {
+    "id": "FN-ENM5-006",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are internal causes of disease also called?",
+    "options": [
+     "Genetic factors",
+     "Environmental factors",
+     "External factors",
+     "Infectious factors"
+    ],
+    "correct": 0,
+    "explain": "Internal factors are also called genetic. External factors are environmental, and infectious is a category of disease."
+   },
+   {
+    "id": "FN-ENM5-007",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What characterizes inflammatory diseases?",
+    "options": [
+     "Tissue destroyed by a process",
+     "Abnormal growth of cells or tumors",
+     "Normal growth and renewal fails",
+     "Parasites transmitted by insects"
+    ],
+    "correct": 0,
+    "explain": "Inflammatory diseases destroy tissue by a certain process (e.g., arthritis). Abnormal growth is neoplastic, failed renewal is degenerative, and parasites define parasitic diseases."
+   },
+   {
+    "id": "FN-ENM5-008",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What characterizes degenerative diseases?",
+    "options": [
+     "Normal growth and renewal fails",
+     "Tissue destroyed by a process",
+     "Abnormal growth in the tissues",
+     "Parasites spread by insect vectors"
+    ],
+    "correct": 0,
+    "explain": "Degenerative diseases fail normal growth and renewal of tissues (e.g., Alzheimer's). Tissue destruction is inflammatory, abnormal growth is neoplastic, and parasites define parasitic."
+   },
+   {
+    "id": "FN-ENM5-009",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What characterizes neoplastic diseases?",
+    "options": [
+     "Abnormal growth in the tissues",
+     "Tissue destroyed by a process",
+     "Normal renewal does not occur",
+     "Parasites transmitted by insects"
+    ],
+    "correct": 0,
+    "explain": "Neoplastic diseases involve abnormal growth in the tissues (e.g., cancer). Tissue destruction is inflammatory, failed renewal is degenerative, and parasites define parasitic."
+   },
+   {
+    "id": "FN-ENM5-010",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is a parasitic disease?",
+    "options": [
+     "Infectious disease from a parasite",
+     "Disease with abnormal cell growth",
+     "Disease where tissue renewal fails",
+     "Disease with chronic inflammation"
+    ],
+    "correct": 0,
+    "explain": "Parasitic diseases are infectious diseases caused or transmitted by a parasite. Abnormal growth is neoplastic, failed renewal is degenerative, and inflammation defines inflammatory."
+   },
+   {
+    "id": "FN-ENM5-011",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each spread route to the infection type it fits.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Water, food, waste, soil, or blood"
+     },
+     {
+      "id": "2",
+      "text": "Insects acting as a vector"
+     },
+     {
+      "id": "3",
+      "text": "Infected blood or unprotected sex"
+     },
+     {
+      "id": "4",
+      "text": "Contaminated surfaces or objects"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Some parasitic diseases"
+     },
+     {
+      "id": "B",
+      "text": "HIV"
+     },
+     {
+      "id": "C",
+      "text": "Indirect infection spread"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "B",
+     "4": "C"
+    },
+    "explain": "Contaminated water, food, waste, soil, or blood and insect vectors spread some parasitic diseases. HIV spreads through infected blood or unprotected sex. Indirect spread uses contaminated surfaces or objects."
+   },
+   {
+    "id": "FN-ENM5-012",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What can some parasites be spread by?",
+    "options": [
+     "Insects as a vector or carrier",
+     "Abnormal DNA mutation patterns",
+     "Failed tissue renewal processes",
+     "Chronic inflammation responses"
+    ],
+    "correct": 0,
+    "explain": "Some parasites are spread by insects that act as a vector. DNA mutations relate to cancer, failed renewal is degenerative, and inflammation is inflammatory."
+   },
+   {
+    "id": "FN-ENM5-013",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each disease example to its main feature.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Arthritis"
+     },
+     {
+      "id": "2",
+      "text": "Cancer"
+     },
+     {
+      "id": "3",
+      "text": "Alzheimer's disease"
+     },
+     {
+      "id": "4",
+      "text": "Malaria"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Chronic pain, redness, swelling, or stiffness"
+     },
+     {
+      "id": "B",
+      "text": "Abnormal cell or tumor growth"
+     },
+     {
+      "id": "C",
+      "text": "Failed normal tissue renewal"
+     },
+     {
+      "id": "D",
+      "text": "Insect vector or contaminated spread"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Arthritis is inflammatory and may cause chronic pain, redness, swelling, or stiffness. Cancer is neoplastic, Alzheimer's is degenerative, and malaria is parasitic with vector or contaminated spread."
+   },
+   {
+    "id": "FN-ENM5-014",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is coronary artery disease?",
+    "options": [
+     "Narrowing or blockage of arteries",
+     "Abnormal growth of cells in tissues",
+     "Loss of memory and thinking abilities",
+     "Infection caused by a parasite"
+    ],
+    "correct": 0,
+    "explain": "Coronary artery disease is a narrowing or blockage of the coronary arteries. Abnormal growth is neoplastic, memory loss is dementia, and parasite infection is parasitic."
+   },
+   {
+    "id": "FN-ENM5-015",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What usually causes coronary heart disease?",
+    "options": [
+     "Buildup of fatty material and plaque",
+     "Abnormal DNA mutation patterns",
+     "Parasite transmission methods",
+     "Failed tissue renewal processes"
+    ],
+    "correct": 0,
+    "explain": "Coronary heart disease is usually caused by a buildup of fatty material and plaque. DNA mutations relate to cancer, parasites define parasitic, and failed renewal is degenerative."
+   },
+   {
+    "id": "FN-ENM5-016",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each factor to its coronary risk effect.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "High cholesterol"
+     },
+     {
+      "id": "2",
+      "text": "High blood pressure"
+     },
+     {
+      "id": "3",
+      "text": "Family history of heart disease"
+     },
+     {
+      "id": "4",
+      "text": "Diabetes"
+     },
+     {
+      "id": "5",
+      "text": "Smoking"
+     },
+     {
+      "id": "6",
+      "text": "Low cholesterol and no smoking"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Raises coronary risk"
+     },
+     {
+      "id": "B",
+      "text": "Reduces coronary risk"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "A",
+     "4": "A",
+     "5": "A",
+     "6": "B"
+    },
+    "explain": "High cholesterol, high blood pressure, family history, diabetes, and smoking raise risk. Low cholesterol, normal pressure, no family history, and active lifestyle lower risk."
+   },
+   {
+    "id": "FN-ENM5-017",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is dementia?",
+    "options": [
+     "Loss of memory and thinking abilities",
+     "Narrowing of coronary arteries",
+     "Abnormal growth of cells in tissues",
+     "Infection caused by a parasite"
+    ],
+    "correct": 0,
+    "explain": "Dementia is a general term for loss of memory and other thinking abilities severe enough to interfere with daily life. Artery narrowing is coronary, cell growth is neoplastic, and parasite infection is parasitic."
+   },
+   {
+    "id": "FN-ENM5-018",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is the most common cause of dementia?",
+    "options": [
+     "Alzheimer's disease",
+     "Coronary artery disease",
+     "Parasitic infection",
+     "Inflammatory process"
+    ],
+    "correct": 0,
+    "explain": "Alzheimer's is the most common cause of dementia. Coronary is heart disease, parasitic is infection by parasite, and inflammatory is tissue destruction."
+   },
+   {
+    "id": "FN-ENM5-019",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are neoplastic diseases?",
+    "options": [
+     "Conditions that cause abnormal growth",
+     "Diseases with chronic inflammation",
+     "Diseases where tissue renewal fails",
+     "Diseases transmitted by parasites"
+    ],
+    "correct": 0,
+    "explain": "Neoplastic diseases cause abnormal growth of cells; tumor growth both benign and malignant. Inflammation is inflammatory, failed renewal is degenerative, and parasites define parasitic."
+   },
+   {
+    "id": "FN-ENM5-020",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are benign tumors?",
+    "options": [
+     "Noncancerous growths that grow slowly",
+     "Cancerous growths that spread to tissues",
+     "Parasitic infections from insects",
+     "Inflammatory conditions with pain"
+    ],
+    "correct": 0,
+    "explain": "Benign tumors are noncancerous growths. They usually grow slowly and can't spread to other tissues. Cancerous growths spread, and parasitic and inflammatory are other categories."
+   },
+   {
+    "id": "FN-ENM5-021",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What generally triggers cancerous tumor growth?",
+    "options": [
+     "DNA mutations in body cells",
+     "Parasite transmission methods",
+     "Failed tissue renewal processes",
+     "Chronic inflammation responses"
+    ],
+    "correct": 0,
+    "explain": "In general, cancerous tumor growth is triggered by DNA mutations within body cells. Parasite, failed renewal, and inflammation are other disease types."
+   },
+   {
+    "id": "FN-ENM5-022",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What causes HIV infection?",
+    "options": [
+     "The human immunodeficiency virus",
+     "A parasitic organism from insects",
+     "Abnormal cell growth patterns",
+     "Failed tissue renewal processes"
+    ],
+    "correct": 0,
+    "explain": "HIV infection is caused by the human immunodeficiency virus. Parasite is parasitic, cell growth is neoplastic, and failed renewal is degenerative."
+   },
+   {
+    "id": "FN-ENM5-023",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each route or process to the condition it fits.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Infected blood or unprotected sex"
+     },
+     {
+      "id": "2",
+      "text": "Contaminated water, food, waste, soil, or blood"
+     },
+     {
+      "id": "3",
+      "text": "DNA mutations within cells"
+     },
+     {
+      "id": "4",
+      "text": "Failed normal tissue renewal"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "HIV transmission"
+     },
+     {
+      "id": "B",
+      "text": "Parasitic spread"
+     },
+     {
+      "id": "C",
+      "text": "Neoplastic trigger"
+     },
+     {
+      "id": "D",
+      "text": "Degenerative feature"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "HIV spreads through infected blood or unprotected sex. Contaminated water, food, waste, soil, or blood spread some parasitic diseases. DNA mutations trigger neoplastic growth, and failed renewal marks degenerative disease."
+   },
+   {
+    "id": "FN-ENM5-024",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is AIDS?",
+    "options": [
+     "Chronic life-threatening condition from HIV",
+     "Parasitic disease transmitted by insects",
+     "Abnormal growth of cells in tissues",
+     "Loss of memory and thinking abilities"
+    ],
+    "correct": 0,
+    "explain": "AIDS is a chronic, potentially life-threatening condition caused by the human immunodeficiency virus (HIV). Parasitic is parasite, abnormal growth is neoplastic, and memory loss is dementia."
+   },
+   {
+    "id": "FN-ENM5-025",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "How does HIV affect the body?",
+    "options": [
+     "Damages the immune system",
+     "Causes abnormal cell growth patterns",
+     "Destroys tissue by inflammation process",
+     "Fails normal tissue renewal processes"
+    ],
+    "correct": 0,
+    "explain": "By damaging your immune system, HIV interferes with your body's ability to fight infection and disease. Abnormal growth is neoplastic, inflammation is inflammatory, and failed renewal is degenerative."
+   },
+   {
+    "id": "FN-ENM5-026",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches abnormal?",
+    "options": [
+     "Unnatural or unusual",
+     "Usual or normal",
+     "Natural or typical",
+     "Regular or standard"
+    ],
+    "correct": 0,
+    "explain": "Abnormal means unnatural or unusual. Usual, normal, natural, and typical are opposites."
+   },
+   {
+    "id": "FN-ENM5-027",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches categories?",
+    "options": [
+     "Groups or types",
+     "Variations or differences",
+     "Factors or reasons",
+     "Functions or roles"
+    ],
+    "correct": 0,
+    "explain": "Categories means groups or types. Variations are differences, factors are reasons, and functions are roles."
+   },
+   {
+    "id": "FN-ENM5-028",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each word to its synonym pair.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Changes"
+     },
+     {
+      "id": "2",
+      "text": "Categories"
+     },
+     {
+      "id": "3",
+      "text": "Detect"
+     },
+     {
+      "id": "4",
+      "text": "Development"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Variations or differences"
+     },
+     {
+      "id": "B",
+      "text": "Groups or types"
+     },
+     {
+      "id": "C",
+      "text": "Find or discover"
+     },
+     {
+      "id": "D",
+      "text": "Growth or increase"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Changes means variations or differences. Categories, detect, and development match groups, find, and growth."
+   },
+   {
+    "id": "FN-ENM5-029",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches detect?",
+    "options": [
+     "Find or discover",
+     "Occur or happen",
+     "Grow or increase",
+     "Cause or reason"
+    ],
+    "correct": 0,
+    "explain": "Detect means find or discover. Occur is happen, grow is increase, and cause is reason."
+   },
+   {
+    "id": "FN-ENM5-030",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches development?",
+    "options": [
+     "Growth or increase",
+     "Groups or types",
+     "Find or discover",
+     "Usual or normal"
+    ],
+    "correct": 0,
+    "explain": "Development means growth or increase. Groups are categories, find is detect, and usual is normal."
+   },
+   {
+    "id": "FN-ENM5-031",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches factors?",
+    "options": [
+     "Reasons or elements",
+     "Roles or purposes",
+     "Groups or types",
+     "Variations or differences"
+    ],
+    "correct": 0,
+    "explain": "Factors means reasons or elements. Roles are functions, groups are categories, and variations are changes."
+   },
+   {
+    "id": "FN-ENM5-032",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches function?",
+    "options": [
+     "Role or purpose or job",
+     "Reasons or elements",
+     "Groups or types",
+     "Growth or increase"
+    ],
+    "correct": 0,
+    "explain": "Function means role, purpose, or job. Reasons are factors, groups are categories, and growth is development."
+   },
+   {
+    "id": "FN-ENM5-033",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches happen?",
+    "options": [
+     "Occur or happen",
+     "Find or discover",
+     "Grow or increase",
+     "Cause or reason"
+    ],
+    "correct": 0,
+    "explain": "Happen means occur. Find is detect, grow is development, and cause is factor."
+   },
+   {
+    "id": "FN-ENM5-034",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which synonym matches normal?",
+    "options": [
+     "Usual or natural",
+     "Unnatural or unusual",
+     "Different or various",
+     "Abnormal or irregular"
+    ],
+    "correct": 0,
+    "explain": "Normal means usual or natural. Unnatural is abnormal, different is various, and irregular is abnormal."
+   },
+   {
+    "id": "FN-ENM5-035",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which antonym matches active?",
+    "options": [
+     "Sedentary",
+     "Affluent",
+     "Developed",
+     "Healthy"
+    ],
+    "correct": 0,
+    "explain": "Active is opposite of sedentary. Affluent is rich, developed is urban or advanced, and healthy is fit."
+   },
+   {
+    "id": "FN-ENM5-036",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which antonym matches affluent?",
+    "options": [
+     "Poor, underprivileged, or deprived",
+     "Sedentary lifestyle pattern",
+     "Underdeveloped area type",
+     "Unhealthy condition status"
+    ],
+    "correct": 0,
+    "explain": "Affluent is opposite of poor, underprivileged, or deprived. Sedentary is inactive, underdeveloped is rural, and unhealthy is ill."
+   },
+   {
+    "id": "FN-ENM5-037",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which antonym matches developed?",
+    "options": [
+     "Underdeveloped, rural, or inner city",
+     "Sedentary lifestyle pattern",
+     "Poor condition status",
+     "Unhealthy health status"
+    ],
+    "correct": 0,
+    "explain": "Developed is opposite of underdeveloped, rural, or inner city. Sedentary is inactive, poor is underprivileged, and unhealthy is ill."
+   },
+   {
+    "id": "FN-ENM5-038",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which antonym matches female?",
+    "options": [
+     "Male or man",
+     "Young or child",
+     "Healthy or fit",
+     "Affluent or rich"
+    ],
+    "correct": 0,
+    "explain": "Female is opposite of male or man. Young is age, healthy is health status, and affluent is income."
+   },
+   {
+    "id": "FN-ENM5-039",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which antonym matches healthy?",
+    "options": [
+     "Unhealthy, unfit, unwell, or ill",
+     "Sedentary lifestyle pattern",
+     "Poor condition status",
+     "Male gender category"
+    ],
+    "correct": 0,
+    "explain": "Healthy is opposite of unhealthy, unfit, unwell, ill, or sick. Sedentary is lifestyle, poor is income, and male is gender."
+   },
+   {
+    "id": "FN-ENM5-040",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which antonym matches old?",
+    "options": [
+     "Young, middle-aged, or teenage",
+     "Unhealthy status condition",
+     "Poor condition status",
+     "Sedentary lifestyle pattern"
+    ],
+    "correct": 0,
+    "explain": "Old is opposite of young, middle-aged, teenage, or child. Unhealthy is health, poor is income, and sedentary is lifestyle."
+   },
+   {
+    "id": "FN-ENM5-041",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which disease is associated with obesity?",
+    "options": [
+     "Coronary diseases",
+     "Malaria infection",
+     "Lung cancer",
+     "Dementia condition"
+    ],
+    "correct": 0,
+    "explain": "Coronary diseases are associated with obesity and excessive overweight. Malaria is parasitic, lung cancer is neoplastic, and dementia is degenerative."
+   },
+   {
+    "id": "FN-ENM5-042",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which disease is parasitic?",
+    "options": [
+     "Malaria",
+     "Coronary artery disease",
+     "Lung cancer",
+     "Alzheimer's disease"
+    ],
+    "correct": 0,
+    "explain": "Malaria is parasitic (transmitted by parasites). Coronary is heart disease, lung cancer is neoplastic, and Alzheimer's is degenerative."
+   },
+   {
+    "id": "FN-ENM5-043",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which disease is neoplastic and respiratory?",
+    "options": [
+     "Lung cancer",
+     "Malaria infection",
+     "Coronary artery disease",
+     "Dementia condition"
+    ],
+    "correct": 0,
+    "explain": "Lung cancer is neoplastic (cancer) and respiratory (lung-related). Malaria is parasitic, coronary is heart, and dementia is degenerative."
+   },
+   {
+    "id": "FN-ENM5-044",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which disease is infectious and transmittable?",
+    "options": [
+     "AIDS",
+     "Alzheimer's disease",
+     "Lung cancer",
+     "Coronary artery disease"
+    ],
+    "correct": 0,
+    "explain": "AIDS is infectious and can be transmitted from one person to another. Alzheimer's is degenerative, lung cancer is neoplastic, and coronary is heart disease."
+   },
+   {
+    "id": "FN-ENM5-045",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is a sedentary lifestyle linked to?",
+    "options": [
+     "Health conditions like obesity",
+     "Active renewal of tissues",
+     "Parasite transmission",
+     "Normal body function"
+    ],
+    "correct": 0,
+    "explain": "A sedentary lifestyle can lead to health conditions like obesity. Active renewal is normal, parasite is infectious, and normal function is not disease."
+   },
+   {
+    "id": "FN-ENM5-046",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which diseases are known to be degenerative?",
+    "options": [
+     "Dementia and Alzheimer's",
+     "Malaria and AIDS",
+     "Lung cancer",
+     "Coronary artery disease"
+    ],
+    "correct": 0,
+    "explain": "Dementia and Alzheimer's are degenerative diseases. Malaria and AIDS are infectious, lung cancer is neoplastic, and coronary is heart disease."
+   },
+   {
+    "id": "FN-ENM5-047",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Where are cases of malaria more prevalent?",
+    "options": [
+     "Rural areas",
+     "Urban areas",
+     "Developed areas",
+     "Modern areas"
+    ],
+    "correct": 0,
+    "explain": "Cases of malaria are more prevalent in rural areas. Urban, developed, and modern areas are different demography terms."
+   },
+   {
+    "id": "FN-ENM5-048",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What do mortality rates show?",
+    "options": [
+     "Number of fatalities in a time period",
+     "Extent of disease spread among people",
+     "Groups who share a characteristic",
+     "Benefits of healthy food choices"
+    ],
+    "correct": 0,
+    "explain": "Mortality rates determine the number of fatalities in a specific time period. Extent is prevalence, groups are population groups, and benefits are advantages."
+   },
+   {
+    "id": "FN-ENM5-049",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is disease prevalence?",
+    "options": [
+     "Extent of spread at a given time",
+     "Number of deaths from a disease",
+     "People sharing a common factor",
+     "Important points in a study"
+    ],
+    "correct": 0,
+    "explain": "Prevalence is the extent of its spread among a certain population at a specific time. Mortality is deaths, population groups share factors, and key concepts are important points."
+   },
+   {
+    "id": "FN-ENM5-050",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are population groups?",
+    "options": [
+     "People who share a common factor",
+     "Number of fatalities from disease",
+     "Extent of disease spread over time",
+     "Benefits of healthy eating habits"
+    ],
+    "correct": 0,
+    "explain": "Population groups are people who share a common factor or characteristic. Fatalities are mortality, extent is prevalence, and benefits are advantages."
+   },
+   {
+    "id": "FN-ENM5-051",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Why are vaccines important?",
+    "options": [
+     "Prevent disease and strengthen immunity",
+     "Cause abnormal cell growth patterns",
+     "Fail normal tissue renewal processes",
+     "Transmit parasites to other people"
+    ],
+    "correct": 0,
+    "explain": "Vaccines prevent people from getting the disease in the first place and strengthen the immune system. Cell growth is neoplastic, failed renewal is degenerative, and parasites are infectious."
+   },
+   {
+    "id": "FN-ENM5-052",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is an example of vaccination success?",
+    "options": [
+     "Eradication of smallpox",
+     "Spread of malaria infection",
+     "Increase of coronary disease",
+     "Rise of dementia cases"
+    ],
+    "correct": 0,
+    "explain": "Vaccination led to the eradication of smallpox. Malaria is parasitic, coronary is heart disease, and dementia is degenerative."
+   },
+   {
+    "id": "FN-ENM5-053",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is direct infection spread?",
+    "options": [
+     "Direct physical contact between people",
+     "Contact through surfaces or vectors",
+     "Abnormal patterns of cellular growth",
+     "Failed processes of tissue renewal"
+    ],
+    "correct": 0,
+    "explain": "Direct spread occurs when there is physical contact between an infected person and a susceptible person. Indirect is through surfaces or vectors, cell growth is neoplastic, and failed renewal is degenerative."
+   },
+   {
+    "id": "FN-ENM5-054",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is indirect infection spread?",
+    "options": [
+     "Contact via surfaces, objects, or vectors",
+     "Physical contact between infected people",
+     "Abnormal patterns of cellular DNA mutation",
+     "Chronic responses of tissue inflammation"
+    ],
+    "correct": 0,
+    "explain": "Indirect spread occurs through contaminated surfaces or objects, or vectors such as mosquitoes. Direct is physical contact, DNA mutations are neoplastic, and inflammation is inflammatory."
+   },
+   {
+    "id": "FN-ENM5-055",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each disease to its spread category.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "AIDS"
+     },
+     {
+      "id": "2",
+      "text": "Malaria"
+     },
+     {
+      "id": "3",
+      "text": "Cancer"
+     },
+     {
+      "id": "4",
+      "text": "Alzheimer's disease"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Communicable"
+     },
+     {
+      "id": "B",
+      "text": "Non-communicable"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "B",
+     "4": "B"
+    },
+    "explain": "Communicable diseases spread directly or indirectly, as with AIDS and malaria. Non-communicable diseases do not transmit, such as cancer with abnormal growth and Alzheimer's with failed renewal."
+   },
+   {
+    "id": "FN-ENM5-056",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are non-communicable diseases?",
+    "options": [
+     "Diseases that are not transmittable",
+     "Diseases that can be transmitted",
+     "Diseases caused by parasites",
+     "Diseases with chronic inflammation"
+    ],
+    "correct": 0,
+    "explain": "Non-communicable diseases are not transmittable (e.g., cancer). Communicable can be transmitted, parasites define parasitic, and inflammation is inflammatory."
+   },
+   {
+    "id": "FN-ENM5-057",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are pathogens of infections?",
+    "options": [
+     "Microbes like viruses, bacteria, and parasites",
+     "Abnormal patterns of malignant cellular growth",
+     "Failed processes of normal cellular renewal",
+     "Chronic responses of severe tissue inflammation"
+    ],
+    "correct": 0,
+    "explain": "Pathogens are microorganisms or infectious agents that invade a host, like viruses, bacteria, and parasites. Cell growth is neoplastic, failed renewal is degenerative, and inflammation is inflammatory."
+   },
+   {
+    "id": "FN-ENM5-058",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which word means incontinent in a medical context?",
+    "options": [
+     "Unable to control bladder or bowel",
+     "Clear thinking and mental awareness",
+     "Caused by a known infectious agent",
+     "Related to the respiratory airway"
+    ],
+    "correct": 0,
+    "explain": "Incontinent means unable to control bladder or bowel. Lucidity is clear thinking, infectious is caused by pathogen, and respiratory is lungs."
+   },
+   {
+    "id": "FN-ENM5-059",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which word means lucidity in a medical context?",
+    "options": [
+     "Clear thinking and mental awareness",
+     "Unable to control bladder or bowel",
+     "Caused by a specific pathogen type",
+     "Related to the main digestive tract"
+    ],
+    "correct": 0,
+    "explain": "Lucidity means clear thinking and awareness. Incontinent is bladder control, infection is pathogen, and gastroenteritis is stomach and intestines."
+   },
+   {
+    "id": "FN-ENM5-060",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which disease type includes perinatal, hereditary, and congenital?",
+    "options": [
+     "Diseases grouped by origin or timing",
+     "Diseases grouped by body part attacked",
+     "Diseases grouped by transmission method",
+     "Diseases grouped by inflammation process"
+    ],
+    "correct": 0,
+    "explain": "Perinatal, hereditary, and congenital are grouped by origin or timing. Body part is respiratory/cardiac, transmission is communicable, and inflammation is a process."
+   },
+   {
+    "id": "FN-ENM5-061",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Which body-part disease group includes respiratory, cardiac, and gastrointestinal?",
+    "options": [
+     "Diseases grouped by body part attacked",
+     "Diseases grouped by transmission method",
+     "Diseases grouped by abnormal growth",
+     "Diseases grouped by inflammation process"
+    ],
+    "correct": 0,
+    "explain": "Respiratory, cardiac, cardiovascular, coronary, and gastrointestinal are grouped by the part of the body they attack. Transmission is communicable, growth is neoplastic, and inflammation is a process."
+   },
+   {
+    "id": "FN-ENM5-062",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does vaccination also mean?",
+    "options": [
+     "Inoculation or immunization",
+     "Infection or transmission",
+     "Diagnosis or prognosis",
+     "Prevalence or mortality"
+    ],
+    "correct": 0,
+    "explain": "Vaccination means inoculation or immunization. Infection is transmission, diagnosis is identification, and prevalence and mortality are epidemiology terms."
+   },
+   {
+    "id": "FN-ENM5-063",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does congenital mean?",
+    "options": [
+     "From birth or inborn",
+     "Passed on by parents",
+     "Around the time of birth",
+     "Related to the mother"
+    ],
+    "correct": 0,
+    "explain": "Congenital means from birth or inborn. Hereditary means passed on by parents, perinatal means around birth, and maternal relates to the mother."
+   },
+   {
+    "id": "FN-ENM5-064",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does hereditary mean?",
+    "options": [
+     "Passed on by parents",
+     "From birth or inborn",
+     "Around the time of birth",
+     "Related to the mother"
+    ],
+    "correct": 0,
+    "explain": "Hereditary means passed on by parents. Congenital means from birth or inborn, perinatal means around birth, and maternal relates to the mother."
+   },
+   {
+    "id": "FN-ENM5-065",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does perinatal mean?",
+    "options": [
+     "Around birth",
+     "From birth or inborn",
+     "Passed on by parents",
+     "Related to the mother"
+    ],
+    "correct": 0,
+    "explain": "Perinatal means around birth. Congenital means from birth or inborn, hereditary means passed on by parents, and maternal relates to the mother."
+   },
+   {
+    "id": "FN-ENM5-066",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does pulmonary mean?",
+    "options": [
+     "Related to lung diseases",
+     "Related to the heart",
+     "Related to the stomach and intestines",
+     "Related to obstructive arteries"
+    ],
+    "correct": 0,
+    "explain": "Pulmonary means related to lung diseases. Cardiac is heart, gastrointestinal is stomach and intestines, and coronary is related to obstructive arteries."
+   },
+   {
+    "id": "FN-ENM5-067",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is nausea?",
+    "options": [
+     "Wanting to vomit",
+     "Pain in the head",
+     "High temperature",
+     "Having no energy"
+    ],
+    "correct": 0,
+    "explain": "Nausea is feeling like you want to vomit. Headache is pain in the head, fever is high temperature, and tiredness is having no energy."
+   },
+   {
+    "id": "FN-ENM5-068",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is dizziness?",
+    "options": [
+     "Feeling weak and unsteady as if spinning",
+     "Feeling like you want to scratch your skin",
+     "Having fluid run out of the nose",
+     "Skin becomes red and itchy"
+    ],
+    "correct": 0,
+    "explain": "Dizziness is feeling weak and unsteady as if the room is spinning. Itchiness is wanting to scratch, runny nose is fluid from the nose, and skin rash is red and itchy skin."
+   },
+   {
+    "id": "FN-ENM5-069",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is a sore throat?",
+    "options": [
+     "Pain in the throat or tonsils",
+     "Pain in the inner ear canal",
+     "Pain in the lower stomach area",
+     "Having a total lack of energy"
+    ],
+    "correct": 0,
+    "explain": "Sore throat is pain in the throat or in the tonsils. Earache is pain in the ear, stomach ache is pain in the stomach, and tiredness is having no energy."
+   },
+   {
+    "id": "FN-ENM5-070",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What are swollen glands?",
+    "options": [
+     "Painful lumps in the neck area",
+     "Excessive sweating of the body",
+     "Abnormally high body heat level",
+     "Forceful expelling of lung air"
+    ],
+    "correct": 0,
+    "explain": "Swollen glands means feeling like there are painful lumps in the neck a bit below the ears. Sweating is sweating a lot, fever is high temperature, and cough is expelling air with a sudden sharp sound."
+   },
+   {
+    "id": "FN-ENM5-071",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does the pain scale measure?",
+    "options": [
+     "Pain level from 0 to 10",
+     "Number of symptoms present",
+     "How long a disease lasts",
+     "Risk of developing disease"
+    ],
+    "correct": 0,
+    "explain": "The pain scale measures a patient's pain level or intensity, from 0 (no pain) to 10 (worst pain possible). Symptom count, duration, and risk are different measures."
+   },
+   {
+    "id": "FN-ENM5-072",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each type of pain to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "A sharp pain"
+     },
+     {
+      "id": "2",
+      "text": "A burning pain"
+     },
+     {
+      "id": "3",
+      "text": "A stabbing pain"
+     },
+     {
+      "id": "4",
+      "text": "A shooting pain"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "It is a sudden intense spike of pain"
+     },
+     {
+      "id": "B",
+      "text": "It feels like fire"
+     },
+     {
+      "id": "C",
+      "text": "It feels like something sharp is stuck into you"
+     },
+     {
+      "id": "D",
+      "text": "It travels fast along a part of your body"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "A sharp pain is a sudden intense spike. A burning pain feels like fire, a stabbing pain feels like something sharp is stuck into you, and a shooting pain travels fast along a part of the body."
+   },
+   {
+    "id": "FN-ENM5-073",
+    "type": "saq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is the term for the time between getting infected and the appearance of symptoms?",
+    "answer": "Incubation period",
+    "accept": [
+     "Incubation"
+    ],
+    "explain": "The incubation period is the time between getting infected and the appearance of symptoms. Recovery period is the time to regain health, and isolation period is the time an infected patient stays away from others."
+   },
+   {
+    "id": "FN-ENM5-074",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does operable mean?",
+    "options": [
+     "Able to undergo a surgery",
+     "Able to be completely cured",
+     "Unable to receive any cure",
+     "Entering into the human body"
+    ],
+    "correct": 0,
+    "explain": "Operable means can be operated on or can undergo surgery. Treatable means can be treated or cured, incurable means cannot be treated or cured, and invasive means entering the body."
+   },
+   {
+    "id": "FN-ENM5-075",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does incurable mean?",
+    "options": [
+     "Unable to receive any cure",
+     "Able to be completely cured",
+     "Able to undergo a surgery",
+     "Entering into the human body"
+    ],
+    "correct": 0,
+    "explain": "Incurable means cannot be treated or cured. Treatable means can be treated or cured, operable means can undergo surgery, and invasive means entering the body."
+   },
+   {
+    "id": "FN-ENM5-076",
+    "type": "saq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is the term for the time an infected patient stays away from others or avoids contacting them?",
+    "answer": "Isolation period",
+    "accept": [
+     "Isolation"
+    ],
+    "explain": "The isolation period is the time an infected patient stays away from others or avoids contacting them. Incubation is the time until symptoms appear, and recovery is the time to regain health."
+   },
+   {
+    "id": "FN-ENM5-077",
+    "type": "mcq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What does susceptible mean in infection spread?",
+    "options": [
+     "At risk or highly vulnerable",
+     "Already infected with disease",
+     "Fully immune to the disease",
+     "Fully recovered from disease"
+    ],
+    "correct": 0,
+    "explain": "Susceptible means at risk, prone, or vulnerable. Already infected, fully immune, and recovered describe other states."
+   },
+   {
+    "id": "FN-ENM5-078",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each epidemiology term to its meaning.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Prevalence"
+     },
+     {
+      "id": "2",
+      "text": "Mortality rates"
+     },
+     {
+      "id": "3",
+      "text": "Population groups"
+     },
+     {
+      "id": "4",
+      "text": "Benefit"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Extent of spread among a population at a specific time"
+     },
+     {
+      "id": "B",
+      "text": "Number of people who die from a disease in a given period"
+     },
+     {
+      "id": "C",
+      "text": "People who share a common factor or characteristic"
+     },
+     {
+      "id": "D",
+      "text": "Usefulness"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Prevalence is the extent of spread among a population at a specific time. Mortality rates are the number of deaths in a period, population groups are people who share a common factor, and benefit means usefulness."
+   },
+   {
+    "id": "FN-ENM5-079",
+    "type": "stepped",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Diseases can be grouped by origin or timing.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which term means from birth or inborn?",
+      "options": [
+       "Congenital",
+       "Hereditary",
+       "Perinatal",
+       "Maternal"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which term means passed on by parents?",
+      "options": [
+       "Hereditary",
+       "Congenital",
+       "Perinatal",
+       "Maternal"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which term means around the time of birth?",
+      "options": [
+       "Perinatal",
+       "Congenital",
+       "Hereditary",
+       "Maternal"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Congenital means from birth or inborn. Hereditary means passed on by parents, and perinatal means around birth. These are groupings by origin or timing."
+   },
+   {
+    "id": "FN-ENM5-080",
+    "type": "saq",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "What is the term for a drug that causes temporary loss of bodily sensation?",
+    "answer": "Anesthetic",
+    "accept": [
+     "Anaesthetic"
+    ],
+    "explain": "An anesthetic is a drug that causes temporary loss of bodily sensation. Examine means to observe or inspect carefully, and disorder is a disturbance of normal functioning."
+   },
+   {
+    "id": "FN-ENM5-081",
+    "type": "matching",
+    "cat": "Unit 5: Causes and Effects of Disease",
+    "q": "Match each term to its meaning.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Prognosis"
+     },
+     {
+      "id": "2",
+      "text": "Diagnosis"
+     },
+     {
+      "id": "3",
+      "text": "Prevalence"
+     },
+     {
+      "id": "4",
+      "text": "Mortality rates"
+     },
+     {
+      "id": "5",
+      "text": "Pathogens"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Prediction of disease progress and outcome"
+     },
+     {
+      "id": "B",
+      "text": "Identification of a disease"
+     },
+     {
+      "id": "C",
+      "text": "Extent of spread in a population at a time"
+     },
+     {
+      "id": "D",
+      "text": "Number of deaths in a given period"
+     },
+     {
+      "id": "E",
+      "text": "Microorganisms that invade a host"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Prognosis is the prediction of progress and outcome. Diagnosis is identification of a disease, prevalence is the extent of spread at a time, mortality rates are the number of deaths in a period, and pathogens are microorganisms that invade a host."
+   },
+   {
+    "id": "FN-ENM5B-001",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Sinusitis is present when the tissue lining the sinuses becomes what?",
+    "options": [
+     "Swollen or inflamed",
+     "Dry and narrowed",
+     "Clear and open",
+     "Rigid and closed"
+    ],
+    "correct": 0,
+    "explain": "Sinusitis is present when the tissue lining the sinuses becomes swollen or inflamed from an inflammatory reaction or an infection from a virus, bacteria, or fungus."
+   },
+   {
+    "id": "FN-ENM5B-002",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "What allows bacteria and germs to grow more easily in the sinuses?",
+    "options": [
+     "Blocked openings or mucus buildup",
+     "Occurs without any mucus present",
+     "Never involves blocked openings",
+     "Is unrelated to germ growth"
+    ],
+    "correct": 0,
+    "explain": "When the sinus openings become blocked or too much mucus builds up, bacteria and other germs can grow more easily. The other statements contradict this."
+   },
+   {
+    "id": "FN-ENM5B-003",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "The meaning of the word swollen is which of the following?",
+    "options": [
+     "Enlarged",
+     "Minimized",
+     "Dislocated",
+     "Relaxed"
+    ],
+    "correct": 0,
+    "explain": "Swollen means enlarged. Minimized, dislocated, and relaxed do not match the meaning."
+   },
+   {
+    "id": "FN-ENM5B-004",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Which durations match acute, chronic and subacute sinusitis?",
+    "options": [
+     "Acute ≤4 weeks; chronic >3 months",
+     "Acute and chronic both last long",
+     "Chronic lasts 4 weeks or less",
+     "Subacute lasts longer than 3 months"
+    ],
+    "correct": 0,
+    "explain": "Acute sinusitis: symptoms for 4 weeks or less. Chronic: longer than 3 months. Subacute: 1 to 3 months. Acute and chronic do not both last a long time."
+   },
+   {
+    "id": "FN-ENM5B-005",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Which of the following may increase the risk of sinusitis?",
+    "options": [
+     "Going to high places",
+     "Strong immunity",
+     "Quitting smoking",
+     "Weak odors"
+    ],
+    "correct": 0,
+    "explain": "Changes in altitude (going to high places, flying or scuba diving) may increase risk. Strong immunity, quitting smoking, and weak odors do not."
+   },
+   {
+    "id": "FN-ENM5B-006",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Which of these is a listed symptom of sinusitis?",
+    "options": [
+     "Pain behind the eyes",
+     "Loss of vision",
+     "Joint stiffness",
+     "Hearing loss"
+    ],
+    "correct": 0,
+    "explain": "Pressure-like pain or pain behind the eyes is a listed symptom. Loss of vision, joint stiffness, and hearing loss are not listed symptoms of sinusitis."
+   },
+   {
+    "id": "FN-ENM5B-007",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Be careful with the use of over-the-counter spray nasal decongestants. They may help at first, but using them for more than 3 to 5 days can make nasal stuffiness worse and lead to dependence. Which statement aligns?",
+    "options": [
+     "Available over the counter",
+     "Bought as prescribed drugs alone",
+     "Never cause dependence",
+     "Help after 5 days of use"
+    ],
+    "correct": 0,
+    "explain": "Over-the-counter spray nasal decongestants may help at first but using them more than 3 to 5 days can worsen stuffiness and lead to dependence. They are not prescribed drugs alone."
+   },
+   {
+    "id": "FN-ENM5B-008",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "The meaning of the prefix ab- is not. Abnormal sinus structures is listed as a risk factor. Which statement aligns?",
+    "options": [
+     "The prefix ab- means not",
+     "The prefix ab- means with",
+     "The prefix ab- means after",
+     "The prefix ab- means before"
+    ],
+    "correct": 0,
+    "explain": "The meaning of the prefix ab- is not. Abnormal sinus structures means structures that are not normal."
+   },
+   {
+    "id": "FN-ENM5B-009",
+    "type": "matching",
+    "cat": "Unit 5: Inflammatory Diseases",
+    "q": "Match each -itis disease to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Sinusitis"
+     },
+     {
+      "id": "2",
+      "text": "Tonsillitis"
+     },
+     {
+      "id": "3",
+      "text": "Hepatitis"
+     },
+     {
+      "id": "4",
+      "text": "Meningitis"
+     },
+     {
+      "id": "5",
+      "text": "Appendicitis"
+     },
+     {
+      "id": "6",
+      "text": "Arthritis"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Inflammation of mucous membranes in skull air spaces"
+     },
+     {
+      "id": "B",
+      "text": "Inflammation of tonsils in the upper throat"
+     },
+     {
+      "id": "C",
+      "text": "Inflammation of the liver"
+     },
+     {
+      "id": "D",
+      "text": "Inflammation of tissues around the brain and spinal cord"
+     },
+     {
+      "id": "E",
+      "text": "Inflammation of the appendix"
+     },
+     {
+      "id": "F",
+      "text": "Joint inflammation that can cause stiffness or pain"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "-itis means inflammation. Sinusitis is inflammation of the sinus mucous membranes (also known as rhinosinusitis). Tonsillitis is inflammation of the tonsils. Hepatitis is inflammation of the liver. Meningitis is inflammation of tissues surrounding the brain and spinal cord. Appendicitis is inflammation of the appendix. Arthritis is joint inflammation."
+   },
+   {
+    "id": "FN-ENM5B-010",
+    "type": "mcq",
+    "cat": "Unit 5: Types of Disease",
+    "q": "Pulmonary means related to lungs (organs used for breathing). Coronary means related to the heart-protective ring of blood vessels surrounding the heart and supplying it with oxygen and other nutrients. Which matches pulmonary?",
+    "options": [
+     "Related to the lungs",
+     "Related to the heart vessels",
+     "Related to abnormal cell growth",
+     "Related to parasites"
+    ],
+    "correct": 0,
+    "explain": "Pulmonary is related to lungs. Coronary is related to the heart-protective ring of blood vessels. Neoplastic is abnormal cell growth. Parasitic is related to parasites."
+   },
+   {
+    "id": "FN-ENM5B-011",
+    "type": "mcq",
+    "cat": "Unit 5: Types of Disease",
+    "q": "Neoplastic means conditions that cause abnormal growth of cells. Degenerative means a condition in which a part of the body gradually slows down the functioning and last stops working. Which matches neoplastic?",
+    "options": [
+     "Abnormal growth of cells",
+     "Gradual slowing of function",
+     "Present at birth not inherited",
+     "Passed from parent to child"
+    ],
+    "correct": 0,
+    "explain": "Neoplastic means conditions that cause abnormal growth of cells. Degenerative is gradual slowing and stopping of function. Congenital is present at birth but not necessarily inherited. Hereditary is passed from parent to child."
+   },
+   {
+    "id": "FN-ENM5B-012",
+    "type": "mcq",
+    "cat": "Unit 5: Types of Disease",
+    "q": "Inflammatory means a condition in which the patient suffers from inflammation. Congenital means a condition present at birth but not necessarily inherited from the parents. Which matches inflammatory?",
+    "options": [
+     "Patient suffers inflammation",
+     "Present at birth not inherited",
+     "Related to a mother",
+     "Period before and after birth"
+    ],
+    "correct": 0,
+    "explain": "Inflammatory is a condition in which the patient suffers from inflammation. Congenital is present at birth but not necessarily inherited. Maternal is related to or belonging or characteristic of a mother. Perinatal is the period immediately before and after birth."
+   },
+   {
+    "id": "FN-ENM5B-013",
+    "type": "mcq",
+    "cat": "Unit 5: Types of Disease",
+    "q": "Infectious means diseases that are transmitted from one person to another. Non-communicable means diseases that are not transmitted through contact with an infected person. Which matches infectious?",
+    "options": [
+     "Transmitted person to person",
+     "Not transmitted by contact",
+     "Caused by or relating to parasites",
+     "Related to lungs"
+    ],
+    "correct": 0,
+    "explain": "Infectious means diseases transmitted from one person to another. Non-communicable means not transmitted through contact with an infected person. Parasitic is caused by or relating to parasites. Pulmonary is related to lungs."
+   },
+   {
+    "id": "FN-ENM5B-014",
+    "type": "mcq",
+    "cat": "Unit 5: Vocabulary",
+    "q": "A sedentary lifestyle is led by people who don’t exercise a lot. A parasitic disease in the body can include worms in the stomach or examples such as malaria. A non-communicable disease cannot be spread from one person to another and can refer to coronary diseases. Which aligns with sedentary?",
+    "options": [
+     "Led by people who don’t exercise",
+     "Includes worms in the stomach",
+     "Cannot be spread person to person",
+     "Is contagious"
+    ],
+    "correct": 0,
+    "explain": "A sedentary lifestyle is led by people who don’t exercise a lot. Parasitic can include worms or malaria. Non-communicable cannot be spread and can include coronary diseases. Contagious does not match sedentary."
+   },
+   {
+    "id": "FN-ENM5B-015",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "What is the opposite of 'loose' in the description of diarrhea?",
+    "options": [
+     "Rigid",
+     "Runny",
+     "Liquid-like",
+     "Water-like"
+    ],
+    "correct": 0,
+    "explain": "The opposite of loose is rigid. Runny, liquid-like, and water-like are similar to loose."
+   },
+   {
+    "id": "FN-ENM5B-016",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Signs and symptoms associated with diarrhea may include: loose, watery stools, abdominal cramps and pain, fever, blood in the stool, bloating and nausea. A number of pathogens and conditions can cause diarrhea including viruses, bacteria, parasites, medications, lactose intolerance, fructose, surgery and other digestive disorders. The meaning of associated is which?",
+    "options": [
+     "Linked",
+     "Separated",
+     "Disconnected",
+     "Achieved"
+    ],
+    "correct": 0,
+    "explain": "Associated means linked. Separated, disconnected, and achieved do not match."
+   },
+   {
+    "id": "FN-ENM5B-017",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Which statement about Rotavirus and viral vs bacterial diarrhea is true?",
+    "options": [
+     "Rotavirus common in children",
+     "Rotavirus rare in children",
+     "Viral always has blood and mucus",
+     "Bacterial never has mucus"
+    ],
+    "correct": 0,
+    "explain": "Rotavirus is a common cause of acute childhood diarrhea. Viral infection generally produces diarrhea without blood or mucus. Bacterial diarrhea is more likely to have mucus and blood."
+   },
+   {
+    "id": "FN-ENM5B-018",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Contaminated food or water can transmit bacteria and parasites (an organism that lives on or in a host organism and gets its food from or at the expense of its host) to your body. When traveling in developing countries, diarrhea caused by bacteria and parasites is often called traveler’s diarrhea. Traveler’s diarrhea is caused by which?",
+    "options": [
+     "Bacteria and parasites",
+     "Viruses and bacteria",
+     "Parasites and viruses",
+     "Parasites alone"
+    ],
+    "correct": 0,
+    "explain": "Traveler’s diarrhea is caused by bacteria and parasites. Viruses and bacteria, parasites and viruses, and parasites alone do not match."
+   },
+   {
+    "id": "FN-ENM5B-019",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Some people have diarrhea after undergoing abdominal surgery or gallbladder removal surgery. Other digestive disorders that can cause diarrhea include irritable bowel syndrome and colitis, a chronic digestive disease characterized by inflammation of the inner lining of the colon. What is colitis?",
+    "options": [
+     "Inflammation of colon lining",
+     "Inflammation of stomach lining",
+     "Symptom of irritable bowel syndrome",
+     "Type of abdominal surgery"
+    ],
+    "correct": 0,
+    "explain": "Colitis is a chronic digestive disease characterized by inflammation of the inner lining of the colon. Stomach lining, a symptom of IBS, and a type of surgery do not match."
+   },
+   {
+    "id": "FN-ENM5B-020",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Most cases of diarrhea clear on their own within a couple of days without treatment. Antibiotics might help treat diarrhea caused by bacteria or parasites. If a virus is causing your diarrhea, antibiotics won’t help. Your doctor will highly recommend drinking water, juice or broth. Which doesn’t help with viral diarrhea?",
+    "options": [
+     "Antibiotics",
+     "Water and juice",
+     "Broth",
+     "Fluids through a vein"
+    ],
+    "correct": 0,
+    "explain": "If a virus is causing diarrhea, antibiotics won’t help. Water, juice, broth, and fluids through a vein are recommended."
+   },
+   {
+    "id": "FN-ENM5B-021",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Which statement about rheumatic fever is true?",
+    "options": [
+     "Rheumatic fever is bacterial",
+     "Rheumatic fever is viral",
+     "Rheumatic fever affects older adults",
+     "Rheumatic fever is non-infectious"
+    ],
+    "correct": 0,
+    "explain": "Rheumatic fever is a bacterial infection that occurs mostly in children or teenagers. It is not viral, does not primarily affect older adults, and is infectious."
+   },
+   {
+    "id": "FN-ENM5B-022",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "However, the most common rheumatic disease is a non-infectious, non-inflammatory degenerative joint disease — osteoarthritis. To some degree, it affects nearly all older adults, causing swelling, pain, and stiffness in joints. Treatment may include heat, exercises, and drugs that reduce pain and inflammation. Which matches?",
+    "options": [
+     "Non-infectious joint disease",
+     "Communicable disease",
+     "Contagious disease",
+     "Infectious disease"
+    ],
+    "correct": 0,
+    "explain": "Osteoarthritis is a non-infectious, non-inflammatory degenerative joint disease. It is not communicable, contagious, or infectious."
+   },
+   {
+    "id": "FN-ENM5B-023",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Osteoporosis (a condition in which bone loss exceeds bone replacement so that the bones become less dense, more porous, and more brittle) often leads to fractures, especially of the hipbone. Which matches?",
+    "options": [
+     "Bone loss exceeds replacement",
+     "Rheumatoid arthritis",
+     "Rheumatism",
+     "Osteoarthritis"
+    ],
+    "correct": 0,
+    "explain": "Osteoporosis is a condition in which bone loss exceeds bone replacement so bones become less dense, more porous, and more brittle. Rheumatoid arthritis, rheumatism, and osteoarthritis do not match this definition."
+   },
+   {
+    "id": "FN-ENM5B-024",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Which statement about sensory changes in the elderly is true?",
+    "options": [
+     "Elderly senses less acute",
+     "Cataracts are transparent",
+     "Touch worsens with age",
+     "Hearing improves with age"
+    ],
+    "correct": 0,
+    "explain": "Many conditions decrease the sensory perception of the elderly. Cataracts are opaque, not transparent. Taste, smell, and hearing deteriorate."
+   },
+   {
+    "id": "FN-ENM5B-025",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Alzheimer’s disease is a chronic neurodegenerative disease that usually starts slowly and gradually worsens over time. It is caused by the degeneration of the neurons. The most common early symptom is difficulty in remembering recent events. Neurodegenerative means which?",
+    "options": [
+     "Causes decline of neurons",
+     "Causes neurotic degeneration",
+     "A neurologist’s concern",
+     "An old age disease"
+    ],
+    "correct": 0,
+    "explain": "Neurodegenerative means it causes decline of neurons. The other options do not match the description."
+   },
+   {
+    "id": "FN-ENM5B-026",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "As the disease advances, symptoms can include problems with language, disorientation (including easily getting lost), mood swings, loss of motivation, not managing self-care, and behavioral issues. As a person’s condition declines, they often withdraw from family and society. Which is NOT a sign of Alzheimer’s?",
+    "options": [
+     "Lucidity",
+     "Forgetfulness",
+     "Disorientation",
+     "Mood swings"
+    ],
+    "correct": 0,
+    "explain": "Lucidity is not a sign of Alzheimer’s. Forgetfulness, disorientation, and mood swings are listed symptoms."
+   },
+   {
+    "id": "FN-ENM5B-027",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Gradually, bodily functions are lost, ultimately leading to death. Although the speed of progression can vary, the typical life expectancy following diagnosis is three to nine years. Which aligns?",
+    "options": [
+     "Life expectancy 3–9 years",
+     "Increases life expectancy",
+     "Affects diagnosis alone",
+     "Affects memories briefly"
+    ],
+    "correct": 0,
+    "explain": "The typical life expectancy following diagnosis is three to nine years. It does not increase life expectancy."
+   },
+   {
+    "id": "FN-ENM5B-028",
+    "type": "mcq",
+    "cat": "Unit 5: Vocabulary",
+    "q": "Some infections can lead to the loss of a leg, resulting in a lifelong disability. Many people who are deaf do not consider themselves disabled; they believe they are normal and can live normal lives. Patients in hospitals often experience considerable discomfort when they have to remain in bed for days or weeks. The doctors had to disassociate themselves from that medical group because of its bad reputation. Although Mary Mallon staged a disappearance by changing her name and taking on different jobs, she was discovered anyway. Which matches lifelong loss of a leg?",
+    "options": [
+     "Disability",
+     "Disabled",
+     "Discomfort",
+     "Disappearance"
+    ],
+    "correct": 0,
+    "explain": "Some infections can lead to the loss of a leg, resulting in a lifelong disability. Disabled refers to people who are deaf. Discomfort is experienced in bed. Disappearance is changing name and jobs."
+   },
+   {
+    "id": "FN-ENM5B-029",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Rheumatoid arthritis predominantly strikes women between 20 and 60. Rheumatic fever primarily affects younger people. Which pair aligns?",
+    "options": [
+     "Fever younger; arthritis 20–60",
+     "Fever older; arthritis children",
+     "Both primarily affect teenagers",
+     "Both primarily affect males"
+    ],
+    "correct": 0,
+    "explain": "Rheumatic fever occurs mostly in children or teenagers. Rheumatoid arthritis predominantly strikes women between 20 and 60."
+   },
+   {
+    "id": "FN-ENM5B-030",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Some terms associated with osteoporosis are “full of pores and fragile.” Cataracts are not transparent. Elderly people’s senses are less acute than when they were younger. Osteoporosis is not the most common arthritic disease. Which is true?",
+    "options": [
+     "Terms: pores and fragile",
+     "Cataracts are transparent",
+     "Elderly senses more acute",
+     "Osteoporosis most common"
+    ],
+    "correct": 0,
+    "explain": "Osteoporosis: bones become less dense, more porous, and more brittle (full of pores and fragile). Cataracts are opaque. Elderly senses are less acute. Osteoarthritis is the most common rheumatic disease."
+   },
+   {
+    "id": "FN-ENM5B-031",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "A parasite is an organism that lives on or in a host organism and gets its food from or at the expense of its host. Contaminated food or water can transmit bacteria and parasites. Which aligns?",
+    "options": [
+     "Lives in host, takes food",
+     "Never lives in a host",
+     "Causes viral diarrhea",
+     "Found in water alone"
+    ],
+    "correct": 0,
+    "explain": "A parasite is an organism that lives on or in a host and gets its food from or at the expense of its host. Contaminated food or water can transmit them."
+   },
+   {
+    "id": "FN-ENM5B-032",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Treatment for osteoarthritis may include heat, exercises, and drugs that reduce pain and inflammation. Osteoporosis often leads to fractures, especially of the hipbone. Which aligns?",
+    "options": [
+     "Heat and exercises",
+     "Has no treatment",
+     "Never leads to fractures",
+     "Affects the eyes"
+    ],
+    "correct": 0,
+    "explain": "Treatment for osteoarthritis may include heat, exercises, and drugs that reduce pain and inflammation. Osteoporosis often leads to fractures, especially of the hipbone."
+   },
+   {
+    "id": "FN-ENM5B-033",
+    "type": "mcq",
+    "cat": "Unit 5: Types of Disease",
+    "q": "Maternal means related to or belonging or characteristic of a mother. Perinatal means the period immediately before and after birth. Hereditary means characteristics or diseases passed from a parent to a child. Which matches maternal?",
+    "options": [
+     "Related to a mother",
+     "Period before and after birth",
+     "Passed from parent to child",
+     "Present at birth not inherited"
+    ],
+    "correct": 0,
+    "explain": "Maternal is related to or belonging or characteristic of a mother. Perinatal is the period immediately before and after birth. Hereditary is passed from parent to child. Congenital is present at birth but not necessarily inherited."
+   },
+   {
+    "id": "FN-ENM5B-034",
+    "type": "mcq",
+    "cat": "Unit 5: Types of Disease",
+    "q": "Parasitic means caused by or relating to parasites. Non-communicable means diseases that are not transmitted through contact with an infected person. Which matches parasitic?",
+    "options": [
+     "Caused by parasites",
+     "Not transmitted by contact",
+     "Transmitted person to person",
+     "Related to lungs"
+    ],
+    "correct": 0,
+    "explain": "Parasitic means caused by or relating to parasites. Non-communicable means not transmitted through contact. Infectious means transmitted from one person to another. Pulmonary is related to lungs."
+   },
+   {
+    "id": "FN-ENM5B-035",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Sinusitis is an inflammatory problem that mainly affects the eyes. (True or false)",
+    "options": [
+     "False",
+     "True",
+     "Partially true",
+     "Not mentioned"
+    ],
+    "correct": 0,
+    "explain": "Sinusitis affects the sinuses located behind the forehead, nasal bones, cheeks, and eyes. It does not mainly affect the eyes."
+   },
+   {
+    "id": "FN-ENM5B-036",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Chronic sinusitis is very similar to acute sinusitis as both last for a long time. (True or false)",
+    "options": [
+     "False",
+     "True",
+     "Partially true",
+     "Not mentioned"
+    ],
+    "correct": 0,
+    "explain": "Acute lasts 4 weeks or less. Chronic lasts longer than 3 months. They do not both last a long time."
+   },
+   {
+    "id": "FN-ENM5B-037",
+    "type": "mcq",
+    "cat": "Unit 5: Inflammatory Diseases",
+    "q": "Meningitis is usually caused by infection and can be what?",
+    "options": [
+     "Fatal and needs care",
+     "Mild and self-limiting",
+     "Limited to the liver",
+     "Unrelated to infection"
+    ],
+    "correct": 0,
+    "explain": "Meningitis is inflammation of tissues surrounding the brain and spinal cord. It is usually caused by infection, can be fatal, and requires immediate medical care."
+   },
+   {
+    "id": "FN-ENM5B-038",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Old-age hearing loss from inner-ear nerve deterioration is most severe in which tones?",
+    "options": [
+     "High-pitched tones",
+     "Low-pitched tones",
+     "All tones equally",
+     "Middle tones only"
+    ],
+    "correct": 0,
+    "explain": "Deterioration of nerves in the inner ear causes characteristic old-age hearing loss, most severe in the high-pitched tones."
+   },
+   {
+    "id": "FN-ENM5B-039",
+    "type": "mcq",
+    "cat": "Unit 5: Vocabulary",
+    "q": "What does the word prognosis mean in medical contexts?",
+    "options": [
+     "The likely course of a condition",
+     "The identification of a condition",
+     "A contagious illness",
+     "A nutritional deficiency"
+    ],
+    "correct": 0,
+    "explain": "Prognosis is the likely course of a condition. Diagnosis is the identification of the condition."
+   },
+   {
+    "id": "FN-ENM5B-040",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Diarrhea can follow which of these?",
+    "options": [
+     "Abdominal surgery or gallbladder removal",
+     "Viral infection",
+     "Traveler’s diarrhea",
+     "Lactose intolerance"
+    ],
+    "correct": 0,
+    "explain": "Some people have diarrhea after undergoing abdominal surgery or gallbladder removal surgery. Viral infection, traveler’s diarrhea, and lactose intolerance are also listed causes."
+   },
+   {
+    "id": "FN-ENM5B-041",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "As Alzheimer’s advances, patients often do what?",
+    "options": [
+     "Withdraw from family and society",
+     "Become more social",
+     "Recover full memory",
+     "Gain physical strength"
+    ],
+    "correct": 0,
+    "explain": "As a person’s condition declines, they often withdraw from family and society. Gradually bodily functions are lost, ultimately leading to death."
+   },
+   {
+    "id": "FN-ENM5B-042",
+    "type": "mcq",
+    "cat": "Unit 5: Sinusitis",
+    "q": "Which of these is a listed risk factor for sinusitis?",
+    "options": [
+     "Smoking",
+     "Regular exercise",
+     "Normal sinus structure",
+     "Mild odors"
+    ],
+    "correct": 0,
+    "explain": "Risk factors include smoking, changes in altitude, weakened immune system, abnormal sinus structures, dust and strong odors, and allergic reactions."
+   },
+   {
+    "id": "FN-ENM5B-043",
+    "type": "matching",
+    "cat": "Unit 5: Vocabulary",
+    "q": "Match each word to its use in the materials.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Diagnosis"
+     },
+     {
+      "id": "2",
+      "text": "Prognosis"
+     },
+     {
+      "id": "3",
+      "text": "Contagious"
+     },
+     {
+      "id": "4",
+      "text": "Prevent"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Identification of the condition"
+     },
+     {
+      "id": "B",
+      "text": "Likely course of the condition"
+     },
+     {
+      "id": "C",
+      "text": "Able to be passed from person to person"
+     },
+     {
+      "id": "D",
+      "text": "Stop something from happening or getting worse"
+     },
+     {
+      "id": "E",
+      "text": "A type of surgery"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Diagnosis is the identification of the condition. Prognosis is the likely course. Contagious means able to be passed from person to person. Prevent means to stop something from getting worse."
+   },
+   {
+    "id": "FN-ENM5B-044",
+    "type": "mcq",
+    "cat": "Unit 5: Diarrhea",
+    "q": "Which of the following is listed among the signs and symptoms of diarrhea?",
+    "options": [
+     "Bloating and nausea",
+     "High-pitched hearing loss",
+     "Joint stiffness",
+     "Opaque lens"
+    ],
+    "correct": 0,
+    "explain": "Signs and symptoms associated with diarrhea may include loose watery stools, abdominal cramps and pain, fever, blood in the stool, bloating and nausea."
+   },
+   {
+    "id": "FN-ENM5B-045",
+    "type": "mcq",
+    "cat": "Unit 5: Degenerative Diseases",
+    "q": "Arthritis and rheumatism are general names for approximately how many diseases?",
+    "options": [
+     "100 diseases",
+     "10 diseases",
+     "47 diseases",
+     "3 diseases"
+    ],
+    "correct": 0,
+    "explain": "Arthritis and rheumatism are general names for approximately 100 diseases that produce inflammation or degeneration of connective tissue."
+   }
+  ]
+ }
+}

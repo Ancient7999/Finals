@@ -1,0 +1,1063 @@
+{
+ "id": "finals-iths-lecture-14",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 14 – Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+ "formSize": 61,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT14-001",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What is ChemDraw?",
+    "options": [
+     "Scientific drawing and chemical structure visualization software",
+     "A spreadsheet program for calculating molar mass and exact mass",
+     "A presentation program for showing chemical reactions to a class",
+     "A word processor for writing chemistry reports and figure captions"
+    ],
+    "correct": 0,
+    "explain": "ChemDraw is scientific drawing and chemical structure visualization software. It creates accurate, professional chemical structures and diagrams rather than documents, spreadsheets or slides."
+   },
+   {
+    "id": "FN-IT14-002",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists the people who use ChemDraw?",
+    "options": [
+     "Students, teachers, researchers, and publishers",
+     "Students, teachers, researchers, and scientists",
+     "Editors, teachers, researchers, and scientists",
+     "Students, printers, researchers, and scientists"
+    ],
+    "correct": 1,
+    "explain": "ChemDraw is used by students, teachers, researchers, and scientists."
+   },
+   {
+    "id": "FN-IT14-003",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists what ChemDraw creates?",
+    "options": [
+     "Word documents, reactions, mechanisms, and scientific diagrams",
+     "Chemical structures, spreadsheets, mechanisms, and scientific diagrams",
+     "Chemical structures, reactions, mechanisms, and scientific diagrams",
+     "Chemical structures, reactions, slideshows, and scientific diagrams"
+    ],
+    "correct": 2,
+    "explain": "ChemDraw creates accurate and professional chemical structures, reactions, mechanisms, and scientific diagrams."
+   },
+   {
+    "id": "FN-IT14-004",
+    "type": "multi",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which of these are main purposes of ChemDraw? Select all that apply.",
+    "options": [
+     "Draw chemical reactions and reaction mechanisms",
+     "Record narration and slide timings for presentations",
+     "Represent types of chemical bonds and stereochemistry",
+     "Prepare figures for reports and research publications",
+     "Sort and filter laboratory data in large worksheets",
+     "Send real-time messages to research partners online"
+    ],
+    "correct": [
+     0,
+     2,
+     3
+    ],
+    "explain": "ChemDraw is mainly used to draw structures, reactions and mechanisms, create publication-quality diagrams, represent bonds and stereochemistry, and prepare figures for reports, presentations and publications. Sorting data, recording narration and messaging belong to other software."
+   },
+   {
+    "id": "FN-IT14-005",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which quality of chemical diagram is ChemDraw mainly used to create?",
+    "options": [
+     "Handwritten draft-quality",
+     "Rough sketch-quality",
+     "Low-resolution screen-quality",
+     "Publication-quality"
+    ],
+    "correct": 3,
+    "explain": "ChemDraw creates publication-quality chemical diagrams for reports, presentations and research publications."
+   },
+   {
+    "id": "FN-IT14-006",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which purpose of ChemDraw concerns how atoms are joined and arranged in space?",
+    "options": [
+     "Representing types of chemical bonds and stereochemistry",
+     "Representing reaction arrows and brackets in captions",
+     "Representing orbitals and lone pairs in query structures",
+     "Representing molecular weight and exact mass of structures"
+    ],
+    "correct": 0,
+    "explain": "One main purpose of ChemDraw is to represent different types of chemical bonds and stereochemistry."
+   },
+   {
+    "id": "FN-IT14-007",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "For which set of outputs does ChemDraw prepare figures?",
+    "options": [
+     "Reports, spreadsheets, and research publications",
+     "Reports, presentations, and research publications",
+     "Reports, presentations, and student records",
+     "Emails, presentations, and research publications"
+    ],
+    "correct": 1,
+    "explain": "ChemDraw prepares figures for reports, presentations, and research publications."
+   },
+   {
+    "id": "FN-IT14-008",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists the four main parts of the ChemDraw user interface?",
+    "options": [
+     "ChemDraw toolbar, Style toolbar, Document window, ChemDraw 3D window",
+     "ChemDraw toolbar, Main toolbar, Document window, Chemical Properties window",
+     "ChemDraw toolbar, Main toolbar, Document window, ChemDraw 3D window",
+     "ChemDraw toolbar, Main toolbar, Analysis window, ChemDraw 3D window"
+    ],
+    "correct": 2,
+    "explain": "The ChemDraw user interface has the ChemDraw toolbar, the Main toolbar, the Document window, which is the drawing area, and the ChemDraw 3D window."
+   },
+   {
+    "id": "FN-IT14-009",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What is the Document window in ChemDraw also called?",
+    "options": [
+     "The Template Document",
+     "The Analysis Window",
+     "The Tool Palette",
+     "The Drawing Area"
+    ],
+    "correct": 3,
+    "explain": "The Document window is the Drawing Area, where structures are drawn."
+   },
+   {
+    "id": "FN-IT14-010",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "In which part of the ChemDraw user interface are structures drawn?",
+    "options": [
+     "Document window",
+     "ChemDraw 3D window",
+     "Analysis window",
+     "Main toolbar"
+    ],
+    "correct": 0,
+    "explain": "Structures are drawn in the Document window, the drawing area. The toolbars hold the tools, and the Analysis window shows the analysis of a selected structure."
+   },
+   {
+    "id": "FN-IT14-011",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the ChemDraw toolbar provide?",
+    "options": [
+     "Templates for formatting Word documents and their captions",
+     "Tools for drawing and manipulating chemical structures",
+     "Menus for saving drawings as BMP, GIF, and TIFF files",
+     "Windows for analysing the properties of selected structures"
+    ],
+    "correct": 1,
+    "explain": "The ChemDraw toolbar provides a variety of tools for drawing and manipulating chemical structures."
+   },
+   {
+    "id": "FN-IT14-012",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists tools that the ChemDraw toolbar includes?",
+    "options": [
+     "Selecting, drawing bonds, exporting files, and creating structures",
+     "Selecting, calculating mass, adding text, and creating structures",
+     "Selecting, drawing bonds, adding text, and creating structures",
+     "Undoing commands, drawing bonds, adding text, and creating structures"
+    ],
+    "correct": 2,
+    "explain": "The ChemDraw toolbar includes tools for selecting, drawing bonds, adding text, and creating chemical structures and elements."
+   },
+   {
+    "id": "FN-IT14-013",
+    "type": "saq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Type the name of the menu used to display or hide a ChemDraw toolbar.",
+    "answer": "View",
+    "accept": [
+     "View menu"
+    ],
+    "explain": "To display or hide a toolbar, select it in the View menu."
+   },
+   {
+    "id": "FN-IT14-014",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists the ChemDraw toolbars?",
+    "options": [
+     "Main, General, Style, Analysis Window, Chemical Properties, Review",
+     "Main, General, Format, Analysis Window, Chemical Properties, Object",
+     "Main, Drawing, Style, Analysis Window, Chemical Properties, Object",
+     "Main, General, Style, Analysis Window, Chemical Properties, Object"
+    ],
+    "correct": 3,
+    "explain": "The ChemDraw toolbars are the Main, General, Style, Analysis Window, Chemical Properties, and Object toolbars."
+   },
+   {
+    "id": "FN-IT14-015",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which of these is a ChemDraw toolbar?",
+    "options": [
+     "Style toolbar",
+     "Layout toolbar",
+     "Review toolbar",
+     "Format toolbar"
+    ],
+    "correct": 0,
+    "explain": "The Style toolbar is one of the ChemDraw toolbars, along with the Main, General, Analysis Window, Chemical Properties, and Object toolbars."
+   },
+   {
+    "id": "FN-IT14-016",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists bond tools on the Main toolbar?",
+    "options": [
+     "Dashed Bond, Hashed Bond, Bold Bond, Chair Bond",
+     "Dashed Bond, Hashed Bond, Bold Bond, Wavy Bond",
+     "Curved Bond, Hashed Bond, Bold Bond, Wavy Bond",
+     "Dashed Bond, Dotted Bond, Bold Bond, Wavy Bond"
+    ],
+    "correct": 1,
+    "explain": "The Main toolbar has Solid, Dashed, Hashed, Bold and Wavy Bond tools, plus the Multiple Bonds tool and three wedged bond tools."
+   },
+   {
+    "id": "FN-IT14-017",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists the wedged bond tools on the Main toolbar?",
+    "options": [
+     "Solid Wedged, Bold Wedged, Hollow Wedged",
+     "Hashed Wedged, Bold Wedged, Wavy Wedged",
+     "Hashed Wedged, Bold Wedged, Hollow Wedged",
+     "Hashed Wedged, Dashed Wedged, Hollow Wedged"
+    ],
+    "correct": 2,
+    "explain": "The Main toolbar has the Hashed Wedged Bond, Bold Wedged Bond, and Hollow Wedged Bond tools."
+   },
+   {
+    "id": "FN-IT14-018",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which range of ring sizes do the ring tools on the Main toolbar cover?",
+    "options": [
+     "Cyclobutane to cyclodecane",
+     "Cyclopropane to cyclohexane",
+     "Cyclopentane to cyclononane",
+     "Cyclopropane to cyclooctane"
+    ],
+    "correct": 3,
+    "explain": "The Main toolbar has ring tools from Cyclopropane Ring to Cyclooctane Ring, plus Cyclohexane Chair 1 and Cyclohexane Chair 2."
+   },
+   {
+    "id": "FN-IT14-019",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Besides Cyclohexane Ring, which cyclohexane tools are on the Main toolbar?",
+    "options": [
+     "Cyclohexane Chair 1 and Cyclohexane Chair 2",
+     "Cyclohexane Wedge 1 and Cyclohexane Wedge 2",
+     "Cyclohexane Boat 1 and Cyclohexane Boat 2",
+     "Cyclohexane Hollow 1 and Cyclohexane Hollow 2"
+    ],
+    "correct": 0,
+    "explain": "Besides Cyclohexane Ring, the Main toolbar has Cyclohexane Chair 1 and Cyclohexane Chair 2."
+   },
+   {
+    "id": "FN-IT14-020",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which of these is a tool on the Main toolbar?",
+    "options": [
+     "Exact Mass",
+     "TLC Plate",
+     "Molar Mass",
+     "Save As"
+    ],
+    "correct": 1,
+    "explain": "TLC Plate is a Main toolbar tool, next to Table. Molar mass and exact mass are shown in the Analysis window, and Save As is in the File menu."
+   },
+   {
+    "id": "FN-IT14-021",
+    "type": "saq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which Main toolbar tool selects objects when you drag around them?",
+    "answer": "Lasso",
+    "accept": [],
+    "explain": "The Lasso selects objects by dragging around them. The Marquee selects objects by dragging diagonally across them."
+   },
+   {
+    "id": "FN-IT14-022",
+    "type": "stepped",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "You need to select several atoms in a structure by dragging a box over them.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which selection tool selects objects by dragging diagonally across them?",
+      "options": [
+       "Lasso",
+       "Eraser",
+       "Marquee",
+       "Fragmentation tool"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "After selecting objects with the Marquee, how can they be further manipulated?",
+      "options": [
+       "Using the Text tool",
+       "Using the Query tools",
+       "Using the Pen tool",
+       "Using menu commands"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "The Marquee selects objects by dragging diagonally across them, while the Lasso selects by dragging around them. Selected objects can be further manipulated using menu commands."
+   },
+   {
+    "id": "FN-IT14-023",
+    "type": "matching",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Link each Main toolbar tool to what it does.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Structure Perspective"
+     },
+     {
+      "id": "2",
+      "text": "Fragmentation tool"
+     },
+     {
+      "id": "3",
+      "text": "Eraser"
+     },
+     {
+      "id": "4",
+      "text": "Text"
+     },
+     {
+      "id": "5",
+      "text": "Pen"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Rotates a selected object in three dimensions"
+     },
+     {
+      "id": "B",
+      "text": "Splits molecules across specific bonds"
+     },
+     {
+      "id": "C",
+      "text": "Deletes objects by clicking or dragging"
+     },
+     {
+      "id": "D",
+      "text": "Creates atom labels and captions"
+     },
+     {
+      "id": "E",
+      "text": "Draws freehand shapes"
+     },
+     {
+      "id": "F",
+      "text": "Draws annotations such as boxes and lines"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Structure Perspective rotates a selected object in three dimensions, the Fragmentation tool splits molecules across specific bonds, the Eraser deletes objects, Text creates atom labels and captions, and the Pen draws freehand shapes. Boxes and lines are drawn with the Drawing Elements tool."
+   },
+   {
+    "id": "FN-IT14-024",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the Structure Perspective tool do?",
+    "options": [
+     "Rotates a selected object in three dimensions",
+     "Splits a selected molecule across specific bonds",
+     "Draws a freehand shape around selected objects",
+     "Displays the analysis of the selected structure"
+    ],
+    "correct": 0,
+    "explain": "The Structure Perspective tool rotates a selected object in three dimensions."
+   },
+   {
+    "id": "FN-IT14-025",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which tool splits molecules across specific bonds?",
+    "options": [
+     "Marquee tool",
+     "Fragmentation tool",
+     "Eraser tool",
+     "Structure Perspective"
+    ],
+    "correct": 1,
+    "explain": "The Fragmentation tool splits molecules across specific bonds. The Eraser deletes objects, and Structure Perspective rotates them in three dimensions."
+   },
+   {
+    "id": "FN-IT14-026",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the Solid Bond tool do?",
+    "options": [
+     "Draws chains of any length and sets atom labels",
+     "Splits molecules across specific bonds",
+     "Draws bonds and sets bond properties",
+     "Draws brackets, parentheses, and braces"
+    ],
+    "correct": 2,
+    "explain": "The Solid Bond tool draws bonds and sets bond properties."
+   },
+   {
+    "id": "FN-IT14-027",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "How do you delete several objects at once with the Eraser?",
+    "options": [
+     "Double-click them in the Word file",
+     "Choose Undo from the Edit menu",
+     "Select them in the View menu",
+     "Drag over them with the Eraser"
+    ],
+    "correct": 3,
+    "explain": "With the Eraser, click an object to delete it, or drag to delete multiple objects."
+   },
+   {
+    "id": "FN-IT14-028",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Where are the different bond types for the Multiple Bonds tool selected?",
+    "options": [
+     "From the Multiple Bonds tool palette",
+     "From the Chemical Symbols tool palette",
+     "From the Query tool palette",
+     "From the Templates toolbars"
+    ],
+    "correct": 0,
+    "explain": "The Multiple Bonds tool draws multiple bonds and sets bond properties, and bonds of different types are selected from the Multiple Bonds tool palette."
+   },
+   {
+    "id": "FN-IT14-029",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which tool creates atom labels and captions?",
+    "options": [
+     "Pen tool",
+     "Text tool",
+     "Brackets tool",
+     "Chemical Symbols tool"
+    ],
+    "correct": 1,
+    "explain": "The Text tool creates atom labels and captions."
+   },
+   {
+    "id": "FN-IT14-030",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the Pen tool draw?",
+    "options": [
+     "Annotations such as boxes and lines without chemical meaning",
+     "Brackets such as parentheses and braces",
+     "Freehand shapes such as custom arrows and orbitals",
+     "Chemically significant symbols such as charges and radicals"
+    ],
+    "correct": 2,
+    "explain": "The Pen tool draws freehand shapes such as custom arrows and orbitals."
+   },
+   {
+    "id": "FN-IT14-031",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Where are arrows of different types selected?",
+    "options": [
+     "From the Drawing Elements toolbar",
+     "From the Brackets tool palette",
+     "From the Pen tool palette",
+     "From the Arrows toolbar"
+    ],
+    "correct": 3,
+    "explain": "The Arrows tool draws arrows, and arrows of different types are selected from the Arrows toolbar."
+   },
+   {
+    "id": "FN-IT14-032",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which pair of tools can both be used to draw orbitals?",
+    "options": [
+     "Pen tool and Orbitals tool",
+     "Orbitals tool and Marquee",
+     "Orbitals tool and Eraser",
+     "Orbitals tool and Text tool"
+    ],
+    "correct": 0,
+    "explain": "The Orbitals tool draws orbitals chosen by type from the Orbitals toolbar, and the Pen tool draws freehand shapes such as custom arrows and orbitals."
+   },
+   {
+    "id": "FN-IT14-033",
+    "type": "matching",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Link each Main toolbar tool to what it draws.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Brackets tool"
+     },
+     {
+      "id": "2",
+      "text": "Chemical Symbols tool"
+     },
+     {
+      "id": "3",
+      "text": "Drawing Elements tool"
+     },
+     {
+      "id": "4",
+      "text": "Query tools"
+     },
+     {
+      "id": "5",
+      "text": "Rings"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Parentheses and braces"
+     },
+     {
+      "id": "B",
+      "text": "Charges, radicals, and lone pairs"
+     },
+     {
+      "id": "C",
+      "text": "Boxes and lines without chemical significance"
+     },
+     {
+      "id": "D",
+      "text": "Stereochemical flags and free sites"
+     },
+     {
+      "id": "E",
+      "text": "Common structural components"
+     },
+     {
+      "id": "F",
+      "text": "Freehand custom arrows"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Brackets draws brackets, parentheses and braces, Chemical Symbols draws charges, radicals and lone pairs, Drawing Elements draws boxes and lines, Query tools draw stereochemical flags and free sites, and Rings draws common structural components. Freehand arrows are drawn with the Pen."
+   },
+   {
+    "id": "FN-IT14-034",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which annotations does the Drawing Elements tool draw?",
+    "options": [
+     "Bonds and chains that join the atoms in molecules",
+     "Boxes and lines that lack chemical significance",
+     "Labels and captions that name the atoms",
+     "Charges and radicals that carry chemical significance"
+    ],
+    "correct": 1,
+    "explain": "The Drawing Elements tool draws annotations that lack chemical significance, such as boxes and lines."
+   },
+   {
+    "id": "FN-IT14-035",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set does the Brackets tool draw?",
+    "options": [
+     "Brackets, parentheses, and arrows",
+     "Brackets, charges, and braces",
+     "Brackets, parentheses, and braces",
+     "Captions, parentheses, and braces"
+    ],
+    "correct": 2,
+    "explain": "The Brackets tool draws brackets, parentheses, and braces, chosen from the Brackets tool palette."
+   },
+   {
+    "id": "FN-IT14-036",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which symbols does the Chemical Symbols tool draw?",
+    "options": [
+     "Boxes, radicals, and lone pairs",
+     "Charges, radicals, and free sites",
+     "Charges, orbitals, and lone pairs",
+     "Charges, radicals, and lone pairs"
+    ],
+    "correct": 3,
+    "explain": "The Chemical Symbols tool draws chemically significant symbols such as charges, radicals, and lone pairs."
+   },
+   {
+    "id": "FN-IT14-037",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which tool draws chemically significant symbols?",
+    "options": [
+     "Chemical Symbols tool",
+     "Drawing Elements tool",
+     "Brackets tool",
+     "Acyclic Chain tool"
+    ],
+    "correct": 0,
+    "explain": "The Chemical Symbols tool draws chemically significant symbols, while the Drawing Elements tool draws annotations that lack chemical significance."
+   },
+   {
+    "id": "FN-IT14-038",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the Acyclic Chain tool draw?",
+    "options": [
+     "Bonds of a single type",
+     "Chains of any length",
+     "Rings with three to eight carbons",
+     "Arrows of any type"
+    ],
+    "correct": 1,
+    "explain": "The Acyclic Chain tool draws chains of any length. Rings are drawn with the ring tools, and arrows with the Arrows tool."
+   },
+   {
+    "id": "FN-IT14-039",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What do the Query tools draw in query structures?",
+    "options": [
+     "Stereochemical flags, free sites, and lone pair symbols",
+     "Stereochemical flags, atom captions, and alternative groups",
+     "Stereochemical flags, free sites, and alternative groups",
+     "Freehand orbitals, free sites, and alternative groups"
+    ],
+    "correct": 2,
+    "explain": "The Query tools draw stereochemical flags, indicate free sites, alternative groups, and correspondences between atoms in query structures."
+   },
+   {
+    "id": "FN-IT14-040",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Besides free sites and alternative groups, what can the Query tools indicate?",
+    "options": [
+     "Molecular weights of atoms in query structures",
+     "Lone pairs and radicals on query structures",
+     "Captions for the atoms in query structures",
+     "Correspondences between atoms in query structures"
+    ],
+    "correct": 3,
+    "explain": "The Query tools indicate free sites, alternative groups, and correspondences between atoms in query structures, and draw stereochemical flags."
+   },
+   {
+    "id": "FN-IT14-041",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Where are the templates used by the Templates tool stored?",
+    "options": [
+     "In template documents",
+     "In the Analysis window",
+     "In the Word file",
+     "In the View menu"
+    ],
+    "correct": 0,
+    "explain": "The Templates tool draws structures with templates stored in template documents, selected from the Templates toolbars."
+   },
+   {
+    "id": "FN-IT14-042",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the Rings tool draw?",
+    "options": [
+     "Freehand shapes and custom arrows",
+     "Common structural components",
+     "Chains of any length",
+     "Atom labels and captions"
+    ],
+    "correct": 1,
+    "explain": "The Rings tool draws common structural components."
+   },
+   {
+    "id": "FN-IT14-043",
+    "type": "stepped",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "A structure is selected, and you need its molecular formula.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which window displays the chemical analysis of the selected structure?",
+      "options": [
+       "ChemDraw 3D window",
+       "Document window",
+       "Analysis window",
+       "Style toolbar"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "From which menu is the Analysis window activated?",
+      "options": [
+       "Edit menu",
+       "Object menu",
+       "File menu",
+       "View menu"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "The Analysis window displays the chemical analysis of the selected structure, and it is activated from the View menu."
+   },
+   {
+    "id": "FN-IT14-044",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists properties the Analysis window often displays?",
+    "options": [
+     "Molecular formula, molecular weight, exact mass, and molar mass",
+     "Molecular formula, molecular weight, exact mass, and bond angle",
+     "Lone pairs, molecular weight, exact mass, and molar mass",
+     "Molecular formula, molecular weight, boiling point, and molar mass"
+    ],
+    "correct": 0,
+    "explain": "The Analysis window often displays the molecular formula, molecular weight, elemental composition, exact mass, and molar mass."
+   },
+   {
+    "id": "FN-IT14-045",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Besides molecular formula and molecular weight, which property does the Analysis window display?",
+    "options": [
+     "Stereochemical flags",
+     "Elemental composition",
+     "Atom labels and captions",
+     "Bond properties"
+    ],
+    "correct": 1,
+    "explain": "The Analysis window displays the elemental composition along with the molecular formula, molecular weight, exact mass, and molar mass."
+   },
+   {
+    "id": "FN-IT14-046",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does the Chemical Properties window display?",
+    "options": [
+     "Templates stored in template documents",
+     "Image formats for saving the drawing",
+     "Properties of the selected structure",
+     "Bond types from the Multiple Bonds palette"
+    ],
+    "correct": 2,
+    "explain": "The Chemical Properties window displays properties of the selected structure, and it is activated from the View menu."
+   },
+   {
+    "id": "FN-IT14-047",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "How are the Analysis window and the Chemical Properties window activated?",
+    "options": [
+     "From the Edit menu",
+     "From the File menu",
+     "From the Main toolbar",
+     "From the View menu"
+    ],
+    "correct": 3,
+    "explain": "Both the Analysis window and the Chemical Properties window are activated from the View menu."
+   },
+   {
+    "id": "FN-IT14-048",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Why are chemical drawing programs important to scientists?",
+    "options": [
+     "They let scientists communicate chemical structures",
+     "They let scientists store results in a digital library",
+     "They let scientists run experiments without a laboratory",
+     "They let scientists grade chemistry assignments online"
+    ],
+    "correct": 0,
+    "explain": "Chemical drawing programs enable scientists to communicate chemical structures."
+   },
+   {
+    "id": "FN-IT14-049",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What do ChemDraw's standard file formats allow?",
+    "options": [
+     "Viewing chemical analysis without first selecting a structure",
+     "Transferring information between ChemDraw and other applications",
+     "Reversing every command, including those dimmed in the menu",
+     "Rotating structures in three dimensions inside a Word document"
+    ],
+    "correct": 1,
+    "explain": "ChemDraw includes many standard file formats for transferring information between ChemDraw and documents created in other applications."
+   },
+   {
+    "id": "FN-IT14-050",
+    "type": "stepped",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "A colleague without ChemDraw needs to view your structure in a word processing document.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "How must the drawing be saved?",
+      "options": [
+       "As a ChemDraw 3D file",
+       "As a template document",
+       "As an image file",
+       "As a query structure"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "Which set lists image formats a ChemDraw drawing can be converted to?",
+      "options": [
+       "BMP, GIF, TIFF, and DOCX",
+       "XLSX, GIF, TIFF, and WMF",
+       "BMP, PPTX, TIFF, and WMF",
+       "BMP, GIF, TIFF, and WMF"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "3",
+      "prompt": "Which menu path converts the drawing to an image file?",
+      "options": [
+       "File → Save As",
+       "Edit → Save As",
+       "Text → Save As",
+       "View → Save As"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "To let someone without ChemDraw view the structure in a word processing document, save it as an image file. Drawings are converted to BMP, GIF, TIFF, WMF and other readable images from File → Save As."
+   },
+   {
+    "id": "FN-IT14-051",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "How do you edit a ChemDraw diagram that has been placed in a Word file?",
+    "options": [
+     "Delete it and draw it again in ChemDraw",
+     "Double-click it in the Word file",
+     "Open the Analysis window inside Word",
+     "Save it as a BMP image file first"
+    ],
+    "correct": 1,
+    "explain": "A ChemDraw diagram in a Word file can be edited where it is: double-click it, and it opens in a small ChemDraw window."
+   },
+   {
+    "id": "FN-IT14-052",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What happens when you double-click a ChemDraw diagram in a Word file?",
+    "options": [
+     "It is rotated in three dimensions inside Word",
+     "It is converted to a GIF image inside Word",
+     "It opens in a small ChemDraw window for editing",
+     "It is deleted and copied to a new Word file"
+    ],
+    "correct": 2,
+    "explain": "Double-clicking the diagram extracts it into a small ChemDraw window where you can edit it."
+   },
+   {
+    "id": "FN-IT14-053",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "How do you put an edited diagram back into the Word file?",
+    "options": [
+     "Drag it into Word with the Lasso",
+     "Choose Undo from the Edit menu",
+     "Save the diagram as a TIFF image",
+     "Close the small ChemDraw window"
+    ],
+    "correct": 3,
+    "explain": "Closing the small ChemDraw window puts the edited diagram back into the Word file."
+   },
+   {
+    "id": "FN-IT14-054",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "From which menu do you choose Undo in ChemDraw?",
+    "options": [
+     "Edit menu",
+     "Object menu",
+     "View menu",
+     "File menu"
+    ],
+    "correct": 0,
+    "explain": "To undo the last command immediately, choose Undo from the Edit menu."
+   },
+   {
+    "id": "FN-IT14-055",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "What does a dimmed Undo command on the menu mean?",
+    "options": [
+     "The Analysis window is not activated",
+     "The last command cannot be reversed",
+     "The last command was saved as an image",
+     "The drawing was placed in a Word file"
+    ],
+    "correct": 1,
+    "explain": "Not all commands can be reversed with Undo. When a command cannot be reversed, Undo is dimmed and cannot be chosen."
+   },
+   {
+    "id": "FN-IT14-056",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which statement about Undo in ChemDraw is true?",
+    "options": [
+     "Undo is chosen from the View menu of ChemDraw.",
+     "Undo saves the drawing as an image file in Word.",
+     "Undo reverses the last command you made.",
+     "Undo reverses the first command of the session."
+    ],
+    "correct": 2,
+    "explain": "Undo, chosen from the Edit menu, immediately reverses the last command, but some commands cannot be undone."
+   },
+   {
+    "id": "FN-IT14-057",
+    "type": "matching",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Link each task to where it is done in ChemDraw.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Undo the last command"
+     },
+     {
+      "id": "2",
+      "text": "Display or hide a toolbar"
+     },
+     {
+      "id": "3",
+      "text": "Convert a drawing to a GIF image"
+     },
+     {
+      "id": "4",
+      "text": "Edit a diagram placed in a Word file"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Edit menu"
+     },
+     {
+      "id": "B",
+      "text": "View menu"
+     },
+     {
+      "id": "C",
+      "text": "File menu"
+     },
+     {
+      "id": "D",
+      "text": "Double-click the diagram"
+     },
+     {
+      "id": "E",
+      "text": "Main toolbar"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Undo is in the Edit menu, toolbars are shown or hidden from the View menu, and drawings are converted to images with File → Save As. A diagram in a Word file is edited by double-clicking it."
+   },
+   {
+    "id": "FN-IT14-058",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which set lists advantages of ChemDraw?",
+    "options": [
+     "Accurate drawings, professional figures, time savings, and built-in exam marking",
+     "Accurate drawings, free licensing, time savings, and chemistry-aware tools",
+     "Accurate drawings, professional figures, handwritten notes, and chemistry-aware tools",
+     "Accurate drawings, professional figures, time savings, and chemistry-aware tools"
+    ],
+    "correct": 3,
+    "explain": "ChemDraw makes accurate drawings easy, produces professional-quality figures, saves time, provides chemistry-aware tools, and supports integration with scientific documents."
+   },
+   {
+    "id": "FN-IT14-059",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "ChemDraw saves time compared with which way of drawing structures?",
+    "options": [
+     "Drawing structures manually",
+     "Drawing structures in the Analysis window",
+     "Drawing structures with the Pen tool",
+     "Drawing structures with templates"
+    ],
+    "correct": 0,
+    "explain": "ChemDraw saves time compared with drawing structures manually."
+   },
+   {
+    "id": "FN-IT14-060",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which software do some versions of ChemDraw integrate with?",
+    "options": [
+     "Saudi Digital Library",
+     "Microsoft Office",
+     "Moodle LMS",
+     "Banner system"
+    ],
+    "correct": 1,
+    "explain": "ChemDraw supports integration with scientific documents and, in some versions, Microsoft Office."
+   },
+   {
+    "id": "FN-IT14-061",
+    "type": "mcq",
+    "cat": "Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+    "q": "Which ChemDraw advantage concerns the tools themselves?",
+    "options": [
+     "They are slide tools for presentations",
+     "They are freehand drawing tools for artists",
+     "They are chemistry-aware drawing tools",
+     "They are spreadsheet tools for lab data"
+    ],
+    "correct": 2,
+    "explain": "ChemDraw provides chemistry-aware drawing tools, which is one of its advantages."
+   }
+  ]
+ }
+}

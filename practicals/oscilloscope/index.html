@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="../embed.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oscilloscope · Physics / Electronics Lab</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="if(window.renderMathInElement)renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="../embed.css">
+</head>
+<body class="mode-practical">
+<canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+<div class="app">
+  <aside class="rail" aria-label="Lesson progress">
+    <div class="rail-brand">
+      <div class="eyebrow">College Lab · CRO</div>
+      <h1>Oscilloscope</h1>
+      <p class="sub tip" data-tip="Amplitude · Time period · Frequency" tabindex="0">A · T · f</p>
+    </div>
+    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+  </aside>
+
+  <main class="stage">
+    <div class="stage-top">
+      <button type="button" class="nav-prev" id="btn-page-prev" disabled>← Prev</button>
+      <div class="where" id="where">Aim &amp; outcomes</div>
+    </div>
+
+    <div class="views">
+
+      <!-- AIM + OUTCOMES (merged) -->
+      <section class="view active" id="view-aim">
+        <div class="card">
+          <p class="ai-disclaimer">This page is AI-generated as a low-friction intro. It is not scientific-grade accuracy — its job is to build a simple framework so the lecture and lab materials are easier to follow.</p>
+          <h2>Aim &amp; outcomes</h2>
+          <div class="aim-hero">
+            To measure the amplitude, time period and frequency of a wave using the Cathode Ray Oscilloscope (CRO).
+          </div>
+          <p class="lede">By the end of this session, students should be able to:</p>
+          <ul class="outcome-list">
+            <li>Explain the structure and function of the oscilloscope and when to use it.</li>
+            <li>Measure amplitude, time period and frequency of a wave from the screen.</li>
+            <li>Represent measured waveforms graphically in the lab book.</li>
+          </ul>
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- BASICS -->
+      <section class="view" id="view-basics">
+        <div class="card card-wide">
+          <h2>What is an oscilloscope?</h2>
+          <p class="lede airy">
+            An <strong>oscilloscope</strong> (CRO) draws a live graph of an electrical signal.
+            Vertical = <strong>voltage</strong>. Horizontal = <strong>time</strong>.
+            The bright line — the <em>trace</em> — is the <strong>waveform</strong>.
+          </p>
+          <p class="airy">
+            In this lab a <strong>function generator</strong> feeds triangular, square, and sinusoidal waves
+            into the CRO. The same skill — reading amplitude and timing from a voltage–time display —
+            underlies ECG, EEG, and EMG monitoring.
+          </p>
+
+          <div class="alive-chart" id="basics-chart">
+            <div class="xy-follow" id="basics-xy" aria-hidden="true"></div>
+            <svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive voltage versus time graticule">
+              <rect width="720" height="280" fill="#0f1419" rx="4"/>
+              <g stroke="#1e2a32" stroke-width="1">
+                <line x1="80" y1="30" x2="80" y2="220"/><line x1="150" y1="30" x2="150" y2="220"/>
+                <line x1="220" y1="30" x2="220" y2="220"/><line x1="290" y1="30" x2="290" y2="220"/>
+                <line x1="360" y1="30" x2="360" y2="220"/><line x1="430" y1="30" x2="430" y2="220"/>
+                <line x1="500" y1="30" x2="500" y2="220"/><line x1="570" y1="30" x2="570" y2="220"/>
+                <line x1="640" y1="30" x2="640" y2="220"/>
+                <line x1="60" y1="50" x2="660" y2="50"/><line x1="60" y1="90" x2="660" y2="90"/>
+                <line x1="60" y1="130" x2="660" y2="130"/><line x1="60" y1="170" x2="660" y2="170"/>
+                <line x1="60" y1="210" x2="660" y2="210"/>
+              </g>
+              <!-- Numbered divisions -->
+              <g fill="#5c7a9e" font-family="IBM Plex Mono, monospace" font-size="10">
+                <text x="74" y="244" text-anchor="middle">0</text>
+                <text x="144" y="244" text-anchor="middle">1</text>
+                <text x="214" y="244" text-anchor="middle">2</text>
+                <text x="284" y="244" text-anchor="middle">3</text>
+                <text x="354" y="244" text-anchor="middle">4</text>
+                <text x="424" y="244" text-anchor="middle">5</text>
+                <text x="494" y="244" text-anchor="middle">6</text>
+                <text x="564" y="244" text-anchor="middle">7</text>
+                <text x="634" y="244" text-anchor="middle">8</text>
+                <text x="48" y="54" text-anchor="end">2</text>
+                <text x="48" y="94" text-anchor="end">1</text>
+                <text x="48" y="134" text-anchor="end">0</text>
+                <text x="48" y="174" text-anchor="end">−1</text>
+                <text x="48" y="214" text-anchor="end">−2</text>
+              </g>
+              <line id="axis-v" x1="60" y1="30" x2="60" y2="220" stroke="#5c7a9e" stroke-width="2.5"/>
+              <line id="axis-t" x1="60" y1="130" x2="680" y2="130" stroke="#5c7a9e" stroke-width="2.5"/>
+              <g class="axis-labels-always" aria-hidden="false">
+                <text x="12" y="28" fill="#c5ddd4" font-family="Outfit, system-ui, sans-serif" font-size="13" font-weight="650">Y</text>
+                <text x="12" y="46" fill="#9bb8ae" font-family="Outfit, system-ui, sans-serif" font-size="12">voltage</text>
+                <polygon points="60,28 54,40 66,40" fill="#7ec8a8"/>
+                <text x="560" y="268" fill="#c5ddd4" font-family="Outfit, system-ui, sans-serif" font-size="14" font-weight="650">X · time →</text>
+              </g>
+              <path id="basics-wave" d="M60 130 C95 55, 125 55, 150 130 S205 205, 240 130 S295 55, 330 130 S385 205, 420 130 S475 55, 510 130 S565 205, 600 130 S655 55, 680 130"
+                    fill="none" stroke="#7ec8a8" stroke-width="3" filter="url(#bglow)"/>
+              <defs>
+                <filter id="bglow"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
+              <rect class="region-hit" data-region="vaxis" x="40" y="30" width="36" height="190" fill="transparent"/>
+              <rect class="region-hit" data-region="taxis" x="60" y="118" width="620" height="28" fill="transparent"/>
+              <rect class="region-hit" data-region="peak" x="115" y="48" width="70" height="40" fill="transparent"/>
+              <rect class="region-hit" data-region="period" x="150" y="200" width="180" height="40" fill="transparent"/>
+              <rect class="region-hit" data-region="division" x="290" y="90" width="70" height="80" fill="transparent"/>
+              <g class="region-mark" data-mark="vaxis" opacity="0">
+                <text x="18" y="40" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600">V</text>
+                <polygon points="60,28 54,40 66,40" fill="#d4b06a"/>
+              </g>
+              <g class="region-mark" data-mark="taxis" opacity="0">
+                <text x="660" y="124" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600">t →</text>
+              </g>
+              <g class="region-mark" data-mark="peak" opacity="0">
+                <line x1="150" y1="55" x2="150" y2="205" stroke="#d4b06a" stroke-width="2" stroke-dasharray="5 3"/>
+                <line x1="142" y1="55" x2="158" y2="55" stroke="#d4b06a" stroke-width="2"/>
+                <line x1="142" y1="205" x2="158" y2="205" stroke="#d4b06a" stroke-width="2"/>
+                <text x="165" y="135" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600">peak ↔ peak</text>
+              </g>
+              <g class="region-mark" data-mark="period" opacity="0">
+                <line x1="150" y1="230" x2="330" y2="230" stroke="#d4b06a" stroke-width="2.5"/>
+                <line x1="150" y1="224" x2="150" y2="236" stroke="#d4b06a" stroke-width="2"/>
+                <line x1="330" y1="224" x2="330" y2="236" stroke="#d4b06a" stroke-width="2"/>
+                <text x="210" y="255" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600">T · one period</text>
+              </g>
+              <g class="region-mark" data-mark="division" opacity="0">
+                <rect x="290" y="90" width="70" height="40" fill="none" stroke="#d4b06a" stroke-width="2"/>
+                <text x="300" y="155" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="13">1 division</text>
+              </g>
+            </svg>
+            <div class="chart-explain" id="basics-explain" aria-live="polite">
+              Point at the chart — voltage axis, time axis, a peak, one period, or a grid square. Live t / V follows the cursor.
+            </div>
+          </div>
+
+          <div class="concept-grid">
+            <div class="concept static">
+              <div class="label">Volts / Div</div>
+              <p>How many volts each vertical square represents. Height in divisions × volts/div → voltage.</p>
+            </div>
+            <div class="concept static">
+              <div class="label">Time / Div</div>
+              <p>How much time each horizontal square represents. Width of one cycle × time/div → period $T$.</p>
+            </div>
+          </div>
+
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- MEDICAL -->
+      <section class="view" id="view-medical">
+        <div class="card card-wide">
+          <h2>Medical perspectives</h2>
+          <p class="lede">
+            Oscilloscope-style voltage–time displays underpin monitoring of body electrical signals.
+          </p>
+          <div class="med-grid">
+            <figure class="med-card">
+              <svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg" aria-label="ECG waveform example">
+                <rect width="320" height="140" fill="#faf8f4" rx="6"/>
+                <g stroke="#e8e0d4" stroke-width="1">
+                  <line x1="0" y1="35" x2="320" y2="35"/><line x1="0" y1="70" x2="320" y2="70"/><line x1="0" y1="105" x2="320" y2="105"/>
+                  <line x1="40" y1="0" x2="40" y2="140"/><line x1="80" y1="0" x2="80" y2="140"/><line x1="120" y1="0" x2="120" y2="140"/>
+                  <line x1="160" y1="0" x2="160" y2="140"/><line x1="200" y1="0" x2="200" y2="140"/><line x1="240" y1="0" x2="240" y2="140"/><line x1="280" y1="0" x2="280" y2="140"/>
+                </g>
+                <path d="M10 70 L40 70 L48 62 L55 78 L62 20 L72 100 L80 70 L110 70 L118 62 L125 78 L132 20 L142 100 L150 70 L180 70 L188 62 L195 78 L202 20 L212 100 L220 70 L250 70 L258 62 L265 78 L272 20 L282 100 L290 70 L310 70"
+                      fill="none" stroke="#c45a6a" stroke-width="2.2" stroke-linejoin="round"/>
+                <text x="12" y="22" fill="#8a6a3a" font-family="IBM Plex Mono, monospace" font-size="11">ECG · heart</text>
+              </svg>
+              <figcaption><strong>ECG</strong> — electrocardiogram of cardiac depolarization.</figcaption>
+            </figure>
+            <figure class="med-card">
+              <svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg" aria-label="EEG waveform example">
+                <rect width="320" height="140" fill="#faf8f4" rx="6"/>
+                <g stroke="#e8e0d4" stroke-width="1">
+                  <line x1="0" y1="35" x2="320" y2="35"/><line x1="0" y1="70" x2="320" y2="70"/><line x1="0" y1="105" x2="320" y2="105"/>
+                </g>
+                <path d="M0 70 Q20 40, 40 70 T80 70 T120 70 T160 70 T200 70 T240 70 T280 70 T320 70"
+                      fill="none" stroke="#3d5a80" stroke-width="2"/>
+                <path d="M0 90 Q15 75, 30 90 T60 90 T90 95 T120 85 T150 90 T180 88 T210 92 T240 86 T270 90 T300 88 T320 90"
+                      fill="none" stroke="#5c7a9e" stroke-width="1.4" opacity="0.7"/>
+                <text x="12" y="22" fill="#8a6a3a" font-family="IBM Plex Mono, monospace" font-size="11">EEG · brain</text>
+              </svg>
+              <figcaption><strong>EEG</strong> — electroencephalogram of cortical rhythms.</figcaption>
+            </figure>
+            <figure class="med-card">
+              <svg viewBox="0 0 320 140" xmlns="http://www.w3.org/2000/svg" aria-label="EMG waveform example">
+                <rect width="320" height="140" fill="#faf8f4" rx="6"/>
+                <g stroke="#e8e0d4" stroke-width="1">
+                  <line x1="0" y1="70" x2="320" y2="70"/>
+                </g>
+                <path d="M0 70 L20 70 L25 55 L28 90 L32 40 L36 100 L40 50 L45 85 L50 70 L80 70 L85 48 L90 95 L95 35 L100 105 L105 55 L110 88 L115 70 L160 70 L165 42 L170 98 L175 30 L180 110 L185 50 L190 90 L195 70 L240 70 L245 60 L250 85 L255 45 L260 95 L265 55 L270 80 L275 70 L320 70"
+                      fill="none" stroke="#3d7a5c" stroke-width="1.8"/>
+                <text x="12" y="22" fill="#8a6a3a" font-family="IBM Plex Mono, monospace" font-size="11">EMG · muscle</text>
+              </svg>
+              <figcaption><strong>EMG</strong> — electromyogram of muscle fibre activity.</figcaption>
+            </figure>
+          </div>
+          <figure class="med-asset">
+            <img src="assets/eeg-electrodes.png" alt="EEG electrodes on the scalp connected to an oscilloscope-style display" width="248" height="117" loading="lazy">
+            <figcaption>Scalp electrodes feed amplified microvolt signals into a display — same voltage–time reading skill as the lab CRO.</figcaption>
+          </figure>
+          <ul class="med-points">
+            <li>Monitoring of electrical signals in the body.</li>
+            <li>Use in <strong>ECG</strong> (heart), <strong>EEG</strong> (brain), and <strong>EMG</strong> (muscles).</li>
+            <li>Use in diagnosing neurological and cardiac conditions.</li>
+          </ul>
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- METHOD -->
+      <section class="view method-view" id="view-method">
+        <div class="card card-wide">
+          <h2>Method</h2>
+          <p class="lede">Apparatus and the sequence at the bench. Click a step to open its illustration.</p>
+
+          <div class="apparatus-row">
+            <figure class="apparatus-card static">
+              <img src="assets/cro-oscilloscope.png" alt="Analog cathode ray oscilloscope" width="256" height="197" loading="lazy">
+              <figcaption>CRO</figcaption>
+            </figure>
+            <figure class="apparatus-card static">
+              <img src="assets/function-generator.png" alt="Function generator" width="365" height="342" loading="lazy">
+              <figcaption>Function generator</figcaption>
+            </figure>
+          </div>
+
+          <div class="method-split" id="method-split">
+            <div class="method-list-wrap">
+              <ol class="method-steps">
+                <li><button type="button" class="method-step" data-step="0"><span class="step-num">1</span>Turn on the oscilloscope. Wait a few seconds for a trace.</button></li>
+                <li><button type="button" class="method-step" data-step="1"><span class="step-num">2</span>Connect the function-generator output to a CRO input (e.g. CH1).</button></li>
+                <li><button type="button" class="method-step" data-step="2"><span class="step-num">3</span>Adjust <strong>Intensity</strong>, then <strong>Focus</strong>, until the line is bright and sharp.</button></li>
+                <li><button type="button" class="method-step" data-step="3"><span class="step-num">4</span>Select a triangular wave. Change <strong>volts/div</strong> until the wave fits the screen.</button></li>
+                <li><button type="button" class="method-step" data-step="4"><span class="step-num">5</span>Change <strong>time/div</strong> until the sweep matches and the wave stands still.</button></li>
+                <li><button type="button" class="method-step" data-step="5"><span class="step-num">6</span>Measure vertical divisions peak-to-peak ($Y$). Multiply by volts/div → $V_{PP}$; $A = V_{PP}/2$.</button></li>
+                <li><button type="button" class="method-step" data-step="6"><span class="step-num">7</span>Measure horizontal divisions for one cycle ($X$). Multiply by time/div → $T$. Then $f = 1/T$.</button></li>
+                <li><button type="button" class="method-step" data-step="7"><span class="step-num">8</span>Repeat for square and sinusoidal waves. Trace all three in the workbook.</button></li>
+              </ol>
+            </div>
+            <aside class="method-panel" id="method-panel" aria-live="polite">
+              <div class="method-imgs" id="method-imgs">
+                <figure class="method-shot" id="method-shot-a">
+                  <img id="method-img" src="assets/step-01.png" alt="">
+                  <figcaption class="shot-label" id="method-label-a" hidden></figcaption>
+                </figure>
+                <figure class="method-shot" id="method-shot-b" hidden>
+                  <img id="method-img-b" src="" alt="">
+                  <figcaption class="shot-label" id="method-label-b"></figcaption>
+                </figure>
+              </div>
+              <div class="panel-cap" id="method-cap">Click a step to see the matching CRO illustration.</div>
+            </aside>
+          </div>
+
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULAS + RESULTS (merged) -->
+      <section class="view" id="view-formulas">
+        <div class="card">
+          <h2>Formulas &amp; results</h2>
+          <div class="formula-block static">
+            <div class="fname">1. Amplitude (A)</div>
+            <p>Peak-to-peak from the vertical scale:</p>
+            $$V_{PP} = Y\text{ deflection} \times \frac{\text{volts}}{\text{div}}$$
+            <p>Amplitude (half of peak-to-peak):</p>
+            $$A = \frac{V_{PP}}{2}\ \text{volt}$$
+          </div>
+          <div class="formula-block static">
+            <div class="fname">2. Time period (T)</div>
+            <p>Duration of one complete cycle:</p>
+            $$T = X\text{ deflection} \times \frac{\text{Time}}{\text{div}}$$
+          </div>
+          <div class="formula-block static">
+            <div class="fname">3. Frequency (f)</div>
+            $$f = \frac{1}{T}\ \text{Hz}$$
+            <p class="formula-note">Put $T$ in <strong>seconds</strong> before taking $1/T$: 1&nbsp;ms $= 10^{-3}$&nbsp;s.</p>
+          </div>
+
+          <h3>Worked example</h3>
+          <p class="airy">
+            Example readings. Scale on the CRO: volts/div $= 0.5$&nbsp;V/div · time/div $= 0.5$&nbsp;ms/div ·
+            $Y = 5.2$ div · $X = 4.0$ div.
+          </p>
+          <ol class="work-steps">
+            <li><span class="ws-label">Peak-to-peak</span><span>$V_{PP} = 5.2 \times 0.5 = 2.6\ \text{V}$</span></li>
+            <li><span class="ws-label">Amplitude</span><span>$A = 2.6 \div 2 = 1.3\ \text{V}$</span></li>
+            <li><span class="ws-label">Period</span><span>$T = 4.0 \times 0.5 = 2.0\ \text{ms}$</span></li>
+            <li class="ws-convert"><span class="ws-label">Convert to s</span><span>$T = 2.0\ \text{ms} = 2.0 \times 10^{-3}\ \text{s}$</span></li>
+            <li><span class="ws-label">Frequency</span><span>$f = \dfrac{1}{2.0 \times 10^{-3}\ \text{s}} = 500\ \text{Hz}$</span></li>
+          </ol>
+          <p class="slip-note"><strong>Common slip:</strong> $1 / 2.0 = 0.5$&nbsp;Hz is wrong. That divides by milliseconds. Convert $T$ to seconds first.</p>
+          <ul class="result-list filled">
+            <li>
+              <span>Amplitude of the given waveform</span>
+              <span>$A =$</span>
+              <span class="result-val">1.3</span>
+              <span>volt</span>
+            </li>
+            <li>
+              <span>Time period of the given waveform</span>
+              <span>$T =$</span>
+              <span class="result-val">2.0 × 10⁻³</span>
+              <span>second</span>
+              <span class="result-note">(= 2.0 ms)</span>
+            </li>
+            <li>
+              <span>Frequency of the given waveform</span>
+              <span>$f =$</span>
+              <span class="result-val">500</span>
+              <span>hertz</span>
+            </li>
+          </ul>
+          <p class="airy muted">
+            Tabulate separately for triangular, square, and sinusoidal waves; include traced waveforms.
+          </p>
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRACE -->
+      <section class="view" id="view-trace">
+        <div class="card card-wide">
+          <h2>Trace waveforms</h2>
+          <p class="lede">
+            Represent data graphically. Example traces are shown on the lab graph paper.
+          </p>
+          <div class="chart-wrap">
+            <div class="chart-canvas" id="chart-canvas">
+              <img class="paper" src="assets/graph-paper.png" alt="Blank laboratory graph paper" width="803" height="1141" loading="lazy">
+              <svg class="hand-layer" viewBox="0 0 803 1141" xmlns="http://www.w3.org/2000/svg" aria-label="Handwritten example traces">
+                <style>
+                  .hw { font-family: Caveat, cursive; fill: #1a2744; }
+                  .hw-title { font-size: 48px; font-weight: 700; }
+                  .hw-label { font-size: 30px; font-weight: 600; }
+                  .hw-note { font-size: 28px; font-weight: 500; }
+                  .hw-wtitle { font-size: 42px; font-weight: 700; fill: #b91c1c; }
+                  .hw-axis { font-size: 32px; font-weight: 700; fill: #14532d; }
+                  .ink { fill: none; stroke: #1a2744; stroke-linecap: round; stroke-linejoin: round; }
+                  .ink-blue { stroke: #1e3a8a; }
+                  .ink-red { stroke: #7f1d1d; }
+                  .ink-green { stroke: #14532d; }
+                </style>
+                <rect x="366" y="1086" width="34" height="26" fill="#ffffff"/>
+                <g class="hand-ink" id="hand-ink">
+                  <text class="hw hw-title" x="70" y="72" transform="rotate(-1.2 70 72)">Traced waveforms</text>
+                  <text class="hw hw-note" x="70" y="108" transform="rotate(-0.8 70 108)">volts/div = 0.5 V/div · time/div = 0.5 ms/div</text>
+                  <text class="hw hw-wtitle" x="70" y="160" transform="rotate(-0.6 70 160)">Sine wave</text>
+                  <text class="hw hw-axis" x="102" y="206">Y · Voltage</text>
+                  <path class="ink" stroke-width="1.8" d="M90 375 C91 330, 92 260, 92 216"/>
+                  <path class="ink" stroke-width="1.8" d="M90 295 C220 297, 500 293, 620 296"/>
+                  <text class="hw hw-axis" x="630" y="305">X · Time →</text>
+                  <path class="ink ink-blue" stroke-width="2.5" d="M110.0 295.0 C126.7 263.6, 143.3 235.0, 160.0 235.0 C176.7 235.0, 193.3 263.6, 210.0 295.0 C226.7 326.4, 243.3 355.0, 260.0 355.0 C276.7 355.0, 293.3 326.4, 310.0 295.0 C326.7 263.6, 343.3 235.0, 360.0 235.0 C376.7 235.0, 393.3 263.6, 410.0 295.0 C426.7 326.4, 443.3 355.0, 460.0 355.0 C476.7 355.0, 493.3 326.4, 510.0 295.0 C526.7 263.6, 543.3 235.0, 560.0 235.0 C576.7 235.0, 593.3 263.6, 610.0 295.0"/>
+                  <path class="ink" stroke-width="1.4" stroke-dasharray="3 4" d="M160 235 L160 355"/>
+                  <text class="hw hw-note" x="168" y="343" fill="#14532d">Vpp</text>
+                  <path class="ink" stroke-width="1.4" d="M110 368 L310 368"/>
+                  <path class="ink" stroke-width="1.4" d="M110 362 L110 374"/>
+                  <path class="ink" stroke-width="1.4" d="M310 362 L310 374"/>
+                  <text class="hw hw-note" x="150" y="396">T (one period)</text>
+                  <text class="hw hw-wtitle" x="70" y="450" transform="rotate(-0.6 70 450)">Square wave</text>
+                  <text class="hw hw-axis" x="102" y="496">Y · Voltage</text>
+                  <path class="ink" stroke-width="1.8" d="M90 665 C91 620, 92 550, 92 506"/>
+                  <path class="ink" stroke-width="1.8" d="M90 585 C220 587, 500 583, 620 586"/>
+                  <text class="hw hw-axis" x="630" y="595">X · Time →</text>
+                  <path class="ink ink-blue" stroke-width="2.5" d="M110 585 L112 525 L185 523 L188 645 L258 645 L260 525 L335 526 L338 646 L410 645 L412 525 L485 524 L488 645 L560 645 L562 525 L610 525"/>
+                  <text class="hw hw-wtitle" x="70" y="740" transform="rotate(-0.6 70 740)">Triangular wave</text>
+                  <text class="hw hw-axis" x="102" y="786">Y · Voltage</text>
+                  <path class="ink" stroke-width="1.8" d="M90 955 C91 910, 92 840, 92 796"/>
+                  <path class="ink" stroke-width="1.8" d="M90 875 C220 877, 500 873, 620 876"/>
+                  <text class="hw hw-axis" x="630" y="885">X · Time →</text>
+                  <path class="ink ink-blue" stroke-width="2.5" d="M110 875 L135 815 L160 875 L185 935 L210 875 L235 815 L260 875 L285 935 L310 875 L335 815 L360 875 L385 935 L410 875 L435 815 L460 875 L485 935 L510 875 L535 815 L560 875 L585 935 L610 875"/>
+                  <text class="hw hw-note" x="70" y="1030" transform="rotate(-0.5 70 1030)">Record A, T, f for each wave in the Result section.</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- MCQs (before Practical) -->
+      <section class="view" id="view-mcqs">
+        <div class="card card-wide">
+          <h2>MCQs</h2>
+          <p class="lede">All lab questions on one scrollable page. Pick an answer — a wrong choice gives a hint to try again; a correct pick locks and shows the explanation.</p>
+          <div class="mcq-toolbar">
+            <span class="mcq-progress" id="mcq-progress">0 / 0 answered</span>
+            <button type="button" class="mcq-reset" id="mcq-reset">Reset answers</button>
+          </div>
+          <div class="mcq-list" id="mcq-list" aria-live="polite">
+            <p class="mcq-loading">Loading question bank…</p>
+          </div>
+          <div class="page-end">
+            <button type="button" class="nav-next" data-next>Next →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRACTICAL (LAST) -->
+      <section class="view practical-view" id="view-practical">
+        <div class="practical-shell practical-shell-teach">
+          <div class="cro-column">
+            <div class="cro-immersive" id="cro-stage">
+              <div class="inspect-bubble" id="inspect-bubble" hidden></div>
+              <div class="formula-pop" id="formula-pop" hidden></div>
+              <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simulated CRO screen — hover regions to inspect">
+                <defs>
+                  <filter id="glow"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                </defs>
+                <rect x="0" y="0" width="640" height="360" fill="#0f1419"/>
+                <rect x="28" y="18" width="584" height="300" rx="4" fill="#121820" stroke="#1e2a32" stroke-width="2"/>
+                <g id="grid" stroke="#1a332e" stroke-width="1">
+                  <g stroke-width="1.2" stroke="#243440">
+                    <line x1="56" y1="50" x2="56" y2="306"/><line x1="112" y1="50" x2="112" y2="306"/>
+                    <line x1="168" y1="50" x2="168" y2="306"/><line x1="224" y1="50" x2="224" y2="306"/>
+                    <line x1="280" y1="50" x2="280" y2="306"/><line x1="336" y1="50" x2="336" y2="306"/>
+                    <line x1="392" y1="50" x2="392" y2="306"/><line x1="448" y1="50" x2="448" y2="306"/>
+                    <line x1="504" y1="50" x2="504" y2="306"/><line x1="560" y1="50" x2="560" y2="306"/>
+                    <line x1="616" y1="50" x2="616" y2="306"/>
+                  </g>
+                  <g stroke-width="1.2" stroke="#243440">
+                    <line x1="56" y1="50" x2="616" y2="50"/><line x1="56" y1="82" x2="616" y2="82"/>
+                    <line x1="56" y1="114" x2="616" y2="114"/><line x1="56" y1="146" x2="616" y2="146"/>
+                    <line x1="56" y1="178" x2="616" y2="178"/><line x1="56" y1="210" x2="616" y2="210"/>
+                    <line x1="56" y1="242" x2="616" y2="242"/><line x1="56" y1="274" x2="616" y2="274"/>
+                    <line x1="56" y1="306" x2="616" y2="306"/>
+                  </g>
+                  <line x1="56" y1="178" x2="616" y2="178" stroke="#5c7a9e" stroke-width="1.2" opacity="0.55"/>
+                  <line x1="336" y1="50" x2="336" y2="306" stroke="#5c7a9e" stroke-width="1.2" opacity="0.35"/>
+                </g>
+                <!-- Numbered divisions -->
+                <g fill="#5c7a9e" font-family="IBM Plex Mono, monospace" font-size="9">
+                  <text x="56" y="322" text-anchor="middle">−5</text>
+                  <text x="112" y="322" text-anchor="middle">−4</text>
+                  <text x="168" y="322" text-anchor="middle">−3</text>
+                  <text x="224" y="322" text-anchor="middle">−2</text>
+                  <text x="280" y="322" text-anchor="middle">−1</text>
+                  <text x="336" y="322" text-anchor="middle">0</text>
+                  <text x="392" y="322" text-anchor="middle">1</text>
+                  <text x="448" y="322" text-anchor="middle">2</text>
+                  <text x="504" y="322" text-anchor="middle">3</text>
+                  <text x="560" y="322" text-anchor="middle">4</text>
+                  <text x="44" y="54" text-anchor="end">+4</text>
+                  <text x="44" y="86" text-anchor="end">+3</text>
+                  <text x="44" y="118" text-anchor="end">2</text>
+                  <text x="44" y="150" text-anchor="end">1</text>
+                  <text x="44" y="182" text-anchor="end">0</text>
+                  <text x="44" y="214" text-anchor="end">−1</text>
+                  <text x="44" y="246" text-anchor="end">−2</text>
+                  <text x="44" y="278" text-anchor="end">−3</text>
+                  <text x="44" y="310" text-anchor="end">−4</text>
+                </g>
+
+                <clipPath id="screen-clip"><rect x="56" y="50" width="560" height="256"/></clipPath>
+                <g id="dyn-guides" clip-path="url(#screen-clip)"></g>
+                <g id="dyn-trace" clip-path="url(#screen-clip)"></g>
+                <g id="dyn-marks"></g>
+
+                <g class="inspect-mark" data-mark="vdiv" opacity="0">
+                  <rect x="14" y="120" width="38" height="116" rx="3" fill="rgba(212,176,106,0.12)" stroke="#d4b06a" stroke-width="1.5"/>
+                  <text x="18" y="148" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="10" transform="rotate(-90 22 178)">VOLTS/DIV</text>
+                  <rect x="58" y="126" width="84" height="20" rx="3" fill="rgba(15,20,25,0.88)"/>
+                  <text id="mark-vdiv-text" x="62" y="140" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="13">0.5 V/div</text>
+                </g>
+                <g class="inspect-mark" data-mark="tdiv" opacity="0">
+                  <rect x="190" y="330" width="260" height="22" rx="3" fill="rgba(212,176,106,0.12)" stroke="#d4b06a" stroke-width="1.5"/>
+                  <text id="mark-tdiv-text" x="320" y="346" text-anchor="middle" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="12">TIME/DIV = 0.5 ms/div</text>
+                </g>
+                <g class="inspect-mark" data-mark="div" opacity="0">
+                  <rect x="560" y="50" width="56" height="32" fill="none" stroke="#d4b06a" stroke-width="2"/>
+                  <text x="566" y="44" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="12">1 div</text>
+                </g>
+                <text id="scope-status" x="612" y="346" text-anchor="end" fill="#7ec8a8" font-family="IBM Plex Mono, monospace" font-size="11">CH1 0.5 V · M 0.5 ms</text>
+                <text id="offscreen-hint" x="336" y="38" text-anchor="middle" fill="#e0a86a" font-family="IBM Plex Mono, monospace" font-size="12" visibility="hidden"></text>
+
+                <g id="dyn-hits"></g>
+                <rect class="chart-hit" data-inspect="vdiv" x="8" y="100" width="44" height="150" fill="transparent"/>
+                <rect class="chart-hit" data-inspect="tdiv" x="190" y="326" width="260" height="30" fill="transparent"/>
+                <rect class="chart-hit" data-inspect="div" x="560" y="50" width="56" height="32" fill="transparent"/>
+                <circle class="chart-hit" data-inspect="vdiv" cx="40" cy="340" r="16" fill="transparent"/>
+                <circle class="chart-hit" data-inspect="tdiv" cx="90" cy="340" r="16" fill="transparent"/>
+                <g pointer-events="none">
+                  <circle cx="40" cy="340" r="12" fill="#2a3540" stroke="#d4b06a" stroke-width="1.5"/>
+                  <text x="34" y="344" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="8">V</text>
+                  <circle cx="90" cy="340" r="12" fill="#2a3540" stroke="#d4b06a" stroke-width="1.5"/>
+                  <text x="84" y="344" fill="#d4b06a" font-family="IBM Plex Mono, monospace" font-size="8">t</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Front panel: CRO controls + function generator -->
+            <div class="front-panel" id="front-panel">
+              <div class="fp-group">
+                <div class="fp-head">
+                  <span class="fp-title">CRO controls</span>
+                  <button type="button" class="fp-btn" id="btn-lab-scale">Default scale · 0.5 V/div · 0.5 ms/div</button>
+                </div>
+                <div class="knob-row" id="knobs-scope"></div>
+              </div>
+              <div class="fp-group">
+                <div class="fp-head">
+                  <span class="fp-title">Function generator</span>
+                </div>
+                <div class="knob-row" id="knobs-gen">
+                  <div class="wave-select" role="radiogroup" aria-label="Wave shape" id="wave-select">
+                    <span class="knob-name">WAVE</span>
+                    <button type="button" class="wave-btn" role="radio" data-wave="sine" aria-checked="false">Sine</button>
+                    <button type="button" class="wave-btn" role="radio" data-wave="square" aria-checked="false">Square</button>
+                    <button type="button" class="wave-btn" role="radio" data-wave="tri" aria-checked="true">Triangular</button>
+                  </div>
+                </div>
+                <details class="readings-entry" id="readings-entry">
+                  <summary>Enter readings</summary>
+                  <p class="re-help">Type in a set of CRO readings. The screen redraws to match; then work the formulas.</p>
+                  <div class="re-grid">
+                    <label>Y deflection <span class="re-in"><input id="re-y" type="number" step="any" min="0" inputmode="decimal"><span class="unit">div</span></span></label>
+                    <label>volts/div <span class="re-in"><input id="re-vdiv" type="number" step="any" min="0" inputmode="decimal"><span class="unit">V/div</span></span></label>
+                    <label>X deflection <span class="re-in"><input id="re-x" type="number" step="any" min="0" inputmode="decimal"><span class="unit">div</span></span></label>
+                    <label>time/div <span class="re-in"><input id="re-tdiv" type="number" step="any" min="0" inputmode="decimal"><span class="unit">ms/div</span></span></label>
+                  </div>
+                  <div class="re-actions">
+                    <button type="button" class="fp-btn primary" id="re-apply">Draw readings</button>
+                    <span class="re-msg" id="re-msg" role="status" aria-live="polite"></span>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <!-- Live teaching formulas under the chart -->
+            <div class="teach-under" id="teach-under" aria-live="polite">
+              <div class="teach-row" data-formula="vdiv">
+                <span class="teach-label">Scale</span>
+                <span class="teach-eq" id="eq-vdiv">volts/div = <em id="eq-vdiv-val">0.5 V/div</em></span>
+              </div>
+              <div class="teach-row" data-formula="tdiv">
+                <span class="teach-label">Scale</span>
+                <span class="teach-eq" id="eq-tdiv">time/div = <em id="eq-tdiv-val">0.5 ms/div</em></span>
+              </div>
+              <div class="teach-row active" data-formula="vpp">
+                <span class="teach-label">Peak-to-peak</span>
+                <span class="teach-eq" id="eq-vpp">$V_{PP}$ = <span class="slot-y" id="slot-y">Y</span> × volts/div</span>
+              </div>
+              <div class="teach-row" data-formula="a">
+                <span class="teach-label">Amplitude</span>
+                <span class="teach-eq" id="eq-a">$A$ = $V_{PP}$ / 2</span>
+              </div>
+              <div class="teach-row" data-formula="t">
+                <span class="teach-label">Period</span>
+                <span class="teach-eq" id="eq-t">$T$ = <span class="slot-x" id="slot-x">X</span> × time/div</span>
+              </div>
+              <div class="teach-row" data-formula="f">
+                <span class="teach-label">Frequency</span>
+                <span class="teach-eq" id="eq-f">$f$ = 1 / $T$ <small class="eq-aside">(T in seconds)</small></span>
+              </div>
+              <p class="teach-hint" id="teach-hint">Hover the chart — a matching quantity lights its formula. Hover Y or X to plug the live count into the equation.</p>
+            </div>
+          </div>
+
+          <aside class="prac-side">
+            <div class="value-readout" id="value-readout">
+              <div class="vr-label">Inspecting</div>
+              <div class="vr-title" id="vr-title">CRO screen</div>
+              <div class="vr-body" id="vr-body">Move over the wave, peaks, Y/X brackets, a single division, or the volts/div and time/div regions.</div>
+              <div class="vr-formula" id="vr-formula"></div>
+            </div>
+            <div class="calc-panel open" id="calc-panel">
+              <div class="calc-field awake" data-key="vpp">
+                <label for="in-vpp">$V_{PP} = Y \times$ volts/div</label>
+                <div class="row">
+                  <input id="in-vpp" type="number" step="any" inputmode="decimal" placeholder="?">
+                  <span class="unit">V</span>
+                </div>
+              </div>
+              <div class="calc-field awake" data-key="a">
+                <label for="in-a">$A = V_{PP}/2$</label>
+                <div class="row">
+                  <input id="in-a" type="number" step="any" inputmode="decimal" placeholder="?">
+                  <span class="unit">V</span>
+                </div>
+              </div>
+              <div class="calc-field awake" data-key="tms">
+                <label for="in-tms">$T = X \times$ time/div</label>
+                <div class="row">
+                  <input id="in-tms" type="number" step="any" inputmode="decimal" placeholder="?">
+                  <select id="in-tunit" class="unit-select" aria-label="Unit for T">
+                    <option value="ms" selected>ms</option>
+                    <option value="s">s</option>
+                  </select>
+                </div>
+              </div>
+              <div class="calc-field awake" data-key="f">
+                <label for="in-f">$f = 1/T$ <small class="eq-aside">(T in s)</small></label>
+                <div class="row">
+                  <input id="in-f" type="number" step="any" inputmode="decimal" placeholder="?">
+                  <span class="unit">Hz</span>
+                </div>
+              </div>
+              <div class="guide-box" id="guide-box">
+                <div class="guide-label">Guided calc</div>
+                <div class="guide-beat" id="guide-beat" aria-live="polite">
+                  We will read the chart together — Y, X, volts/div, time/div — then walk each formula one beat at a time.
+                </div>
+              </div>
+              <div class="calc-actions">
+                <button type="button" class="check" id="btn-check">Check</button>
+                <button type="button" class="guide" id="btn-guide">Start guided calc</button>
+                <button type="button" class="reset-lab" id="btn-reset-lab">Reset to default scale</button>
+              </div>
+              <div class="calc-feedback" id="fb-calc" role="status" aria-live="polite"></div>
+            </div>
+          </aside>
+        </div>
+
+
+        <div class="draw-mcq" id="draw-mcq">
+          <h3>Draw the waveform</h3>
+          <p class="lede draw-lede">Choose the next stroke on the lab graph paper. One question at a time — a wrong pick gives a hint; a correct pick locks and explains, then Next advances.</p>
+          <div class="draw-layout">
+            <div class="draw-canvas-wrap">
+              <img class="draw-paper" src="assets/graph-paper.png" alt="Blank laboratory graph paper" width="803" height="1141" loading="lazy">
+              <svg class="draw-layer" id="draw-layer" viewBox="0 0 803 520" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" aria-label="Progressive waveform strokes">
+                <style>
+                  .dw { font-family: Caveat, cursive; fill: #1a2744; }
+                  .dw-title { font-size: 50px; font-weight: 700; }
+                  .dw-note { font-size: 30px; }
+                  .dw-axis { font-size: 32px; font-weight: 600; }
+                  .dink { fill: none; stroke: #1e3a8a; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+                  .dink-axes { stroke: #1a2744; stroke-width: 2.2; }
+                  .dink-ghost { stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 5; opacity: 0.55; }
+                </style>
+                <text class="dw dw-title" x="70" y="78" transform="rotate(-1.2 70 78)">Build the triangular trace</text>
+                <text class="dw dw-note" x="70" y="118">volts/div = 0.5 V/div · time/div = 0.5 ms/div</text>
+                <g id="draw-axes">
+                  <path class="dink dink-axes" d="M90 320 C92 318, 94 200, 95 190"/>
+                  <path class="dink dink-axes" d="M90 320 C200 322, 520 318, 620 321"/>
+                  <text class="dw dw-axis" x="104" y="176">Y · Voltage</text>
+                  <text class="dw dw-axis" x="630" y="330">X · Time →</text>
+                </g>
+                <g id="draw-committed"></g>
+                <g id="draw-preview"></g>
+              </svg>
+            </div>
+            <aside class="draw-side">
+              <div class="draw-meta">
+                <span class="draw-step" id="draw-step">Stroke 1 / 4</span>
+                <span class="cat-tag" id="draw-cat">draw_graph</span>
+              </div>
+              <p class="draw-q" id="draw-q">Which stroke should come next?</p>
+              <div class="draw-options" id="draw-options"></div>
+              <div class="draw-feedback idle" id="draw-feedback" role="status" aria-live="polite"></div>
+              <div class="draw-nav">
+                <button type="button" class="draw-btn" id="draw-back" disabled>← Back</button>
+                <button type="button" class="draw-btn primary" id="draw-next" disabled>Next →</button>
+                <button type="button" class="draw-btn" id="draw-restart">Restart</button>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="end-extras" id="end-extras">
+          <div class="end-extras-panel" id="end-extras-panel" role="region" aria-label="Optional extras">
+            <div class="end-extras-inner">
+              <ul>
+                <li><a href="https://grokipedia.com/page/Oscilloscope" target="_blank" rel="noopener">Grokipedia · Oscilloscope</a></li>
+                <li><a href="https://grokipedia.com/page/Oscilloscope_types" target="_blank" rel="noopener">Grokipedia · Oscilloscope types</a></li>
+                <li><a href="https://grokipedia.com/page/Electrocardiography" target="_blank" rel="noopener">Grokipedia · Electrocardiography</a></li>
+                <li><a href="https://www.youtube.com/watch?v=CzY2abWCVTY&amp;list=PLDBuVMDVJaX1-dGiuCBiOkAXca1rUzyih" target="_blank" rel="noopener">YouTube · oscilloscope fundamentals</a></li>
+              </ul>
+            </div>
+          </div>
+          <button type="button" class="end-extras-toggle" id="end-extras-toggle" aria-expanded="false" aria-controls="end-extras-panel">Optional extras</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

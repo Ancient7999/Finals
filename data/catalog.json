@@ -10,77 +10,395 @@
         {
           "id": "english-finals",
           "title": "English",
-          "subtitle": "Question banks not ready yet",
+          "subtitle": "English for Medicine Units 3, 5 and 6 (Unit 6 draft) · Grammar Units 3-5 and Writing Skills.",
           "locked": false,
           "draft": false,
-          "finalsEmpty": true,
-          "week": "Week 16-18"
+          "week": "Week 16-18",
+          "comingSoon": false,
+          "lectures": [
+            {
+              "id": "unit3-efm",
+              "title": "Unit 3: Basic Principles + Digestive, Respiratory & Circulatory Systems",
+              "bank": "banks/english/finals/unit3-efm.json",
+              "status": "ready",
+              "draft": false,
+              "group": "English for Medicine"
+            },
+            {
+              "id": "unit5-efm",
+              "title": "Unit 5: Causes and Effects of Disease",
+              "bank": "banks/english/finals/unit5-efm.json",
+              "status": "ready",
+              "draft": false,
+              "group": "English for Medicine"
+            },
+            {
+              "id": "unit6-efm",
+              "title": "Unit 6: Biology, Biochemistry & Pharmacology",
+              "bank": "banks/english/finals/unit6-efm.json",
+              "status": "ready",
+              "draft": true,
+              "group": "English for Medicine"
+            },
+            {
+              "id": "unit3-imperatives",
+              "title": "Unit 3: Imperatives and Let’s",
+              "bank": "banks/english/finals/unit3-imperatives.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Grammar"
+            },
+            {
+              "id": "unit4-past-simple",
+              "title": "Unit 4: Past Simple and Time Clauses",
+              "bank": "banks/english/finals/unit4-past-simple.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Grammar"
+            },
+            {
+              "id": "unit5-used-to",
+              "title": "Unit 5: Used to",
+              "bank": "banks/english/finals/unit5-used-to.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Grammar"
+            },
+            {
+              "id": "writing-skills-sentence-structure-present-simple",
+              "title": "Writing Skills & Sentence Structure",
+              "bank": "banks/english/finals/writing-skills-sentence-structure-present-simple.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Grammar"
+            }
+          ]
+        },
+        {
+          "id": "speaking-test-finals",
+          "title": "Speaking Test",
+          "subtitle": "Medical Definitions practice · Part B Picture Description study · draft",
+          "locked": false,
+          "draft": true,
+          "week": "Week 16-18",
+          "comingSoon": false,
+          "bank": "banks/speaking/medical-definitions.json",
+          "study": {
+            "title": "Picture Description",
+            "chapters": [
+              {
+                "id": "p09",
+                "src": "content/speaking/finals/page-09.md",
+                "title": "Page 9 · Hospital care and procedures",
+                "meta": "Delivery · admitted · history · theatre · cast · dressing · lens · joint · valves"
+              },
+              {
+                "id": "p10",
+                "src": "content/speaking/finals/page-10.md",
+                "title": "Page 10 · Medical sciences",
+                "meta": "Pharmacology · anatomy · radiology (CT and MRI) · histology"
+              },
+              {
+                "id": "p12",
+                "src": "content/speaking/finals/page-12.md",
+                "title": "Page 12 · Treatment, prevention and conditions",
+                "meta": "Laser surgery · scalpel · antiseptic · vaccination · stagnant water · thyroid · Alzheimer's"
+              },
+              {
+                "id": "p29",
+                "src": "content/speaking/finals/page-29.md",
+                "title": "Page 29 · Organs and tissues",
+                "meta": "Digestive system · bone marrow · white blood cell · heart"
+              },
+              {
+                "id": "p30",
+                "src": "content/speaking/finals/page-30.md",
+                "title": "Page 30 · Body systems",
+                "meta": "Skeletal · cardiovascular · digestive · respiratory"
+              },
+              {
+                "id": "p49",
+                "src": "content/speaking/finals/page-49.md",
+                "title": "Page 49 · Lifestyle and public health",
+                "meta": "Fast food · memory activity · smoking · mosquito · HIV test"
+              },
+              {
+                "id": "p50",
+                "src": "content/speaking/finals/page-50.md",
+                "title": "Page 50 · Vaccination at school",
+                "meta": "School immunisation programme"
+              }
+            ]
+          }
         },
         {
           "id": "medterm-finals",
           "title": "Medical Terminology",
-          "subtitle": "Question banks not ready yet",
+          "subtitle": "Lectures 1-17 · Lectures 18-28 draft",
           "locked": false,
           "draft": false,
-          "finalsEmpty": true,
-          "week": "Week 16-18"
+          "week": "Week 16-18",
+          "comingSoon": false,
+          "study": {
+            "title": "Picture Study",
+            "images": "banks/medterm/study/study-images.json"
+          },
+          "lectures": [
+            {
+              "id": "lec01",
+              "title": "Lecture 1 – Basic Term Components",
+              "bank": "banks/medterm/finals/lecture-01.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec02",
+              "title": "Lecture 2 – Spelling Rules",
+              "bank": "banks/medterm/finals/lecture-02.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec03",
+              "title": "Lecture 3 – Pronunciation",
+              "bank": "banks/medterm/finals/lecture-03.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec04",
+              "title": "Lecture 4 – Prefixes (Part 1 of 2)",
+              "bank": "banks/medterm/finals/lecture-04.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec05",
+              "title": "Lecture 5 – Prefixes (Part 2 of 2)",
+              "bank": "banks/medterm/finals/lecture-05.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec06",
+              "title": "Lecture 6 – Suffixes (Part 1 of 2)",
+              "bank": "banks/medterm/finals/lecture-06.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec07",
+              "title": "Lecture 7 – Suffixes (Part 2 of 2)",
+              "bank": "banks/medterm/finals/lecture-07.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec08",
+              "title": "Lecture 8 – Combining Forms (Part 1 of 2)",
+              "bank": "banks/medterm/finals/lecture-08.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec09",
+              "title": "Lecture 9 – Combining Forms (Part 2 of 2)",
+              "bank": "banks/medterm/finals/lecture-09.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec10",
+              "title": "Lecture 10 – Disease, Abbreviation, Pharmaceutical, Treatment & Dental Terms",
+              "bank": "banks/medterm/finals/lecture-10.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec11",
+              "title": "Lecture 11 – Musculoskeletal System",
+              "bank": "banks/medterm/finals/lecture-11.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec12-13",
+              "title": "Lectures 12 & 13 – Cardiovascular System",
+              "bank": "banks/medterm/finals/lecture-12-13.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec14-15",
+              "title": "Lectures 14 & 15 – Blood & Lymphatic System",
+              "bank": "banks/medterm/finals/lecture-14-15.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec16-17",
+              "title": "Lectures 16 & 17 – Respiratory System",
+              "bank": "banks/medterm/finals/lecture-16-17.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec18-20",
+              "title": "Lectures 18, 19 & 20 – Nervous System",
+              "bank": "banks/medterm/finals/lecture-18-20.json",
+              "status": "ready",
+              "draft": true,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec21-22",
+              "title": "Lectures 21 & 22 – Gastrointestinal System (GIT)",
+              "bank": "banks/medterm/finals/lecture-21-22.json",
+              "status": "ready",
+              "draft": true,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec23-24",
+              "title": "Lectures 23 & 24 – Urinary System",
+              "bank": "banks/medterm/finals/lecture-23-24.json",
+              "status": "ready",
+              "draft": true,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec25-26",
+              "title": "Lectures 25 & 26 – Male Reproductive System",
+              "bank": "banks/medterm/finals/lecture-25-26.json",
+              "status": "ready",
+              "draft": true,
+              "group": "Lectures"
+            },
+            {
+              "id": "lec27-28",
+              "title": "Lectures 27 & 28 – Female Reproductive System",
+              "bank": "banks/medterm/finals/lecture-27-28.json",
+              "status": "ready",
+              "draft": true,
+              "group": "Lectures"
+            },
+            {
+              "id": "cells14-15",
+              "title": "Cell Specifications",
+              "bank": "banks/medterm/finals/cell-specifications.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Lectures"
+            },
+            {
+              "id": "mixed-medterm-saq",
+              "title": "Short Answers: Terms & Spelling",
+              "bank": "banks/medterm/finals/mixed-all-saq.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Mixed Medical Terminology - All Lectures",
+              "migrateFrom": {
+                "bankKey": "medterm/finals/mixed-9-17"
+              }
+            },
+            {
+              "id": "mixed-medterm-linking",
+              "title": "Linking: Terms & Meanings",
+              "bank": "banks/medterm/finals/mixed-all-linking.json",
+              "status": "ready",
+              "draft": false,
+              "group": "Mixed Medical Terminology - All Lectures",
+              "migrateFrom": {
+                "bankKey": "medterm/finals/mixed-9-17"
+              }
+            }
+          ],
+          "studyKey": "medterm/finals"
         },
         {
           "id": "anatomy-finals",
           "title": "Anatomy",
-          "subtitle": "Question banks not ready yet",
+          "subtitle": "Bone identification, relative positions and Picture Study",
           "locked": false,
           "draft": false,
-          "finalsEmpty": true,
-          "week": "Week 16-18"
+          "week": "Week 16-18",
+          "bank": "banks/anatomy/bone-identification.json",
+          "comingSoon": false,
+          "study": {
+            "title": "Picture Study",
+            "images": "banks/anatomy/study/study-images.json"
+          },
+          "lesser": true,
+          "intro": [
+            "The 3D pictures in this section are adapted from ",
+            {
+              "text": "Human Atlas by ashemag",
+              "href": "https://github.com/ashemag/human-atlas"
+            },
+            ", which is built on BodyParts3D © DBCLS and licensed under ",
+            {
+              "text": "CC BY 4.0",
+              "href": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "."
+          ]
         },
         {
           "id": "medphys-finals",
           "title": "Medical Physics",
-          "subtitle": "Chapters 7–8 (draft)",
+          "subtitle": "Chapters 1–8 · Chapters 7–8 draft",
           "locked": false,
-          "draft": true,
+          "draft": false,
           "comingSoon": false,
           "week": "Week 16-18",
-          "lectures": [
-            {
-              "id": "ch7",
-              "title": "Chapter 7: Atomic and Nuclear Physics",
-              "bank": "banks/medphys/finals/chapter-7-atomic-and-nuclear-physics.json",
-              "status": "ready",
-              "draft": true
-            },
-            {
-              "id": "ch8",
-              "title": "Chapter 8: Electricity and Magnetism",
-              "bank": "banks/medphys/finals/chapter-8-electricity-and-magnetism.json",
-              "status": "ready",
-              "draft": true
-            },
-            {
-              "id": "mixed-ch7",
-              "title": "Mixed Chapters",
-              "bank": "banks/medphys/finals/mixed-chapters.json",
-              "status": "ready",
-              "draft": true
-            }
-          ],
           "formulas": {
             "gen": "FinalsFormulaGen",
             "key": "medphys/finals",
             "title": "Formulas · Finals",
-            "scope": "Chapter 7 · Atomic and Nuclear Physics",
-            "draft": true
+            "scope": "Chapters 1–8 · Chapters 7–8 draft",
+            "draft": false
           },
           "study": {
             "title": "Study Interface",
             "symbols": "data/symbols-medphys.json",
             "chapters": [
               {
+                "id": "ch1",
+                "src": "content/medphys/finals/chapter-1.md",
+                "title": "Chapter 1 · Matter & mechanical properties",
+                "meta": "Physical quantities · units · states of matter · stress · strain · elastic moduli"
+              },
+              {
+                "id": "ch2",
+                "src": "content/medphys/finals/chapter-2.md",
+                "title": "Chapter 2 · Fluids at rest",
+                "meta": "Density · pressure · gauge & atmospheric pressure · Pascal · barometer · manometer · buoyancy"
+              },
+              {
                 "id": "ch3",
                 "src": "content/medphys/finals/chapter-3.md",
-                "title": "Chapter 3 · Fluid flow & surface tension",
+                "title": "Chapter 3 · Fluid flow & surface tension (full)",
                 "meta": "Continuity · Bernoulli · viscosity · Poiseuille · Reynolds · Laplace · surface tension"
+              },
+              {
+                "id": "ch3-pt1",
+                "src": "content/medphys/finals/chapter-3-pt1.md",
+                "title": "Chapter 3 (PT1 short version) · Mass flow & continuity",
+                "meta": "Periodic Test 1 note · laminar & turbulent flow · mass & volume flow rate · continuity · the full Chapter 3 above covers all of this and more"
               },
               {
                 "id": "ch4",
@@ -99,8 +417,58 @@
                 "src": "content/medphys/finals/chapter-6.md",
                 "title": "Chapter 6 · Optical instruments",
                 "meta": "Lens combinations · magnifier · microscope · eye · vision defects · lasers"
+              },
+              {
+                "id": "ch7",
+                "src": "content/medphys/finals/chapter-7.md",
+                "title": "Chapter 7 · Atomic & nuclear physics",
+                "meta": "EM spectrum · photons · photoelectric effect · de Broglie · nucleus · radioactivity · half-life · dosimetry"
+              },
+              {
+                "id": "ch8",
+                "src": "content/medphys/finals/chapter-8.md",
+                "title": "Chapter 8 · Electricity & magnetism",
+                "meta": "Static charge · Coulomb's law · field · potential · current · Ohm's law · resistivity · nerve conduction · magnetism · MRI"
               }
             ]
+          },
+          "bank": "banks/medphys/finals/chapters-3-6.json",
+          "extraBanks": [
+            "banks/medphys/finals/chapters-1-2.json",
+            "banks/medphys/finals/diagrams.json",
+            "banks/medphys/finals/chapter-7-atomic-and-nuclear-physics.json",
+            "banks/medphys/finals/chapter-8-electricity-and-magnetism.json",
+            "banks/medphys/finals/mixed-chapters.json"
+          ],
+          "cardOrder": [
+            "ch1-matter",
+            "ch1-stress",
+            "ch2",
+            "ch3",
+            "ch4",
+            "ch5",
+            "ch6",
+            "mixed",
+            "diagrams",
+            "ch7",
+            "ch8",
+            "mixed-ch7"
+          ]
+        },
+        {
+          "id": "medphys-practical-finals",
+          "title": "Medical Physics Practical",
+          "subtitle": "Practicals 1–12 · questions, formulas and a virtual device for each",
+          "locked": false,
+          "draft": false,
+          "comingSoon": false,
+          "week": "Week 16-18",
+          "bank": "banks/medphys/practical.json",
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "medphys/practical",
+            "title": "Practical calculations",
+            "lessonsOnly": true
           }
         },
         {
@@ -218,6 +586,101 @@
             }
           ],
           "week": "Week 16-18"
+        },
+        {
+          "id": "iths-finals",
+          "title": "ITHS",
+          "subtitle": "Lectures 1-14 · Lectures 5-14 draft",
+          "locked": false,
+          "draft": false,
+          "week": "Week 16-18",
+          "comingSoon": false,
+          "lectures": [
+            {
+              "id": "lec1-4",
+              "title": "Lectures 1–4",
+              "bank": "banks/iths/finals/lectures-1-4.json",
+              "status": "ready",
+              "draft": false
+            },
+            {
+              "id": "lec5",
+              "title": "Lecture 5 – Advanced Features of MS Word",
+              "bank": "banks/iths/finals/lecture-05-advanced-features-of-ms-word.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec6",
+              "title": "Lecture 6 – Working with Objects in MS-Word",
+              "bank": "banks/iths/finals/lecture-06-working-with-objects-in-ms-word.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec7",
+              "title": "Lecture 7 – Introduction to MS-PowerPoint",
+              "bank": "banks/iths/finals/lecture-07-introduction-to-ms-powerpoint.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec8",
+              "title": "Lecture 8 – Advanced Features of PowerPoint",
+              "bank": "banks/iths/finals/lecture-08-advanced-features-of-powerpoint.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec9",
+              "title": "Lecture 9 – Introduction to MS-Excel",
+              "bank": "banks/iths/finals/lecture-09-introduction-to-ms-excel.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec10",
+              "title": "Lecture 10 – Advanced Features of MS Excel",
+              "bank": "banks/iths/finals/lecture-10-advanced-features-of-ms-excel.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec11",
+              "title": "Lecture 11 – Advance Features of MS-Excel",
+              "bank": "banks/iths/finals/lecture-11-advance-features-of-ms-excel.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec12",
+              "title": "Lecture 12 – Introduction to SDL (Saudi Digital Library)",
+              "bank": "banks/iths/finals/lecture-12-introduction-to-sdl.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec13",
+              "title": "Lecture 13 – Internet Search",
+              "bank": "banks/iths/finals/lecture-13-internet-search.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec13a",
+              "title": "Lecture 13 – Medical Student Assessment",
+              "bank": "banks/iths/finals/lecture-13-medical-student-assessment.json",
+              "status": "ready",
+              "draft": true
+            },
+            {
+              "id": "lec14",
+              "title": "Lecture 14 – Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+              "bank": "banks/iths/finals/lecture-14-chemdraw.json",
+              "status": "ready",
+              "draft": true
+            }
+          ]
         }
       ]
     }

@@ -1,0 +1,1076 @@
+{
+ "id": "finals-iths-lecture-09",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 9 – Introduction to MS-Excel",
+ "formSize": 56,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT09-001",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is Excel?",
+    "options": [
+     "A spreadsheet program for data",
+     "A database program for records",
+     "A word processing program for documents",
+     "A presentation program for slides"
+    ],
+    "correct": 0,
+    "explain": "Excel is a spreadsheet program used to store, organize, and analyze data. 'A presentation program for slides' describes PowerPoint, 'A word processing program for documents' describes Word, and 'A database program for records' describes Access."
+   },
+   {
+    "id": "FN-IT09-002",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which tasks does Excel make easy?",
+    "options": [
+     "Draft long reports and letters",
+     "Work with different data types",
+     "Build slide animations and transitions",
+     "Administer network servers and firewalls"
+    ],
+    "correct": 1,
+    "explain": "Excel makes it easy to work with different data types such as budgets, training logs, or invoices. 'Build slide animations and transitions' describes PowerPoint, 'Draft long reports and letters' describes Word, and 'Administer network servers and firewalls' describes system administration work."
+   },
+   {
+    "id": "FN-IT09-003",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists uses of Excel in the medical field?",
+    "options": [
+     "Patient data, worksheet views, laboratory data, medicine inventory",
+     "Cell ranges, medical research, laboratory data, medicine inventory",
+     "Patient data, medical research, laboratory data, medicine inventory",
+     "Patient data, medical research, laboratory data, Ribbon tabs"
+    ],
+    "correct": 2,
+    "explain": "Medical uses include patient data management, medical research, laboratory data management, and drug or medicine inventory. Each wrong option replaces one use with an Excel term that is not a medical use."
+   },
+   {
+    "id": "FN-IT09-004",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists the last three medical uses?",
+    "options": [
+     "Patient appointment scheduling, medical calculations, laboratory data",
+     "Patient appointment scheduling, laboratory data management, data visualization",
+     "Patient appointment scheduling, medical research, data visualization",
+     "Patient appointment scheduling, medical calculations, data visualization"
+    ],
+    "correct": 3,
+    "explain": "The last three medical uses are patient appointment scheduling, medical calculations, and data visualization. Each wrong option replaces one item with an earlier medical use."
+   },
+   {
+    "id": "FN-IT09-005",
+    "type": "matching",
+    "cat": "Introduction to MS-Excel",
+    "q": "Link each main Excel component to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Workbook"
+     },
+     {
+      "id": "2",
+      "text": "Worksheet"
+     },
+     {
+      "id": "3",
+      "text": "Rows"
+     },
+     {
+      "id": "4",
+      "text": "Columns"
+     },
+     {
+      "id": "5",
+      "text": "Cell"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "File with one or more worksheets"
+     },
+     {
+      "id": "B",
+      "text": "Page of rows and columns"
+     },
+     {
+      "id": "C",
+      "text": "Horizontal lines identified by numbers"
+     },
+     {
+      "id": "D",
+      "text": "Vertical lines identified by letters"
+     },
+     {
+      "id": "E",
+      "text": "Intersection of a row and a column"
+     },
+     {
+      "id": "F",
+      "text": "Box that shows the selected cell address"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Workbook pairs with the file description. Worksheet pairs with the page description. Rows pair with horizontal numbered lines, columns pair with vertical lettered lines, and Cell pairs with the row-column intersection. The extra box describes the Name Box."
+   },
+   {
+    "id": "FN-IT09-006",
+    "type": "matching",
+    "cat": "Introduction to MS-Excel",
+    "q": "Link each additional Excel component to its function.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Cell Address"
+     },
+     {
+      "id": "2",
+      "text": "Formula Bar"
+     },
+     {
+      "id": "3",
+      "text": "Name Box"
+     },
+     {
+      "id": "4",
+      "text": "Ribbon"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Unique identifier such as B5"
+     },
+     {
+      "id": "B",
+      "text": "Displays and edits selected contents"
+     },
+     {
+      "id": "C",
+      "text": "Shows the active location"
+     },
+     {
+      "id": "D",
+      "text": "Commands organized into tabs"
+     },
+     {
+      "id": "E",
+      "text": "Horizontal lines identified by numbers"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Cell Address is the unique identifier such as B5. Formula Bar displays and edits selected contents. Name Box shows the active location. Ribbon contains commands organized into tabs. The extra item describes rows."
+   },
+   {
+    "id": "FN-IT09-007",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is an example of a cell address?",
+    "options": [
+     "B5 or D10",
+     "Row B or Column 5",
+     "5B or 10D",
+     "B-5 or D-10"
+    ],
+    "correct": 0,
+    "explain": "A cell address uses a column letter followed by a row number, such as B5 or D10. '5B or 10D' reverses the order, 'B-5 or D-10' adds an invalid separator, and 'Row B or Column 5' reverses the row and column identification rules."
+   },
+   {
+    "id": "FN-IT09-008",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists types of data Excel can contain?",
+    "options": [
+     "Text, cells, dates, time, formulas",
+     "Text, numbers, dates, time, formulas",
+     "Text, numbers, dates, rows, formulas",
+     "Workbook, numbers, dates, time, formulas"
+    ],
+    "correct": 1,
+    "explain": "Excel data types are text, numbers, dates, time, and formulas. Rows, cells, and workbook are Excel structure terms, not data types."
+   },
+   {
+    "id": "FN-IT09-009",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which entry follows the formula pattern shown for Excel?",
+    "options": [
+     "+A1=B1+",
+     "=A1+B1==",
+     "=A1+B1",
+     "A1+B1="
+    ],
+    "correct": 2,
+    "explain": "An Excel formula begins with one equals sign before the cell reference and operator, as in =A1+B1. 'A1+B1=' places the equals sign after the expression, '=A1+B1==' adds extra equals signs, and '+A1=B1+' starts with a plus sign and misplaces the equals sign."
+   },
+   {
+    "id": "FN-IT09-010",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists basic Excel operations?",
+    "options": [
+     "Entering, copying, inserting, theming, merging, sorting",
+     "Entering, animating, inserting, formatting, merging, sorting",
+     "Sliding, copying, inserting, formatting, merging, sorting",
+     "Entering, copying, inserting, formatting, merging, sorting"
+    ],
+    "correct": 3,
+    "explain": "Basic Excel operations include entering, copying, inserting, formatting, merging, and sorting. 'Entering, copying, inserting, theming, merging, sorting' replaces formatting with theming, 'Entering, animating, inserting, formatting, merging, sorting' replaces copying with animating, and 'Sliding, copying, inserting, formatting, merging, sorting' replaces entering with sliding."
+   },
+   {
+    "id": "FN-IT09-011",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What do worksheet views help users do?",
+    "options": [
+     "Manage, edit, print, and review worksheets",
+     "Manage, edit, merge, and review worksheets",
+     "Manage, copy, print, and review worksheets",
+     "Manage, edit, print, and group worksheets"
+    ],
+    "correct": 0,
+    "explain": "Worksheet views help users manage, edit, print, and review worksheets. Grouping applies edits to sheets, merging combines cells, and copying duplicates worksheets."
+   },
+   {
+    "id": "FN-IT09-012",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists workbook views?",
+    "options": [
+     "Header Layout, Page Layout, Page Break Preview",
+     "Normal, Page Layout, Page Break Preview",
+     "Normal, Worksheet Layout, Page Break Preview",
+     "Normal, Page Layout, Cell Break Preview"
+    ],
+    "correct": 1,
+    "explain": "Workbook views are Normal, Page Layout, and Page Break Preview. The other options invent layout names such as Cell Break Preview, Worksheet Layout, or Header Layout."
+   },
+   {
+    "id": "FN-IT09-013",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is Normal view?",
+    "options": [
+     "Mode that hides the gridlines",
+     "Overview of printable page breaks",
+     "Default view with gridlines",
+     "View for headers and footers"
+    ],
+    "correct": 2,
+    "explain": "Normal view is the default view that displays the worksheet gridlines for standard data entry. 'Overview of printable page breaks' describes Page Break Preview, 'View for headers and footers' describes Page Layout view, and 'Mode that hides the gridlines' contradicts the gridline display of Normal view."
+   },
+   {
+    "id": "FN-IT09-014",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What does Page Break Preview provide?",
+    "options": [
+     "Tool for changing worksheet tab color",
+     "View for adding headers and footers",
+     "Default gridline editing view",
+     "Overview of print page breaks"
+    ],
+    "correct": 3,
+    "explain": "Page Break Preview provides an overview of where pages break when printing so page breaks can be adjusted. 'Default gridline editing view' describes Normal view, 'View for adding headers and footers' describes Page Layout view, and 'Tool for changing worksheet tab color' describes a worksheet formatting action."
+   },
+   {
+    "id": "FN-IT09-015",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is Page Layout view used for?",
+    "options": [
+     "See page starts and add headers",
+     "Drag printable page breaks around",
+     "See gridlines for standard entry",
+     "Hide the worksheet content from view"
+    ],
+    "correct": 0,
+    "explain": "Page Layout view is used to see where pages begin and end and to add headers and footers. 'See gridlines for standard entry' describes Normal view, 'Drag printable page breaks around' describes Page Break Preview, and 'Hide the worksheet content from view' is not a purpose of Page Layout view."
+   },
+   {
+    "id": "FN-IT09-016",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which item is formed where a row and a column meet?",
+    "options": [
+     "Workbook",
+     "Cell",
+     "Range",
+     "Worksheet"
+    ],
+    "correct": 1,
+    "explain": "A cell is formed where a row and a column meet. 'Workbook' is the whole Excel file, 'Worksheet' is a page of rows and columns, and 'Range' is a group of cells."
+   },
+   {
+    "id": "FN-IT09-017",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "A worksheet line labeled 7 and a worksheet line labeled C are which pair?",
+    "options": [
+     "Column 7 and row C",
+     "Row 7 and row C",
+     "Row 7 and column C",
+     "Column C and column 7"
+    ],
+    "correct": 2,
+    "explain": "Rows are identified by numbers and columns are identified by letters, so 7 is Row 7 and C is column C. 'Column 7 and row C' reverses the rules, 'Row 7 and row C' treats a column letter as a row, and 'Column C and column 7' treats a row number as a column."
+   },
+   {
+    "id": "FN-IT09-018",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is a cell range?",
+    "options": [
+     "Single cell identified by address",
+     "Worksheet tab inside a workbook",
+     "Command group on the ribbon",
+     "Group of cells using a colon"
+    ],
+    "correct": 3,
+    "explain": "A cell range is a group of cells written with the first and last addresses separated by a colon. 'Single cell identified by address' describes one cell, 'Worksheet tab inside a workbook' describes a sheet, and 'Command group on the ribbon' describes an interface area."
+   },
+   {
+    "id": "FN-IT09-019",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "How is the range A1 through A5 written?",
+    "options": [
+     "A1:A5",
+     "A1-A5",
+     "A1,A5",
+     "A1 to A5"
+    ],
+    "correct": 0,
+    "explain": "The range from A1 through A5 is written A1:A5 because a colon separates the first and last cell addresses. 'A1-A5' uses a hyphen, 'A1 to A5' uses words instead of the range operator, and 'A1,A5' uses a comma instead of a colon."
+   },
+   {
+    "id": "FN-IT09-020",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which pair shows valid cell ranges?",
+    "options": [
+     "A1 to A8 and A1:B8",
+     "A1:A8 and A1:B8",
+     "A1-A8 and A1:B8",
+     "A1,A8 and A1:B8"
+    ],
+    "correct": 1,
+    "explain": "Valid cell ranges use a colon between the first and last addresses, so A1:A8 and A1:B8 are both valid. 'A1-A8 and A1:B8' uses a hyphen in the first range, 'A1 to A8 and A1:B8' uses words in the first range, and 'A1,A8 and A1:B8' uses a comma in the first range."
+   },
+   {
+    "id": "FN-IT09-021",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which item can be stored as cell content?",
+    "options": [
+     "A ribbon command tab name",
+     "A worksheet tab color setting",
+     "A formula such as =A1+B1",
+     "A printed page break marker"
+    ],
+    "correct": 2,
+    "explain": "Cell content can include text, numbers, dates, times, formulas, or functions, so a formula such as =A1+B1 can be stored in a cell. 'A worksheet tab color setting' belongs to worksheet formatting, 'A ribbon command tab name' belongs to the interface, and 'A printed page break marker' belongs to print layout."
+   },
+   {
+    "id": "FN-IT09-022",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What do formatting attributes change?",
+    "options": [
+     "Which Ribbon tabs are available",
+     "How many worksheets a workbook contains",
+     "Where page breaks occur when printing",
+     "How letters, numbers, and dates display"
+    ],
+    "correct": 3,
+    "explain": "Formatting attributes change how letters, numbers, and dates display, such as showing 0.15 as 15%. Worksheet count, Ribbon tabs, and page breaks are separate Excel features."
+   },
+   {
+    "id": "FN-IT09-023",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What does SUM(B2:B8) compute?",
+    "options": [
+     "The total of values in B2 through B8",
+     "The average of values in B2 through B8",
+     "The highest value in B2 through B8",
+     "The count of cells in B2 through B8"
+    ],
+    "correct": 0,
+    "explain": "SUM(B2:B8) computes the total of values in B2 through B8. 'The average of values in B2 through B8' describes AVERAGE, 'The count of cells in B2 through B8' describes COUNT, and 'The highest value in B2 through B8' describes MAX."
+   },
+   {
+    "id": "FN-IT09-024",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What happens when you wrap text?",
+    "options": [
+     "Column width increases automatically",
+     "Row height changes for multiple lines",
+     "Selected cells combine into one cell",
+     "Worksheet tab color changes"
+    ],
+    "correct": 1,
+    "explain": "Wrapping text changes the row height so the cell contents display on multiple lines. 'Selected cells combine into one cell' describes merging, 'Column width increases automatically' describes resizing a column, and 'Worksheet tab color changes' describes tab formatting."
+   },
+   {
+    "id": "FN-IT09-025",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What does merging cells do?",
+    "options": [
+     "Text wraps inside the current row height",
+     "Worksheet tab color changes",
+     "Combines adjacent empty cells into one cell",
+     "Column width expands to fit the longest entry"
+    ],
+    "correct": 2,
+    "explain": "Merging cells combines adjacent empty cells into one larger cell. Text wrapping displays contents on multiple lines, column resizing changes width, and tab color formatting changes worksheet tabs."
+   },
+   {
+    "id": "FN-IT09-026",
+    "type": "matching",
+    "cat": "Introduction to MS-Excel",
+    "q": "Link each merge option to its effect.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Merge & Center"
+     },
+     {
+      "id": "2",
+      "text": "Merge Across"
+     },
+     {
+      "id": "3",
+      "text": "Merge Cells"
+     },
+     {
+      "id": "4",
+      "text": "Unmerge Cells"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Joins selection and puts text in the middle"
+     },
+     {
+      "id": "B",
+      "text": "Forms wider blocks row by row"
+     },
+     {
+      "id": "C",
+      "text": "Combines chosen area and keeps original placement"
+     },
+     {
+      "id": "D",
+      "text": "Splits a previous combination"
+     },
+     {
+      "id": "E",
+      "text": "Displays contents on multiple lines"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Merge & Center joins selected cells and centers text. Merge Across forms larger cells row by row. Merge Cells joins without centering. Unmerge Cells separates merged cells. The extra item describes wrap text."
+   },
+   {
+    "id": "FN-IT09-027",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Why is basic formatting useful?",
+    "options": [
+     "Moves printable page breaks",
+     "Increases the number of worksheets",
+     "Changes the default worksheet view",
+     "Makes content easier to view"
+    ],
+    "correct": 3,
+    "explain": "Basic formatting makes content easier to view and understand. Adding worksheets, changing views, and moving page breaks are separate worksheet or print actions."
+   },
+   {
+    "id": "FN-IT09-028",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What can number formatting specify?",
+    "options": [
+     "Percentages or currency symbols",
+     "Worksheet names or tab colors",
+     "Row numbers or column letters",
+     "View types or page breaks"
+    ],
+    "correct": 0,
+    "explain": "Number formatting can specify percentages or currency symbols. Worksheet names, views, page breaks, rows, and columns are separate Excel structure or display terms."
+   },
+   {
+    "id": "FN-IT09-029",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "How many worksheets does every workbook contain by default?",
+    "options": [
+     "Exactly zero worksheets",
+     "At least one worksheet",
+     "Exactly ten worksheets",
+     "Exactly five worksheets"
+    ],
+    "correct": 1,
+    "explain": "Every workbook contains at least one worksheet by default. 'Exactly zero worksheets' contradicts the default structure, 'Exactly five worksheets' imposes a false fixed number, and 'Exactly ten worksheets' imposes a false fixed number."
+   },
+   {
+    "id": "FN-IT09-030",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Why create multiple worksheets?",
+    "options": [
+     "See where pages begin and end",
+     "Apply the same edit to grouped sheets",
+     "Organize data and find content easier",
+     "Display contents on multiple lines"
+    ],
+    "correct": 2,
+    "explain": "Multiple worksheets help organize a workbook and make content easier to find. Grouping edits, page layout viewing, and wrap text are separate Excel features."
+   },
+   {
+    "id": "FN-IT09-031",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists worksheet features?",
+    "options": [
+     "Renaming, inserting, deleting, copying, workbooks, coloring tabs",
+     "Renaming, inserting, rows, copying, moving, coloring tabs",
+     "Renaming, inserting, deleting, Ribbon, moving, coloring tabs",
+     "Renaming, inserting, deleting, copying, moving, coloring tabs"
+    ],
+    "correct": 3,
+    "explain": "Worksheet features include renaming, inserting, deleting, copying, moving, and changing tab color. Workbooks, rows, and the Ribbon are Excel structure terms, not worksheet features."
+   },
+   {
+    "id": "FN-IT09-032",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What happens when worksheets are grouped?",
+    "options": [
+     "Edits to one sheet apply to grouped sheets",
+     "Worksheets are renamed automatically",
+     "Worksheet tab colors are removed",
+     "Edits remain on the first selected worksheet"
+    ],
+    "correct": 0,
+    "explain": "When worksheets are grouped, changes made to one worksheet apply to every worksheet in the group. Renaming and tab color changes are separate worksheet features."
+   },
+   {
+    "id": "FN-IT09-033",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "When should you ungroup worksheets?",
+    "options": [
+     "When you need to change one tab color",
+     "When tasks should not affect the whole group",
+     "When you need to rename one worksheet",
+     "When you want the same change across the group"
+    ],
+    "correct": 1,
+    "explain": "Ungroup worksheets when tasks should not affect the whole group. Keeping the group applies changes to all grouped worksheets, while renaming and tab color changes are separate worksheet features."
+   },
+   {
+    "id": "FN-IT09-034",
+    "type": "stepped",
+    "cat": "Introduction to MS-Excel",
+    "q": "These terms describe Excel structure.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which term names the entire Excel file that can contain one or more pages?",
+      "options": [
+       "Ribbon",
+       "Worksheet",
+       "Workbook",
+       "Cell range"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "Which description fits the page inside a workbook?",
+      "options": [
+       "A single intersection of a row and column",
+       "A horizontal line identified by a number",
+       "A vertical line identified by a letter",
+       "A page made of rows and columns"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "Workbook names the entire Excel file. A worksheet is the page inside a workbook made of rows and columns. The other options describe ranges, Ribbon, cells, rows, or columns."
+   },
+   {
+    "id": "FN-IT09-035",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which set lists Excel Ribbon tabs?",
+    "options": [
+     "Home, Insert, Page Layout, Formulas, Data, Review, View",
+     "Home, Insert, Page Layout, Formulas, Cell, Review, View",
+     "Home, Insert, Page Layout, Formulas, Data, Review, Gridlines",
+     "Home, Normal, Page Layout, Formulas, Data, Review, View"
+    ],
+    "correct": 0,
+    "explain": "Ribbon tabs are Home, Insert, Page Layout, Formulas, Data, Review, and View. Normal is a worksheet view, Cell is a row-column intersection, and gridlines are worksheet display lines."
+   },
+   {
+    "id": "FN-IT09-036",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which symbol starts an Excel formula?",
+    "options": [
+     "The colon range separator",
+     "The equals sign",
+     "The asterisk multiplication operator",
+     "The plus sign operator"
+    ],
+    "correct": 1,
+    "explain": "An Excel formula starts with the equals sign. 'The plus sign operator' adds values inside a formula, 'The colon range separator' separates addresses in a range, and 'The asterisk multiplication operator' multiplies values inside a formula."
+   },
+   {
+    "id": "FN-IT09-037",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is an example of text data?",
+    "options": [
+     "10:30 AM or 2:45 PM",
+     "100, 2500, or 75",
+     "Name or Department",
+     "19/08/2026 or 20/08/2026"
+    ],
+    "correct": 2,
+    "explain": "Text data includes labels such as Name or Department. '100, 2500, or 75' gives numbers, '19/08/2026 or 20/08/2026' gives dates, and '10:30 AM or 2:45 PM' gives times."
+   },
+   {
+    "id": "FN-IT09-038",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which entry is an example of a date rather than a time?",
+    "options": [
+     "=SUM(A1:A5)",
+     "=A1+B1",
+     "10:30 AM",
+     "19/08/2026"
+    ],
+    "correct": 3,
+    "explain": "19/08/2026 is a date because it shows day, month, and year. 10:30 AM is a time, and =A1+B1 and =SUM(A1:A5) are formulas."
+   },
+   {
+    "id": "FN-IT09-039",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which operation adjusts how content fits in a worksheet?",
+    "options": [
+     "Adjust row height and column width",
+     "Change the worksheet tab color",
+     "Switch to Page Break Preview",
+     "Merge selected cells and center"
+    ],
+    "correct": 0,
+    "explain": "Adjusting row height and column width changes how content fits inside cells. Merging, tab color, and page break views are separate Excel features."
+   },
+   {
+    "id": "FN-IT09-040",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What can you do instead of resizing a column for extra content?",
+    "options": [
+     "Ungroup the selected worksheets",
+     "Wrap text or merge cells",
+     "Delete the entire worksheet",
+     "Switch to Page Break Preview"
+    ],
+    "correct": 1,
+    "explain": "Instead of resizing a column, you can wrap text or merge cells to display extra content. 'Delete the entire worksheet' removes the sheet, 'Switch to Page Break Preview' changes the view, and 'Ungroup the selected worksheets' changes grouping status."
+   },
+   {
+    "id": "FN-IT09-041",
+    "type": "stepped",
+    "cat": "Introduction to MS-Excel",
+    "q": "These views display worksheet data differently.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which view is the default gridline editing view?",
+      "options": [
+       "Print Preview",
+       "Page Break Preview",
+       "Normal view",
+       "Page Layout view"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "What does Page Break Preview provide?",
+      "options": [
+       "Preview for adding headers, footers, and margins",
+       "Command area for entering formulas and range references",
+       "Backstage area for setting print options and scaling",
+       "Overview for dragging print page breaks"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "Normal view is the default gridline editing view. Page Break Preview gives an overview for dragging print page breaks. Page Layout view handles headers and footers, and the other options describe print or formula areas."
+   },
+   {
+    "id": "FN-IT09-042",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What does the Name Box display?",
+    "options": [
+     "Address of the selected cell",
+     "List of ribbon command tabs",
+     "Contents of the selected cell",
+     "Name of the current worksheet"
+    ],
+    "correct": 0,
+    "explain": "The Name Box displays the address of the selected cell. 'Contents of the selected cell' describes the Formula Bar, 'Name of the current worksheet' describes a sheet tab, and 'List of ribbon command tabs' describes the Ribbon area."
+   },
+   {
+    "id": "FN-IT09-043",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What does the Formula Bar allow?",
+    "options": [
+     "Group multiple worksheets together",
+     "Display and edit cell contents",
+     "Change the worksheet tab color",
+     "Show the selected cell address"
+    ],
+    "correct": 1,
+    "explain": "The Formula Bar allows display and editing of cell contents. 'Show the selected cell address' describes the Name Box, 'Change the worksheet tab color' describes tab formatting, and 'Group multiple worksheets together' describes worksheet grouping."
+   },
+   {
+    "id": "FN-IT09-044",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "In the cell address B5, which part identifies the column?",
+    "options": [
+     "The number 5",
+     "The combined address B5",
+     "The letter B",
+     "The range separator colon"
+    ],
+    "correct": 2,
+    "explain": "In B5, the letter B identifies the column. 'The number 5' identifies the row, 'The combined address B5' identifies the whole cell, and 'The range separator colon' is used between two cell addresses in a range."
+   },
+   {
+    "id": "FN-IT09-045",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which medical field use involves organizing patient information?",
+    "options": [
+     "Drug and Medicine Inventory",
+     "Medical Calculations",
+     "Data Visualization",
+     "Patient Data Management"
+    ],
+    "correct": 3,
+    "explain": "Patient Data Management involves organizing patient information. 'Drug and Medicine Inventory' tracks stock, 'Data Visualization' presents data graphically, and 'Medical Calculations' performs numeric computations."
+   },
+   {
+    "id": "FN-IT09-046",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "What is the intersection of row 1 and column A called?",
+    "options": [
+     "Cell A1",
+     "Worksheet A1",
+     "Workbook A1",
+     "Range A1:A5"
+    ],
+    "correct": 0,
+    "explain": "The intersection of row 1 and column A is Cell A1. 'Workbook A1' incorrectly names the whole file, 'Worksheet A1' incorrectly names a page, and 'Range A1:A5' names a group of cells rather than one intersection."
+   },
+   {
+    "id": "FN-IT09-047",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which feature changes the color of a worksheet tab?",
+    "options": [
+     "Merge selected cells and center",
+     "Change the tab color",
+     "Wrap text inside a cell",
+     "Open Page Break Preview"
+    ],
+    "correct": 1,
+    "explain": "Changing the tab color alters the worksheet tab appearance. 'Merge selected cells and center' combines cells, 'Wrap text inside a cell' changes row height for display, and 'Open Page Break Preview' changes the view mode."
+   },
+   {
+    "id": "FN-IT09-048",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "How can you apply the same edit to several worksheets at once?",
+    "options": [
+     "Rename the worksheets before editing",
+     "Ungroup the worksheets before editing",
+     "Group the worksheets before editing",
+     "Copy the worksheets before editing"
+    ],
+    "correct": 2,
+    "explain": "Grouping worksheets applies the same edit to every worksheet in the group. Ungrouping prevents shared edits, renaming changes tab names, and copying creates duplicates rather than syncing edits."
+   },
+   {
+    "id": "FN-IT09-049",
+    "type": "matching",
+    "cat": "Introduction to MS-Excel",
+    "q": "Link each worksheet view to its purpose.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Normal view"
+     },
+     {
+      "id": "2",
+      "text": "Page Layout view"
+     },
+     {
+      "id": "3",
+      "text": "Page Break Preview"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Default gridline editing mode"
+     },
+     {
+      "id": "B",
+      "text": "Area for headers and footers"
+     },
+     {
+      "id": "C",
+      "text": "Overview for adjusting print divisions"
+     },
+     {
+      "id": "D",
+      "text": "Feature for changing tab color"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "Normal view is the default gridline editing mode. Page Layout view shows page beginnings and endings and supports headers and footers. Page Break Preview gives an overview for adjusting print divisions. The extra item describes tab color."
+   },
+   {
+    "id": "FN-IT09-050",
+    "type": "matching",
+    "cat": "Introduction to MS-Excel",
+    "q": "Link each data type to its example.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Text"
+     },
+     {
+      "id": "2",
+      "text": "Numbers"
+     },
+     {
+      "id": "3",
+      "text": "Dates"
+     },
+     {
+      "id": "4",
+      "text": "Time"
+     },
+     {
+      "id": "5",
+      "text": "Formulas"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Student Name"
+     },
+     {
+      "id": "B",
+      "text": "100"
+     },
+     {
+      "id": "C",
+      "text": "19/08/2026"
+     },
+     {
+      "id": "D",
+      "text": "10:30 AM"
+     },
+     {
+      "id": "E",
+      "text": "=A1+B1"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Text examples include Student Name and Department. Numbers include 100 and 2500. Dates use day, month, and year. Time shows a clock hour. Formulas begin with an equals sign."
+   },
+   {
+    "id": "FN-IT09-051",
+    "type": "matching",
+    "cat": "Introduction to MS-Excel",
+    "q": "Link each formatting action to its result.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Wrap text"
+     },
+     {
+      "id": "2",
+      "text": "Merge cells"
+     },
+     {
+      "id": "3",
+      "text": "Percentage format"
+     },
+     {
+      "id": "4",
+      "text": "Currency format"
+     },
+     {
+      "id": "5",
+      "text": "Cell background color"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Displays contents on multiple lines"
+     },
+     {
+      "id": "B",
+      "text": "Combines adjacent empty areas"
+     },
+     {
+      "id": "C",
+      "text": "Turns 0.15 into 15%"
+     },
+     {
+      "id": "D",
+      "text": "Adds a dollar sign to amounts"
+     },
+     {
+      "id": "E",
+      "text": "Changes the fill behind entries"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Wrap text displays contents on multiple lines. Merge cells combines adjacent empty cells. Percentage format turns 0.15 into 15%. Currency format adds dollar signs. Cell background color changes the fill behind entries."
+   },
+   {
+    "id": "FN-IT09-052",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which examples does Excel help with?",
+    "options": [
+     "Home, Insert, Formulas",
+     "Rows, columns, cells",
+     "Text, numbers, dates",
+     "Budgets, logs, invoices"
+    ],
+    "correct": 3,
+    "explain": "Excel helps with budgets, training logs, and invoices. The other options list structure terms, data types, and Ribbon tabs."
+   },
+   {
+    "id": "FN-IT09-053",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which item calculates a value in a cell?",
+    "options": [
+     "Function",
+     "Date entry",
+     "Text label",
+     "Row identifier"
+    ],
+    "correct": 0,
+    "explain": "Cells can contain formulas and functions that calculate values. Text labels and date entries store information, and row identifiers mark rows."
+   },
+   {
+    "id": "FN-IT09-054",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which basic operation removes rows or columns?",
+    "options": [
+     "Insert",
+     "Delete",
+     "Filter",
+     "Sort"
+    ],
+    "correct": 1,
+    "explain": "Deleting removes rows or columns. Inserting adds rows or columns, while sorting and filtering are other basic operations."
+   },
+   {
+    "id": "FN-IT09-055",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which pair changes existing data or relocates data?",
+    "options": [
+     "Insert and delete",
+     "Sort and filter",
+     "Edit and move",
+     "Merge and wrap"
+    ],
+    "correct": 2,
+    "explain": "Editing changes entered data, and moving relocates data. Inserting/deleting, sorting/filtering, and merging/wrapping are other Excel actions."
+   },
+   {
+    "id": "FN-IT09-056",
+    "type": "mcq",
+    "cat": "Introduction to MS-Excel",
+    "q": "Which operation is listed with sort in basic Excel operations?",
+    "options": [
+     "Edit",
+     "Move",
+     "Delete",
+     "Filter"
+    ],
+    "correct": 3,
+    "explain": "Basic operations include sorting and filtering information. Delete, move, and edit are other operations listed separately."
+   }
+  ]
+ }
+}

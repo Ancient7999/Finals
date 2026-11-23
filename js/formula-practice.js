@@ -61,10 +61,26 @@
   }
   function configFor(mat) { return mat && mat.formulas && window[mat.formulas.gen] ? mat.formulas : null; }
 
-  /* —— set cards — one per Finals chapter (draft) —— */
+  /* —— set cards — one per Finals chapter (Chapters 7 and 8 are still drafts) —— */
 const FINALS_CHAPTERS = [
+  { id: 'ch1', title: 'Chapter 1', subtitle: 'Matter · stress, strain and elastic moduli',
+    keys: ['stress','strain','young','shear','bulk'] },
+  { id: 'ch2', title: 'Chapter 2', subtitle: 'Fluids at rest · density, pressure, Pascal, buoyancy',
+    keys: ['density','specificGravity','pressureFA','depthPressure','pressureUnits','hydraulic','buoyancy'] },
+  { id: 'ch3pt1', title: 'Chapter 3 (PT1 part)', subtitle: 'Mass flow rate and continuity',
+    keys: ['continuity','massFlow'] },
+  { id: 'ch3', title: 'Chapter 3', subtitle: 'Fluids · rheology · surface tension',
+    keys: ['continuity','massFlow','bernoulli','viscosity','poiseuille','laplaceCylinder','wallStress','reynolds','surfaceTension','surfaceTensionUnits','alveolus'] },
+  { id: 'ch4', title: 'Chapter 4', subtitle: 'Waves · sound · temperature',
+    keys: ['waveSpeed','periodFreq','soundSpeed','dopplerSource','mach','tempConvert'] },
+  { id: 'ch5', title: 'Chapter 5', subtitle: 'Ray optics · mirrors and lenses',
+    keys: ['reflectionLaw','mirrorEquation','refractiveIndex','snell','criticalAngle'] },
+  { id: 'ch6', title: 'Chapter 6', subtitle: 'Optical instruments',
+    keys: ['mirrorFocal','thinLens','magnification','lensPower','powerSum','separatedLenses','simpleMagnifier'] },
   { id: 'ch7', title: 'Chapter 7', subtitle: 'Atomic and nuclear physics (draft)',
-    keys: ['photonEnergy','deBroglie','nuclearRadius','halfLife','activity','absorbedDose','doseEquivalent'], draft: true }
+    keys: ['photonEnergy','photonWavelength','waveFreq','photoelectric','deBroglie','nucleons','decayProducts','nuclearRadius','halfLife','halfLivesLeft','decayLaw','activity','absorbedDose','doseEquivalent','radUnits'], draft: true },
+  { id: 'ch8', title: 'Chapter 8', subtitle: 'Electricity and magnetism (draft)',
+    keys: ['chargeQne','coulomb','eField','ePotential','current','ohm','resistivity','currentDensity','magForce','emUnits'], draft: true }
 ];
 
 function appendSetsSection(host) {

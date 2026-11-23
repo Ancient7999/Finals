@@ -1,0 +1,1381 @@
+{
+ "id": "finals-iths-lecture-08",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 8 – Advanced Features of PowerPoint",
+ "formSize": 63,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT08-001",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What is a transition in PowerPoint?",
+    "options": [
+     "Visual effect when moving between slides",
+     "Feature that groups slides into logical sets",
+     "Tool that records time spent on each slide",
+     "Method that protects a file with a password"
+    ],
+    "correct": 0,
+    "explain": "A transition is a visual effect that occurs when moving from one slide to another. Recording time describes Rehearse Timings, grouping slides describes Sections, and protecting a file describes Protect Presentation."
+   },
+   {
+    "id": "FN-IT08-002",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path applies the visual effect that occurs when moving from one slide to another?",
+    "options": [
+     "Insert → Screen Recording",
+     "Transitions → Select a Transition",
+     "Slide Show → Custom Slide Show",
+     "Animations → Animation Pane"
+    ],
+    "correct": 1,
+    "explain": "The path is Transitions → Select a Transition. Animations → Animation Pane manages effect order, Insert → Screen Recording records the screen, and Slide Show → Custom Slide Show selects slides."
+   },
+   {
+    "id": "FN-IT08-003",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which set lists transition examples?",
+    "options": [
+     "Fade, Push, Wipe, Circle",
+     "Bounce, Push, Wipe, Split",
+     "Fade, Push, Wipe, Split",
+     "Fade, Spin, Wipe, Split"
+    ],
+    "correct": 2,
+    "explain": "Examples are Fade, Push, Wipe, and Split. Bounce is an entrance animation, Spin is an emphasis animation, and Circle is a motion path example."
+   },
+   {
+    "id": "FN-IT08-004",
+    "type": "stepped",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Slide change checks",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which command on the Transitions tab previews a transition?",
+      "options": [
+       "Animation Pane",
+       "Effect Options",
+       "Playback",
+       "Preview"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "2",
+      "prompt": "Which Slide Navigation pane command previews a transition besides Preview?",
+      "options": [
+       "Play Animations",
+       "Record Slide Show",
+       "Add Section",
+       "Protect Presentation"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Preview is on the Transitions tab. Play Animations is in the Slide Navigation pane. Animation Pane manages effects, Effect Options changes directions, Playback customizes audio, Add Section groups slides, Record Slide Show captures narration, and Protect Presentation sets passwords."
+   },
+   {
+    "id": "FN-IT08-005",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which can be modified for a transition?",
+    "options": [
+     "Order, delay, start options, or preview",
+     "Effect, duration, sound, or removal",
+     "Volume, start options, trimming, or formatting",
+     "Backgrounds, placeholders, layouts, or masters"
+    ],
+    "correct": 1,
+    "explain": "Transitions can have their effect, duration, and sound modified, or be removed. Order, delay, start options, and preview belong to the Animation Pane. Volume, start options, trimming, and formatting belong to video controls. Backgrounds, placeholders, layouts, and masters belong to Slide Master."
+   },
+   {
+    "id": "FN-IT08-006",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can animation on a slide do?",
+    "options": [
+     "Select specific slides for one particular audience",
+     "Record activities performed on the computer screen",
+     "Draw attention or make the slide easier to read",
+     "Export the presentation into PDF, MP4, or PPSX format"
+    ],
+    "correct": 2,
+    "explain": "Animation draws attention to content or makes the slide easier to read. Recording screen activities describes Screen Recording, selecting slides describes Custom Slide Show, and exporting formats describes File Export."
+   },
+   {
+    "id": "FN-IT08-007",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path adds movement to text or objects on a slide?",
+    "options": [
+     "Insert → Screen Recording",
+     "Slide Show → Custom Slide Show",
+     "Transitions → Select a Transition",
+     "Animations → Animation"
+    ],
+    "correct": 3,
+    "explain": "The path is Animations → Animation. Transitions → Select a Transition applies between-slide effects, Insert → Screen Recording records the screen, and Slide Show → Custom Slide Show selects slides."
+   },
+   {
+    "id": "FN-IT08-008",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each animation category to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Entrance"
+     },
+     {
+      "id": "2",
+      "text": "Emphasis"
+     },
+     {
+      "id": "3",
+      "text": "Exit"
+     },
+     {
+      "id": "4",
+      "text": "Motion Paths"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "The object appears on the slide"
+     },
+     {
+      "id": "B",
+      "text": "The object is highlighted on the slide"
+     },
+     {
+      "id": "C",
+      "text": "The object disappears from the slide"
+     },
+     {
+      "id": "D",
+      "text": "The object moves along a set route"
+     },
+     {
+      "id": "E",
+      "text": "The object advances to the next slide"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Entrance makes the object appear, Emphasis highlights it, Exit makes it disappear, and Motion Paths move it along a set route. Advancing to the next slide describes a transition, not an animation category."
+   },
+   {
+    "id": "FN-IT08-009",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What does the Bounce entrance animation do?",
+    "options": [
+     "Falls onto the slide then bounces",
+     "Spins as an emphasis effect on click",
+     "Fades away as an exit animation effect",
+     "Moves along a circular motion path"
+    ],
+    "correct": 0,
+    "explain": "Bounce makes the object fall onto the slide and bounce several times. Spin describes emphasis, Fade describes exit, and a circular route describes Motion Paths."
+   },
+   {
+    "id": "FN-IT08-010",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "When do emphasis animations usually occur?",
+    "options": [
+     "When the show moves from one slide to another slide",
+     "While the object is on the slide, often when clicked",
+     "When the object first appears on the current slide",
+     "When the object leaves the current slide during play"
+    ],
+    "correct": 1,
+    "explain": "Emphasis animations occur while the object is on the slide, often by a mouse click. Movement between slides describes a transition, first appearance describes Entrance, and leaving the slide describes Exit."
+   },
+   {
+    "id": "FN-IT08-011",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What happens with the Fade exit animation?",
+    "options": [
+     "The object spins on a mouse click",
+     "The object moves in a circle",
+     "The object simply fades away",
+     "The object falls and bounces"
+    ],
+    "correct": 2,
+    "explain": "Fade makes the object simply fade away. Falling and bouncing describes Bounce, spinning describes Emphasis, and moving in a circle describes Motion Paths."
+   },
+   {
+    "id": "FN-IT08-012",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What distinguishes motion paths from other animation categories?",
+    "options": [
+     "The object appears from an off-slide position",
+     "The object is highlighted while staying in place",
+     "The object disappears from the visible slide",
+     "The object travels along a predefined route"
+    ],
+    "correct": 3,
+    "explain": "Motion paths move the object along a predefined route. Appearing from off slide describes Entrance, highlighting in place describes Emphasis, and disappearing describes Exit."
+   },
+   {
+    "id": "FN-IT08-013",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Where can you change direction options for an animation?",
+    "options": [
+     "In the Animation group",
+     "In the Transitions group",
+     "In the Slide Show group",
+     "In the Insert group"
+    ],
+    "correct": 0,
+    "explain": "Direction options are accessed through Effect Options in the Animation group. Transitions handles slide changes, Insert adds media, and Slide Show runs presentation tools."
+   },
+   {
+    "id": "FN-IT08-014",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What does the Animation Pane allow users to do?",
+    "options": [
+     "Change backgrounds, duration, delay, start options, and preview",
+     "Change order, duration, delay, start options, and preview",
+     "Change order, duration, sound, start options, and preview",
+     "Change order, volume, delay, start options, and preview"
+    ],
+    "correct": 1,
+    "explain": "The Animation Pane changes order, duration, delay, start options, and preview. Volume is a video control, backgrounds belong to Slide Master, and sound is a transition setting."
+   },
+   {
+    "id": "FN-IT08-015",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path opens the tool that changes order, duration, delay, and start options?",
+    "options": [
+     "Slide Show → Rehearse Timings",
+     "Insert → Audio",
+     "Animations → Animation Pane",
+     "Transitions → Preview"
+    ],
+    "correct": 2,
+    "explain": "The tool is the Animation Pane, which also previews animations. Transitions → Preview checks slide changes, Insert → Audio adds sound, and Slide Show → Rehearse Timings practices timing."
+   },
+   {
+    "id": "FN-IT08-016",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each audio example to its type.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Narration"
+     },
+     {
+      "id": "2",
+      "text": "Background music"
+     },
+     {
+      "id": "3",
+      "text": "Recorded explanation"
+     },
+     {
+      "id": "4",
+      "text": "Sound effects"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Spoken commentary over slides"
+     },
+     {
+      "id": "B",
+      "text": "Melody playing behind the content"
+     },
+     {
+      "id": "C",
+      "text": "A spoken description saved earlier"
+     },
+     {
+      "id": "D",
+      "text": "Short clips used for emphasis"
+     },
+     {
+      "id": "E",
+      "text": "Silent pause inserted between slides"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Narration is spoken commentary, background music plays behind content, a recorded explanation is a spoken description saved earlier, and sound effects are short clips. Silent pause is a timing edit, not an audio example."
+   },
+   {
+    "id": "FN-IT08-017",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path adds spoken commentary, music, or sound clips to slides?",
+    "options": [
+     "Animations → Animation Pane",
+     "Slide Show → Rehearse Timings",
+     "Transitions → Select a Transition",
+     "Insert → Audio"
+    ],
+    "correct": 3,
+    "explain": "The path is Insert → Audio. Animations → Animation Pane manages effects, Transitions → Select a Transition applies slide changes, and Slide Show → Rehearse Timings practices timing."
+   },
+   {
+    "id": "FN-IT08-018",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Where are audio playback options customized?",
+    "options": [
+     "Using the Playback tab",
+     "Using the Animation Pane",
+     "Using the Effect Options menu",
+     "Using Protect Presentation"
+    ],
+    "correct": 0,
+    "explain": "Audio playback options are customized using the Playback tab. The Animation Pane manages effects, Effect Options sets directions, and Protect Presentation sets passwords."
+   },
+   {
+    "id": "FN-IT08-019",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path adds moving clips that can explain concepts more effectively?",
+    "options": [
+     "Animations → Animation",
+     "Insert → Video",
+     "Transitions → Select a Transition",
+     "Slide Show → Custom Slide Show"
+    ],
+    "correct": 1,
+    "explain": "The path is Insert → Video. Animations → Animation applies object movement, Transitions → Select a Transition applies slide changes, and Slide Show → Custom Slide Show selects slides."
+   },
+   {
+    "id": "FN-IT08-020",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which set lists video controls?",
+    "options": [
+     "Order, duration, delay settings, preview, effects",
+     "Backgrounds, placeholders, layout designs, themes, masters",
+     "Playback, volume, start options, trimming, formatting",
+     "Effect, duration, sound options, removal, preview"
+    ],
+    "correct": 2,
+    "explain": "Video controls are playback, volume, start options, trimming, and formatting. Order, duration, delay settings, preview, and effects belong to the Animation Pane. Effect, duration, sound options, and removal belong to transitions, while preview belongs to the Animation Pane. Backgrounds, placeholders, layout designs, themes, and masters belong to Slide Master."
+   },
+   {
+    "id": "FN-IT08-021",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What does Screen Recording capture?",
+    "options": [
+     "Specific slides chosen for one target audience",
+     "Narration and presenter video captured together",
+     "Time spent on each slide during rehearsal practice",
+     "Activities performed on the computer screen"
+    ],
+    "correct": 3,
+    "explain": "Screen Recording records activities on the computer screen. Rehearsing time describes Rehearse Timings, selecting slides describes Custom Slide Show, and capturing narration describes Record Slide Show."
+   },
+   {
+    "id": "FN-IT08-022",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path records activities performed on the computer screen?",
+    "options": [
+     "Insert → Screen Recording",
+     "Insert → Video",
+     "File → Export",
+     "Slide Show → Record Slide Show"
+    ],
+    "correct": 0,
+    "explain": "The path is Insert → Screen Recording. Slide Show → Record Slide Show captures narration, Insert → Video adds clips, and File → Export changes formats."
+   },
+   {
+    "id": "FN-IT08-023",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can Screen Recording help create?",
+    "options": [
+     "Software demonstrations, tutorials, and sound effects",
+     "Software demonstrations, tutorials, and training materials",
+     "Recorded lectures, tutorials, and training materials",
+     "Software demonstrations, custom shows, and training materials"
+    ],
+    "correct": 1,
+    "explain": "Screen Recording creates software demonstrations, tutorials, and training materials. Recorded lectures come from Record Slide Show, custom shows select slides, and sound effects are audio examples."
+   },
+   {
+    "id": "FN-IT08-024",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What does Rehearse Timings help the presenter do?",
+    "options": [
+     "Select specific slides for one particular audience group",
+     "Protect the file with passwords or read-only options",
+     "Practice the presentation and record time per slide",
+     "Organize a large presentation into logical section groups"
+    ],
+    "correct": 2,
+    "explain": "Rehearse Timings helps practice and record time spent on each slide. Selecting slides describes Custom Slide Show, organizing groups describes Sections, and protecting files describes Protect Presentation."
+   },
+   {
+    "id": "FN-IT08-025",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path helps practice and record time spent on each slide?",
+    "options": [
+     "Slide Show → Record Slide Show",
+     "Home → Section → Add Section",
+     "Insert → Screen Recording",
+     "Slide Show → Rehearse Timings"
+    ],
+    "correct": 3,
+    "explain": "The path is Slide Show → Rehearse Timings. Slide Show → Record Slide Show captures narration, Insert → Screen Recording records the screen, and Home → Section → Add Section organizes slides."
+   },
+   {
+    "id": "FN-IT08-026",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can Record Slide Show capture?",
+    "options": [
+     "Narration, slide timings, and presenter video",
+     "The export formats PPTX, PDF, MP4, or PPSX files",
+     "The transition effect and its duration setting",
+     "The animation order, delay, and start setting"
+    ],
+    "correct": 0,
+    "explain": "Record Slide Show can capture narration, slide timings, and presenter video depending on version and setup. Transition settings belong to Transitions, animation settings belong to the Animation Pane, and export formats belong to File Export."
+   },
+   {
+    "id": "FN-IT08-027",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path captures narration, slide timings, and presenter video?",
+    "options": [
+     "Insert → Screen Recording",
+     "Slide Show → Record Slide Show",
+     "File → Export",
+     "Home → Section → Add Section"
+    ],
+    "correct": 1,
+    "explain": "The path is Slide Show → Record Slide Show. Home → Section → Add Section organizes slides, Insert → Screen Recording records the screen, and File → Export changes formats."
+   },
+   {
+    "id": "FN-IT08-028",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What is a Custom Slide Show used for?",
+    "options": [
+     "Customizing backgrounds and placeholders across slides",
+     "Recording activities performed on the computer screen",
+     "Selecting specific slides for a particular audience",
+     "Adding sound effects to a selected slide transition"
+    ],
+    "correct": 2,
+    "explain": "A Custom Slide Show selects specific slides for a particular audience. Recording screen activities describes Screen Recording, customizing design describes Slide Master, and adding transition sound describes Transitions."
+   },
+   {
+    "id": "FN-IT08-029",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What does a student version and a faculty version from the same presentation show?",
+    "options": [
+     "Record Slide Show can capture presenter video",
+     "Slide Master can modify backgrounds globally",
+     "Sections can organize slides into logical groups",
+     "A Custom Slide Show can select different slide subsets"
+    ],
+    "correct": 3,
+    "explain": "The student and faculty versions show that a Custom Slide Show can select different slide subsets. Slide Master changes design, Record Slide Show captures narration, and Sections organize groups."
+   },
+   {
+    "id": "FN-IT08-030",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path selects only specific slides for a particular audience?",
+    "options": [
+     "Slide Show → Custom Slide Show",
+     "File → Export",
+     "Home → Section → Add Section",
+     "Slide Show → Record Slide Show"
+    ],
+    "correct": 0,
+    "explain": "The path is Slide Show → Custom Slide Show. Home → Section → Add Section organizes slides, Slide Show → Record Slide Show captures narration, and File → Export changes formats."
+   },
+   {
+    "id": "FN-IT08-031",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What do Sections help do?",
+    "options": [
+     "Preview a transition effect for one selected slide",
+     "Organize a large presentation into logical groups",
+     "Insert narration, background music, or sound effects",
+     "Set the duration and delay of an animation effect"
+    ],
+    "correct": 1,
+    "explain": "Sections organize a large presentation into logical groups. Previewing describes Preview, setting animation timing describes the Animation Pane, and inserting sound describes Insert Audio."
+   },
+   {
+    "id": "FN-IT08-032",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path groups a large presentation into logical parts?",
+    "options": [
+     "File → Info → Protect Presentation",
+     "Slide Show → Custom Slide Show",
+     "Home → Section → Add Section",
+     "Insert → Screen Recording"
+    ],
+    "correct": 2,
+    "explain": "The path is Home → Section → Add Section. File → Info → Protect Presentation sets passwords, Slide Show → Custom Slide Show selects slides, and Insert → Screen Recording records the screen."
+   },
+   {
+    "id": "FN-IT08-033",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each export format to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": ".pptx"
+     },
+     {
+      "id": "2",
+      "text": ".pdf"
+     },
+     {
+      "id": "3",
+      "text": ".mp4"
+     },
+     {
+      "id": "4",
+      "text": ".ppsx"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Editable presentation file"
+     },
+     {
+      "id": "B",
+      "text": "Portable document file for sharing"
+     },
+     {
+      "id": "C",
+      "text": "Video file for playback"
+     },
+     {
+      "id": "D",
+      "text": "Show file for slide show"
+     },
+     {
+      "id": "E",
+      "text": "Word document file for text editing"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": ".pptx is an editable presentation file, .pdf is a portable document file, .mp4 is a video file, and .ppsx is a show file. Word document is a word-processing format, not a presentation export format."
+   },
+   {
+    "id": "FN-IT08-034",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path changes a presentation into formats such as PDF or MP4?",
+    "options": [
+     "Insert → Screen Recording",
+     "Slide Show → Custom Slide Show",
+     "Home → Section → Add Section",
+     "File → Export"
+    ],
+    "correct": 3,
+    "explain": "The path is File → Export. Home → Section → Add Section organizes slides, Insert → Screen Recording records the screen, and Slide Show → Custom Slide Show selects slides."
+   },
+   {
+    "id": "FN-IT08-035",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can be customized in Slide Master view?",
+    "options": [
+     "Backgrounds, placeholders, text formatting, and layouts",
+     "Playback, volume, trimming, and formatting",
+     "Order, duration, delay, and start options",
+     "Narration, slide timings, presenter video, and audio"
+    ],
+    "correct": 0,
+    "explain": "Slide Master customizes backgrounds, placeholders, text formatting, and layouts. Order, duration, delay, and start options belong to the Animation Pane. Playback, volume, trimming, and formatting belong to video controls. Narration, slide timings, and presenter video belong to Record Slide Show, while audio is an insertion example."
+   },
+   {
+    "id": "FN-IT08-036",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "How can a presentation be protected?",
+    "options": [
+     "Passwords, read-only options, or motion paths",
+     "Passwords, read-only options, or editing restrictions",
+     "Narration, read-only options, or editing restrictions",
+     "Passwords, rehearsed timings, or editing restrictions"
+    ],
+    "correct": 1,
+    "explain": "Presentations can be protected using passwords, read-only options, or editing restrictions. Rehearsed timings, narration, and motion paths are not protection methods."
+   },
+   {
+    "id": "FN-IT08-037",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which path applies passwords, read-only options, or editing restrictions?",
+    "options": [
+     "Home → Section → Add Section",
+     "Slide Show → Custom Slide Show",
+     "File → Info → Protect Presentation",
+     "Insert → Screen Recording"
+    ],
+    "correct": 2,
+    "explain": "The path is File → Info → Protect Presentation. Home → Section → Add Section organizes slides, Slide Show → Custom Slide Show selects slides, and Insert → Screen Recording records the screen."
+   },
+   {
+    "id": "FN-IT08-038",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What may modern PowerPoint versions provide through Microsoft 365 or Copilot?",
+    "options": [
+     "Presenter video bundled with screen recording features",
+     "Conversion of slides into motion path animation effects",
+     "Built-in password templates for organizational security",
+     "AI features to create or refine presentation content"
+    ],
+    "correct": 3,
+    "explain": "Modern versions may provide AI-assisted features through Microsoft 365 or Copilot to help create or refine content, depending on the user's subscription and organization settings. Motion paths, protection templates, and presenter recordings are separate features."
+   },
+   {
+    "id": "FN-IT08-039",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which shortcut creates a new presentation?",
+    "options": [
+     "Press Ctrl+N",
+     "Press Ctrl+M",
+     "Press Ctrl+Z",
+     "Press the F5 key"
+    ],
+    "correct": 0,
+    "explain": "Ctrl+N creates a new presentation. Ctrl+M adds a slide, Ctrl+Z undoes, and F5 starts the show."
+   },
+   {
+    "id": "FN-IT08-040",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which shortcut adds a new slide?",
+    "options": [
+     "Press Ctrl+N",
+     "Press Ctrl+M",
+     "Press the Esc key",
+     "Press Ctrl+Y"
+    ],
+    "correct": 1,
+    "explain": "Ctrl+M adds a new slide. Ctrl+N creates a presentation, Ctrl+Y redoes, and Esc ends the show."
+   },
+   {
+    "id": "FN-IT08-041",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each shortcut to its action.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Ctrl+Z"
+     },
+     {
+      "id": "2",
+      "text": "Ctrl+Y"
+     },
+     {
+      "id": "3",
+      "text": "F5"
+     },
+     {
+      "id": "4",
+      "text": "Esc"
+     },
+     {
+      "id": "5",
+      "text": "Ctrl+S"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Undo the last action"
+     },
+     {
+      "id": "B",
+      "text": "Redo the last action"
+     },
+     {
+      "id": "C",
+      "text": "Start the slide show"
+     },
+     {
+      "id": "D",
+      "text": "End the running slide show"
+     },
+     {
+      "id": "E",
+      "text": "Save the current file"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Ctrl+Z undoes the last action, Ctrl+Y redoes it, F5 starts the slide show, Esc ends the running slide show, and Ctrl+S saves the current file."
+   },
+   {
+    "id": "FN-IT08-042",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which areas are reviewed for general purpose along with animations and transitions?",
+    "options": [
+     "Screen recording, audio trimming",
+     "Presenter video, custom shows",
+     "Design review, view and layout",
+     "Export formats, shortcut keys"
+    ],
+    "correct": 2,
+    "explain": "The general purpose review includes design review and view and layout with animations and transitions. Screen recording and audio trimming belong to media, export formats and shortcut keys belong to file tasks, and presenter video and custom shows belong to slide show tools."
+   },
+   {
+    "id": "FN-IT08-043",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which set can describe types of presentations?",
+    "options": [
+     "Text, passwords, themes, animation, and transitions",
+     "Text, graphics, narration, animation, and transitions",
+     "Text, graphics, themes, animation, and sections",
+     "Text, graphics, themes, animation, and transitions"
+    ],
+    "correct": 3,
+    "explain": "Presentation types can include text, graphics, themes, animation, and transitions. Passwords belong to protection, narration belongs to audio, and sections belong to organization."
+   },
+   {
+    "id": "FN-IT08-044",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which pair has basic functions and features described?",
+    "options": [
+     "Animation and transitions",
+     "Sections and shortcuts",
+     "Export and sharing",
+     "Audio and video"
+    ],
+    "correct": 0,
+    "explain": "Basic functions cover animation and transitions. Audio and video are media, export and sharing are output tasks, and sections and shortcuts are organization or keyboard tools."
+   },
+   {
+    "id": "FN-IT08-045",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can be animated in PowerPoint?",
+    "options": [
+     "Slides, sections, masters, and transitions",
+     "Text, clip art, shapes, and pictures",
+     "Passwords, exports, timings, and formats",
+     "Backgrounds, placeholders, layouts, and masters"
+    ],
+    "correct": 1,
+    "explain": "Text and objects such as clip art, shapes, and pictures can be animated. Slides, sections, masters, and transitions organize or change slides; passwords, exports, timings, and formats protect or output files; and backgrounds, placeholders, layouts, and masters are design structure."
+   },
+   {
+    "id": "FN-IT08-046",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Why can videos be inserted into presentations?",
+    "options": [
+     "To convert video clips into slide sections",
+     "To replace the slide graphics with transitions",
+     "To explain concepts more effectively",
+     "To protect inserted pictures with passwords"
+    ],
+    "correct": 2,
+    "explain": "Videos are inserted to explain concepts more effectively. Replacing graphics, converting clips into sections, and protecting pictures are not purposes of inserting video."
+   },
+   {
+    "id": "FN-IT08-047",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "When is Rehearse Timings especially useful?",
+    "options": [
+     "For exporting slides to an MP4 video format",
+     "For organizing slides into logical groups",
+     "For selecting specific slides for one audience",
+     "For presentations with a fixed time limit"
+    ],
+    "correct": 3,
+    "explain": "Rehearse Timings is useful for presentations with a fixed time limit. Selecting slides describes Custom Slide Show, organizing groups describes Sections, and exporting video describes File Export."
+   },
+   {
+    "id": "FN-IT08-048",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can Record Slide Show help create?",
+    "options": [
+     "Recorded lectures and online learning materials",
+     "Software demonstrations, tutorials, and training materials",
+     "A shorter slide version for one selected audience",
+     "Unique slide layouts for the whole presentation"
+    ],
+    "correct": 0,
+    "explain": "Record Slide Show can help create recorded lectures and online learning materials. Software demonstrations describe Screen Recording, shorter versions describe Custom Slide Show, and unique layouts describe Slide Master."
+   },
+   {
+    "id": "FN-IT08-049",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each numbered section to its presentation place.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Section 1"
+     },
+     {
+      "id": "2",
+      "text": "Section 2"
+     },
+     {
+      "id": "3",
+      "text": "Section 3"
+     },
+     {
+      "id": "4",
+      "text": "Section 4"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Opening introduction segment"
+     },
+     {
+      "id": "B",
+      "text": "Central main topic segment"
+     },
+     {
+      "id": "C",
+      "text": "Applied case study segment"
+     },
+     {
+      "id": "D",
+      "text": "Closing conclusion segment"
+     },
+     {
+      "id": "E",
+      "text": "Audience questions segment"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Section 1 is the opening introduction segment, Section 2 is the central main topic segment, Section 3 is the applied case study segment, and Section 4 is the closing conclusion segment. Audience questions may occur in a presentation but are not one of the four listed section examples."
+   },
+   {
+    "id": "FN-IT08-050",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can a presentation be exported into?",
+    "options": [
+     "The native PPTX presentation file format",
+     "Different formats depending on the version",
+     "Password-protected presentation file versions",
+     "Rehearsed slide timing record files for playback"
+    ],
+    "correct": 1,
+    "explain": "A presentation can be exported into different formats depending on the available version. PPTX is one format, protection is a security option, and rehearsed timings are practice records."
+   },
+   {
+    "id": "FN-IT08-051",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What does Slide Master view let you do?",
+    "options": [
+     "Select specific slides for one target audience",
+     "Add sound effects to a selected slide transition",
+     "Customize the slide show with a few clicks",
+     "Record activities shown on the computer screen"
+    ],
+    "correct": 2,
+    "explain": "Slide Master view lets you customize the slide show with just a few clicks. Recording screen activities describes Screen Recording, selecting slides describes Custom Slide Show, and adding transition sound describes Transitions."
+   },
+   {
+    "id": "FN-IT08-052",
+    "type": "stepped",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Inserting media",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which path adds spoken commentary, music, or sound clips to slides?",
+      "options": [
+       "Animations → Animation Pane",
+       "Slide Show → Rehearse Timings",
+       "Transitions → Select a Transition",
+       "Insert → Audio"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "2",
+      "prompt": "Which path adds moving clips besides Insert → Audio?",
+      "options": [
+       "Insert → Video",
+       "Animations → Animation",
+       "Slide Show → Custom Slide Show",
+       "Transitions → Select a Transition"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Insert → Audio adds audio, and Insert → Video adds video. Animations → Animation Pane manages effects, Transitions → Select a Transition applies slide changes, Slide Show → Rehearse Timings practices timing, and Slide Show → Custom Slide Show selects slides."
+   },
+   {
+    "id": "FN-IT08-053",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which shortcut undoes the last action?",
+    "options": [
+     "Press Ctrl+N",
+     "Press Ctrl+Z",
+     "Press F5",
+     "Press Ctrl+Y"
+    ],
+    "correct": 1,
+    "explain": "Ctrl+Z undoes the last action. Ctrl+Y redoes it, Ctrl+N creates a presentation, and F5 starts the show."
+   },
+   {
+    "id": "FN-IT08-054",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which shortcut starts the slide show?",
+    "options": [
+     "Press Ctrl+M",
+     "Press Esc",
+     "Press F5",
+     "Press Ctrl+Y"
+    ],
+    "correct": 2,
+    "explain": "F5 starts the slide show. Esc ends it, Ctrl+M adds a slide, and Ctrl+Y redoes the last action."
+   },
+   {
+    "id": "FN-IT08-055",
+    "type": "stepped",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Organizing slides",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which feature organizes a large presentation into logical groups?",
+      "options": [
+       "Protect Presentation",
+       "Animation Pane",
+       "Custom Slide Show",
+       "Sections"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "2",
+      "prompt": "Which path adds Sections?",
+      "options": [
+       "Home → Section → Add Section",
+       "Slide Show → Custom Slide Show",
+       "File → Info → Protect Presentation",
+       "Insert → Screen Recording"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Sections organize a large presentation into logical groups, and Home → Section → Add Section adds them. Animation Pane manages effects, Custom Slide Show selects slides, and Protect Presentation sets passwords."
+   },
+   {
+    "id": "FN-IT08-056",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Which set lists common presentation sections?",
+    "options": [
+     "Introduction, Main Topic, Case Study, Motion Paths",
+     "Introduction, Main Topic, Case Study, Conclusion",
+     "Introduction, Emphasis effect, Case Study, Conclusion",
+     "Entrance animation, Main Topic, Case Study, Conclusion"
+    ],
+    "correct": 1,
+    "explain": "Common presentation sections are Introduction, Main Topic, Case Study, and Conclusion. Entrance animation, Emphasis effect, and Motion Paths are animation categories, not sections."
+   },
+   {
+    "id": "FN-IT08-057",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each animation category to its example effect.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Entrance"
+     },
+     {
+      "id": "2",
+      "text": "Emphasis"
+     },
+     {
+      "id": "3",
+      "text": "Exit"
+     },
+     {
+      "id": "4",
+      "text": "Motion Paths"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Bounce"
+     },
+     {
+      "id": "B",
+      "text": "Spin"
+     },
+     {
+      "id": "C",
+      "text": "Fade"
+     },
+     {
+      "id": "D",
+      "text": "Circle"
+     },
+     {
+      "id": "E",
+      "text": "Push"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Bounce is an entrance effect, Spin is an emphasis effect, Fade is an exit effect, and Circle is a motion path. Push is a transition example."
+   },
+   {
+    "id": "FN-IT08-058",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each video control to what it adjusts.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Playback"
+     },
+     {
+      "id": "2",
+      "text": "Volume"
+     },
+     {
+      "id": "3",
+      "text": "Start options"
+     },
+     {
+      "id": "4",
+      "text": "Trimming"
+     },
+     {
+      "id": "5",
+      "text": "Video formatting"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Choose how the clip runs"
+     },
+     {
+      "id": "B",
+      "text": "Adjust the sound level"
+     },
+     {
+      "id": "C",
+      "text": "Set when the clip begins"
+     },
+     {
+      "id": "D",
+      "text": "Cut the clip length"
+     },
+     {
+      "id": "E",
+      "text": "Change the clip appearance"
+     },
+     {
+      "id": "F",
+      "text": "Set animation delay"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Video controls are playback, volume, start options, trimming, and formatting. Animation delay belongs to the Animation Pane."
+   },
+   {
+    "id": "FN-IT08-059",
+    "type": "mcq",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "What can Fly In Effect Options control?",
+    "options": [
+     "The order of animation effects",
+     "The sound played during transitions",
+     "The direction the object comes from",
+     "The export format of the file"
+    ],
+    "correct": 2,
+    "explain": "Fly In Effect Options control direction. Transition sound, animation order, and export formats are separate settings."
+   },
+   {
+    "id": "FN-IT08-060",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each Slide Show command to its purpose.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Rehearse Timings"
+     },
+     {
+      "id": "2",
+      "text": "Record Slide Show"
+     },
+     {
+      "id": "3",
+      "text": "Custom Slide Show"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Capture narration, durations, and presenter video"
+     },
+     {
+      "id": "B",
+      "text": "Practice the presentation and note how long each part lasts"
+     },
+     {
+      "id": "C",
+      "text": "Select specific portions for one audience"
+     },
+     {
+      "id": "D",
+      "text": "Group slides into logical parts"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A",
+     "3": "C"
+    },
+    "explain": "Rehearse Timings practices the presentation and notes how long each part lasts. Record Slide Show captures narration, durations, and presenter video. Custom Slide Show selects specific portions for one audience. Grouping slides describes Sections."
+   },
+   {
+    "id": "FN-IT08-061",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each Animation Pane control to what it adjusts.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Order"
+     },
+     {
+      "id": "2",
+      "text": "Duration"
+     },
+     {
+      "id": "3",
+      "text": "Delay"
+     },
+     {
+      "id": "4",
+      "text": "Start options"
+     },
+     {
+      "id": "5",
+      "text": "Preview"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Sequence in which items run"
+     },
+     {
+      "id": "B",
+      "text": "Length of time for one effect"
+     },
+     {
+      "id": "C",
+      "text": "Pause before an animation begins"
+     },
+     {
+      "id": "D",
+      "text": "Trigger method for an animation"
+     },
+     {
+      "id": "E",
+      "text": "Check the result before presenting"
+     },
+     {
+      "id": "F",
+      "text": "Audio strength for a clip"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Order sets the sequence, duration sets the length, delay sets the pause, start options set the trigger, and preview checks the result. Audio strength belongs to media controls."
+   },
+   {
+    "id": "FN-IT08-062",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each Slide Master setting to what it changes.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Backgrounds"
+     },
+     {
+      "id": "2",
+      "text": "Placeholders"
+     },
+     {
+      "id": "3",
+      "text": "Text formatting"
+     },
+     {
+      "id": "4",
+      "text": "Slide layouts"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Surface behind content"
+     },
+     {
+      "id": "B",
+      "text": "Boxes that hold content"
+     },
+     {
+      "id": "C",
+      "text": "Style choices for words"
+     },
+     {
+      "id": "D",
+      "text": "Overall design arrangement"
+     },
+     {
+      "id": "E",
+      "text": "Sound added to slide changes"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Slide Master changes surfaces behind content, rearranges boxes, adjusts style choices for words, and creates overall design arrangements. Sound added to slide changes belongs to transitions."
+   },
+   {
+    "id": "FN-IT08-063",
+    "type": "matching",
+    "cat": "Advanced Features of PowerPoint",
+    "q": "Link each Record Slide Show part to what it includes.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Narration"
+     },
+     {
+      "id": "2",
+      "text": "Slide timings"
+     },
+     {
+      "id": "3",
+      "text": "Presenter video"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Spoken commentary added to the show"
+     },
+     {
+      "id": "B",
+      "text": "Duration stored for each page"
+     },
+     {
+      "id": "C",
+      "text": "Moving picture of the person speaking"
+     },
+     {
+      "id": "D",
+      "text": "Activity captured on the computer screen"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "Record Slide Show includes spoken commentary, duration stored for each page, and moving picture of the person speaking. Activity captured on the computer screen describes Screen Recording."
+   }
+  ]
+ }
+}

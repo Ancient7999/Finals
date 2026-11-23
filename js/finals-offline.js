@@ -166,7 +166,6 @@
   /* —— timer box settings (saved on this device) —— */
   var PREFS = [
     { id: 'finalsPomoOff', key: 'finals_pomo_disabled', cls: 'finals-pomo-off' },
-    { id: 'finalsPomoMute', key: 'finals_pomo_muted', cls: 'finals-pomo-muted' },
     { id: 'finalsHideQuotes', key: 'finals_hide_quotes', cls: 'finals-hide-quotes' },
     { id: 'finalsHideEmojis', key: 'finals_hide_emojis', cls: 'finals-hide-emojis' },
     { id: 'finalsHideDock', key: 'finals_hide_dock', cls: 'finals-hide-dock' }
@@ -179,7 +178,7 @@
   try { localStorage.removeItem('finals_mood_lock_until'); } catch (e) {}
   PREFS.forEach(function (p) { root.classList.toggle(p.cls, get(p.key)); });
   try { root.classList.toggle('finals-accent-locked', get('finals_accent_lock')); } catch (e) {}
-  global.FinalsPrefs = { muted: function () { return get('finals_pomo_muted'); }, disabled: function () { return get('finals_pomo_disabled'); },
+  global.FinalsPrefs = { muted: function () { return false; }, disabled: function () { return get('finals_pomo_disabled'); },
     // no automatic mood colours while the timer is off or the Timer box is hidden
     moodFrozen: function () { return get('finals_pomo_disabled') || get('finals_hide_dock'); },
     moodLocked: function () { return get('finals_mood_lock'); },

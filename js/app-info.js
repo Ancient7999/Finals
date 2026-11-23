@@ -6,6 +6,17 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.5',
+      date: '23/11/2026',
+      changes: [
+        'Medical Physics is live: Chapters 1 and 2 from Periodic Test 1, Chapters 3 to 6, Mixed Chapters and Diagrams from Periodic Test 2.',
+        'Chapter 5 has the lens, lens-combination and optical-fibre questions back, plus a few other questions that were trimmed from Periodic Test 2.',
+        'Formula practice now covers Chapters 3 to 6 (Chapter 7 is still a draft).',
+        'Study Interface: notes for Chapters 1, 2, 7 and 8 added, and the short Periodic Test 1 version of Chapter 3.',
+        'Question ids are new, so progress here never mixes with the Periodic Test sites.'
+      ]
+    },
+    {
       version: '0.4',
       date: '23/11/2026',
       changes: [

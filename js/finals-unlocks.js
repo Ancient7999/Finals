@@ -153,7 +153,7 @@
         var tag = String(m.week || ''), wk = /16\s*[-–—]\s*18|\b16\b|\b17\b|\b18\b/.test(tag) ? 'week16_18' : null;
         if (m.study && m.study.images) pics.push({ set: m.studyKey || ('medterm/' + m.id), src: m.study.images });
         if (!wk) return;
-        var paths = (m.lectures || []).map(function (l) { return l.bank; }).concat(m.bank ? [m.bank] : []);
+        var paths = (m.lectures || []).map(function (l) { return l.bank; }).concat(m.bank ? [m.bank] : []).concat(m.extraBanks || []);
         paths.forEach(function (p) { var bk = bkOf(p); if (!bk || weeks.week16_18.indexOf(bk) !== -1) return;
           weeks[wk].push(bk);
         });

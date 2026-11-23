@@ -1,0 +1,645 @@
+{
+ "id": "finals-iths-lecture-12",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 12 – Introduction to SDL (Saudi Digital Library)",
+ "formSize": 30,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT12-001",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "What is a digital library?",
+    "options": [
+     "A special library with digital objects stored as electronic media",
+     "A printed archive with paper records stored in filing cabinets",
+     "A network service with router settings stored in device firmware",
+     "A slide program with animation effects stored in presentation files"
+    ],
+    "correct": 0,
+    "explain": "A digital library is a special library whose collection consists of digital objects stored as electronic media formats. 'A printed archive with paper records stored in filing cabinets' describes a physical archive, 'A slide program with animation effects stored in presentation files' describes presentation software, and 'A network service with router settings stored in device firmware' describes network device management."
+   },
+   {
+    "id": "FN-IT12-002",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which materials can a digital library collection include?",
+    "options": [
+     "Text, visual material, router material, and video material",
+     "Text, visual material, audio material, and video material",
+     "Text, cabinet material, audio material, and video material",
+     "Text, visual material, audio material, and printer material"
+    ],
+    "correct": 1,
+    "explain": "A digital library can include text, visual material, audio material, and video material. 'Text, visual material, audio material, and printer material' names output supplies, 'Text, visual material, router material, and video material' names network hardware, and 'Text, cabinet material, audio material, and video material' names physical storage furniture."
+   },
+   {
+    "id": "FN-IT12-003",
+    "type": "stepped",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "This service is SDL.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What does SDL stand for?",
+      "options": [
+       "Service Delivery Layer",
+       "Saudi Data Link",
+       "Saudi Digital Library",
+       "System Digital License"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "Under which body does SDL operate as a major digital library service?",
+      "options": [
+       "A single university printer queue",
+       "An international e-reader manufacturer",
+       "A commercial search engine company",
+       "The Saudi Ministry of Education"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "3",
+      "prompt": "Which users in Saudi higher education does SDL support?",
+      "options": [
+       "Students, faculty members, researchers, and academic staff",
+       "Students, faculty members, recruiters, and academic staff",
+       "Students, faculty members, researchers, and visiting vendors",
+       "Students, faculty members, researchers, and graduate alumni"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "For the expansion prompt, SDL is Saudi Digital Library. 'Saudi Data Link', 'System Digital License', and 'Service Delivery Layer' keep similar letters but are not the service name. For the body prompt, SDL operates under the Saudi Ministry of Education. 'A commercial search engine company' describes a web index business, 'A single university printer queue' describes a print service, and 'An international e-reader manufacturer' describes a device maker. For the users prompt, SDL supports students, faculty members, researchers, and academic staff. 'Students, faculty members, recruiters, and academic staff' names recruiters rather than researchers, 'Students, faculty members, researchers, and graduate alumni' names alumni rather than academic staff, and 'Students, faculty members, researchers, and visiting vendors' names vendors rather than academic staff."
+   },
+   {
+    "id": "FN-IT12-004",
+    "type": "matching",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Link each SDL purpose to the description it matches.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Provide access to electronic resources"
+     },
+     {
+      "id": "2",
+      "text": "Support academic activities"
+     },
+     {
+      "id": "3",
+      "text": "Help users find dependable information"
+     },
+     {
+      "id": "4",
+      "text": "Offer one search and retrieval platform"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Books, journals, research resources, and databases"
+     },
+     {
+      "id": "B",
+      "text": "Teaching, learning, and academic research"
+     },
+     {
+      "id": "C",
+      "text": "Reliable scholarly information"
+     },
+     {
+      "id": "D",
+      "text": "Unified searching and retrieving of electronic resources"
+     },
+     {
+      "id": "E",
+      "text": "Bandwidth measured in bits per second"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Provide access to electronic resources pairs with 'Books, journals, research resources, and databases', Support academic activities pairs with 'Teaching, learning, and academic research', Help users find dependable information pairs with 'Reliable scholarly information', and Offer one search and retrieval platform pairs with 'Unified searching and retrieving of electronic resources'. 'Bandwidth measured in bits per second' fits none because it describes data transfer speed."
+   },
+   {
+    "id": "FN-IT12-005",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which set lists major resources available through SDL?",
+    "options": [
+     "Printer queues, academic journals, research papers, and databases",
+     "E-books, academic journals, research papers, and databases",
+     "E-books, local networks, research papers, and databases",
+     "E-books, academic journals, search engines, and databases"
+    ],
+    "correct": 1,
+    "explain": "Major SDL resources include e-books, academic journals, research papers, and databases. 'E-books, academic journals, search engines, and databases' includes lookup tools, 'E-books, local networks, research papers, and databases' includes communication systems, and 'Printer queues, academic journals, research papers, and databases' includes print management items."
+   },
+   {
+    "id": "FN-IT12-006",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which additional SDL resources are available beyond e-books, journals, research papers, and databases?",
+    "options": [
+     "Theses, dissertations, web search engines, other digital resources",
+     "Printer queues, dissertations, conference research, other resources",
+     "Theses, dissertations, conference research, other digital resources",
+     "Theses, network routers, conference research, other digital resources"
+    ],
+    "correct": 2,
+    "explain": "Additional SDL resources include theses, dissertations, conference-related research, and other digital information resources. 'Theses, dissertations, web search engines, other digital resources' inserts web search engines, 'Theses, network routers, conference research, other digital resources' inserts network routers, and 'Printer queues, dissertations, conference research, other resources' inserts printer queues."
+   },
+   {
+    "id": "FN-IT12-007",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which SDL resource is linked to academic degree work?",
+    "options": [
+     "Journals and periodicals published on a regular schedule",
+     "Conference papers and presentations prepared for meetings",
+     "E-books and digital publications released in electronic form",
+     "Theses and dissertations prepared for academic degrees"
+    ],
+    "correct": 3,
+    "explain": "Theses and dissertations are linked to academic degree work. 'Conference papers and presentations prepared for meetings' describes conference materials, 'Journals and periodicals published on a regular schedule' describes periodical scholarly resources, and 'E-books and digital publications released in electronic form' describes digital book publications."
+   },
+   {
+    "id": "FN-IT12-008",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which SDL resource stores organized information that can be accessed, managed, and updated?",
+    "options": [
+     "A database organized for easy access and updates",
+     "A journal resource issued on a regular schedule",
+     "A thesis document written for an academic degree program",
+     "An e-book publication made available in digital form"
+    ],
+    "correct": 0,
+    "explain": "A database is a collection of information organized so it can be easily accessed, managed, and updated. 'An e-book publication made available in digital form' describes a digital book, 'A journal resource issued on a regular schedule' describes a periodical, and 'A thesis document written for an academic degree program' describes degree work."
+   },
+   {
+    "id": "FN-IT12-009",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Access to subscribed SDL resources may be provided through which route?",
+    "options": [
+     "A bandwidth meter or a bitrate measurement display",
+     "A university portal or a learning management system",
+     "A commercial search engine or a social networking platform",
+     "An e-book reader or a dedicated viewing screen device"
+    ],
+    "correct": 1,
+    "explain": "Access to subscribed resources may be provided through a university portal or a learning management system. 'A commercial search engine or a social networking platform' describes general web services, 'A bandwidth meter or a bitrate measurement display' describes network measurement, and 'An e-book reader or a dedicated viewing screen device' describes reading hardware."
+   },
+   {
+    "id": "FN-IT12-010",
+    "type": "matching",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Link each SDL search entry to the kind of information it supplies.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Author name"
+     },
+     {
+      "id": "2",
+      "text": "Book or article title"
+     },
+     {
+      "id": "3",
+      "text": "Keywords"
+     },
+     {
+      "id": "4",
+      "text": "Subject"
+     },
+     {
+      "id": "5",
+      "text": "Publication information"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Person who wrote the resource"
+     },
+     {
+      "id": "B",
+      "text": "Words that identify the work"
+     },
+     {
+      "id": "C",
+      "text": "Terms describing the topic"
+     },
+     {
+      "id": "D",
+      "text": "Academic field or discipline"
+     },
+     {
+      "id": "E",
+      "text": "Details about release and issuing"
+     },
+     {
+      "id": "F",
+      "text": "Unit for data transfer rate"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Author name pairs with 'Person who wrote the resource', Book or article title pairs with 'Words that identify the work', Keywords pair with 'Terms describing the topic', Subject pairs with 'Academic field or discipline', and Publication information pairs with 'Details about release and issuing'. 'Unit for data transfer rate' fits none because it describes bandwidth measurement."
+   },
+   {
+    "id": "FN-IT12-011",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which set lists items users can enter when searching SDL?",
+    "options": [
+     "Printer queue, title, keywords, subject, and publication details",
+     "Author, title, keywords, bandwidth, and publication metrics",
+     "Author, title, keywords, subject, and publication details",
+     "Author, router device, keywords, subject, and publication details"
+    ],
+    "correct": 2,
+    "explain": "Users can search by entering author, title, keywords, subject, and publication details. 'Author, title, keywords, bandwidth, and publication metrics' includes measurement and metric terms, 'Author, router device, keywords, subject, and publication details' includes network hardware, and 'Printer queue, title, keywords, subject, and publication details' includes a print management item."
+   },
+   {
+    "id": "FN-IT12-012",
+    "type": "matching",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Link each SDL benefit to the description it matches.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Provides scholarly access"
+     },
+     {
+      "id": "2",
+      "text": "Supports research work"
+     },
+     {
+      "id": "3",
+      "text": "Saves discovery time"
+     },
+     {
+      "id": "4",
+      "text": "Spans academic fields"
+     },
+     {
+      "id": "5",
+      "text": "Aids assignment preparation"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Information resources for study and inquiry"
+     },
+     {
+      "id": "B",
+      "text": "Evidence-based academic investigation"
+     },
+     {
+      "id": "C",
+      "text": "Reliable resource finding without unnecessary delay"
+     },
+     {
+      "id": "D",
+      "text": "Materials from different areas of study"
+     },
+     {
+      "id": "E",
+      "text": "Projects and research tasks for students"
+     },
+     {
+      "id": "F",
+      "text": "Data transfer rate in bits per second"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Provides scholarly access pairs with 'Information resources for study and inquiry', Supports research work pairs with 'Evidence-based academic investigation', Saves discovery time pairs with 'Reliable resource finding without unnecessary delay', Spans academic fields pairs with 'Materials from different areas of study', and Aids assignment preparation pairs with 'Projects and research tasks for students'. 'Data transfer rate in bits per second' fits none because it describes bandwidth."
+   },
+   {
+    "id": "FN-IT12-013",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Through which ways can SDL be accessed?",
+    "options": [
+     "A bandwidth meter, a bitrate display, or a router port",
+     "A search engine ad, a social platform, or a blog",
+     "A printer queue, a scanner bed, or a lab cable",
+     "The SDL website, a university, or a listed institute"
+    ],
+    "correct": 3,
+    "explain": "SDL can be accessed through the SDL website or through a university or any listed institute. 'A printer queue, a scanner bed, or a lab cable' names output and network hardware, 'A bandwidth meter, a bitrate display, or a router port' names measurement and networking items, and 'A search engine ad, a social platform, or a blog' names web content sources."
+   },
+   {
+    "id": "FN-IT12-014",
+    "type": "matching",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Link each digital information term to its definition.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "eBook"
+     },
+     {
+      "id": "2",
+      "text": "Database"
+     },
+     {
+      "id": "3",
+      "text": "Computer network"
+     },
+     {
+      "id": "4",
+      "text": "Search engine"
+     },
+     {
+      "id": "5",
+      "text": "Bandwidth"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Digital publication made as text, images, or both"
+     },
+     {
+      "id": "B",
+      "text": "Organized information collection that can be accessed and updated"
+     },
+     {
+      "id": "C",
+      "text": "Communication system linking two or more machines"
+     },
+     {
+      "id": "D",
+      "text": "Index that finds web documents by keywords or phrases"
+     },
+     {
+      "id": "E",
+      "text": "Data amount moved across a network within a set time"
+     },
+     {
+      "id": "F",
+      "text": "Special library storing digital objects in electronic media"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "eBook pairs with 'Digital publication made as text, images, or both', Database pairs with 'Organized information collection that can be accessed and updated', Computer network pairs with 'Communication system linking two or more machines', Search engine pairs with 'Index that finds web documents by keywords or phrases', and Bandwidth pairs with 'Data amount moved across a network within a set time'. 'Special library storing digital objects in electronic media' fits none because it describes a digital library."
+   },
+   {
+    "id": "FN-IT12-015",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "What can an eBook consist of?",
+    "options": [
+     "Text, images, or both kinds of content",
+     "Keywords, cables, or both kinds of channels",
+     "Text, routers, or both kinds of devices",
+     "Authors, printers, or both kinds of outputs"
+    ],
+    "correct": 0,
+    "explain": "An eBook can consist of text, images, or both. 'Text, routers, or both kinds of devices' names network hardware, 'Keywords, cables, or both kinds of channels' names search terms and transmission media, and 'Authors, printers, or both kinds of outputs' names people and output devices."
+   },
+   {
+    "id": "FN-IT12-016",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which devices can display eBooks?",
+    "options": [
+     "Google, Microsoft Bing, Yahoo, and Ask.com engines",
+     "Desktop computers, laptops, tablets, and smartphones",
+     "Text, images, audio material, and video material files",
+     "Printers, scanners, routers, and network cable switches"
+    ],
+    "correct": 1,
+    "explain": "eBooks can be displayed on desktop computers, laptops, tablets, and smartphones. 'Printers, scanners, routers, and network cable switches' are not viewing devices, 'Google, Microsoft Bing, Yahoo, and Ask.com engines' are search engines, and 'Text, images, audio material, and video material files' are content types."
+   },
+   {
+    "id": "FN-IT12-017",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Besides dedicated e-reader devices, on what can eBooks be read?",
+    "options": [
+     "Any printing device with a paper tray and toner cartridge",
+     "Any routing device with Ethernet ports and wireless antennas",
+     "Any computer device with a controllable viewing screen",
+     "Any scanning device with a glass bed and document lid cover"
+    ],
+    "correct": 2,
+    "explain": "eBooks can be read on any computer device with a controllable viewing screen. 'Any printing device with a paper tray and toner cartridge' produces hard copy, 'Any routing device with Ethernet ports and wireless antennas' forwards network traffic, and 'Any scanning device with a glass bed and document lid cover' captures images."
+   },
+   {
+    "id": "FN-IT12-018",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "How many computers must a network connect?",
+    "options": [
+     "A single computer and its printer",
+     "One computer by itself",
+     "Printer devices by themselves",
+     "Two or more computers"
+    ],
+    "correct": 3,
+    "explain": "A computer network connects two or more computers. 'One computer by itself' and 'A single computer and its printer' have no second computer to exchange information with, and 'Printer devices by themselves' names output hardware rather than the computers described for a network."
+   },
+   {
+    "id": "FN-IT12-019",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "What can computers on a network do?",
+    "options": [
+     "Exchange information and share resources",
+     "Convert e-books into printed thesis documents",
+     "Search SDL on a single disconnected computer",
+     "Measure bandwidth on a single disconnected computer"
+    ],
+    "correct": 0,
+    "explain": "Computers on a network can exchange information and share resources. 'Convert e-books into printed thesis documents' describes file transformation and printing, 'Measure bandwidth on a single disconnected computer' contradicts the need for a network path, and 'Search SDL on a single disconnected computer' describes a service action rather than the basic function of a network."
+   },
+   {
+    "id": "FN-IT12-020",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Networks can be set up in different what?",
+    "options": [
+     "different bitrate units",
+     "different arrangements",
+     "different keyword lists",
+     "different author names"
+    ],
+    "correct": 1,
+    "explain": "Networks can be set up in different arrangements. 'different author names' identifies writers, 'different keyword lists' describes search topics, and 'different bitrate units' measures data transfer speed."
+   },
+   {
+    "id": "FN-IT12-021",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which channels allow different kinds of networks to be formed?",
+    "options": [
+     "Audio or video signal channels",
+     "Author or title signal channels",
+     "Wired or wireless channels",
+     "Text or image signal channels"
+    ],
+    "correct": 2,
+    "explain": "Wired or wireless channels allow different kinds of networks to be formed. 'Audio or video signal channels' names media types, 'Text or image signal channels' names content formats, and 'Author or title signal channels' names search metadata."
+   },
+   {
+    "id": "FN-IT12-022",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Citywide and international networks may use which connections?",
+    "options": [
+     "Author and title search entries",
+     "Text and visual material types",
+     "Keywords and subject headings",
+     "Cable and wireless connections"
+    ],
+    "correct": 3,
+    "explain": "Citywide and international networks may use cable and wireless connections. 'Text and visual material types' are content types, 'Author and title search entries' are search fields, and 'Keywords and subject headings' are topic descriptors."
+   },
+   {
+    "id": "FN-IT12-023",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Local area, metropolitan area, and wide area networks are distinguished by what?",
+    "options": [
+     "The size of the geographic area served",
+     "The brand of search engine installed on devices",
+     "The number of e-books stored in local caches",
+     "The color of icons used in electronic media"
+    ],
+    "correct": 0,
+    "explain": "These network types are distinguished by the size of the geographic area served. 'The number of e-books stored in local caches' describes content volume, 'The color of icons used in electronic media' describes interface appearance, and 'The brand of search engine installed on devices' describes a lookup tool."
+   },
+   {
+    "id": "FN-IT12-024",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which set lists network types distinguished by geographic area?",
+    "options": [
+     "Local file, metropolitan file, and wide file networks",
+     "Local area, metropolitan area, and wide area networks",
+     "Search area, bandwidth area, and database area networks",
+     "E-book area, journal area, and thesis area networks"
+    ],
+    "correct": 1,
+    "explain": "The network types are local area, metropolitan area, and wide area networks. 'Local file, metropolitan file, and wide file networks' replaces area with file, 'Search area, bandwidth area, and database area networks' mixes search, measurement, and storage terms, and 'E-book area, journal area, and thesis area networks' uses resource types."
+   },
+   {
+    "id": "FN-IT12-025",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "What does a search engine allow the user to enter?",
+    "options": [
+     "Thesis or dissertation titles",
+     "Wired or wireless connections",
+     "Keyword or phrase queries",
+     "Bandwidth or bitrate units"
+    ],
+    "correct": 2,
+    "explain": "A search engine allows the user to enter keyword or phrase queries. 'Bandwidth or bitrate units' measure data transfer, 'Wired or wireless connections' are network channels, and 'Thesis or dissertation titles' are specific document names rather than the general search input described."
+   },
+   {
+    "id": "FN-IT12-026",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Where does a search engine execute the search to find matches?",
+    "options": [
+     "Through a network router",
+     "In an electronic book",
+     "On a connected printer",
+     "In its database"
+    ],
+    "correct": 3,
+    "explain": "A search engine executes the search in its database to find matches to the query. 'On a connected printer' produces hard copy, 'In an electronic book' stores digital content, and 'Through a network router' forwards traffic but is not the search engine's index."
+   },
+   {
+    "id": "FN-IT12-027",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Which set lists examples of search engines?",
+    "options": [
+     "Google, Microsoft Bing, Yahoo, and Ask.com",
+     "Students, faculty members, researchers, and staff",
+     "Local, metropolitan, wide, and cable networks",
+     "E-books, academic journals, theses, and databases"
+    ],
+    "correct": 0,
+    "explain": "Examples of search engines include Google, Microsoft Bing, Yahoo, and Ask.com. 'E-books, academic journals, theses, and databases' are information resources, 'Local, metropolitan, wide, and cable networks' are network types, and 'Students, faculty members, researchers, and staff' are user groups."
+   },
+   {
+    "id": "FN-IT12-028",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "How is bandwidth typically expressed and measured?",
+    "options": [
+     "As an author name measured in catalog entries",
+     "As a bitrate measured in bits per second",
+     "As a subject heading measured in academic fields",
+     "As an e-book format measured in digital pages"
+    ],
+    "correct": 1,
+    "explain": "Bandwidth is typically expressed as a bitrate and measured in bits per second. 'As an author name measured in catalog entries' mixes identity with cataloging, 'As a subject heading measured in academic fields' mixes topic classification with disciplines, and 'As an e-book format measured in digital pages' mixes publication type with page count."
+   },
+   {
+    "id": "FN-IT12-029",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Bandwidth measures data transferred from one point to another within a network in what?",
+    "options": [
+     "a search engine index online",
+     "an e-book chapter on a screen",
+     "a specific amount of time",
+     "a printed page order in a queue"
+    ],
+    "correct": 2,
+    "explain": "Bandwidth measures the amount of data transferred within a network in a specific amount of time. 'a printed page order in a queue' describes printing, 'an e-book chapter on a screen' describes digital reading, and 'a search engine index online' describes web document storage."
+   },
+   {
+    "id": "FN-IT12-030",
+    "type": "mcq",
+    "cat": "Introduction to SDL (Saudi Digital Library)",
+    "q": "Digital objects in a digital library are stored as what?",
+    "options": [
+     "Router firmware settings files",
+     "Printed catalog cards in drawers",
+     "Bandwidth measurement units",
+     "electronic media formats"
+    ],
+    "correct": 3,
+    "explain": "Digital objects in a digital library are stored as electronic media formats. 'Printed catalog cards in drawers' are physical finding aids, 'Router firmware settings files' configure network devices, and 'Bandwidth measurement units' quantify data transfer speed."
+   }
+  ]
+ }
+}

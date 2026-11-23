@@ -1,0 +1,1123 @@
+{
+ "id": "finals-iths-lecture-10",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 10 – Advanced Features of MS Excel",
+ "formSize": 53,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT10-001",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What is a simple formula in Excel?",
+    "options": [
+     "A calculation using one operator, such as =7+9",
+     "A calculation using several operators, such as =5+2*8",
+     "An automatic insertion command, such as AutoSum",
+     "A predefined calculation, such as =SUM(A1:A3)"
+    ],
+    "correct": 0,
+    "explain": "A simple formula uses one operator, such as =7+9. Several operators describe a complex formula. A predefined calculation describes a function. AutoSum inserts common functions."
+   },
+   {
+    "id": "FN-IT10-002",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What is a complex formula in Excel?",
+    "options": [
+     "A predefined calculation, such as =AVERAGE(B1:B9) or =SUM(A1:A3)",
+     "A calculation combining several operations, such as =(A1+B1)*C1",
+     "An address form for a cell or range, such as A1, B5, or A1:A8",
+     "A calculation using one operation, such as =A1+B1 or =7+9"
+    ],
+    "correct": 1,
+    "explain": "A complex formula combines several operations, such as =(A1+B1)*C1. One operation describes a simple formula. A predefined calculation describes a function. An address form describes a cell reference or range."
+   },
+   {
+    "id": "FN-IT10-003",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which example is a complex formula?",
+    "options": [
+     "=TODAY()",
+     "=A1+B1",
+     "=(A1+B1)*C1",
+     "=SUM(A1:A100)"
+    ],
+    "correct": 2,
+    "explain": "=(A1+B1)*C1 is complex because it adds, then multiplies. =A1+B1 uses one operator. =SUM(A1:A100) is a function. =TODAY() is a date function."
+   },
+   {
+    "id": "FN-IT10-004",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What must every formula in Excel begin with?",
+    "options": [
+     "The asterisk symbol (*)",
+     "The colon symbol (:)",
+     "The plus sign (+)",
+     "The equals sign (=)"
+    ],
+    "correct": 3,
+    "explain": "Every formula begins with the equals sign. The plus sign adds, the colon separates range endpoints, and the asterisk multiplies."
+   },
+   {
+    "id": "FN-IT10-005",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each mathematical operator to its symbol.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Addition"
+     },
+     {
+      "id": "2",
+      "text": "Subtraction"
+     },
+     {
+      "id": "3",
+      "text": "Multiplication"
+     },
+     {
+      "id": "4",
+      "text": "Division"
+     },
+     {
+      "id": "5",
+      "text": "Exponents"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "+"
+     },
+     {
+      "id": "B",
+      "text": "-"
+     },
+     {
+      "id": "C",
+      "text": "*"
+     },
+     {
+      "id": "D",
+      "text": "/"
+     },
+     {
+      "id": "E",
+      "text": "^"
+     },
+     {
+      "id": "F",
+      "text": "="
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Addition pairs with +, subtraction with -, multiplication with *, division with /, and exponents with ^. The equals sign starts a formula."
+   },
+   {
+    "id": "FN-IT10-006",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What is a cell reference?",
+    "options": [
+     "The address that identifies a cell or a range",
+     "The predefined calculation that returns a value",
+     "The command that inserts common functions",
+     "The symbol that multiplies two values"
+    ],
+    "correct": 0,
+    "explain": "A cell reference identifies a cell or range. A predefined calculation describes a function. The asterisk multiplies. AutoSum inserts common functions."
+   },
+   {
+    "id": "FN-IT10-007",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What does a cell reference consist of?",
+    "options": [
+     "A function name followed by its arguments",
+     "A column letter followed by a row number",
+     "A year, a month, and a day value",
+     "An equals sign followed by an operator"
+    ],
+    "correct": 1,
+    "explain": "A cell reference consists of a column letter followed by a row number, such as A1 or B5. A function name with arguments describes a function. An equals sign with an operator describes part of a formula. Year, month, and day values describe DATE."
+   },
+   {
+    "id": "FN-IT10-008",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which is an example of a cell reference?",
+    "options": [
+     "A-1",
+     "1A",
+     "A1",
+     "A 1"
+    ],
+    "correct": 2,
+    "explain": "A1 places the column letter before the row number. 1A reverses the order. A-1 adds an invalid hyphen. A 1 uses a space instead of a direct pair."
+   },
+   {
+    "id": "FN-IT10-009",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What is the main advantage of using cell references in formulas?",
+    "options": [
+     "Functions replace cell references with constants",
+     "Formulas stay fixed when referenced values change",
+     "Operators override the order of calculations",
+     "Results update when referenced values change"
+    ],
+    "correct": 3,
+    "explain": "Cell references let results update when referenced values change, so formulas do not need to be rewritten. Fixed results, replacing references, and overriding precedence are false."
+   },
+   {
+    "id": "FN-IT10-010",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "In the order of operations, what is calculated first?",
+    "options": [
+     "Operations enclosed in parentheses",
+     "Exponential calculations using the caret",
+     "Addition and subtraction from left to right",
+     "Multiplication and division from left to right"
+    ],
+    "correct": 0,
+    "explain": "Parentheses are calculated first. Exponential calculations come next, then multiplication and division, then addition and subtraction, each from left to right when applicable."
+   },
+   {
+    "id": "FN-IT10-011",
+    "type": "stepped",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Operation priority",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "After parentheses, which calculation comes next?",
+      "options": [
+       "Multiplication and division",
+       "Exponential calculations",
+       "Arguments and commas",
+       "Addition and subtraction"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "2",
+      "prompt": "After Exponential calculations, which pair is calculated next?",
+      "options": [
+       "Arguments and commas",
+       "Addition and subtraction",
+       "Multiplication and division",
+       "Parentheses and exponents"
+      ],
+      "correct": 2
+     }
+    ],
+    "explain": "Excel calculates parentheses first, then exponential calculations, then multiplication and division, then addition and subtraction. Arguments and commas belong to function syntax."
+   },
+   {
+    "id": "FN-IT10-012",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What is a function in Excel?",
+    "options": [
+     "An address that identifies a cell or a cell range",
+     "A tool that inserts common functions automatically",
+     "A basic expression using one arithmetic operator",
+     "A predefined calculation that returns a value"
+    ],
+    "correct": 3,
+    "explain": "A function is a predefined calculation that returns a value. One operator describes a simple formula. An address describes a cell reference. AutoSum inserts common functions."
+   },
+   {
+    "id": "FN-IT10-013",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each part of a function entry to its role.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Equals sign"
+     },
+     {
+      "id": "2",
+      "text": "Function name"
+     },
+     {
+      "id": "3",
+      "text": "Arguments"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Starts the entry in the cell"
+     },
+     {
+      "id": "B",
+      "text": "Identifies the built-in calculation"
+     },
+     {
+      "id": "C",
+      "text": "Supplies the values or ranges used"
+     },
+     {
+      "id": "D",
+      "text": "Separates multiple entries with a comma"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "The equals sign starts the entry, the function name identifies the built-in calculation, and arguments supply the values or ranges used. The comma separates multiple entries inside parentheses."
+   },
+   {
+    "id": "FN-IT10-014",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What must arguments be enclosed within?",
+    "options": [
+     "Parentheses",
+     "Commas",
+     "Colons",
+     "Equals signs"
+    ],
+    "correct": 0,
+    "explain": "Arguments are enclosed within parentheses. Commas separate multiple arguments, colons join range endpoints, and equals signs start formulas."
+   },
+   {
+    "id": "FN-IT10-015",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "How are multiple arguments separated?",
+    "options": [
+     "By an equals sign",
+     "By a comma",
+     "By a colon",
+     "By an asterisk"
+    ],
+    "correct": 1,
+    "explain": "Multiple arguments are separated by a comma. A colon joins range endpoints, an equals sign starts a formula, and an asterisk multiplies."
+   },
+   {
+    "id": "FN-IT10-016",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each common function to what it does.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "SUM"
+     },
+     {
+      "id": "2",
+      "text": "AVERAGE"
+     },
+     {
+      "id": "3",
+      "text": "MAX"
+     },
+     {
+      "id": "4",
+      "text": "MIN"
+     },
+     {
+      "id": "5",
+      "text": "COUNT"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Adds the values in a range"
+     },
+     {
+      "id": "B",
+      "text": "Calculates the arithmetic mean of values"
+     },
+     {
+      "id": "C",
+      "text": "Finds the largest value in a range"
+     },
+     {
+      "id": "D",
+      "text": "Finds the smallest value in a range"
+     },
+     {
+      "id": "E",
+      "text": "Tallies cells that contain numbers"
+     },
+     {
+      "id": "F",
+      "text": "Returns the current calendar value"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "SUM adds values, AVERAGE calculates the arithmetic mean, MAX finds the largest value, MIN finds the smallest value, and COUNT tallies numeric cells. The current calendar value describes TODAY."
+   },
+   {
+    "id": "FN-IT10-017",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What does the AutoSum command do?",
+    "options": [
+     "Calculates using the order of operations automatically",
+     "Tests conditions and returns TRUE or FALSE",
+     "Inserts common functions such as SUM and AVERAGE",
+     "Returns the current date and time when clicked"
+    ],
+    "correct": 2,
+    "explain": "AutoSum inserts common functions such as SUM, AVERAGE, COUNT, MIN, and MAX. Order of operations describes formula evaluation. NOW returns date and time. AND or OR test conditions."
+   },
+   {
+    "id": "FN-IT10-018",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Where is the Function Library located?",
+    "options": [
+     "In the Page Layout tab",
+     "In the Reviewing tab",
+     "In the Smart Analysis tab",
+     "In the Formulas tab"
+    ],
+    "correct": 3,
+    "explain": "The Function Library is in the Formulas tab. Page Layout, Reviewing, and Smart Analysis are not the Function Library location."
+   },
+   {
+    "id": "FN-IT10-019",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which logical function should be used when every listed condition must be true?",
+    "options": [
+     "AND",
+     "OR",
+     "IF",
+     "NOT"
+    ],
+    "correct": 0,
+    "explain": "AND returns TRUE only when every listed condition is TRUE. OR needs any condition, NOT reverses a logical value, and IF chooses between two results."
+   },
+   {
+    "id": "FN-IT10-020",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which logical function should be used when at least one listed condition may be true?",
+    "options": [
+     "AND",
+     "OR",
+     "IF",
+     "NOT"
+    ],
+    "correct": 1,
+    "explain": "OR returns TRUE when at least one listed condition is TRUE. AND requires every condition, NOT reverses a logical value, and IF chooses between two results."
+   },
+   {
+    "id": "FN-IT10-021",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which logical function should be used to reverse a TRUE result into FALSE?",
+    "options": [
+     "IF",
+     "OR",
+     "NOT",
+     "AND"
+    ],
+    "correct": 2,
+    "explain": "NOT returns the opposite of a logical value, so it reverses TRUE into FALSE. AND checks all conditions, OR checks any condition, and IF chooses between two results."
+   },
+   {
+    "id": "FN-IT10-022",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which logical function should be used to return one value when a condition is true and another when it is false?",
+    "options": [
+     "AND",
+     "NOT",
+     "OR",
+     "IF"
+    ],
+    "correct": 3,
+    "explain": "IF returns one result when a condition is TRUE and another result when it is FALSE. AND checks all conditions, OR checks any condition, and NOT reverses a logical value."
+   },
+   {
+    "id": "FN-IT10-023",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each date and time function to what it returns.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "DATE"
+     },
+     {
+      "id": "2",
+      "text": "TIME"
+     },
+     {
+      "id": "3",
+      "text": "NOW"
+     },
+     {
+      "id": "4",
+      "text": "TODAY"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "A calendar value built from year, month, and day"
+     },
+     {
+      "id": "B",
+      "text": "A clock value built from hour, minute, and second"
+     },
+     {
+      "id": "C",
+      "text": "The current timestamp and calendar value together"
+     },
+     {
+      "id": "D",
+      "text": "The current calendar value without clock time"
+     },
+     {
+      "id": "E",
+      "text": "A single year pulled from a stored value"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "DATE builds a calendar value, TIME builds a clock value, NOW returns the current timestamp and calendar value together, and TODAY returns the current calendar value without clock time. Extracting a year is not one of these four functions."
+   },
+   {
+    "id": "FN-IT10-024",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What is the specific way a function must be written called?",
+    "options": [
+     "Syntax",
+     "Operator",
+     "Reference",
+     "Argument"
+    ],
+    "correct": 0,
+    "explain": "The specific way is syntax. An argument supplies information, an operator performs arithmetic, and a reference identifies a cell or range."
+   },
+   {
+    "id": "FN-IT10-025",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which example is a simple formula?",
+    "options": [
+     "=5+2*8",
+     "=7+9",
+     "=(A1+B1)*C1",
+     "=SUM(A1:A3)"
+    ],
+    "correct": 1,
+    "explain": "=7+9 is simple because it uses one operator. =5+2*8 and =(A1+B1)*C1 use more than one operator. =SUM(A1:A3) is a function."
+   },
+   {
+    "id": "FN-IT10-026",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Where is the equals sign placed when entering an Excel formula?",
+    "options": [
+     "After the calculation",
+     "Between the arguments",
+     "Before the calculation",
+     "Inside the function name"
+    ],
+    "correct": 2,
+    "explain": "The equals sign is placed before the calculation. After the calculation would make an invalid entry, between the arguments describes the comma, and inside the function name would change the name."
+   },
+   {
+    "id": "FN-IT10-027",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula correctly calculates the average of values in B1 through B9?",
+    "options": [
+     "=AVERAGE(B1-B9)",
+     "=AVERAGE(B1+B9)",
+     "=AVERAGE(B1*B9)",
+     "=AVERAGE(B1:B9)"
+    ],
+    "correct": 3,
+    "explain": "The colon shows a range from B1 through B9. The plus, minus, and asterisk symbols are operators, not range separators."
+   },
+   {
+    "id": "FN-IT10-028",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What does =SUM(A1:A3,C1:C2,E1) calculate?",
+    "options": [
+     "The total of the cells in all three arguments",
+     "The average of the cells in all three arguments",
+     "The count of numeric cells in all three arguments",
+     "The largest value among the cells in all three arguments"
+    ],
+    "correct": 0,
+    "explain": "SUM calculates the total of the cells in all three arguments. AVERAGE calculates the mean, MAX finds the largest value, and COUNT tallies numeric cells."
+   },
+   {
+    "id": "FN-IT10-029",
+    "type": "stepped",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Entering a function",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which part must appear first when entering a function?",
+      "options": [
+       "Function name",
+       "Equals sign",
+       "Comma separator",
+       "Argument list"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "2",
+      "prompt": "What comes directly after the Equals sign?",
+      "options": [
+       "Argument list",
+       "Parentheses pair",
+       "Function name",
+       "Comma separator"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "3",
+      "prompt": "What comes directly after the Function name?",
+      "options": [
+       "Equals sign at the start",
+       "Comma between arguments",
+       "Cell or range address",
+       "Arguments in parentheses"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "A function entry starts with the equals sign, then the function name, then arguments in parentheses. A comma separates multiple arguments, and a cell or range can be an argument."
+   },
+   {
+    "id": "FN-IT10-030",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula returns the largest value in D1 through D10?",
+    "options": [
+     "=MAX(D1:D10)",
+     "=COUNT(D1:D10)",
+     "=MIN(D1:D10)",
+     "=SUM(D1:D10)"
+    ],
+    "correct": 0,
+    "explain": "MAX returns the largest value in the range. MIN returns the smallest value, SUM adds the values, and COUNT tallies numeric cells."
+   },
+   {
+    "id": "FN-IT10-031",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which function should be used to find the lowest value in a range?",
+    "options": [
+     "MAX",
+     "MIN",
+     "SUM",
+     "COUNT"
+    ],
+    "correct": 1,
+    "explain": "MIN finds the lowest value in a range. MAX finds the highest value, SUM adds values, and COUNT tallies numeric cells."
+   },
+   {
+    "id": "FN-IT10-032",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula counts the numeric cells in A1 through A10?",
+    "options": [
+     "=SUM(A1:A10)",
+     "=MAX(A1:A10)",
+     "=COUNT(A1:A10)",
+     "=AVERAGE(A1:A10)"
+    ],
+    "correct": 2,
+    "explain": "COUNT tallies numeric cells in the range. SUM adds the values, AVERAGE calculates the mean, and MAX finds the largest value."
+   },
+   {
+    "id": "FN-IT10-033",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which functions can AutoSum insert?",
+    "options": [
+     "NOW, AVERAGE, COUNT, MIN, MAX functions",
+     "SUM, AVERAGE, TODAY, MIN, MAX functions",
+     "SUM, DATE, COUNT, MIN, MAX functions",
+     "SUM, AVERAGE, COUNT, MIN, MAX functions"
+    ],
+    "correct": 3,
+    "explain": "AutoSum inserts SUM, AVERAGE, COUNT, MIN, and MAX. TODAY, DATE, and NOW are date and time functions, not AutoSum functions."
+   },
+   {
+    "id": "FN-IT10-034",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What does the Function Library help users do?",
+    "options": [
+     "Find, insert, and manage built-in functions",
+     "Modify cell values without rewriting formulas",
+     "Return the current date and time",
+     "Calculate the order of operations automatically"
+    ],
+    "correct": 0,
+    "explain": "The Function Library helps users find, insert, and manage built-in functions. Order of operations describes formula evaluation. Cell references update results. NOW returns date and time."
+   },
+   {
+    "id": "FN-IT10-035",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula multiplies the value in A1 by the value in B1?",
+    "options": [
+     "=A1/B1",
+     "=A1*B1",
+     "=A1+B1",
+     "=A1-B1"
+    ],
+    "correct": 1,
+    "explain": "=A1*B1 uses the asterisk to multiply. =A1+B1 adds, =A1-B1 subtracts, and =A1/B1 divides."
+   },
+   {
+    "id": "FN-IT10-036",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula builds a date from separate year, month, and day values?",
+    "options": [
+     "=NOW(2026,8,19)",
+     "=TIME(2026,8,19)",
+     "=DATE(2026,8,19)",
+     "=TODAY(2026,8,19)"
+    ],
+    "correct": 2,
+    "explain": "=DATE(2026,8,19) builds a date from year, month, and day values. TIME builds a time, while NOW and TODAY return current values rather than a supplied date."
+   },
+   {
+    "id": "FN-IT10-037",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula returns the current date and time without arguments?",
+    "options": [
+     "=TIME(12,0,0)",
+     "=TODAY()",
+     "=DATE(2026,1,1)",
+     "=NOW()"
+    ],
+    "correct": 3,
+    "explain": "=NOW() returns the current date and time. TODAY returns only today's date, DATE builds a supplied date, and TIME builds a supplied time."
+   },
+   {
+    "id": "FN-IT10-038",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula returns today's date but not the time?",
+    "options": [
+     "=TODAY()",
+     "=NOW()",
+     "=TIME(12,0,0)",
+     "=DATE(2026,1,1)"
+    ],
+    "correct": 0,
+    "explain": "=TODAY() returns today's date without the time. NOW returns both date and time, DATE builds a supplied date, and TIME builds a supplied time."
+   },
+   {
+    "id": "FN-IT10-039",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Why are functions useful in Excel?",
+    "options": [
+     "They replace cell references with fixed constants",
+     "They make calculations quicker and more accurate",
+     "They remove the need for operators in formulas",
+     "They require formulas to be rewritten when values change"
+    ],
+    "correct": 1,
+    "explain": "Functions are predefined and make calculations quicker and more accurate. Rewriting formulas, replacing references, and removing operators are false."
+   },
+   {
+    "id": "FN-IT10-040",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "How does a function differ from a simple formula?",
+    "options": [
+     "A function uses brackets; a formula uses parentheses",
+     "A function returns dates; a formula returns numbers",
+     "A function is predefined; a formula uses operators",
+     "A function starts with arguments; a formula starts with equals"
+    ],
+    "correct": 2,
+    "explain": "A function is a predefined formula, while a simple formula uses operators directly. Brackets, starting with arguments, and date-only results are false."
+   },
+   {
+    "id": "FN-IT10-041",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each logical function to what it returns.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "AND"
+     },
+     {
+      "id": "2",
+      "text": "OR"
+     },
+     {
+      "id": "3",
+      "text": "NOT"
+     },
+     {
+      "id": "4",
+      "text": "IF"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Returns TRUE when all conditions are TRUE"
+     },
+     {
+      "id": "B",
+      "text": "Returns TRUE when any condition is TRUE"
+     },
+     {
+      "id": "C",
+      "text": "Returns the opposite logical value"
+     },
+     {
+      "id": "D",
+      "text": "Returns one result for TRUE and another for FALSE"
+     },
+     {
+      "id": "E",
+      "text": "Adds the values in a range"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "AND requires all conditions, OR needs any condition, NOT reverses a logical value, and IF chooses between two results. Adding values describes SUM."
+   },
+   {
+    "id": "FN-IT10-042",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which pattern shows the basic syntax of an Excel function?",
+    "options": [
+     "=arguments(FunctionName)",
+     "FunctionName=arguments",
+     "arguments(FunctionName)=",
+     "=FunctionName(arguments)"
+    ],
+    "correct": 3,
+    "explain": "The basic syntax is =FunctionName(arguments). The other patterns place the equals sign, function name, or arguments in the wrong order."
+   },
+   {
+    "id": "FN-IT10-043",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula correctly supplies multiple arguments to SUM?",
+    "options": [
+     "=SUM(A1:A3,C1:C2,E1)",
+     "=SUM(A1:A3+C1:C2+E1)",
+     "=SUM(A1:A3:C1:C2:E1)",
+     "=SUM=A1:A3,C1:C2,E1"
+    ],
+    "correct": 0,
+    "explain": "A comma separates multiple arguments. A colon joins range endpoints, a plus sign attempts addition, and an equals sign starts the formula."
+   },
+   {
+    "id": "FN-IT10-044",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula raises the value in A1 to the power in B1?",
+    "options": [
+     "=A1/B1",
+     "=A1^B1",
+     "=A1+B1",
+     "=A1*B1"
+    ],
+    "correct": 1,
+    "explain": "=A1^B1 uses the caret for exponents. =A1*B1 multiplies, =A1+B1 adds, and =A1/B1 divides."
+   },
+   {
+    "id": "FN-IT10-045",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What happens when you change a cell value that a formula references?",
+    "options": [
+     "The cell reference is removed from the range",
+     "The formula must be rewritten manually",
+     "The formula recalculates automatically",
+     "The order of operations changes to parentheses"
+    ],
+    "correct": 2,
+    "explain": "The formula recalculates automatically when a referenced cell value changes. Manual rewriting, removed references, and changed precedence are false."
+   },
+   {
+    "id": "FN-IT10-046",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which operation is calculated last in the order of operations?",
+    "options": [
+     "Operations enclosed in parentheses",
+     "Exponential calculations",
+     "Multiplication and division",
+     "Addition and subtraction"
+    ],
+    "correct": 3,
+    "explain": "Addition and subtraction are calculated last. Parentheses come first, then exponential calculations, then multiplication and division."
+   },
+   {
+    "id": "FN-IT10-047",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which formula builds a time from separate hour, minute, and second values?",
+    "options": [
+     "=TIME(9,30,0)",
+     "=NOW(9,30,0)",
+     "=DATE(9,30,0)",
+     "=TODAY(9,30,0)"
+    ],
+    "correct": 0,
+    "explain": "=TIME(9,30,0) builds a time from hour, minute, and second values. DATE builds a date, while NOW and TODAY return current values rather than a supplied time."
+   },
+   {
+    "id": "FN-IT10-048",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which statement about arguments is true?",
+    "options": [
+     "Arguments are placed before the function name in a formula",
+     "Arguments can be cell references, ranges, or values",
+     "Arguments replace the need for parentheses in a function",
+     "Arguments are separated by colons inside the parentheses"
+    ],
+    "correct": 1,
+    "explain": "Arguments can be cell references, ranges, or values. Parentheses enclose arguments, commas separate multiple arguments, and arguments follow the function name."
+   },
+   {
+    "id": "FN-IT10-049",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each example to its Excel term.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "=7+9"
+     },
+     {
+      "id": "2",
+      "text": "=5+2*8"
+     },
+     {
+      "id": "3",
+      "text": "=SUM(A1:A3)"
+     },
+     {
+      "id": "4",
+      "text": "A1"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Simple formula"
+     },
+     {
+      "id": "B",
+      "text": "Complex formula"
+     },
+     {
+      "id": "C",
+      "text": "Function"
+     },
+     {
+      "id": "D",
+      "text": "Cell reference"
+     },
+     {
+      "id": "E",
+      "text": "Argument separator"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "=7+9 is a simple formula, =5+2*8 is a complex formula, =SUM(A1:A3) is a function, and A1 is a cell reference. The comma separates arguments."
+   },
+   {
+    "id": "FN-IT10-050",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each argument rule to its marker or purpose.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Enclosure"
+     },
+     {
+      "id": "2",
+      "text": "Separator"
+     },
+     {
+      "id": "3",
+      "text": "Allowed content"
+     },
+     {
+      "id": "4",
+      "text": "Purpose"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Parentheses"
+     },
+     {
+      "id": "B",
+      "text": "Comma"
+     },
+     {
+      "id": "C",
+      "text": "Cells, ranges, or values"
+     },
+     {
+      "id": "D",
+      "text": "Information to calculate"
+     },
+     {
+      "id": "E",
+      "text": "Equal sign"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Arguments are enclosed in parentheses, separated by commas, can use cells, ranges, or values, and contain information to calculate. The equals sign starts the function."
+   },
+   {
+    "id": "FN-IT10-051",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "What does =(A1+B1)*C1 calculate first?",
+    "options": [
+     "The average of the referenced cells",
+     "The multiplication outside the parentheses",
+     "The addition inside the parentheses",
+     "The count of the referenced cells"
+    ],
+    "correct": 2,
+    "explain": "Parentheses are calculated first, so the addition inside the parentheses happens before the multiplication outside the parentheses. Average and count are functions."
+   },
+   {
+    "id": "FN-IT10-052",
+    "type": "matching",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Link each formula to its number of arguments.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "=AVERAGE(B1:B9)"
+     },
+     {
+      "id": "2",
+      "text": "=SUM(A1:A20)"
+     },
+     {
+      "id": "3",
+      "text": "=SUM(A1:A3, C1:C2, E1)"
+     },
+     {
+      "id": "4",
+      "text": "=DATE(2026,8,19)"
+     },
+     {
+      "id": "5",
+      "text": "=TIME(9,30,0)"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "One argument"
+     },
+     {
+      "id": "B",
+      "text": "Two arguments"
+     },
+     {
+      "id": "C",
+      "text": "Three arguments"
+     },
+     {
+      "id": "D",
+      "text": "Four arguments"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "C",
+     "4": "C",
+     "5": "C"
+    },
+    "explain": "A range inside parentheses is one argument. Comma-separated entries are separate arguments, so the SUM example has three arguments. DATE and TIME each use three supplied values."
+   },
+   {
+    "id": "FN-IT10-053",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Excel",
+    "q": "Which Formulas tab group contains tools for finding, inserting, and managing built-in functions?",
+    "options": [
+     "AutoFunction",
+     "Formula Finder",
+     "SmartFunction",
+     "Function Library"
+    ],
+    "correct": 3,
+    "explain": "The Function Library group contains tools for finding, inserting, and managing built-in functions. SmartFunction, Formula Finder, and AutoFunction are not the named group."
+   }
+  ]
+ }
+}

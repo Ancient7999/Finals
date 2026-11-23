@@ -1,0 +1,1103 @@
+{
+ "id": "finals-speaking-test-medical-definitions",
+ "subject": "Speaking Test",
+ "subjectId": "speaking_test",
+ "title": "Speaking Test Practice – Medical Definitions",
+ "formSize": 62,
+ "forms": [
+  "A"
+ ],
+ "cards": [
+  {
+   "id": "medical-definitions",
+   "title": "Speaking Test: Medical Definitions",
+   "cats": [
+    "STP_medical_definitions"
+   ]
+  }
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-STP-001",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is diagnosis?",
+    "options": [
+     "Identification of a disease",
+     "Prediction of disease progress",
+     "Variation in body function",
+     "External environmental factor"
+    ],
+    "correct": 0,
+    "explain": "Diagnosis is the identification of a disease from its symptoms and signs. Prognosis is the prediction of progress, and an external factor is a cause."
+   },
+   {
+    "id": "FN-STP-002",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Who is authorized to diagnose disease?",
+    "options": [
+     "A physician",
+     "A pharmacist",
+     "A patient",
+     "A laboratory technician"
+    ],
+    "correct": 0,
+    "explain": "A physician is a doctor trained and licensed to diagnose, treat, and prevent illnesses. Pharmacists dispense medicines, patients receive care, and technicians perform tests."
+   },
+   {
+    "id": "FN-STP-003",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is a prescription?",
+    "options": [
+     "A written order for medicine or treatment",
+     "A prediction of how a disease will progress",
+     "An operation that cuts tissue to treat disease",
+     "A test used to identify a disease or sign"
+    ],
+    "correct": 0,
+    "explain": "A prescription is a written order from a doctor for a medicine or treatment. Prognosis predicts disease progress, surgery cuts tissue to treat disease, and a test identifies a disease or sign."
+   },
+   {
+    "id": "FN-STP-004",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Who writes prescriptions for patients?",
+    "options": [
+     "A physician",
+     "A nurse",
+     "A pharmacist",
+     "A patient"
+    ],
+    "correct": 0,
+    "explain": "A physician writes prescriptions. Nurses administer medicines, pharmacists dispense them, and patients receive them."
+   },
+   {
+    "id": "FN-STP-005",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is surgery?",
+    "options": [
+     "Treatment of disease by operation",
+     "Treatment of disease by medication",
+     "Study of the body's structure",
+     "Prediction of disease outcome"
+    ],
+    "correct": 0,
+    "explain": "Surgery treats disease by operation and often involves cutting tissues. Drug treatment, anatomy, and prognosis are different concepts."
+   },
+   {
+    "id": "FN-STP-006",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select three words related to surgery.",
+    "options": [
+     "Scalpel",
+     "Incision",
+     "Operating theatre",
+     "Stethoscope",
+     "Thermometer",
+     "Prescription"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "A scalpel is a surgical cutting instrument, an incision is a surgical cut, and an operating theatre is the room where operations are performed. Stethoscope, thermometer, and prescription are not specific to surgery."
+   },
+   {
+    "id": "FN-STP-007",
+    "type": "matching",
+    "cat": "STP_medical_definitions",
+    "q": "Match each surgical tool to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Scalpel"
+     },
+     {
+      "id": "2",
+      "text": "Forceps"
+     },
+     {
+      "id": "3",
+      "text": "Probe"
+     },
+     {
+      "id": "4",
+      "text": "Drain"
+     },
+     {
+      "id": "5",
+      "text": "Catheter"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Small sharp knife used to make incisions"
+     },
+     {
+      "id": "B",
+      "text": "Hinged instrument used to grasp and hold tissue"
+     },
+     {
+      "id": "C",
+      "text": "Slender instrument used to explore a wound or cavity"
+     },
+     {
+      "id": "D",
+      "text": "Tube inserted to let fluid escape from the body"
+     },
+     {
+      "id": "E",
+      "text": "Tube passed along a passage to remove urine"
+     },
+     {
+      "id": "F",
+      "text": "Instrument used to listen to internal body sounds"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "A scalpel cuts, forceps grasp, a probe explores, a drain removes fluid, and a catheter passes into a passage to remove urine. Listening to body sounds uses a stethoscope."
+   },
+   {
+    "id": "FN-STP-008",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is hyperthyroidism?",
+    "options": [
+     "An overactive thyroid gland producing excess hormone",
+     "An underactive thyroid gland with low hormone output",
+     "An inflammatory condition of the thyroid gland tissue",
+     "A tumorous condition of the thyroid gland tissue"
+    ],
+    "correct": 0,
+    "explain": "Hyperthyroidism is an overactive thyroid gland that produces excess hormone, speeding up metabolism. Hypothyroidism is the underactive opposite with low hormone output; inflammation and tumors are different thyroid problems."
+   },
+   {
+    "id": "FN-STP-009",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select two symptoms of hyperthyroidism.",
+    "options": [
+     "Weight loss",
+     "Rapid heartbeat",
+     "Weight gain",
+     "Slow heartbeat",
+     "Cold intolerance",
+     "Constipation"
+    ],
+    "correct": [
+     0,
+     1
+    ],
+    "explain": "Hyperthyroidism speeds up metabolism, often causing weight loss and a rapid heartbeat. Weight gain, slow heartbeat, cold intolerance, and constipation are typical of hypothyroidism."
+   },
+   {
+    "id": "FN-STP-010",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is a scalpel?",
+    "options": [
+     "A small sharp surgical knife used to make incisions",
+     "A tube used to drain fluid from a body cavity or wound",
+     "An instrument used to listen to sounds inside the body",
+     "A clamp used to grasp and hold tissue during operations"
+    ],
+    "correct": 0,
+    "explain": "A scalpel is a small, sharp surgical knife used to make incisions. A drain removes fluid, a stethoscope listens to internal body sounds, and forceps grasp tissue during operations."
+   },
+   {
+    "id": "FN-STP-011",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Which surgical tool is used to grasp and hold tissue?",
+    "options": [
+     "Forceps",
+     "Stethoscope",
+     "Thermometer",
+     "Syringe"
+    ],
+    "correct": 0,
+    "explain": "Forceps are hinged surgical instruments used to grasp and hold tissue. A stethoscope listens, a thermometer measures temperature, and a syringe injects or withdraws fluids."
+   },
+   {
+    "id": "FN-STP-012",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is a stethoscope used for?",
+    "options": [
+     "Listening to sounds made inside the body",
+     "Measuring body temperature with a thermometer",
+     "Making surgical incisions with a scalpel",
+     "Injecting medication into a vein with a syringe"
+    ],
+    "correct": 0,
+    "explain": "A stethoscope is used to listen to internal body sounds such as heartbeats and breathing. A thermometer measures temperature, a scalpel makes incisions, and a syringe injects medication."
+   },
+   {
+    "id": "FN-STP-013",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Who uses a stethoscope?",
+    "options": [
+     "Doctors and nurses",
+     "Pharmacists and dentists",
+     "Patients and visitors",
+     "Technicians and cleaners"
+    ],
+    "correct": 0,
+    "explain": "Doctors and nurses use a stethoscope to listen to heart, lung, and bowel sounds. Pharmacists, patients, and technicians do not typically use one for this purpose."
+   },
+   {
+    "id": "FN-STP-014",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is a tourniquet used for?",
+    "options": [
+     "Stopping bleeding by constricting a limb",
+     "Listening to heartbeats with a stethoscope",
+     "Measuring blood pressure with a cuff",
+     "Draining fluid from a wound with a tube"
+    ],
+    "correct": 0,
+    "explain": "A tourniquet is applied around a bleeding limb and tightened to occlude arterial blood flow, stopping bleeding. It is not used for listening, pressure measurement, or drainage."
+   },
+   {
+    "id": "FN-STP-015",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "When is a tourniquet typically used?",
+    "options": [
+     "To control severe bleeding from a limb wound",
+     "To measure body temperature with a thermometer",
+     "To examine the stomach during endoscopy",
+     "To inject medication into a vein with a syringe"
+    ],
+    "correct": 0,
+    "explain": "A tourniquet is used when a limb wound bleeds severely and other methods fail, to prevent dangerous blood loss. Thermometers, endoscopy, and syringes serve different purposes."
+   },
+   {
+    "id": "FN-STP-016",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is a dressing in medical English?",
+    "options": [
+     "A sterile covering for a wound",
+     "A type of clothing worn by doctors",
+     "A sauce served with hospital food",
+     "A surgical instrument for cutting"
+    ],
+    "correct": 0,
+    "explain": "In medicine, a dressing is a sterile covering for a wound. The clothing and food senses are general English, and a cutting instrument is a scalpel."
+   },
+   {
+    "id": "FN-STP-017",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Why is a dressing used?",
+    "options": [
+     "To protect the wound and promote healing",
+     "To cut tissue during surgery with a scalpel",
+     "To listen to body sounds with a stethoscope",
+     "To measure blood pressure with a cuff"
+    ],
+    "correct": 0,
+    "explain": "A dressing protects a wound from infection, absorbs exudate, and supports healing. Cutting uses a scalpel, listening uses a stethoscope, and pressure measurement uses a cuff or sphygmomanometer."
+   },
+   {
+    "id": "FN-STP-018",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Who is an inpatient?",
+    "options": [
+     "A patient who is admitted to hospital overnight",
+     "A patient who is treated and sent home the same day",
+     "A doctor who is working inside the hospital",
+     "A visitor who is staying inside the hospital"
+    ],
+    "correct": 0,
+    "explain": "An inpatient is formally admitted to the hospital and stays at least one night for treatment and observation. A same-day patient is an outpatient, while a doctor and a visitor are not patients."
+   },
+   {
+    "id": "FN-STP-019",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the opposite of inpatient?",
+    "options": [
+     "Outpatient",
+     "In-house patient",
+     "Day patient",
+     "Casualty"
+    ],
+    "correct": 0,
+    "explain": "The opposite of inpatient is outpatient, a patient who receives treatment without staying overnight. Day patient and casualty are related terms but not the direct opposite."
+   },
+   {
+    "id": "FN-STP-020",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is incontinence?",
+    "options": [
+     "Loss of voluntary control over urination or defecation",
+     "Inability to fall asleep or stay asleep at night",
+     "Loss of memory and thinking abilities over time",
+     "Abnormal growth of cells that forms tumors in the body"
+    ],
+    "correct": 0,
+    "explain": "Incontinence is the inability to control urination or defecation, leading to accidental leakage. Insomnia affects sleep, dementia affects memory, and neoplastic disease involves abnormal cell growth."
+   },
+   {
+    "id": "FN-STP-021",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Who usually suffers from incontinence?",
+    "options": [
+     "Elderly people, especially women",
+     "Young children and infants",
+     "Competitive professional athletes",
+     "Teenagers and young adults"
+    ],
+    "correct": 0,
+    "explain": "Incontinence is most common in elderly people and in women after childbirth, when pelvic floor muscles weaken. It is not limited to young children, athletes, or teenagers."
+   },
+   {
+    "id": "FN-STP-022",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is an outbreak?",
+    "options": [
+     "A sudden increase in cases of a disease in a community",
+     "A worldwide pandemic affecting populations in all countries",
+     "A disease persistently present within a local population",
+     "A single isolated case of a rare disease in one person"
+    ],
+    "correct": 0,
+    "explain": "An outbreak is a sudden rise in cases of a disease in a specific community or area. A pandemic is global, endemic disease persists locally, and a single case is not an outbreak."
+   },
+   {
+    "id": "FN-STP-023",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Which is an example of an outbreak?",
+    "options": [
+     "A sudden local rise in COVID-19 cases",
+     "A single person catching a common cold",
+     "A worldwide influenza pandemic affecting countries",
+     "A disease persistently present in a local region"
+    ],
+    "correct": 0,
+    "explain": "A sudden local rise in COVID-19 cases is an outbreak. A single cold is not, a worldwide pandemic is broader, and a persistently local disease is endemic."
+   },
+   {
+    "id": "FN-STP-024",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is an ultrasound?",
+    "options": [
+     "An imaging method that uses high-frequency sound waves",
+     "A surgical technique that cuts tissue with light energy",
+     "A blood test that detects infection in a patient's bloodstream",
+     "An anesthetic drug that induces loss of sensation before surgery"
+    ],
+    "correct": 0,
+    "explain": "Ultrasound uses high-frequency sound waves to produce images of internal organs and tissues. It is not a surgical cutting technique, a blood test, or an anesthetic drug."
+   },
+   {
+    "id": "FN-STP-025",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "For whom is an ultrasound commonly used?",
+    "options": [
+     "Pregnant women",
+     "Heart attack patients",
+     "Fracture patients",
+     "Elderly patients"
+    ],
+    "correct": 0,
+    "explain": "Ultrasound is commonly used in pregnant women to examine the fetus, check its growth, and determine gender. It is not limited to heart attacks, fractures, or the elderly."
+   },
+   {
+    "id": "FN-STP-026",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Who is a cardiologist?",
+    "options": [
+     "A doctor specializing in heart conditions",
+     "A doctor specializing in skin conditions",
+     "A doctor specializing in cancer and tumors",
+     "A doctor specializing in psychiatric disorders"
+    ],
+    "correct": 0,
+    "explain": "A cardiologist is a physician trained to diagnose and treat heart and blood vessel conditions. Skin specialists are dermatologists, cancer specialists are oncologists, and mental health specialists are psychiatrists."
+   },
+   {
+    "id": "FN-STP-027",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is palpitation?",
+    "options": [
+     "Awareness of a rapid, pounding, or irregular heartbeat",
+     "Difficulty breathing during physical exercise or activity",
+     "Loss of consciousness for a brief period of time",
+     "Chest pain that spreads from the chest to the arm"
+    ],
+    "correct": 0,
+    "explain": "Palpitation is the subjective awareness of a fast, strong, or irregular heartbeat, often described as fluttering or pounding. It is different from breathlessness, fainting, and spreading chest pain."
+   },
+   {
+    "id": "FN-STP-028",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is physiology?",
+    "options": [
+     "The study of normal body functions",
+     "The study of disease and abnormal function",
+     "The study of the structure of the body",
+     "The study of drugs and their effects"
+    ],
+    "correct": 0,
+    "explain": "Physiology studies the normal functions of the body and its organs. Pathology studies disease, anatomy studies structure, and pharmacology studies drugs."
+   },
+   {
+    "id": "FN-STP-029",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is pathology?",
+    "options": [
+     "The study of disease and abnormal function",
+     "The study of normal body functions and processes",
+     "The study of body structure and organization",
+     "The study of tissues examined under a microscope"
+    ],
+    "correct": 0,
+    "explain": "Pathology studies disease, its causes, effects, and abnormal functioning. Physiology studies normal function, anatomy studies structure, and histology studies tissues."
+   },
+   {
+    "id": "FN-STP-030",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is an organ transplant?",
+    "options": [
+     "Implanting a donor organ or tissue into a recipient",
+     "Removing a diseased organ without putting a replacement in",
+     "Examining an organ inside the body by using a camera",
+     "Treating an organ with medication rather than surgery"
+    ],
+    "correct": 0,
+    "explain": "An organ transplant is the surgical implantation of a tissue or organ from a donor into a recipient's body. Removing without replacement is excision, camera examination is endoscopy, and medication treatment is medical therapy."
+   },
+   {
+    "id": "FN-STP-031",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select two examples of organ transplants.",
+    "options": [
+     "Kidney transplant",
+     "Heart transplant",
+     "Blood transfusion",
+     "Vaccination",
+     "Physiotherapy"
+    ],
+    "correct": [
+     0,
+     1
+    ],
+    "explain": "Kidney and heart transplants replace a failing organ with a donor organ. Blood transfusion replaces blood, vaccination prevents disease, and physiotherapy restores movement."
+   },
+   {
+    "id": "FN-STP-032",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is insomnia?",
+    "options": [
+     "Habitual inability to fall asleep or stay asleep",
+     "Excessive daytime sleepiness as a sleep disorder",
+     "A sleep disorder marked by repeated breathing pauses",
+     "Sleepwalking during the night as a sleep disorder"
+    ],
+    "correct": 0,
+    "explain": "Insomnia is the habitual inability to fall or stay asleep, leading to poor rest. Excessive daytime sleepiness is hypersomnia, breathing pauses suggest sleep apnea, and sleepwalking is somnambulism."
+   },
+   {
+    "id": "FN-STP-033",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Which is a common reason for insomnia?",
+    "options": [
+     "Stress and anxiety",
+     "Regular exercise",
+     "A balanced diet",
+     "Good sleep hygiene"
+    ],
+    "correct": 0,
+    "explain": "Stress and anxiety are common triggers of insomnia, keeping the mind alert at bedtime. Exercise, a balanced diet, and good sleep hygiene generally improve sleep rather than cause insomnia."
+   },
+   {
+    "id": "FN-STP-034",
+    "type": "matching",
+    "cat": "STP_medical_definitions",
+    "q": "Match each blood component to its role.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Plasma"
+     },
+     {
+      "id": "2",
+      "text": "Red blood cells"
+     },
+     {
+      "id": "3",
+      "text": "White blood cells"
+     },
+     {
+      "id": "4",
+      "text": "Platelets"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Liquid part carrying nutrients and waste"
+     },
+     {
+      "id": "B",
+      "text": "Oxygen carriers moving to tissues"
+     },
+     {
+      "id": "C",
+      "text": "Defenders fighting infection"
+     },
+     {
+      "id": "D",
+      "text": "Fragments helping clotting"
+     },
+     {
+      "id": "E",
+      "text": "Hormone producers in glands"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Plasma is the liquid part, red blood cells carry oxygen, white blood cells fight infection, and platelets help clotting. Producing hormones is not a blood component function."
+   },
+   {
+    "id": "FN-STP-035",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select all the main components of blood.",
+    "options": [
+     "Plasma",
+     "Red blood cells",
+     "White blood cells",
+     "Platelets",
+     "Collagen",
+     "Bile"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "explain": "Plasma, red blood cells, white blood cells, and platelets are the four main components of blood. Collagen is a protein in skin and bone, and bile is a digestive fluid."
+   },
+   {
+    "id": "FN-STP-036",
+    "type": "stepped",
+    "cat": "STP_medical_definitions",
+    "q": "Work through the parts of blood.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What is the liquid part of blood called?",
+      "options": [
+       "Plasma",
+       "Serum",
+       "Lymph",
+       "Bile"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Plasma carries nutrients. Which cells in the blood carry oxygen?",
+      "options": [
+       "Red blood cells",
+       "White blood cells",
+       "Platelets",
+       "Stem cells"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Besides red cells, which cells fight infection?",
+      "options": [
+       "White blood cells",
+       "Platelets",
+       "Red blood cells",
+       "Nerve cells"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Besides red and white cells, which fragments help blood clot?",
+      "options": [
+       "Platelets",
+       "Plasma",
+       "Collagen",
+       "Minerals"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Plasma is the liquid part that carries nutrients and waste. Red blood cells carry oxygen, white blood cells fight infection, and platelets are cell fragments that help clotting."
+   },
+   {
+    "id": "FN-STP-037",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the main function of the heart?",
+    "options": [
+     "To pump blood from the heart around the body",
+     "To carry blood back into the heart chambers",
+     "To exchange nutrients inside the heart muscle",
+     "To block all blood flow inside the heart chambers"
+    ],
+    "correct": 0,
+    "explain": "The heart pumps blood around the body so cells receive oxygen and nutrients. Veins carry blood back, capillaries exchange nutrients, and valves limit backflow."
+   },
+   {
+    "id": "FN-STP-038",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the name of the system related to the heart?",
+    "options": [
+     "The cardiovascular system for circulation",
+     "The respiratory system for gas exchange",
+     "The digestive system for nutrient processing",
+     "The nervous system for signaling"
+    ],
+    "correct": 0,
+    "explain": "The heart belongs to the cardiovascular system, which also includes blood vessels. The respiratory system handles gas exchange, the digestive system handles nutrients, and the nervous system sends signals."
+   },
+   {
+    "id": "FN-STP-039",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the function of the digestive system?",
+    "options": [
+     "To break down food and absorb nutrients",
+     "To carry swallowed food to the stomach",
+     "To store bile until fat digestion occurs",
+     "To reabsorb water and form solid feces"
+    ],
+    "correct": 0,
+    "explain": "The digestive system breaks down food into nutrients, which are then absorbed. Carrying food is the esophagus, storing bile is the gallbladder, and reabsorbing water is the large intestine."
+   },
+   {
+    "id": "FN-STP-040",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Where does digestion start?",
+    "options": [
+     "In the mouth",
+     "In the stomach",
+     "In the small intestine",
+     "In the esophagus"
+    ],
+    "correct": 0,
+    "explain": "Digestion starts in the mouth, where teeth grind food and saliva begins breaking it down. The stomach continues digestion, the small intestine absorbs nutrients, and the esophagus only transports food."
+   },
+   {
+    "id": "FN-STP-041",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the function of the respiratory system?",
+    "options": [
+     "To bring oxygen into the body and remove carbon dioxide",
+     "To warm and moisten inhaled air before it reaches the lungs",
+     "To produce the sounds needed for speech in the larynx",
+     "To pull and push the lungs during breathing movements"
+    ],
+    "correct": 0,
+    "explain": "The respiratory system supplies oxygen and removes carbon dioxide. Warming air is the nose, producing sound is the larynx, and pulling the lungs is the diaphragm."
+   },
+   {
+    "id": "FN-STP-042",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the main organ of the respiratory system?",
+    "options": [
+     "The lungs",
+     "The heart",
+     "The liver",
+     "The kidneys"
+    ],
+    "correct": 0,
+    "explain": "The lungs are the main organs of the respiratory system, where gas exchange takes place. The heart is cardiovascular, the liver is digestive, and the kidneys are urinary."
+   },
+   {
+    "id": "FN-STP-043",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What are neoplastic diseases?",
+    "options": [
+     "Conditions that cause abnormal growth of cells",
+     "Conditions where normal tissue renewal gradually fails",
+     "Conditions caused by parasitic organisms in the body",
+     "Conditions marked by chronic inflammation and swelling"
+    ],
+    "correct": 0,
+    "explain": "Neoplastic diseases involve abnormal cell growth, forming tumors that may be benign or malignant. Failed renewal is degenerative, parasites cause parasitic disease, and inflammation is inflammatory."
+   },
+   {
+    "id": "FN-STP-044",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Which is an example of a neoplastic disease?",
+    "options": [
+     "Cancer",
+     "Alzheimer's disease",
+     "Malaria",
+     "Arthritis"
+    ],
+    "correct": 0,
+    "explain": "Cancer is a neoplastic disease caused by abnormal cell growth. Alzheimer's is degenerative, malaria is parasitic, and arthritis is inflammatory."
+   },
+   {
+    "id": "FN-STP-045",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is dizziness?",
+    "options": [
+     "Feeling weak, unsteady, or spinning",
+     "Feeling the urge to scratch the skin",
+     "Having fluid run from the nose",
+     "Developing red and itchy skin as a rash"
+    ],
+    "correct": 0,
+    "explain": "Dizziness is a sensation of weakness and unsteadiness, often with a spinning feeling. Itching is the urge to scratch, a runny nose is nasal discharge, and red itchy skin is a rash."
+   },
+   {
+    "id": "FN-STP-046",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is the incubation period?",
+    "options": [
+     "The time from infection to the first symptom onset",
+     "The time an infected patient stays away from others",
+     "The time needed to recover fully from an illness",
+     "The time a disease lasts after symptoms appear"
+    ],
+    "correct": 0,
+    "explain": "The incubation period is the interval between getting infected and the first symptoms. Isolation is staying away from others, recovery is regaining health, and duration is how long symptoms last."
+   },
+   {
+    "id": "FN-STP-047",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is a sedentary lifestyle?",
+    "options": [
+     "A lifestyle with little or no physical exercise",
+     "A lifestyle with daily intense physical exercise",
+     "A diet rich in fruits and fresh vegetables",
+     "A habit of sleeping more than ten hours nightly"
+    ],
+    "correct": 0,
+    "explain": "A sedentary lifestyle involves little physical activity and long periods of sitting. Daily intense exercise is the opposite, a fruit-and-vegetable diet is nutritional, and long sleep is a sleep habit."
+   },
+   {
+    "id": "FN-STP-048",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Which is a possible result of a sedentary lifestyle?",
+    "options": [
+     "Obesity",
+     "Improved muscle strength",
+     "Lower blood pressure",
+     "Better heart health"
+    ],
+    "correct": 0,
+    "explain": "A sedentary lifestyle can lead to obesity and related health conditions. Improved strength, lower blood pressure, and better heart health come from regular activity, not inactivity."
+   },
+   {
+    "id": "FN-STP-049",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What are non-communicable diseases?",
+    "options": [
+     "Diseases not transmitted from person to person",
+     "Diseases spread through the air from person to person",
+     "Diseases caused by parasitic organisms in the body",
+     "Diseases transmitted by insect vectors between hosts"
+    ],
+    "correct": 0,
+    "explain": "Non-communicable diseases cannot be passed from one person to another. Airborne spread, parasites, and insect vectors describe communicable or infectious diseases."
+   },
+   {
+    "id": "FN-STP-050",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Which is an example of a non-communicable disease?",
+    "options": [
+     "Cancer",
+     "Malaria",
+     "AIDS",
+     "Influenza"
+    ],
+    "correct": 0,
+    "explain": "Cancer is non-communicable because it does not spread between people. Malaria, AIDS, and influenza are communicable and can be transmitted."
+   },
+   {
+    "id": "FN-STP-051",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is an infectious disease?",
+    "options": [
+     "A disease transmitted from one person to another",
+     "A disease caused by abnormal growth of cells",
+     "A congenital disease present from birth in the body",
+     "A disease linked to sedentary lifestyle and inactivity"
+    ],
+    "correct": 0,
+    "explain": "An infectious disease is transmitted from person to person by pathogens such as bacteria or viruses. Abnormal growth is neoplastic, present from birth is congenital, and inactivity is a lifestyle factor."
+   },
+   {
+    "id": "FN-STP-052",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select two examples of infectious diseases.",
+    "options": [
+     "AIDS",
+     "Malaria",
+     "Cancer",
+     "Alzheimer's disease",
+     "Arthritis"
+    ],
+    "correct": [
+     0,
+     1
+    ],
+    "explain": "AIDS and malaria are infectious diseases that can be transmitted. Cancer and Alzheimer's are non-communicable, and arthritis is inflammatory."
+   },
+   {
+    "id": "FN-STP-053",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What are degenerative diseases?",
+    "options": [
+     "Conditions where tissue renewal gradually fails",
+     "Conditions where abnormal cell growth forms tumors",
+     "Conditions where organisms live in or on a host",
+     "Conditions where pathogens pass between people"
+    ],
+    "correct": 0,
+    "explain": "Degenerative diseases involve progressive failure of normal tissue renewal, such as Alzheimer's disease. Abnormal growth is neoplastic, parasites cause parasitic disease, and person-to-person spread is infectious."
+   },
+   {
+    "id": "FN-STP-054",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select two examples of degenerative diseases.",
+    "options": [
+     "Alzheimer's disease",
+     "Osteoarthritis",
+     "Malaria",
+     "AIDS",
+     "Lung cancer"
+    ],
+    "correct": [
+     0,
+     1
+    ],
+    "explain": "Alzheimer's disease and osteoarthritis are degenerative, involving progressive tissue breakdown. Malaria and AIDS are infectious, and lung cancer is neoplastic."
+   },
+   {
+    "id": "FN-STP-055",
+    "type": "matching",
+    "cat": "STP_medical_definitions",
+    "q": "Match each disease category to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Inflammatory disease"
+     },
+     {
+      "id": "2",
+      "text": "Degenerative disease"
+     },
+     {
+      "id": "3",
+      "text": "Neoplastic disease"
+     },
+     {
+      "id": "4",
+      "text": "Parasitic disease"
+     },
+     {
+      "id": "5",
+      "text": "Infectious disease"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Tissue destroyed by a process causing chronic pain and swelling"
+     },
+     {
+      "id": "B",
+      "text": "Normal tissue growth and renewal fails gradually"
+     },
+     {
+      "id": "C",
+      "text": "Abnormal growth of cells forming tumors"
+     },
+     {
+      "id": "D",
+      "text": "Caused by an organism living in or on a host"
+     },
+     {
+      "id": "E",
+      "text": "Transmitted from one person to another"
+     },
+     {
+      "id": "F",
+      "text": "Present from birth"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Inflammatory diseases destroy tissue by a process, degenerative diseases fail normal renewal, neoplastic diseases cause abnormal growth, parasitic diseases come from a host organism, and infectious diseases are transmitted between people."
+   },
+   {
+    "id": "FN-STP-056",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is an antibiotic?",
+    "options": [
+     "A drug that fights bacterial infection",
+     "A drug that fights viral infection",
+     "A substance applied to skin to prevent infection",
+     "A vaccine that prevents disease"
+    ],
+    "correct": 0,
+    "explain": "An antibiotic fights bacterial infections. Antivirals fight viruses, antiseptics are applied to skin, and vaccines prevent disease."
+   },
+   {
+    "id": "FN-STP-057",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "Can an antibiotic be given without a prescription?",
+    "options": [
+     "No, antibiotics require a prescription",
+     "Yes, antibiotics are sold over the counter",
+     "Yes, antibiotics treat viral infections",
+     "No, antibiotics do not exist as medicines"
+    ],
+    "correct": 0,
+    "explain": "Antibiotics require a prescription because inappropriate use promotes resistance and side effects. Over-the-counter painkillers are different, antibiotics do not treat viruses, and they do exist."
+   },
+   {
+    "id": "FN-STP-058",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is anesthesia?",
+    "options": [
+     "A drug-induced loss of sensation",
+     "A surgical operation on the heart",
+     "An imaging method using sound waves",
+     "A bacterial infection needing antibiotics"
+    ],
+    "correct": 0,
+    "explain": "Anesthesia is the temporary loss of sensation, especially pain, produced by anesthetic drugs during surgery. Heart surgery, ultrasound, and bacterial infection are unrelated."
+   },
+   {
+    "id": "FN-STP-059",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select two kinds of anesthesia.",
+    "options": [
+     "Local anesthesia",
+     "General anesthesia",
+     "Antiseptic anesthesia",
+     "Antibiotic anesthesia",
+     "Vaccine anesthesia"
+    ],
+    "correct": [
+     0,
+     1
+    ],
+    "explain": "Local anesthesia numbs a specific area while the patient stays awake. General anesthesia makes the patient completely unconscious. Antiseptic, antibiotic, and vaccine are not types of anesthesia."
+   },
+   {
+    "id": "FN-STP-060",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What are side effects?",
+    "options": [
+     "The unwanted results of a medicine",
+     "The beneficial results of a medicine",
+     "The intended effect of a medicine",
+     "The measured dose of a medicine"
+    ],
+    "correct": 0,
+    "explain": "Side effects are unwanted effects of a medicine beyond its intended action. Beneficial results are the therapeutic effect, the intended effect is the purpose, and the dose is the amount."
+   },
+   {
+    "id": "FN-STP-061",
+    "type": "multi",
+    "cat": "STP_medical_definitions",
+    "q": "Select two examples of side effects.",
+    "options": [
+     "Nausea",
+     "Dizziness",
+     "Pain relief",
+     "Infection control",
+     "Healing"
+    ],
+    "correct": [
+     0,
+     1
+    ],
+    "explain": "Nausea and dizziness are common unwanted side effects of some medicines. Pain relief, infection control, and healing are usually intended therapeutic effects."
+   },
+   {
+    "id": "FN-STP-062",
+    "type": "mcq",
+    "cat": "STP_medical_definitions",
+    "q": "What is an active ingredient?",
+    "options": [
+     "The substance that produces the intended effect",
+     "The filler that adds flavor or bulk to a medicine",
+     "The packaging that holds and protects a medicine",
+     "The color that dyes the outer surface of a medicine"
+    ],
+    "correct": 0,
+    "explain": "The active ingredient is the biologically active component that produces the medicine's therapeutic effect. Fillers, packaging, and colors are inactive components."
+   }
+  ]
+ }
+}

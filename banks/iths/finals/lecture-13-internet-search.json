@@ -1,0 +1,802 @@
+{
+ "id": "finals-iths-lecture-13",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 13 – Internet Search",
+ "formSize": 46,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT13-001",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does searching the internet for health-related literature involve?",
+    "options": [
+     "Finding reliable scientific information such as research articles and clinical guidelines",
+     "Finding popular opinions such as forum posts and social media comments on health",
+     "Finding personal records such as patient files, prescriptions, and hospital billing statements",
+     "Finding advertising material such as drug promotions and sponsored health websites"
+    ],
+    "correct": 0,
+    "explain": "It involves finding reliable scientific information such as research articles, clinical guidelines, systematic reviews, and medical reports."
+   },
+   {
+    "id": "FN-IT13-002",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which set lists the reliable scientific information sought in health-related literature?",
+    "options": [
+     "Research articles, sponsored adverts, systematic reviews, and medical reports",
+     "Research articles, clinical guidelines, systematic reviews, and medical reports",
+     "Research articles, clinical guidelines, health news blogs, and medical reports",
+     "Forum posts, clinical guidelines, systematic reviews, and medical reports"
+    ],
+    "correct": 1,
+    "explain": "Health-related literature includes research articles, clinical guidelines, systematic reviews, and medical reports."
+   },
+   {
+    "id": "FN-IT13-003",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does effective searching help students and healthcare professionals find?",
+    "options": [
+     "Free and sponsored adverts",
+     "Quick and popular opinions",
+     "Accurate and relevant evidence",
+     "Short and simplified summaries"
+    ],
+    "correct": 2,
+    "explain": "Effective searching helps students and healthcare professionals find accurate and relevant evidence."
+   },
+   {
+    "id": "FN-IT13-004",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Why are search methods used by search tools?",
+    "options": [
+     "To store the user's search history on the National Library of Medicine site",
+     "To increase the number of advertisements shown beside the search results",
+     "To translate every search result into the user's own language",
+     "To increase the effectiveness and efficiency of internet searches"
+    ],
+    "correct": 3,
+    "explain": "Search methods are used by search tools to increase the effectiveness and efficiency of internet searches."
+   },
+   {
+    "id": "FN-IT13-005",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which set lists the five internet search methods?",
+    "options": [
+     "Keyword, phrase, Boolean, truncation, and field searching",
+     "Keyword, image, Boolean, truncation, and field searching",
+     "Keyword, phrase, Boolean, truncation, and voice searching",
+     "Keyword, phrase, Boolean, translation, and field searching"
+    ],
+    "correct": 0,
+    "explain": "The five search methods are basic or keyword searching, phrase searching, Boolean searching, truncation, and field searching."
+   },
+   {
+    "id": "FN-IT13-006",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does the basic or keyword search method use?",
+    "options": [
+     "A phrase placed inside quotation marks",
+     "Important words related to the topic",
+     "A word root followed by an asterisk",
+     "A complete question typed in full"
+    ],
+    "correct": 1,
+    "explain": "Keyword searching uses important words related to the topic instead of a complete question. Quotation marks belong to phrase searching, and the asterisk to truncation."
+   },
+   {
+    "id": "FN-IT13-007",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which keyword search fits the question 'What are the effects of exercise on diabetes?'",
+    "options": [
+     "\"effects of exercise on diabetes\"",
+     "What are the effects of exercise on diabetes?",
+     "exercise diabetes",
+     "exercise NOT diabetes"
+    ],
+    "correct": 2,
+    "explain": "A keyword search enters the important words, exercise diabetes, instead of the complete question."
+   },
+   {
+    "id": "FN-IT13-008",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "How does phrase searching find an exact phrase?",
+    "options": [
+     "By placing the phrase in round brackets",
+     "By adding an asterisk after the phrase",
+     "By typing the phrase in uppercase letters",
+     "By placing the phrase in quotation marks"
+    ],
+    "correct": 3,
+    "explain": "Phrase searching puts the phrase in quotation marks, as in \"health literacy\". Brackets are used for nesting and the asterisk for truncation."
+   },
+   {
+    "id": "FN-IT13-009",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which search is an example of phrase searching?",
+    "options": [
+     "\"health literacy\"",
+     "health AND literacy",
+     "health*",
+     "health literacy"
+    ],
+    "correct": 0,
+    "explain": "\"health literacy\" in quotation marks searches for the exact phrase, which can reduce unrelated search results."
+   },
+   {
+    "id": "FN-IT13-010",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What benefit of phrase searching is described?",
+    "options": [
+     "It can include synonyms of the phrase",
+     "It can reduce unrelated search results",
+     "It can target the author field",
+     "It can retrieve the other forms of a word"
+    ],
+    "correct": 1,
+    "explain": "Searching for an exact phrase in quotation marks can reduce unrelated search results."
+   },
+   {
+    "id": "FN-IT13-011",
+    "type": "stepped",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "A search combines keywords with logical operators to refine the results.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which search method is this?",
+      "options": [
+       "Phrase searching",
+       "Truncation searching",
+       "Boolean searching",
+       "Field searching"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "Which set lists the operators used in Boolean searching?",
+      "options": [
+       "PLUS, OR, NOT",
+       "AND, WITH, NOT",
+       "AND, OR, NEAR",
+       "AND, OR, NOT"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "3",
+      "prompt": "What do Boolean operators let users do with their searches?",
+      "options": [
+       "Broaden or narrow them",
+       "Translate or summarise them",
+       "Sort or rank them",
+       "Save or print them"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Boolean searching uses the logical operators AND, OR and NOT to combine keywords and refine results, so users can broaden or narrow their searches."
+   },
+   {
+    "id": "FN-IT13-012",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Where does Boolean searching make it easier to find specific information?",
+    "options": [
+     "Email inboxes, chat messages, and social media posts",
+     "Databases, search engines, and other online resources",
+     "Word documents, spreadsheets, and presentation files",
+     "Printed journals, library shelves, and paper catalogues"
+    ],
+    "correct": 1,
+    "explain": "Boolean searching makes it easier to find specific information within databases, search engines, and other online resources."
+   },
+   {
+    "id": "FN-IT13-013",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What do Boolean operators help do with search terms?",
+    "options": [
+     "Underline or highlight them",
+     "Translate or define them",
+     "Combine or exclude them",
+     "Shorten or abbreviate them"
+    ],
+    "correct": 2,
+    "explain": "Boolean operators help combine or exclude search terms."
+   },
+   {
+    "id": "FN-IT13-014",
+    "type": "matching",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Link each Boolean operator to its effect on a search.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "OR"
+     },
+     {
+      "id": "2",
+      "text": "NOT"
+     },
+     {
+      "id": "3",
+      "text": "AND"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Broadens the search and includes synonyms"
+     },
+     {
+      "id": "B",
+      "text": "Narrows the search by excluding terms"
+     },
+     {
+      "id": "C",
+      "text": "Retrieves citations that contain every term"
+     },
+     {
+      "id": "D",
+      "text": "Finds different forms of a word"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "OR broadens a search and includes synonyms, NOT narrows it by excluding terms, and AND retrieves citations that contain every search term. Finding word forms is truncation."
+   },
+   {
+    "id": "FN-IT13-015",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which Boolean operator broadens a concept to include synonyms?",
+    "options": [
+     "AND",
+     "NEAR",
+     "NOT",
+     "OR"
+    ],
+    "correct": 3,
+    "explain": "OR broadens a concept and includes synonyms, as in kidney disease OR renal diseases."
+   },
+   {
+    "id": "FN-IT13-016",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does the search kidney disease OR renal diseases retrieve?",
+    "options": [
+     "Citations using either or both terms",
+     "Citations using both terms together",
+     "Citations using the first term without the second",
+     "Citations using the exact phrase kidney disease"
+    ],
+    "correct": 0,
+    "explain": "OR retrieves citations that use either or both terms, which expands the search."
+   },
+   {
+    "id": "FN-IT13-017",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "When using NOT, what are you telling the database?",
+    "options": [
+     "You want the second term but not the first",
+     "You want the first term but not the second",
+     "You want either term or both terms",
+     "You want both terms in every citation"
+    ],
+    "correct": 1,
+    "explain": "NOT tells the database you want information related to the first term but not the second, as in arthritis NOT letter."
+   },
+   {
+    "id": "FN-IT13-018",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which search narrows results by excluding a term?",
+    "options": [
+     "arthritis AND letter",
+     "arthritis OR letter",
+     "arthritis NOT letter",
+     "arthritis letter*"
+    ],
+    "correct": 2,
+    "explain": "arthritis NOT letter excludes the term letter, narrowing the search."
+   },
+   {
+    "id": "FN-IT13-019",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does the search salmonella AND hamburger retrieve?",
+    "options": [
+     "Every record with either of the terms",
+     "Records with the exact phrase salmonella hamburger",
+     "Records with salmonella but not hamburger",
+     "The overlap where both terms appear"
+    ],
+    "correct": 3,
+    "explain": "AND retrieves a set in which each citation contains all search terms, so salmonella AND hamburger returns the overlap where both terms appear."
+   },
+   {
+    "id": "FN-IT13-020",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "In the search teenagers OR adolescents, which records are retrieved?",
+    "options": [
+     "Records with teenagers, adolescents, or both",
+     "Records with both teenagers and adolescents",
+     "Records with teenagers but not adolescents",
+     "Records with the exact phrase teenagers adolescents"
+    ],
+    "correct": 0,
+    "explain": "OR retrieves records that contain either term or both, so teenagers OR adolescents covers both circles of the diagram."
+   },
+   {
+    "id": "FN-IT13-021",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "In the search Psychology NOT Developmental, which records are retrieved?",
+    "options": [
+     "Records with both Psychology and Developmental",
+     "Psychology records without the term Developmental",
+     "Developmental records without the term Psychology",
+     "Records with Psychology, Developmental, or both"
+    ],
+    "correct": 1,
+    "explain": "NOT keeps records related to the first term, Psychology, and removes those that also mention Developmental."
+   },
+   {
+    "id": "FN-IT13-022",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does nesting do when several Boolean operators are used?",
+    "options": [
+     "Specifies which database fields are searched last",
+     "Specifies which results are sorted by publication date",
+     "Specifies which terms are evaluated together first",
+     "Specifies which word forms the asterisk retrieves"
+    ],
+    "correct": 2,
+    "explain": "When several Boolean operators are used, nesting specifies which terms should be evaluated together first."
+   },
+   {
+    "id": "FN-IT13-023",
+    "type": "stepped",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "A student searches (AI OR robotics) AND \"university library\".",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which technique groups AI OR robotics in brackets?",
+      "options": [
+       "Field searching",
+       "Truncation",
+       "Keyword searching",
+       "Nesting"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "2",
+      "prompt": "Which results does (AI OR robotics) AND \"university library\" return?",
+      "options": [
+       "Results with AI or robotics that also mention university library",
+       "Results with AI or robotics whether or not they mention university library",
+       "Results with AI and robotics that never mention university library",
+       "Results with university library that leave out AI and robotics"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Nesting puts AI OR robotics in brackets so it is evaluated first. The search returns results that include either AI or robotics and also mention \"university library\"."
+   },
+   {
+    "id": "FN-IT13-024",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does truncation help find?",
+    "options": [
+     "Publications by one author",
+     "Different forms of a word",
+     "Synonyms of a concept",
+     "An exact phrase in order"
+    ],
+    "correct": 1,
+    "explain": "Truncation helps find different forms of a word, depending on the database. Exact phrases use quotation marks, synonyms use OR, and authors use field searching."
+   },
+   {
+    "id": "FN-IT13-025",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which terms may the truncated search educat* retrieve?",
+    "options": [
+     "Education, educational, and teaching",
+     "Learning, educational, and educated",
+     "Education, educational, and educating",
+     "Education, school, and educating"
+    ],
+    "correct": 2,
+    "explain": "educat* may retrieve education, educational and educating, which are forms of the same word."
+   },
+   {
+    "id": "FN-IT13-026",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which statement about truncation is true?",
+    "options": [
+     "The exact symbol is a quotation mark in every search database.",
+     "Truncation excludes a second term from the search results.",
+     "Truncation works by typing the word in uppercase letters.",
+     "The exact symbol and behaviour depend on the search database."
+    ],
+    "correct": 3,
+    "explain": "The exact truncation symbol and its behaviour depend on the search database."
+   },
+   {
+    "id": "FN-IT13-027",
+    "type": "saq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Type the truncated search shown for finding education, educational and educating.",
+    "answer": "educat*",
+    "accept": [],
+    "explain": "educat* uses the asterisk after the word root, so it may retrieve education, educational and educating."
+   },
+   {
+    "id": "FN-IT13-028",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does field searching target?",
+    "options": [
+     "Specific fields in a database such as author, title, and abstract",
+     "Specific forms of a word such as education, educational, and educating",
+     "Specific phrases placed inside quotation marks such as health literacy",
+     "Specific synonyms joined with OR such as kidney disease and renal diseases"
+    ],
+    "correct": 0,
+    "explain": "Field searching targets specific fields in a database, such as author, title and abstract, to narrow down results."
+   },
+   {
+    "id": "FN-IT13-029",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What can the search Smith J AND diabetes help locate?",
+    "options": [
+     "Articles that leave out the term diabetes",
+     "Publications by a particular researcher",
+     "Other forms of the word diabetes",
+     "Synonyms for the word diabetes"
+    ],
+    "correct": 1,
+    "explain": "Smith J AND diabetes targets the author field, which helps locate publications by a particular researcher."
+   },
+   {
+    "id": "FN-IT13-030",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which search uses a field to find articles on a topic?",
+    "options": [
+     "\"quantum physics\"",
+     "quantum* physics*",
+     "SUBJECT: quantum physics",
+     "quantum OR physics"
+    ],
+    "correct": 2,
+    "explain": "SUBJECT: quantum physics targets the subject field to find articles on that topic."
+   },
+   {
+    "id": "FN-IT13-031",
+    "type": "multi",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which of these are tips for effective searching? Select all that apply.",
+    "options": [
+     "Use truncation for word variations",
+     "Evaluate your results",
+     "Define your topic clearly",
+     "Use the first result without checking it",
+     "Brainstorm keywords and related terms",
+     "Type the complete question as one search"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "explain": "The tips are to define your topic clearly, brainstorm keywords and related terms, use Boolean operators, phrase searching and truncation, consider advanced search features, and evaluate your results."
+   },
+   {
+    "id": "FN-IT13-032",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which tip for effective searching comes after running the search?",
+    "options": [
+     "Brainstorm keywords",
+     "Use phrase searching",
+     "Define your topic clearly",
+     "Evaluate your results"
+    ],
+    "correct": 3,
+    "explain": "Evaluating your results is the final tip, after defining the topic, brainstorming keywords and using the search techniques."
+   },
+   {
+    "id": "FN-IT13-033",
+    "type": "stepped",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "This free resource gives access to MEDLINE.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which resource is it?",
+      "options": [
+       "PubMed",
+       "MedlinePlus",
+       "MeSH",
+       "WebMD"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "What is MEDLINE, which PubMed provides access to?",
+      "options": [
+       "The NLM list of subject vocabulary terms",
+       "The NLM database of citations and abstracts",
+       "The NIH website for patients and their families",
+       "An American online health news publisher"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "3",
+      "prompt": "Which set lists fields covered by MEDLINE?",
+      "options": [
+       "Medicine, nursing, dentistry, and quantum physics",
+       "Medicine, law, dentistry, and veterinary medicine",
+       "Medicine, nursing, dentistry, and veterinary medicine",
+       "Engineering, nursing, dentistry, and veterinary medicine"
+      ],
+      "correct": 2
+     }
+    ],
+    "explain": "PubMed is a free resource that provides access to MEDLINE, the National Library of Medicine database of citations and abstracts. MEDLINE covers medicine, nursing, dentistry, veterinary medicine, health care systems, and preclinical sciences."
+   },
+   {
+    "id": "FN-IT13-034",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "How must Boolean operators be entered in PubMed?",
+    "options": [
+     "Inside quotation marks",
+     "Followed by an asterisk",
+     "In lowercase letters",
+     "In uppercase letters"
+    ],
+    "correct": 3,
+    "explain": "In PubMed, the Boolean operators AND, OR and NOT must be entered in uppercase letters."
+   },
+   {
+    "id": "FN-IT13-035",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What do filters in PubMed do?",
+    "options": [
+     "Narrow your search results",
+     "Store your search for later",
+     "Translate your search results",
+     "Broaden your search with synonyms"
+    ],
+    "correct": 0,
+    "explain": "Filters are used in PubMed to narrow your search results."
+   },
+   {
+    "id": "FN-IT13-036",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which set lists filters available in PubMed?",
+    "options": [
+     "Publication date, text availability, article type, and journal price",
+     "Publication date, text availability, article type, and species",
+     "Publication date, journal colour, article type, and species",
+     "Author photo, text availability, article type, and species"
+    ],
+    "correct": 1,
+    "explain": "PubMed filters include publication date, text availability, article attribute, article type, article language, species, sex, ages and other."
+   },
+   {
+    "id": "FN-IT13-037",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Besides species and sex, which PubMed filter concerns the people or animals studied?",
+    "options": [
+     "Article language",
+     "Text availability",
+     "Ages",
+     "Publication date"
+    ],
+    "correct": 2,
+    "explain": "PubMed filters include species, sex and ages, alongside publication date, text availability, article attribute, article type and article language."
+   },
+   {
+    "id": "FN-IT13-038",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Who is MedlinePlus mainly for?",
+    "options": [
+     "Doctors and pharmacy suppliers",
+     "Librarians and database indexers",
+     "Researchers and their journal editors",
+     "Patients and their families and friends"
+    ],
+    "correct": 3,
+    "explain": "MedlinePlus is the National Institutes of Health's website for patients and their families and friends."
+   },
+   {
+    "id": "FN-IT13-039",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which organisation produces MedlinePlus?",
+    "options": [
+     "The National Library of Medicine",
+     "The World Health Organization",
+     "The Saudi Digital Library",
+     "An American health news corporation"
+    ],
+    "correct": 0,
+    "explain": "MedlinePlus is produced by the National Library of Medicine, the world's largest medical library."
+   },
+   {
+    "id": "FN-IT13-040",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which statement describes MedlinePlus information?",
+    "options": [
+     "Archived, out-of-date, and paid, in language for librarians",
+     "Reliable, up-to-date, and free, in language you can understand",
+     "Technical, research-level, and paid, in language for specialists",
+     "Sponsored, advertising-based, and free, in language for buyers"
+    ],
+    "correct": 1,
+    "explain": "MedlinePlus offers reliable, up-to-date health information about diseases, conditions and wellness, in language you can understand, anytime, anywhere, for free."
+   },
+   {
+    "id": "FN-IT13-041",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What is WebMD known primarily as?",
+    "options": [
+     "A free database of citations and abstracts",
+     "A government website for patients and their families",
+     "An online publisher of health news and information",
+     "An authority list of medical vocabulary terms"
+    ],
+    "correct": 2,
+    "explain": "WebMD is an American corporation known primarily as an online publisher of news and information about human health and well-being."
+   },
+   {
+    "id": "FN-IT13-042",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Which statement about WebMD is true?",
+    "options": [
+     "It is produced by the world's largest medical library.",
+     "It is the database of citations behind every MEDLINE search.",
+     "It is the vocabulary used to index journal articles.",
+     "It is one of the top healthcare websites by unique visitors."
+    ],
+    "correct": 3,
+    "explain": "WebMD includes information about drugs and is one of the top healthcare websites by unique visitors."
+   },
+   {
+    "id": "FN-IT13-043",
+    "type": "matching",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "Link each resource to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "PubMed"
+     },
+     {
+      "id": "2",
+      "text": "MedlinePlus"
+     },
+     {
+      "id": "3",
+      "text": "WebMD"
+     },
+     {
+      "id": "4",
+      "text": "MeSH"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Free access to MEDLINE citations and abstracts"
+     },
+     {
+      "id": "B",
+      "text": "NIH website for patients and their families"
+     },
+     {
+      "id": "C",
+      "text": "American online publisher of health news"
+     },
+     {
+      "id": "D",
+      "text": "Vocabulary used to index biomedical literature"
+     },
+     {
+      "id": "E",
+      "text": "Database for finding different word forms"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "PubMed gives free access to MEDLINE, MedlinePlus is the NIH website for patients and families, WebMD is an American online health publisher, and MeSH is the NLM vocabulary for indexing."
+   },
+   {
+    "id": "FN-IT13-044",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What does MeSH stand for?",
+    "options": [
+     "Medical Subject Headings",
+     "Medicine Subject Hierarchy",
+     "Medical Search Headings",
+     "Medical Science Headlines"
+    ],
+    "correct": 0,
+    "explain": "MeSH is the acronym for Medical Subject Headings."
+   },
+   {
+    "id": "FN-IT13-045",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What is MeSH at the National Library of Medicine?",
+    "options": [
+     "The free search engine for MEDLINE citations and abstracts",
+     "The authority list of vocabulary terms for subject analysis",
+     "The website of health information for patients and families",
+     "The filter list for narrowing search results by article type"
+    ],
+    "correct": 1,
+    "explain": "MeSH is the authority list of vocabulary terms used for subject analysis of biomedical literature at the NLM."
+   },
+   {
+    "id": "FN-IT13-046",
+    "type": "mcq",
+    "cat": "Methods of Internet Search in Health-Related Literature",
+    "q": "What is MeSH vocabulary used for?",
+    "options": [
+     "Translating patient leaflets into easy everyday language",
+     "Truncating search terms to find the different forms of a word",
+     "Indexing journal articles and cataloguing books and audiovisuals",
+     "Publishing health news and drug information for visitors"
+    ],
+    "correct": 2,
+    "explain": "MeSH vocabulary is used for indexing journal articles for MEDLINE and for cataloguing books and audiovisuals."
+   }
+  ]
+ }
+}

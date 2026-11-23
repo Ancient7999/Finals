@@ -1,0 +1,1474 @@
+{
+ "id": "finals-iths-lecture-07",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 7 – Introduction to MS-PowerPoint",
+ "formSize": 59,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT07-001",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What is Microsoft PowerPoint?",
+    "options": [
+     "Presentation software",
+     "Spreadsheet software",
+     "Word processing software",
+     "Database software"
+    ],
+    "correct": 0,
+    "explain": "Microsoft PowerPoint is presentation software for slide-based presentations. Spreadsheet software, word processing software, and database software are not presentation software."
+   },
+   {
+    "id": "FN-IT07-002",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "PowerPoint is used to create and deliver presentations for which purposes?",
+    "options": [
+     "Video editing, graphic design, animation, and rendering purposes",
+     "Educational, business, academic, and professional purposes",
+     "Accounting, payroll, inventory, auditing, and taxation purposes",
+     "Gaming, streaming, social media, and influencer marketing purposes"
+    ],
+    "correct": 1,
+    "explain": "PowerPoint is used for educational, business, academic, and professional purposes. The other options are not listed purposes."
+   },
+   {
+    "id": "FN-IT07-003",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each presentation element to its role.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Text"
+     },
+     {
+      "id": "2",
+      "text": "Images"
+     },
+     {
+      "id": "3",
+      "text": "Tables"
+     },
+     {
+      "id": "4",
+      "text": "Charts"
+     },
+     {
+      "id": "5",
+      "text": "SmartArt"
+     },
+     {
+      "id": "6",
+      "text": "Audio, video, animations, transitions"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Supplies words"
+     },
+     {
+      "id": "B",
+      "text": "Supplies pictures"
+     },
+     {
+      "id": "C",
+      "text": "Organizes rows and columns"
+     },
+     {
+      "id": "D",
+      "text": "Compares values"
+     },
+     {
+      "id": "E",
+      "text": "Represents information visually"
+     },
+     {
+      "id": "F",
+      "text": "Adds media and motion"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Text supplies words. Images supply pictures. Tables organize rows and columns. Charts compare values. SmartArt represents information visually. Audio, video, animations, and transitions add media and motion."
+   },
+   {
+    "id": "FN-IT07-004",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which actions can users easily perform on slides in PowerPoint?",
+    "options": [
+     "Compile, boot, partition, or format drives",
+     "Calculate, audit, reconcile, or post ledgers",
+     "Add, delete, or modify slides",
+     "Encode, render, composite, or mix video"
+    ],
+    "correct": 2,
+    "explain": "Users can easily add, delete, or modify slides in PowerPoint. The other options are not listed slide actions."
+   },
+   {
+    "id": "FN-IT07-005",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which feature represents information visually?",
+    "options": [
+     "Linking slides to external files",
+     "Applying sound effects and animations",
+     "Setting timings for the slideshow",
+     "Adding dynamic SmartArt objects"
+    ],
+    "correct": 3,
+    "explain": "Dynamic SmartArt objects represent information visually. Timings control the slideshow, linking connects slides or external files, and sound effects and animations add audio or motion."
+   },
+   {
+    "id": "FN-IT07-006",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which pair of media types can be inserted into PowerPoint slides?",
+    "options": [
+     "Audio clips and video clips",
+     "Live web servers and printer queues",
+     "Executable files and device drivers",
+     "Database records and spreadsheet formulas"
+    ],
+    "correct": 0,
+    "explain": "PowerPoint slides can contain audio clips and video clips. The other options are not listed media types."
+   },
+   {
+    "id": "FN-IT07-007",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which effects can be added to PowerPoint slides?",
+    "options": [
+     "Firmware updates and driver commands",
+     "Sound effects and slide animations",
+     "Spreadsheet formulas and ledger totals",
+     "Live sensor readings and telemetry"
+    ],
+    "correct": 1,
+    "explain": "PowerPoint supports sound effects and animations. The other options are not listed slide effects."
+   },
+   {
+    "id": "FN-IT07-008",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "In PowerPoint, what does the linking feature connect?",
+    "options": [
+     "Themes",
+     "Fonts",
+     "Slides",
+     "Fills"
+    ],
+    "correct": 2,
+    "explain": "The linking feature connects slides to each other or to external files. Themes, fonts, and fills are design settings, not link targets."
+   },
+   {
+    "id": "FN-IT07-009",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each PowerPoint feature to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Deck changes"
+     },
+     {
+      "id": "2",
+      "text": "SmartArt objects"
+     },
+     {
+      "id": "3",
+      "text": "Moving pictures"
+     },
+     {
+      "id": "4",
+      "text": "Audio motion"
+     },
+     {
+      "id": "5",
+      "text": "Cross references"
+     },
+     {
+      "id": "6",
+      "text": "Playback pacing"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Add, delete, or modify slides"
+     },
+     {
+      "id": "B",
+      "text": "Represent information visually"
+     },
+     {
+      "id": "C",
+      "text": "Add video clips to slides"
+     },
+     {
+      "id": "D",
+      "text": "Add sound effects and animations"
+     },
+     {
+      "id": "E",
+      "text": "Link slides to each other or external files"
+     },
+     {
+      "id": "F",
+      "text": "Set timings for the slideshow"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Deck changes match adding, deleting, or modifying slides. SmartArt objects match visual representation. Moving pictures match video clips. Audio motion matches sound effects and animations. Cross references match linking slides or files. Playback pacing matches slideshow timings."
+   },
+   {
+    "id": "FN-IT07-010",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which practice should a good PowerPoint presentation follow?",
+    "options": [
+     "Mix many decorative font families",
+     "Pack each slide with long paragraphs",
+     "Animate every object on the slide",
+     "Use short and clear points"
+    ],
+    "correct": 3,
+    "explain": "A good presentation uses short and clear points. The other options describe overcrowding, inconsistent fonts, and excessive animation."
+   },
+   {
+    "id": "FN-IT07-011",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What should be avoided on PowerPoint slides?",
+    "options": [
+     "Overcrowding slides with text",
+     "Maintaining consistent formatting",
+     "Using readable fonts",
+     "Checking spelling and grammar"
+    ],
+    "correct": 0,
+    "explain": "Overcrowding slides with text should be avoided. Using readable fonts, maintaining consistent formatting, and checking spelling and grammar are recommended practices."
+   },
+   {
+    "id": "FN-IT07-012",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each good presentation practice to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Message length"
+     },
+     {
+      "id": "2",
+      "text": "Density"
+     },
+     {
+      "id": "3",
+      "text": "Type clarity"
+     },
+     {
+      "id": "4",
+      "text": "Uniform appearance"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Use short and clear points"
+     },
+     {
+      "id": "B",
+      "text": "Avoid overcrowding slides with text"
+     },
+     {
+      "id": "C",
+      "text": "Use readable fonts"
+     },
+     {
+      "id": "D",
+      "text": "Maintain consistent formatting"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Message length matches short and clear points. Density matches avoiding overcrowded slides. Type clarity matches readable fonts. Uniform appearance matches consistent formatting."
+   },
+   {
+    "id": "FN-IT07-013",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each PowerPoint interface component to its function.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Title Bar"
+     },
+     {
+      "id": "2",
+      "text": "Quick Access Toolbar"
+     },
+     {
+      "id": "3",
+      "text": "Ribbon"
+     },
+     {
+      "id": "4",
+      "text": "Slides/Thumbnail Pane"
+     },
+     {
+      "id": "5",
+      "text": "Slide Area"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Displays the presentation name"
+     },
+     {
+      "id": "B",
+      "text": "Contains frequently used commands"
+     },
+     {
+      "id": "C",
+      "text": "Contains PowerPoint tools and commands"
+     },
+     {
+      "id": "D",
+      "text": "Shows miniature previews"
+     },
+     {
+      "id": "E",
+      "text": "Provides the editing workspace"
+     },
+     {
+      "id": "F",
+      "text": "Adjusts the display size"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Title Bar displays the presentation name. Quick Access Toolbar contains frequently used commands. Ribbon contains PowerPoint tools and commands. Slides/Thumbnail Pane shows miniature previews. Slide Area provides the editing workspace. Adjusts the display size belongs to Zoom Control."
+   },
+   {
+    "id": "FN-IT07-014",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each remaining interface component to its function.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Notes Pane"
+     },
+     {
+      "id": "2",
+      "text": "Status Bar"
+     },
+     {
+      "id": "3",
+      "text": "View Buttons"
+     },
+     {
+      "id": "4",
+      "text": "Zoom Control"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Adds presenter reminders"
+     },
+     {
+      "id": "B",
+      "text": "Displays presentation information"
+     },
+     {
+      "id": "C",
+      "text": "Changes the display mode"
+     },
+     {
+      "id": "D",
+      "text": "Increases or decreases display size"
+     },
+     {
+      "id": "E",
+      "text": "Opens the Layout gallery"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Notes Pane adds presenter reminders. Status Bar displays presentation information. View Buttons change the display mode. Zoom Control increases or decreases display size. Opens the Layout gallery belongs to Home → Layout."
+   },
+   {
+    "id": "FN-IT07-015",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What are PowerPoint presentations made up of?",
+    "options": [
+     "A linked spreadsheet workbook",
+     "A series of presentation slides",
+     "A sequence of decoded video frames",
+     "A single continuous document page"
+    ],
+    "correct": 1,
+    "explain": "PowerPoint presentations are made up of a series of slides. The other options are not PowerPoint presentation structures."
+   },
+   {
+    "id": "FN-IT07-016",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Slides can contain which types of content?",
+    "options": [
+     "Codecs, timelines, and renders",
+     "Ledgers, invoices, and taxes",
+     "Text, pictures, and charts",
+     "Macros, drivers, and firmware"
+    ],
+    "correct": 2,
+    "explain": "Slides can contain text, pictures, and charts. The other options are not listed slide content types."
+   },
+   {
+    "id": "FN-IT07-017",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What do slide layouts determine?",
+    "options": [
+     "The way the total slide count is limited",
+     "The way the saved presentation file size grows",
+     "The way printer output pages are arranged",
+     "The way content is arranged on a slide"
+    ],
+    "correct": 3,
+    "explain": "Slide layouts determine how content is arranged on a slide. The other options are not determined by slide layouts."
+   },
+   {
+    "id": "FN-IT07-018",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Match each slide layout to its typical use.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Title Slide"
+     },
+     {
+      "id": "2",
+      "text": "Title and Content"
+     },
+     {
+      "id": "3",
+      "text": "Two Content"
+     },
+     {
+      "id": "4",
+      "text": "Section Header"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Opens the presentation with the main heading"
+     },
+     {
+      "id": "B",
+      "text": "Shows a heading above one body area"
+     },
+     {
+      "id": "C",
+      "text": "Places adjacent body areas beside each other"
+     },
+     {
+      "id": "D",
+      "text": "Marks the start of a major division"
+     },
+     {
+      "id": "E",
+      "text": "Displays the current zoom percentage value"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Title Slide opens the presentation with the main heading. Title and Content shows a heading above one body area. Two Content places adjacent body areas beside each other. Section Header marks the start of a major division. Displays the current zoom percentage value belongs to Zoom Control."
+   },
+   {
+    "id": "FN-IT07-019",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each slide layout to its placeholder pattern.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Title Slide"
+     },
+     {
+      "id": "2",
+      "text": "Title and Content"
+     },
+     {
+      "id": "3",
+      "text": "Two Content"
+     },
+     {
+      "id": "4",
+      "text": "Blank"
+     },
+     {
+      "id": "5",
+      "text": "Section Header"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Opening heading and secondary text"
+     },
+     {
+      "id": "B",
+      "text": "Heading above one body area"
+     },
+     {
+      "id": "C",
+      "text": "Adjacent body areas beside each other"
+     },
+     {
+      "id": "D",
+      "text": "No preset body boxes"
+     },
+     {
+      "id": "E",
+      "text": "Major division marker"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Title Slide uses opening heading and secondary text. Title and Content uses one body area. Two Content uses adjacent body areas. Blank has no preset body boxes. Section Header is a major division marker."
+   },
+   {
+    "id": "FN-IT07-020",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Where is the path to change slide layouts?",
+    "options": [
+     "Home → Layout",
+     "Insert → SmartArt",
+     "View → Show",
+     "Design → Themes"
+    ],
+    "correct": 0,
+    "explain": "The path to layouts is Home → Layout. Design → Themes applies themes, Insert → SmartArt inserts SmartArt graphics, and View → Show controls rulers, guides, and gridlines."
+   },
+   {
+    "id": "FN-IT07-021",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which tools help align objects on slides?",
+    "options": [
+     "Quick Access Toolbar, Title Bar, and Slide Area",
+     "Ruler, guides, and gridlines",
+     "Notes Pane, Zoom Control, and View Buttons",
+     "Title Bar, Ribbon, and Status Bar"
+    ],
+    "correct": 1,
+    "explain": "The Ruler, guides, and gridlines help align objects on slides. The other options are not alignment tools."
+   },
+   {
+    "id": "FN-IT07-022",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How are the Ruler, guides, and gridlines shown or hidden?",
+    "options": [
+     "Press the F5 key to start the slide show",
+     "Right-click a slide thumbnail and choose Duplicate Slide",
+     "Use the View tab Show group check boxes",
+     "Open the Design tab and select the Themes gallery"
+    ],
+    "correct": 2,
+    "explain": "The Ruler, guides, and gridlines are shown or hidden by using check boxes in the Show group on the View tab. The other options duplicate slides, start a show, or change themes."
+   },
+   {
+    "id": "FN-IT07-023",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What is a theme in PowerPoint?",
+    "options": [
+     "A rehearsed timing sequence for slides",
+     "A fixed monochrome background color",
+     "A stored set of speaker notes",
+     "Predefined colors, fonts, and effects"
+    ],
+    "correct": 3,
+    "explain": "A theme is a predefined combination of colors, fonts, and effects. A fixed background color is a fill, speaker notes store presenter reminders, and timings control a slideshow."
+   },
+   {
+    "id": "FN-IT07-024",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What else can different themes change?",
+    "options": [
+     "Layouts and placeholder arrangement",
+     "The total number of slides in the deck",
+     "The keyboard shortcut map for commands",
+     "The saved file format of the presentation"
+    ],
+    "correct": 0,
+    "explain": "Different themes can change layouts and placeholder arrangement. The other options are not theme effects."
+   },
+   {
+    "id": "FN-IT07-025",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Where is the path to apply themes?",
+    "options": [
+     "Insert → SmartArt",
+     "Design → Themes",
+     "View → Show",
+     "Home → Layout"
+    ],
+    "correct": 1,
+    "explain": "The path to themes is Design → Themes. Home → Layout changes slide layouts, Insert → SmartArt inserts SmartArt graphics, and View → Show controls rulers, guides, and gridlines."
+   },
+   {
+    "id": "FN-IT07-026",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What is the default background for all slides?",
+    "options": [
+     "Solid background",
+     "Picture background",
+     "White background",
+     "Gradient background"
+    ],
+    "correct": 2,
+    "explain": "The default background is a white background. Solid, gradient, pattern, and picture are background fill types, not the default."
+   },
+   {
+    "id": "FN-IT07-027",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which fill types can slide backgrounds have?",
+    "options": [
+     "Solid, gradient, timing, or picture",
+     "Solid, theme, pattern, or picture",
+     "Solid, gradient, pattern, or animation",
+     "Solid, gradient, pattern, or picture"
+    ],
+    "correct": 3,
+    "explain": "Backgrounds can have solid, gradient, pattern, or picture fill. Theme, timing, and animation are not background fill types."
+   },
+   {
+    "id": "FN-IT07-028",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What does the Slide Navigation pane allow users to do?",
+    "options": [
+     "Duplicate, rearrange, and delete slides",
+     "Resize, rotate, and crop selected pictures",
+     "Record, narrate, and time slide shows",
+     "Spell check, translate, and print presentation decks"
+    ],
+    "correct": 0,
+    "explain": "The Slide Navigation pane allows users to duplicate, rearrange, and delete slides. The other options are not Slide Navigation pane actions."
+   },
+   {
+    "id": "FN-IT07-029",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How is a slide duplicated?",
+    "options": [
+     "Press the Delete key to remove selected content",
+     "Right-click a slide and choose Duplicate Slide",
+     "Drag a slide thumbnail to a new position",
+     "Press the F5 key to start the slide show"
+    ],
+    "correct": 1,
+    "explain": "A slide is duplicated by right-clicking it and choosing Duplicate Slide. The other options do not duplicate a slide."
+   },
+   {
+    "id": "FN-IT07-030",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How are slides moved to change their order?",
+    "options": [
+     "Open the Design tab and choose the Themes gallery",
+     "Press Delete or Backspace on the keyboard",
+     "Click, hold, and drag in the navigation pane",
+     "Right-click a slide and choose Duplicate Slide"
+    ],
+    "correct": 2,
+    "explain": "Slides are moved by clicking, holding, and dragging in the Slide Navigation pane. The other options do not change slide order."
+   },
+   {
+    "id": "FN-IT07-031",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How is a slide deleted?",
+    "options": [
+     "Right-click a slide and choose Duplicate Slide",
+     "Drag a slide thumbnail to a new position",
+     "Press the Esc key while presenting a slide show",
+     "Select a slide and press Delete or Backspace"
+    ],
+    "correct": 3,
+    "explain": "A slide is deleted by selecting it and pressing Delete or Backspace. The other options do not delete a slide."
+   },
+   {
+    "id": "FN-IT07-032",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Where are the slide view commands located?",
+    "options": [
+     "Bottom-right corner of the PowerPoint window",
+     "The lower notes pane beneath the current slide area",
+     "Quick Access Toolbar above the Ribbon",
+     "Top title area of the application window"
+    ],
+    "correct": 0,
+    "explain": "The slide view commands are located in the bottom-right of the PowerPoint window. The other options are not the slide view command location."
+   },
+   {
+    "id": "FN-IT07-033",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What is Normal View used for?",
+    "options": [
+     "Arrange thumbnail slides for reordering",
+     "Create, edit, and move slides",
+     "Preview the deck with navigation buttons",
+     "Run the show from the current slide"
+    ],
+    "correct": 1,
+    "explain": "Normal View is the default view for creating, editing, and moving slides. The other options are not Normal View uses."
+   },
+   {
+    "id": "FN-IT07-034",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What does Slide Sorter view show?",
+    "options": [
+     "A window-filling preview with buttons",
+     "The full slide for detailed editing",
+     "Thumbnails for quick reordering",
+     "The speaker notes for the current slide"
+    ],
+    "correct": 2,
+    "explain": "Slide Sorter shows thumbnail versions of slides for quick reordering. The other options are not Slide Sorter uses."
+   },
+   {
+    "id": "FN-IT07-035",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What does Reading View provide?",
+    "options": [
+     "Timings for each slide in the show",
+     "Thumbnail pages of the slides in the deck",
+     "Full editing tools for the selected slide",
+     "A window-filling preview with buttons"
+    ],
+    "correct": 3,
+    "explain": "Reading View fills the PowerPoint window with a preview and includes navigation buttons. The other options are not Reading View uses."
+   },
+   {
+    "id": "FN-IT07-036",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Match each SmartArt style to the information it usually shows.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Process"
+     },
+     {
+      "id": "2",
+      "text": "Hierarchy"
+     },
+     {
+      "id": "3",
+      "text": "Cycle"
+     },
+     {
+      "id": "4",
+      "text": "List"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Steps performed in order"
+     },
+     {
+      "id": "B",
+      "text": "Parent and child relationships"
+     },
+     {
+      "id": "C",
+      "text": "Repeating stages in a loop"
+     },
+     {
+      "id": "D",
+      "text": "Items without a required sequence"
+     },
+     {
+      "id": "E",
+      "text": "Zoom percentage values"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Process matches steps performed in order. Hierarchy matches parent and child relationships. Cycle matches repeating stages in a loop. List matches items without a required sequence. Zoom percentage values belongs to display control, not SmartArt."
+   },
+   {
+    "id": "FN-IT07-037",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each SmartArt use to its visual pattern.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Processes"
+     },
+     {
+      "id": "2",
+      "text": "Hierarchies"
+     },
+     {
+      "id": "3",
+      "text": "Cycles"
+     },
+     {
+      "id": "4",
+      "text": "Relationships"
+     },
+     {
+      "id": "5",
+      "text": "Lists"
+     },
+     {
+      "id": "6",
+      "text": "Organizational structures"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Ordered steps"
+     },
+     {
+      "id": "B",
+      "text": "Top-to-bottom levels"
+     },
+     {
+      "id": "C",
+      "text": "Repeating loops"
+     },
+     {
+      "id": "D",
+      "text": "Connections among items"
+     },
+     {
+      "id": "E",
+      "text": "Items in sequence"
+     },
+     {
+      "id": "F",
+      "text": "Reporting charts"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Processes show ordered steps. Hierarchies show top-to-bottom levels. Cycles show repeating loops. Relationships show connections among items. Lists show items in sequence. Organizational structures show reporting charts."
+   },
+   {
+    "id": "FN-IT07-038",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Where is the path to insert SmartArt?",
+    "options": [
+     "Insert → SmartArt",
+     "Home → Layout",
+     "View → Show",
+     "Design → Themes"
+    ],
+    "correct": 0,
+    "explain": "The path to SmartArt is Insert → SmartArt. Home → Layout changes slide layouts, Design → Themes applies themes, and View → Show controls rulers, guides, and gridlines."
+   },
+   {
+    "id": "FN-IT07-039",
+    "type": "stepped",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "These controls start or stop a slide show.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which key starts the presentation from the beginning?",
+      "options": [
+       "Backspace key",
+       "F5 key",
+       "Esc key",
+       "Delete key"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "2",
+      "prompt": "Unlike the F5 key, which control begins from the current slide?",
+      "options": [
+       "Duplicate Slide",
+       "End Show",
+       "Play Slide Show",
+       "Slide Show Options button"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "3",
+      "prompt": "Unlike Play Slide Show, which key exits a running show?",
+      "options": [
+       "Delete key",
+       "F5 key",
+       "Backspace key",
+       "Esc key"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "4",
+      "prompt": "Besides the Esc key, what does the Slide Show Options button open?",
+      "options": [
+       "End Show",
+       "Duplicate Slide",
+       "Slide Layout",
+       "Slide Theme"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The F5 key starts from the beginning. Play Slide Show begins from the current slide. The Esc key exits a running show. The Slide Show Options button opens End Show. Delete and Backspace delete slides; Duplicate Slide copies slides; layout and theme commands change arrangement or appearance."
+   },
+   {
+    "id": "FN-IT07-040",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What is the default aspect ratio for slides?",
+    "options": [
+     "1-by-1 square display",
+     "16-by-9 widescreen",
+     "21-by-9 ultra-wide screen",
+     "4-by-3 standard screen"
+    ],
+    "correct": 1,
+    "explain": "The default slide aspect ratio is 16-by-9 widescreen. The other options are not the default PowerPoint ratio."
+   },
+   {
+    "id": "FN-IT07-041",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which screens work best with the default slide size?",
+    "options": [
+     "Thermal receipt printers and label makers",
+     "Square smartwatch and fitness displays",
+     "Widescreen monitors and projectors",
+     "Standard 4-by-3 analog television sets"
+    ],
+    "correct": 2,
+    "explain": "Widescreen slides work best with widescreen monitors and projectors. The other options are not listed best-fit screens."
+   },
+   {
+    "id": "FN-IT07-042",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What should be changed if a standard screen is needed?",
+    "options": [
+     "Body font size for slide readability",
+     "Transition duration for effect speed",
+     "Theme color palette for accent colors",
+     "Slide size to fit a 4-by-3 screen"
+    ],
+    "correct": 3,
+    "explain": "Slide size should be changed to fit a 4-by-3 screen. Theme colors, body font size, and transition duration do not change the slide ratio."
+   },
+   {
+    "id": "FN-IT07-043",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What should be done before delivering a presentation?",
+    "options": [
+     "Check spelling and grammar",
+     "Mix several decorative font families",
+     "Add many decorative animations",
+     "Overcrowd slides with dense text"
+    ],
+    "correct": 0,
+    "explain": "Spelling and grammar should be checked before delivering a presentation. Adding many animations, overcrowding slides, and mixing decorative fonts are not recommended practices."
+   },
+   {
+    "id": "FN-IT07-044",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How easily can the background style be changed?",
+    "options": [
+     "Fixed once slides are created",
+     "Easy for some or all slides",
+     "Available through external software",
+     "Limited to the first slide"
+    ],
+    "correct": 1,
+    "explain": "The background style is easy to change for some or all slides. The other options give false limits or methods."
+   },
+   {
+    "id": "FN-IT07-045",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How many slides can a PowerPoint presentation contain?",
+    "options": [
+     "One slide per named section",
+     "Up to ten slides in one deck",
+     "As many slides as needed",
+     "Up to twenty slides in one deck"
+    ],
+    "correct": 2,
+    "explain": "A PowerPoint presentation can contain as many slides as needed. The other options impose false limits."
+   },
+   {
+    "id": "FN-IT07-046",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Why does PowerPoint include several different slide views?",
+    "options": [
+     "The views increase the saved file size",
+     "The views replace the main Ribbon tools",
+     "The views hide the bottom Status Bar",
+     "The views support different tasks"
+    ],
+    "correct": 3,
+    "explain": "PowerPoint includes several views because the views support different tasks. The other options are not reasons for slide views."
+   },
+   {
+    "id": "FN-IT07-047",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "How many main slide views does PowerPoint include?",
+    "options": [
+     "Four main views",
+     "Five main views",
+     "Three main views",
+     "Two main views"
+    ],
+    "correct": 0,
+    "explain": "PowerPoint includes four main slide views: Normal View, Slide Sorter, Reading View, and Play Slide Show."
+   },
+   {
+    "id": "FN-IT07-048",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which bottom-left control can end a running slide show without using the Esc key?",
+    "options": [
+     "View Buttons area, then Normal View button",
+     "Slide Show Options button, then End Show",
+     "Zoom Control slider, then Slide Sorter button",
+     "Quick Access Toolbar, then Undo button"
+    ],
+    "correct": 1,
+    "explain": "The bottom-left Slide Show Options button, then End Show, can end a running slide show. The other options do not end a running slide show."
+   },
+   {
+    "id": "FN-IT07-049",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which devices also use the 16-by-9 aspect ratio?",
+    "options": [
+     "Standard 4-by-3 CRT monitors",
+     "Square smartwatch faces",
+     "Widescreen televisions",
+     "Thermal receipt printers"
+    ],
+    "correct": 2,
+    "explain": "Widescreen televisions also use the 16-by-9 aspect ratio. The other options are not listed devices using that ratio."
+   },
+   {
+    "id": "FN-IT07-050",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which key exits a running slide show?",
+    "options": [
+     "Space bar",
+     "Right arrow key",
+     "F5 key",
+     "Esc key"
+    ],
+    "correct": 3,
+    "explain": "The Esc key exits a running slide show. F5 starts from the beginning; the other options do not exit the show."
+   },
+   {
+    "id": "FN-IT07-051",
+    "type": "stepped",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "These paths insert or apply visual content.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which path inserts SmartArt graphics?",
+      "options": [
+       "Insert → SmartArt",
+       "Home → SmartArt",
+       "View → SmartArt",
+       "Design → SmartArt"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Besides Insert → SmartArt, which path applies themes?",
+      "options": [
+       "View → Themes",
+       "Design → Themes",
+       "Insert → Themes",
+       "Home → Themes"
+      ],
+      "correct": 1
+     }
+    ],
+    "explain": "Insert → SmartArt inserts SmartArt graphics. Design → Themes applies themes. The other Home and View combinations are not correct paths; Home → Layout changes slide layouts, and View → Show controls rulers, guides, and gridlines."
+   },
+   {
+    "id": "FN-IT07-052",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What can a theme quickly change?",
+    "options": [
+     "The name in the Title Bar",
+     "The action of slide deletion keys",
+     "The show's look and feel",
+     "The location of slide view commands"
+    ],
+    "correct": 2,
+    "explain": "A theme quickly changes the look and feel of the entire slide show. Slide view commands are located at the bottom-right, deletion keys remove slides, and the Title Bar displays the presentation name."
+   },
+   {
+    "id": "FN-IT07-053",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each slide action to its method.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Quick copy"
+     },
+     {
+      "id": "2",
+      "text": "Order change"
+     },
+     {
+      "id": "3",
+      "text": "Removal"
+     },
+     {
+      "id": "4",
+      "text": "Basic edits"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Right-click, choose Duplicate Slide"
+     },
+     {
+      "id": "B",
+      "text": "Click, hold, drag in navigation pane"
+     },
+     {
+      "id": "C",
+      "text": "Select slide, press Delete or Backspace"
+     },
+     {
+      "id": "D",
+      "text": "Add, delete, or modify slides"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Quick copy uses right-click and Duplicate Slide. Order change uses clicking, holding, and dragging in the navigation pane. Removal uses Delete or Backspace after selecting a slide. Basic edits cover adding, deleting, or modifying slides."
+   },
+   {
+    "id": "FN-IT07-054",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Which option is a slide layout example?",
+    "options": [
+     "Status Bar",
+     "Notes Pane",
+     "Zoom Slider Bar",
+     "Section Header"
+    ],
+    "correct": 3,
+    "explain": "Section Header is a slide layout example. Notes Pane stores presenter reminders, Status Bar displays presentation information, and Zoom Slider Bar changes display size."
+   },
+   {
+    "id": "FN-IT07-055",
+    "type": "mcq",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "What is SmartArt used for?",
+    "options": [
+     "Representing information visually",
+     "Displaying slide thumbnails",
+     "Applying colors, fonts, and effects",
+     "Changing the presentation view"
+    ],
+    "correct": 0,
+    "explain": "SmartArt is used for representing information visually. Displaying slide thumbnails belongs to the Slides/Thumbnail Pane, applying colors, fonts, and effects belongs to Theme, and changing the presentation view belongs to View Buttons."
+   },
+   {
+    "id": "FN-IT07-056",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each slide view to its use.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Normal View"
+     },
+     {
+      "id": "2",
+      "text": "Slide Sorter"
+     },
+     {
+      "id": "3",
+      "text": "Reading View"
+     },
+     {
+      "id": "4",
+      "text": "Play Slide Show"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Default editing space for creating and moving slides"
+     },
+     {
+      "id": "B",
+      "text": "Grid of previews for quick reordering"
+     },
+     {
+      "id": "C",
+      "text": "Window-filling preview with navigation buttons"
+     },
+     {
+      "id": "D",
+      "text": "Audience presentation mode starting at current position"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Normal View is the default editing space. Slide Sorter shows previews for reordering. Reading View fills the window with a preview. Play Slide Show presents from the current slide."
+   },
+   {
+    "id": "FN-IT07-057",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each presentation control to its intended action.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "F5 key"
+     },
+     {
+      "id": "2",
+      "text": "Esc key"
+     },
+     {
+      "id": "3",
+      "text": "Play Slide Show"
+     },
+     {
+      "id": "4",
+      "text": "Slide Show Options button"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Begins from the first slide"
+     },
+     {
+      "id": "B",
+      "text": "Exits presentation mode"
+     },
+     {
+      "id": "C",
+      "text": "Begins at the current position"
+     },
+     {
+      "id": "D",
+      "text": "Selects the End command"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "The F5 key begins from the first slide. The Esc key exits presentation mode. Play Slide Show begins at the current position. The Slide Show Options button selects the End command."
+   },
+   {
+    "id": "FN-IT07-058",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each menu path to its intended action.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Home → Layout"
+     },
+     {
+      "id": "2",
+      "text": "Design → Themes"
+     },
+     {
+      "id": "3",
+      "text": "Insert → SmartArt"
+     },
+     {
+      "id": "4",
+      "text": "View → Show"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Arranges slide content"
+     },
+     {
+      "id": "B",
+      "text": "Changes the entire look"
+     },
+     {
+      "id": "C",
+      "text": "Adds visual information objects"
+     },
+     {
+      "id": "D",
+      "text": "Toggles ruler, guides, and gridlines"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Home → Layout arranges slide content. Design → Themes changes the entire look. Insert → SmartArt adds visual information objects. View → Show toggles ruler, guides, and gridlines."
+   },
+   {
+    "id": "FN-IT07-059",
+    "type": "matching",
+    "cat": "Introduction to MS-PowerPoint",
+    "q": "Link each remaining good presentation practice to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Graphic support"
+     },
+     {
+      "id": "2",
+      "text": "Motion restraint"
+     },
+     {
+      "id": "3",
+      "text": "Error review"
+     },
+     {
+      "id": "4",
+      "text": "Run-through"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Use images and diagrams where appropriate"
+     },
+     {
+      "id": "B",
+      "text": "Use animations and transitions sparingly"
+     },
+     {
+      "id": "C",
+      "text": "Check spelling and grammar"
+     },
+     {
+      "id": "D",
+      "text": "Practice the presentation before delivery"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Graphic support matches images and diagrams. Motion restraint matches sparing animations and transitions. Error review matches spelling and grammar checks. Run-through matches practicing before delivery."
+   }
+  ]
+ }
+}

@@ -97,7 +97,10 @@ function isSaqMulti(q){ return isSaq(q) && Array.isArray(q.answers) && q.answers
 const SAQ_BLANK_RE=/_{3,}/g;
 function saqBlankAlts(q,k){ const a=q.answers[k]; return (Array.isArray(a)?a:[a]).filter(x=>x!=null&&String(x).trim()!==''); }
 function saqNorm(s){ return String(s==null?'':s).trim().replace(/\s+/g,' '); }
-function saqKey(s, cs){ const t=saqNorm(s).replace(/[\u2018\u2019\u02BC\u0060\u00B4']/g,'').replace(/\s+/g,' ').trim(); return cs?t:t.toLowerCase(); }  /* apostrophes ignored: ' ’ or none all match */
+function saqKey(s, cs){ const t=saqNorm(s).replace(/[\u2018\u2019\u02BC\u0060\u00B4']/g,'')
+  // word parts: spaces around a slash or a hyphen never matter ("pneum / o" = "Pneum/o", "- algia" = "-algia", "dia -" = "Dia-"); look-alike slashes count as "/"
+  .replace(/[\uFF0F\u2215\u2044]/g,'/').replace(/\s*\/\s*/g,'/').replace(/^[-\u2010\u2011\u2013\u2212]\s+/,'-').replace(/\s+[-\u2010\u2011\u2013\u2212]$/,'-')
+  .replace(/\s+/g,' ').trim(); return cs?t:t.toLowerCase(); }  /* apostrophes ignored: ' ’ or none all match. Spelling itself is always exact. */
 function saqAccepts(q){
   if(q && Array.isArray(q.answers)) return [q.answers.map((a,k)=>saqBlankAlts(q,k)[0]||'').join(', ')];
   const a=q&&q.answer; return (Array.isArray(a)?a:[a]).concat(Array.isArray(q&&q.accept)?q.accept:[]).filter(x=>x!=null&&String(x).trim()!=='');
@@ -129,8 +132,11 @@ function saqCompletions(q){
   return out;
 }
 /* → {text, fill?:{text, at}} for an accepted answer, else null */
+/* "ignoreSpaces": true (formula answers): spaces never matter, and − / - are the same sign. Spelling still has to be exact. */
+function saqFormulaKey(s, cs){ return saqKey(s,cs).replace(/\s+/g,'').replace(/[\u2212\u2013]/g,'-'); }
 function saqResult(q, typed){
   const cs=!!(q&&q.caseSensitive), t=saqNorm(typed); if(!t) return null;
+  if(q && q.ignoreSpaces){ const fk=saqFormulaKey(t,cs); return saqAccepts(q).some(a=>saqFormulaKey(a,cs)===fk) ? {text:t} : null; }
   const tk=saqKey(t,cs);
   if(saqAccepts(q).some(a=>saqKey(a,cs)===tk)) return {text:t};
   const c=saqCompletions(q).find(c=>saqKey(c.part,cs)===tk);
@@ -149,6 +155,8 @@ function saqHint(q, typed){
   const noSlash=acc.filter(a=>a.includes('/')).map(a=>a.replace(/\//g,''));
   if(noSlash.some(a=>saqKey(a,cs)===saqKey(t,cs))) return 'missing slash · try again';
   if(cs && noSlash.some(a=>lc(a)===lc(t))) return 'missing slash and wrong capitalization · try again';
+  // prefixes and suffixes are typed with their hyphen ("Dia-", "-algia")
+  if(acc.some(a=>/^-|-$/.test(a) && saqKey(a.replace(/^-|-$/g,''),cs)===saqKey(t,cs))) return 'missing hyphen · try again';
   return 'not that one · try again';
 }
 function isSingleStep(q){ return isStep(q) && q.__stepCount===1; }
@@ -358,6 +366,9 @@ function buildGroupedCards(all, groups){
     const tset=new Set((g.tags||[]).map(String));
     let pool=all.filter(q=>(overlap || !taken.has(q.__id)) && (typedHome && isTypedQuestion(q) && !q.__extra ? g.typed===true :
       (set.has(norm(q.cat)) || fset.has(String(q.__form)) || (Array.isArray(q.tags) && q.tags.some(t=>tset.has(String(t)))))));
+    // a card may keep only (onlyTags) or drop (excludeTags) questions carrying given tags
+    if(Array.isArray(g.onlyTags)&&g.onlyTags.length){ const ot=new Set(g.onlyTags.map(String)); pool=pool.filter(q=>Array.isArray(q.tags)&&q.tags.some(t=>ot.has(String(t)))); }
+    if(Array.isArray(g.excludeTags)&&g.excludeTags.length){ const xt=new Set(g.excludeTags.map(String)); pool=pool.filter(q=>!(Array.isArray(q.tags)&&q.tags.some(t=>xt.has(String(t))))); }
     pool.forEach(q=>taken.add(q.__id));
     const filtered=overlap;
     if(filtered) pool=pool.map(q=>cardCopyOf(q, g.hideTags)).filter(Boolean);
@@ -1037,6 +1048,8 @@ function renderSets(){
     host.innerHTML='<div class="empty-note">Bank not loaded yet.</div>';
     return;
   }
+  // PRACTICAL LESSONS: a bank with "lessons" shows one tile per device/practical (js/practical-lessons.js)
+  if(Array.isArray(BANK.lessons) && BANK.lessons.length && window.PracticalLessons){ PracticalLessons.render(host, {cards:CARDS, lessons:BANK.lessons, appendPoolCard, remainingOf}); return; }
   // ADAPT: Finals had hardcoded QUIZ_FORMS; cards now come from the bank (decision 2).
   const groups=[]; CARDS.forEach(card=>{ const g=card.group||''; let e=groups.find(x=>x.g===g); if(!e){ e={g,cards:[]}; groups.push(e); } e.cards.push(card); });
   const named=groups.some(x=>x.g);
@@ -1067,6 +1080,10 @@ function ingestBank(data, path){
   try{ if(window.FinalsUnlocks && FinalsUnlocks.registerBank) FinalsUnlocks.registerBank(BANK_KEY, data); }catch(err){}
   ALLQ=buildAllQuestions(data);
   CARDS=buildCards(ALLQ);
+  // catalog "cardOrder": [card ids] puts merged cards (main bank + extraBanks) in reading order
+  { const ord=window.__activeMaterial && Array.isArray(__activeMaterial.cardOrder) ? __activeMaterial.cardOrder.map(String) : null;
+    if(ord){ const rank=c=>{ const k=ord.indexOf(String(c.id).replace(/^grp:/,'')); return k<0?ord.length:k; };
+      CARDS=CARDS.map((c,i)=>({c,i})).sort((a,b)=>(rank(a.c)-rank(b.c))||(a.i-b.i)).map(x=>x.c); } }
   // Bank replaced by a newer one: move saved progress from old ids to new ids.
   if(data.legacy && data.legacy.idMap){
     const valid={ids:new Set(ALLQ.map(q=>q.__id)), cards:new Set(CARDS.map(c=>c.id))};
@@ -1086,7 +1103,7 @@ function ingestBank(data, path){
   renderSets();
   placeSettingsGear();
 }
-/* LECTURE SET loader: material.lectures = [{id, title, bank|null, status, draft, migrateFrom?}] */
+/* LECTURE SET loader: material.lectures = [{id, title, bank|null, status, draft, group?, migrateFrom?}] — lectures sharing a "group" sit under one heading */
 function bankKeyOfPath(p){ return (p=>{const m=String(p||'').match(/banks\/(.+)\.json$/); return m?m[1]:String(p||'unknown').replace(/^banks\//,'').replace(/\.json$/,'');})(p); }
 function importOldBankProgress(entry, card){
   const mf=entry && entry.migrateFrom;
@@ -1102,7 +1119,7 @@ function importOldBankProgress(entry, card){
 function ingestLectureSet(material, entries, datas){
   const cards=[], all=[], seen={}, dups=[]; let missing=0;
   entries.forEach((e,i)=>{
-    const base={id:'lec:'+(e.id||('l'+(i+1))), label:String(e.title||('Lecture set '+(i+1))), draft:!!e.draft, status:e.status||(e.bank?'ready':'soon')};
+    const base={id:'lec:'+(e.id||('l'+(i+1))), label:String(e.title||('Lecture set '+(i+1))), draft:!!e.draft, group:e.group||'', status:e.status||(e.bank?'ready':'soon')};
     const data=datas[i];
     if(!data || base.status!=='ready'){ cards.push(Object.assign(base,{soon:true, pool:[]})); return; }
     normalizeBankMatching(data);
@@ -1689,6 +1706,27 @@ function saqAttachEcho(host, input, cands, id){
   input.addEventListener('input',()=>{ echo.innerHTML=input.disabled?'':labelEchoHTML(cands(), input.value); });
   return echo;
 }
+/* Symbol buttons above a formula answer box (bank "symbols": [...], shown in a shuffled order).
+   A tap inserts the symbol at the caret; the box keeps the focus (no blur grade, phone keyboard stays up). */
+function saqSymbolBar(symbols, input){
+  const bar=document.createElement('div'); bar.className='saq-symbols'; bar.setAttribute('role','toolbar'); bar.setAttribute('aria-label','Insert a symbol');
+  const list=symbols.map(String).filter(Boolean);
+  for(let i=list.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); const t=list[i]; list[i]=list[j]; list[j]=t; }
+  list.forEach(sym=>{
+    const b=document.createElement('button'); b.type='button'; b.className='saq-sym'; b.textContent=sym; b.title='Insert '+sym; b.tabIndex=-1;
+    const keep=e=>e.preventDefault();
+    b.addEventListener('pointerdown', keep); b.addEventListener('mousedown', keep); // (no touchstart preventDefault: it would cancel the tap's click)
+    b.addEventListener('click', e=>{
+      e.preventDefault(); if(input.disabled) return;
+      const a=input.selectionStart!=null?input.selectionStart:input.value.length, z=input.selectionEnd!=null?input.selectionEnd:a;
+      input.setRangeText(sym, a, z, 'end');
+      if(document.activeElement!==input) try{ input.focus({preventScroll:true}); }catch(_){}
+      input.dispatchEvent(new Event('input',{bubbles:true}));
+    });
+    bar.appendChild(b);
+  });
+  return bar;
+}
 function renderSaq(q, ans){
   if(isSaqMulti(q)) return renderSaqMulti(q, ans);
   const opts=document.getElementById('options');
@@ -1700,6 +1738,7 @@ function renderSaq(q, ans){
   input.disabled=done;
   const qi=current;
   saqAutoGrade(input, o=>{ if(current===qi) submitSaq(undefined, o); });
+  if(!done && Array.isArray(q.symbols) && q.symbols.length) wrap.append(saqSymbolBar(q.symbols, input));
   wrap.append(input);
   opts.appendChild(wrap);
   if(done) saqShowCompleted(input, ans);
@@ -1818,8 +1857,10 @@ function renderSaqMulti(q, ans){
   q.answers.forEach((_,k)=>{
     const row=document.createElement('label'); row.className='saq-blank-row';
     const num=document.createElement('span'); num.className='saq-blank-num'; num.textContent=String(k+1);
-    const ctx=document.createElement('span'); ctx.className='saq-blank-ctx'; ctx.textContent=saqBlankContext(q,k);
-    const input=saqInputEl('saqInput'+k,'saqAnswer'+k,'Blank '+(k+1)+' · '+saqBlankContext(q,k));
+    // "fieldLabel": one name for every box of a set answer ("combining form"), else the words before the blank
+    const bctx=q.fieldLabel?String(q.fieldLabel):saqBlankContext(q,k);
+    const ctx=document.createElement('span'); ctx.className='saq-blank-ctx'; ctx.textContent=bctx;
+    const input=saqInputEl('saqInput'+k,'saqAnswer'+k,'Box '+(k+1)+' · '+bctx);
     input.dataset.k=String(k);
     const done=a.parts[k]!=null;
     if(done){ input.value=a.parts[k]; input.disabled=true; input.classList.add('correct'); }

@@ -12,6 +12,7 @@
 
 <script src="js/app-info.js"></script>
 <script src="js/finals-offline.js?v=11"></script>
+<script src="js/finals-dock-stack.js"></script>
 <script src="js/finals-look.js?v=4"></script>
 <script>
 (function(){
@@ -507,7 +508,7 @@ html.mood-sad[data-skin], html.mood-crying[data-skin], html.mood-sleepy[data-ski
 .sets-wrap .sub{color:var(--text-dim);font-family:var(--mono);font-size:1rem;margin:10px 0 28px}
 .timer-dock{position:fixed;bottom:20px;right:20px;z-index:40;display:flex;align-items:center;gap:.65rem;background:var(--dock-bg);border:1px solid var(--border);border-radius:1.35rem;padding:.7rem .85rem;backdrop-filter:blur(18px) saturate(1.1);box-shadow:0 12px 40px rgba(0,0,0,.45),0 0 18px var(--mood-glow);width:min(94vw,420px);max-width:min(94vw,420px);min-width:min(94vw,280px);min-height:5.6rem;height:5.6rem;box-sizing:border-box}
 .timer-dock .timer-copy{min-width:0;flex:1;display:flex;flex-direction:column;justify-content:center;gap:.12rem;overflow:hidden}
-.timer-dock .timer-display{font-size:1.55rem;font-weight:600;letter-spacing:1.5px;font-variant-numeric:tabular-nums;font-family:var(--mono);min-width:76px;color:var(--text);user-select:none;line-height:1.1}
+.timer-dock .timer-display{position:relative;font-size:1.55rem;font-weight:600;letter-spacing:1.5px;font-variant-numeric:tabular-nums;font-family:var(--mono);min-width:76px;color:var(--text);user-select:none;line-height:1.1}
 .timer-dock .timer-mode{font-size:.78rem;letter-spacing:.01em;font-family:var(--mono);color:var(--dock-quote);opacity:1;line-height:1.3;max-width:100%;width:100%;min-height:2.6em;max-height:2.6em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis;white-space:normal;text-transform:none}
 .timer-dock .timer-author{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:.72rem;color:var(--dock-author);opacity:0;line-height:1.2;min-height:1.1em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;transform:translateY(4px);transition:opacity 1.6s ease,transform 1.6s ease}
 .timer-dock .timer-author.show{opacity:1;transform:translateY(0)}
@@ -635,7 +636,6 @@ html.mood-sad[data-skin], html.mood-crying[data-skin], html.mood-sleepy[data-ski
 .modal-card{background:rgba(14,22,40,.62);backdrop-filter:blur(22px);border:1.5px solid var(--border);border-radius:22px;padding:32px 28px;max-width:400px;width:100%;text-align:center;box-shadow:0 0 48px var(--mood-glow)}
 .modal-card h3{font-size:1.45rem;margin-bottom:8px;color:var(--gold)}
 .modal-card p{color:var(--text-dim);font-size:1rem;line-height:1.5;margin-bottom:14px}
-.modal-card .break-clock{font-family:var(--mono);font-size:2.8rem;font-weight:700;color:var(--cyan-bright);letter-spacing:2px;margin:8px 0 4px}
 .toast{position:fixed;bottom:max(88px,calc(16px + 4.5rem));left:50%;transform:translateX(-50%) translateY(20px);z-index:90;background:rgba(14,22,40,.55);backdrop-filter:blur(16px);border:1px solid var(--border);color:var(--text);padding:12px 22px;border-radius:999px;font-family:var(--mono);font-size:.92rem;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;box-shadow:0 8px 28px rgba(0,0,0,.45)}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (max-width:900px){
@@ -1259,7 +1259,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
   <div class="timer-dock-main" id="moodWrapLive">
     <button type="button" class="mood-live" id="liveMoodBtn" title="Choose mood theme" aria-haspopup="true" aria-expanded="false">😊</button>
     <div class="timer-copy">
-      <div class="timer-display" id="globalTimerDisplay">25:00</div>
+      <div class="timer-display" id="globalTimerDisplay"><span id="globalTimerTime">25:00</span></div>
       <div class="timer-mode" id="globalTimerMode">…</div>
       <div class="timer-author" id="globalTimerAuthor"></div>
     </div>
@@ -1293,18 +1293,6 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
     </div>
     <div class="mood-tray-sep" aria-hidden="true"></div>
     <button type="button" class="mood-reset-item" id="timerResetBtn" title="Reset timer">↺ Reset timer</button>
-  </div>
-</div>
-
-<div class="modal-overlay" id="breakModal" role="dialog" aria-modal="true" aria-labelledby="breakTitle">
-  <div class="modal-card">
-    <h3 id="breakTitle">Take a break</h3>
-    <p>Focus session done. Stretch, sip water, rest your eyes — break countdown is running.</p>
-    <div class="break-clock" id="breakModalClock">05:00</div>
-    <p style="font-size:.75rem;opacity:.55;font-family:var(--mono);margin:0">auto · timer keeps going in the dock</p>
-    <div class="modal-actions">
-      <button type="button" class="btn-ghost" id="breakCloseBtn">Close</button>
-    </div>
   </div>
 </div>
 
@@ -1375,6 +1363,22 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
   <div class="study-summary" id="studySummary" hidden></div>
   <div class="chapter-list" id="chapterList"></div>
 </div>
+</div>
+
+<!-- ========== PRACTICAL DEVICE VIEW (Medical Physics Practical: a virtual device from practicals/<device>/ in embed mode) ========== -->
+<div class="app view finals-q" id="practicalView">
+  <div class="header">
+    <div class="header-left">
+      <h1 id="practicalTitle">Practical</h1>
+      <div class="sub" id="practicalSub">Virtual practical</div>
+    </div>
+    <div class="header-right">
+      <button class="fs-btn" type="button" id="practicalBackBtn">← Return to the practical</button>
+      <button class="fs-btn" type="button" id="practicalResetBtn" title="Reload the device with a new setup">New setup</button>
+      <button class="fs-btn fs-any" type="button" data-fs>Fullscreen<span class="fs-key"> · F</span></button>
+    </div>
+  </div>
+  <div class="practical-frame-wrap"><iframe id="practicalFrame" title="Virtual practical device" loading="eager" allow="fullscreen"></iframe></div>
 </div>
 
 <!-- ========== FORMULA PRACTICE VIEW (port of the Finals site's formula mode) ========== -->
@@ -1617,7 +1621,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
       <div class="settings-panels">
         <div class="settings-panel active" id="settings-panel-general">
           <div class="settings-panel-title">Theme</div>
-<div class="setting-item" style="padding-top:8px;"><div class="finals-opt-list"><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Basic theme</span><span class="finals-opt-hint">A plainer, lighter look: no glass, glow, sparks or motion, and the normal system cursor. Accent colours still work.</span></span><label class="toggle-switch"><input type="checkbox" id="finalsBasicOn"><span class="toggle-slider"></span></label></div></div></div>
+<div class="setting-item" style="padding-top:8px;"><div class="finals-opt-list"><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Basic theme <svg class="finals-basic-bat" viewBox="0 0 24 24" width="1em" height="1em" fill="none" aria-hidden="true" focusable="false"><rect x="2.2" y="7" width="16.2" height="10" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M20.4 10.2v3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="4.3" y="9.1" width="3.1" height="5.8" rx=".6" fill="#e25c4a"/></svg></span><span class="finals-opt-hint">A plainer, lighter look that saves battery: no glass, glow, sparks or motion, and the normal system cursor. Accent colours still work.</span></span><label class="toggle-switch"><input type="checkbox" id="finalsBasicOn"><span class="toggle-slider"></span></label></div></div></div>
 <div class="setting-item" style="padding-top:20px; position:relative;">
 <div style="font-size:0.75em; font-weight:bold; color:var(--col-text-muted); letter-spacing:1.5px; text-transform:uppercase; margin-bottom:16px; opacity:0.6;">Theme</div>
 <button title="Reset Theme to Defaults" onclick="resetThemeToDefaults()" style="position:absolute; top:20px; right:0; background:transparent; border:1px solid var(--col-error); color:var(--col-error); border-radius:6px; padding:3px 8px; font-size:0.8em; ">↺</button>
@@ -1872,7 +1876,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
         <div class="settings-panel" id="settings-panel-quiz">
           <div class="settings-panel-title">Quiz</div>
 <div class="setting-item" style="padding-top:8px;"><span class="setting-item-label">Shuffle &amp; order</span><div class="finals-opt-list"><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Shuffle questions</span></span><label class="toggle-switch"><input type="checkbox" id="prefShuffleQ" checked><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Shuffle choices</span></span><label class="toggle-switch"><input type="checkbox" id="prefShuffleC" checked><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Insert linking questions randomly</span><span class="finals-opt-hint">Off puts the linking questions first</span></span><label class="toggle-switch"><input type="checkbox" id="prefLinkFirst" checked><span class="toggle-slider"></span></label></div></div></div>
-<div class="setting-item" style="border-top:1px solid var(--col-border-light); padding-top:16px;"><span class="setting-item-label">Timer box</span><p class="setting-item-desc" style="margin:4px 0 0;">The Timer box is the panel in the corner of the page with the Pomodoro timer, quote and mood emoji. Saved on this device.</p><div class="finals-opt-list"><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Disable Pomodoro timer</span><span class="finals-opt-hint">Also stops the automatic mood colours</span></span><label class="toggle-switch"><input type="checkbox" id="finalsPomoOff"><span class="toggle-slider"></span></label></div><div class="finals-opt" data-needs-timer><span class="finals-opt-text"><span class="finals-opt-name">Mute Pomodoro timer</span></span><label class="toggle-switch"><input type="checkbox" id="finalsPomoMute"><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Hide quotes</span></span><label class="toggle-switch"><input type="checkbox" id="finalsHideQuotes"><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Hide emojis</span></span><label class="toggle-switch"><input type="checkbox" id="finalsHideEmojis"><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Hide timer box</span><span class="finals-opt-hint">Hides the Timer box: the timer, quote and mood emoji panel. Also stops the automatic mood colours.</span></span><label class="toggle-switch"><input type="checkbox" id="finalsHideDock"><span class="toggle-slider"></span></label></div></div></div>
+<div class="setting-item" style="border-top:1px solid var(--col-border-light); padding-top:16px;"><span class="setting-item-label">Timer box</span><p class="setting-item-desc" style="margin:4px 0 0;">The Timer box is the panel in the corner of the page with the Pomodoro timer, quote and mood emoji. Saved on this device.</p><div class="finals-opt-list"><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Disable Pomodoro timer</span><span class="finals-opt-hint">Also stops the automatic mood colours</span></span><label class="toggle-switch"><input type="checkbox" id="finalsPomoOff"><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Hide quotes</span></span><label class="toggle-switch"><input type="checkbox" id="finalsHideQuotes"><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Hide emojis</span></span><label class="toggle-switch"><input type="checkbox" id="finalsHideEmojis"><span class="toggle-slider"></span></label></div><div class="finals-opt"><span class="finals-opt-text"><span class="finals-opt-name">Hide timer box</span><span class="finals-opt-hint">Hides the Timer box: the timer, quote and mood emoji panel. Also stops the automatic mood colours.</span></span><label class="toggle-switch"><input type="checkbox" id="finalsHideDock"><span class="toggle-slider"></span></label></div></div></div>
 
         </div>
       </div>
@@ -2113,8 +2117,6 @@ if(_timerDock){
 }
 liveMoodBtn.addEventListener('click', (e)=>{
   e.stopPropagation();
-  window.__audioGesture = true;
-  unlockAudio();
   cancelMoodClose();
   const dock = document.getElementById('timerDock');
   openMoodTray(!(dock && dock.classList.contains('open')));
@@ -2123,8 +2125,6 @@ document.getElementById('moodTray').addEventListener('click', (e)=>{
   const pick = e.target.closest('.mood-pick');
   if(!pick) return;
   e.stopPropagation();
-  window.__audioGesture = true;
-  unlockAudio();
   if(typeof moodAutoMode!=='undefined') moodAutoMode = false;
   applyLiveMood(pick.dataset.mood);
   cancelMoodClose();
@@ -2138,82 +2138,33 @@ document.addEventListener('keydown', (e)=>{
   if(e.key==='Escape') openMoodTray(false);
 });
 
-/* —— Web Audio bells (no MP3) —— */
-let audioCtx=null, bellPersistTimer=null, bellOscNodes=[];
-function unlockAudio(){
-  // Browsers block AudioContext until a real user gesture (click/keydown) — never from hover/timers
-  if(!window.__audioGesture) return;
-  try{
-    if(!audioCtx){
-      const AC = window.AudioContext || window.webkitAudioContext;
-      if(!AC) return;
-      audioCtx = new AC();
-    }
-    if(audioCtx.state==='suspended'){
-      const p = audioCtx.resume();
-      if(p && typeof p.catch==='function') p.catch(function(){});
-    }
-  }catch(e){}
+/* —— Session text above the Pomodoro box (no sound, no modal) —— */
+function pomoPhaseEl(){
+  var el = document.getElementById('pomoPhaseMsg');
+  if(el) return el;
+  el = document.createElement('p');
+  el.id = 'pomoPhaseMsg';
+  el.className = 'pomo-phase-msg';
+  el.setAttribute('role', 'status');
+  el.hidden = true;
+  el.addEventListener('click', function(e){ e.stopPropagation(); clearPomoPhaseMsg(); });
+  return el;
 }
-document.addEventListener('pointerdown', function(){ window.__audioGesture=true; unlockAudio(); }, {passive:true});
-document.addEventListener('keydown', function(){ window.__audioGesture=true; unlockAudio(); }, {passive:true});
-function stopBellPersist(){
-  if(bellPersistTimer){ clearInterval(bellPersistTimer); bellPersistTimer=null; }
-  bellOscNodes.forEach(n=>{ try{n.stop();}catch(e){} });
-  bellOscNodes=[];
+function showPomoPhaseMsg(text){
+  var el = pomoPhaseEl();
+  el.textContent = text;
+  el.hidden = false;
+  if(window.FinalsDockStack && typeof FinalsDockStack.adopt === 'function') FinalsDockStack.adopt(el);
+  else {
+    (document.body || document.documentElement).appendChild(el);
+  }
 }
-function playTone(freq, dur, type, gainPeak, when){
-  if(!audioCtx) return;
-  if(window.FinalsPrefs && FinalsPrefs.muted()) return;
-  const t0 = (when!=null?when:audioCtx.currentTime);
-  const osc = audioCtx.createOscillator();
-  const g = audioCtx.createGain();
-  osc.type = type||'sine';
-  osc.frequency.setValueAtTime(freq, t0);
-  g.gain.setValueAtTime(0.0001, t0);
-  g.gain.exponentialRampToValueAtTime(gainPeak||0.18, t0+0.02);
-  g.gain.exponentialRampToValueAtTime(0.0001, t0+dur);
-  osc.connect(g); g.connect(audioCtx.destination);
-  osc.start(t0); osc.stop(t0+dur+0.05);
-  bellOscNodes.push(osc);
-}
-function chimeOnce(){
-  if(!window.__audioGesture) return;
-  unlockAudio();
-  if(!audioCtx || audioCtx.state!=='running') return;
-  const t = audioCtx.currentTime;
-  playTone(784, 0.55, 'sine', 0.2, t);
-  playTone(1046.5, 0.7, 'triangle', 0.12, t+0.08);
-}
-/** Soft whisper nudge — same Web Audio aesthetic, higher pitch, shorter */
-function playNudgeBell(){
-  if(!window.__audioGesture) return;
-  unlockAudio();
-  if(!audioCtx || audioCtx.state!=='running') return;
-  const t = audioCtx.currentTime;
-  playTone(880, 0.32, 'sine', 0.15, t);
-  playTone(1174.66, 0.42, 'triangle', 0.09, t+0.05);
-}
-window.playNudgeBell = playNudgeBell;
-function chimePersist10s(){
-  if(!window.__audioGesture) return;
-  unlockAudio();
-  if(!audioCtx || audioCtx.state!=='running') return;
-  stopBellPersist();
-  const strike = ()=>{
-    const t = audioCtx.currentTime;
-    playTone(659.25, 0.9, 'sine', 0.22, t);
-    playTone(830.61, 1.1, 'triangle', 0.14, t+0.05);
-    playTone(987.77, 0.8, 'sine', 0.1, t+0.12);
-  };
-  strike();
-  let elapsed=0;
-  bellPersistTimer = setInterval(()=>{
-    elapsed+=1200;
-    if(elapsed>=10000){ stopBellPersist(); return; }
-    strike();
-  }, 1200);
-  setTimeout(stopBellPersist, 10500);
+function clearPomoPhaseMsg(){
+  var el = document.getElementById('pomoPhaseMsg');
+  if(!el) return;
+  el.hidden = true;
+  el.textContent = '';
+  if(window.FinalsDockStack && typeof FinalsDockStack.place === 'function') FinalsDockStack.place();
 }
 
 /* —— Global auto timer + persist + mood quotes —— */
@@ -2236,10 +2187,7 @@ function logBreakStart(at){
   return long;
 }
 function breakSecNow(){ return breakIsLong ? LONG_BREAK_SEC : BREAK_SEC; }
-function syncBreakLabels(){
-  const t = document.getElementById('breakTitle'); if(t) t.textContent = breakIsLong ? 'Take a long break' : 'Take a break';
-  const m = document.getElementById('breakModal'); if(m) m.classList.toggle('is-long-break', breakIsLong && timerMode==='break');
-}
+function syncBreakLabels(){}
 const TIMER_LS = 'finals_pomodoro_v1';
 const CYCLE_LS = 'finals_pomo_cycle_v1';
 const QUOTE_META_LS = 'finals_quote_meta_v1';
@@ -2260,8 +2208,6 @@ let lastQuoteThreshold = null; // number (focus) or 'break'
 let quoteMeta = { threshold: null, text: '', mood: '', mode: 'focus' };
 const timerDisplay = document.getElementById('globalTimerDisplay');
 const timerModeLabel = document.getElementById('globalTimerMode');
-const breakModal = document.getElementById('breakModal');
-const breakModalClock = document.getElementById('breakModalClock');
 const timerDock = document.getElementById('timerDock');
 const timerResetBtn = document.getElementById('timerResetBtn');
 
@@ -2775,22 +2721,11 @@ function setPhase(mode, durationSec, announceQuote){
   renderTimer();
   if(window.StudyPartyTimers && StudyPartyTimers.onLocalChange) StudyPartyTimers.onLocalChange();
 }
-let breakModalDismissed = false;
-function dismissBreakModal(){
-  breakModalDismissed = true;
-  if(breakModal) breakModal.classList.remove('show');
-}
 function renderTimer(){
   syncSecondsFromDeadline();
-  timerDisplay.textContent = fmt(secondsLeft);
-  if(timerMode==='break'){
-    if(breakModalClock) breakModalClock.textContent = fmt(secondsLeft);
-    if(!breakModalDismissed) breakModal.classList.add('show');
-    else breakModal.classList.remove('show');
-  } else {
-    breakModalDismissed = false;
-    breakModal.classList.remove('show');
-  }
+  const timeEl=document.getElementById('globalTimerTime');
+  if(timeEl) timeEl.textContent = fmt(secondsLeft);
+  else timerDisplay.textContent = fmt(secondsLeft);
   if(window.__timerUiReady){
     if(!timerModeLabel.dataset.q) refreshTimerQuote(true);
     else maybeAdvanceQuoteOnTick();
@@ -2804,32 +2739,24 @@ function showToast(msg, ms){
 }
 function enterBreak(){
   if(!pomodoroEnabled) return;
-  breakModalDismissed = false;
   randomizeBreakMood();
   breakIsLong = logBreakStart();
   setPhase('break', breakSecNow(), true);
   syncBreakLabels();
-  chimeOnce();
-  showToast(breakIsLong ? 'Long break · 15:00' : 'Break · 5:00', 2800);
+  showPomoPhaseMsg(breakIsLong ? 'Take a long break' : 'Take a break');
 }
 function enterFocus(fromBreak){
   bumpFocusCycle();
   randomizeFocusMood();
   setPhase('focus', FOCUS_SEC, true);
-  if(fromBreak){
-    chimePersist10s();
-    showToast('Back at it · 25:00', 2800);
-  } else {
-    showToast('Focus · 25:00', 1800);
-  }
+  if(fromBreak) showPomoPhaseMsg('Time to focus');
+  else clearPomoPhaseMsg();
 }
 function resetTimer(){
-  unlockAudio();
-  if(typeof stopBellPersist==='function') stopBellPersist();
+  clearPomoPhaseMsg();
   bumpFocusCycle();
   randomizeFocusMood();
   setPhase('focus', FOCUS_SEC, true);
-  showToast('Timer reset · 25:00', 2200);
 }
 function tickTimer(){
   if(!pomodoroEnabled) return;
@@ -2918,8 +2845,6 @@ const cursorRandomBtn = document.getElementById('cursorRandomBtn');
 if(cursorRandomBtn){
   cursorRandomBtn.addEventListener('click', (e)=>{
     e.stopPropagation();
-    window.__audioGesture = true;
-    unlockAudio();
     // Change cursor is automatic: it never locks, and a cursor picked in Settings goes back to automatic
     if(typeof setCursorLock==='function' && cursorLocked()) setCursorLock(false);
     if(typeof applyCursorSkin==='function') applyCursorSkin(true);
@@ -2927,21 +2852,8 @@ if(cursorRandomBtn){
     openMoodTray(true);
   });
 }
-const breakCloseBtn = document.getElementById('breakCloseBtn');
-if(breakCloseBtn){
-  breakCloseBtn.addEventListener('click', (e)=>{
-    e.stopPropagation();
-    dismissBreakModal();
-  });
-}
-if(breakModal){
-  breakModal.addEventListener('click', (e)=>{
-    if(e.target===breakModal) dismissBreakModal();
-  });
-}
 timerResetBtn.addEventListener('click', (e)=>{
   e.stopPropagation();
-  unlockAudio();
   openMoodTray(false);
   openResetConfirm(true);
 });
@@ -2967,9 +2879,7 @@ if(typeof applyCursorSkin==='function') applyCursorSkin();
 /* —— Pomodoro enable/disable (profile toggle + progress sync) —— */
 function stopGlobalTimer(){
   if(timerInterval){ clearInterval(timerInterval); timerInterval = null; }
-  if(breakModal) breakModal.classList.remove('show');
-  breakModalDismissed = true;
-  if(typeof stopBellPersist==='function') try{ stopBellPersist(); }catch(e){}
+  clearPomoPhaseMsg();
 }
 function applyPomodoroUi(){
   if(timerDock){
@@ -2977,7 +2887,7 @@ function applyPomodoroUi(){
     timerDock.style.display = ''; // keep dock for mood/emoji tray
   }
   if(!pomodoroEnabled){
-    if(breakModal) breakModal.classList.remove('show');
+    clearPomoPhaseMsg();
     openResetConfirm(false);
   }
 }
@@ -3150,7 +3060,6 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
       else if(Array.isArray(m.extraBanks) && m.extraBanks.length) await loadBankWithExtras(m.bank, m.extraBanks);
       else await loadBank(m.bank);
       gate.remove();
-      if(typeof unlockAudio === 'function') unlockAudio();
       if(typeof refreshSetsCards === 'function') refreshSetsCards();
       document.title = ((__bankMeta && __bankMeta.title) || m.title || 'Exam') + ' · Finals';
       const snb = document.getElementById('studyNotesBtn');
@@ -3360,7 +3269,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
   }
 
   const backBtn = document.getElementById('portalBackBtn');
-  if(backBtn) backBtn.addEventListener('click', ()=>{ if(typeof unlockAudio==='function') unlockAudio(); goPortal(); });
+  if(backBtn) backBtn.addEventListener('click', ()=>{ goPortal(); });
 
   fetch('data/catalog.json', { cache: 'no-store' })
     .then(r=>{ if(!r.ok) throw new Error('catalog ' + r.status); return r.json(); })
@@ -3411,6 +3320,8 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
 </script>
 <script src="js/quiz-engine.js?v=59"></script>
 <script src="js/formula-gen-finals.js?v=5"></script>
+<script src="js/formula-gen-practical.js?v=1"></script>
+<script src="js/practical-lessons.js?v=2"></script>
 <script src="js/formula-diagram.js?v=2"></script>
 <script src="js/formula-practice.js?v=14"></script>
 <script src="js/vendor/calculator-core.js?v=3"></script>

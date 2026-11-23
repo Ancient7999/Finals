@@ -1,0 +1,749 @@
+{
+ "id": "finals-iths-lecture-11",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 11 – Advance Features of MS-Excel",
+ "formSize": 46,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT11-001",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does Freeze Panes do in Excel?",
+    "options": [
+     "Keeps selected rows or columns visible while scrolling",
+     "Creates separate panes that scroll independently on one sheet",
+     "Hides records that do not meet chosen filter conditions",
+     "Deletes unused ranges after sorting the worksheet records"
+    ],
+    "correct": 0,
+    "explain": "Freeze Panes keeps selected rows or columns visible while scrolling. 'Hides records that do not meet chosen filter conditions' describes filtering. 'Deletes unused ranges after sorting the worksheet records' describes deletion. 'Creates separate panes that scroll independently on one sheet' describes Split."
+   },
+   {
+    "id": "FN-IT11-002",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which is a typical use of Freeze Panes?",
+    "options": [
+     "Replaces filter arrows with chart legends on a selected worksheet range",
+     "Keeps column headings visible while scrolling down a long worksheet",
+     "Converts date values into numbers for calculation in a worksheet formula",
+     "Removes cell borders after the records have been sorted in a worksheet"
+    ],
+    "correct": 1,
+    "explain": "Freeze Panes keeps column headings visible while scrolling down a long worksheet. 'Removes cell borders after the records have been sorted in a worksheet' describes formatting cleanup. 'Replaces filter arrows with chart legends on a selected worksheet range' mixes filtering with chart elements. 'Converts date values into numbers for calculation in a worksheet formula' describes data conversion."
+   },
+   {
+    "id": "FN-IT11-003",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does Freeze Top Row do?",
+    "options": [
+     "Keeps the first column visible while scrolling right across a wide worksheet",
+     "Divides the window into separate panes that can be scrolled independently",
+     "Keeps the first row visible while scrolling down through a long worksheet",
+     "Removes drop-down arrows from the headings after a filter has been cleared"
+    ],
+    "correct": 2,
+    "explain": "Freeze Top Row keeps the first row visible while scrolling down through a long worksheet. 'Keeps the first column visible while scrolling right across a wide worksheet' describes Freeze First Column. 'Divides the window into separate panes that can be scrolled independently' describes Split. 'Removes drop-down arrows from the headings after a filter has been cleared' describes clearing a filter."
+   },
+   {
+    "id": "FN-IT11-004",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does Freeze First Column do?",
+    "options": [
+     "Adds a descriptive chart title above the plotted data in the worksheet",
+     "Sorts the selected records from the largest value to the smallest value",
+     "Keeps the first row visible while scrolling down a long worksheet",
+     "Keeps the first column visible while scrolling right"
+    ],
+    "correct": 3,
+    "explain": "Freeze First Column keeps the first column visible while scrolling right. 'Keeps the first row visible while scrolling down a long worksheet' describes Freeze Top Row. 'Sorts the selected records from the largest value to the smallest value' describes descending sort. 'Adds a descriptive chart title above the plotted data in the worksheet' describes a chart element."
+   },
+   {
+    "id": "FN-IT11-005",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Where do you begin to use Freeze Panes?",
+    "options": [
+     "Open the View tab, then choose Freeze Panes in Window",
+     "Open the Home tab, then choose Sort in the Editing group",
+     "Open the Insert tab, then choose Chart in Illustrations",
+     "Open the Data tab, then choose Filter in Sort and Filter"
+    ],
+    "correct": 0,
+    "explain": "Freeze Panes begins by opening the View tab and choosing Freeze Panes in the Window group. 'Open the Data tab, then choose Filter in Sort and Filter' describes applying a filter. 'Open the Home tab, then choose Sort in the Editing group' describes sorting data. 'Open the Insert tab, then choose Chart in Illustrations' describes inserting a chart."
+   },
+   {
+    "id": "FN-IT11-006",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does Split do to the worksheet window?",
+    "options": [
+     "Hides records that do not meet the conditions chosen in an applied filter list",
+     "Divides the window into panes that scroll separately on the same sheet",
+     "Arranges the selected records from the smallest value to the largest value",
+     "Locks the top row so it remains visible while scrolling down a long sheet"
+    ],
+    "correct": 1,
+    "explain": "Split divides the window into panes that scroll separately on the same sheet. 'Locks the top row so it remains visible while scrolling down a long sheet' describes Freeze Top Row. 'Hides records that do not meet the conditions chosen in an applied filter list' describes filtering. 'Arranges the selected records from the smallest value to the largest value' describes ascending sort."
+   },
+   {
+    "id": "FN-IT11-007",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which is a typical use of Split?",
+    "options": [
+     "Show patients from one chosen department in a filtered medical list",
+     "Keep the heading row visible during a long vertical scroll in a sheet",
+     "Compare distant rows or columns in the same worksheet at one time",
+     "Place a legend beside a chart for printed output in a formal report"
+    ],
+    "correct": 2,
+    "explain": "Split is used to compare distant rows or columns in the same worksheet at one time. 'Keep the heading row visible during a long vertical scroll in a sheet' describes Freeze Panes. 'Show patients from one chosen department in a filtered medical list' describes filtering. 'Place a legend beside a chart for printed output in a formal report' describes chart elements."
+   },
+   {
+    "id": "FN-IT11-008",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "How do you remove a split from the worksheet window?",
+    "options": [
+     "Select Unfreeze Panes on the View tab to release frozen rows or columns",
+     "Choose Clear on the Data tab to remove an applied filter from the list",
+     "Press Delete on the selected worksheet rows to remove their contents",
+     "Click Split again on the View tab to remove the split panes"
+    ],
+    "correct": 3,
+    "explain": "Clicking Split again on the View tab removes the split panes. 'Press Delete on the selected worksheet rows to remove their contents' describes deleting cell contents. 'Choose Clear on the Data tab to remove an applied filter from the list' describes clearing a filter. 'Select Unfreeze Panes on the View tab to release frozen rows or columns' describes removing Freeze Panes."
+   },
+   {
+    "id": "FN-IT11-009",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does sorting data mean in Excel?",
+    "options": [
+     "Arranging records in a chosen order such as A to Z or smallest to largest",
+     "Hiding records that fail a chosen condition without deleting them from the sheet",
+     "Locking headings so they stay visible while scrolling through a long worksheet",
+     "Graphing values as columns, lines, bars, areas, pies, or surfaces in a chart"
+    ],
+    "correct": 0,
+    "explain": "Sorting data means arranging records in a chosen order such as A to Z or smallest to largest. 'Hiding records that fail a chosen condition without deleting them from the sheet' describes filtering. 'Locking headings so they stay visible while scrolling through a long worksheet' describes Freeze Panes. 'Graphing values as columns, lines, bars, areas, pies, or surfaces in a chart' describes charting."
+   },
+   {
+    "id": "FN-IT11-010",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is Ascending Order for text?",
+    "options": [
+     "Z to A",
+     "A to Z",
+     "Oldest to newest",
+     "Smallest to largest"
+    ],
+    "correct": 1,
+    "explain": "Ascending Order for text is A to Z. 'Z to A' is descending order for text. 'Smallest to largest' is ascending order for numbers. 'Oldest to newest' is ascending order for dates."
+   },
+   {
+    "id": "FN-IT11-011",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is Descending Order for numbers?",
+    "options": [
+     "Smallest to largest",
+     "Z to A for text entries",
+     "Largest to smallest",
+     "Newest to oldest for dates"
+    ],
+    "correct": 2,
+    "explain": "Descending Order for numbers is largest to smallest. 'Smallest to largest' is ascending order for numbers. 'Z to A for text entries' is descending order for text. 'Newest to oldest for dates' is descending order for dates."
+   },
+   {
+    "id": "FN-IT11-012",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is Ascending Order for dates?",
+    "options": [
+     "Newest to oldest",
+     "A to Z for text entries",
+     "Smallest to largest for numbers",
+     "Oldest to newest"
+    ],
+    "correct": 3,
+    "explain": "Ascending Order for dates is oldest to newest. 'Newest to oldest' is descending order for dates. 'A to Z for text entries' is ascending order for text. 'Smallest to largest for numbers' is ascending order for numbers."
+   },
+   {
+    "id": "FN-IT11-013",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does filtering data do?",
+    "options": [
+     "Shows records that meet chosen conditions while hiding the others temporarily",
+     "Rearranges records from A to Z, Z to A, smallest to largest, or oldest to newest",
+     "Divides the worksheet window into separate panes that can be scrolled independently",
+     "Keeps selected rows or columns visible while scrolling through a long worksheet"
+    ],
+    "correct": 0,
+    "explain": "Filtering shows records that meet chosen conditions while hiding the others temporarily. 'Rearranges records from A to Z, Z to A, smallest to largest, or oldest to newest' describes sorting. 'Keeps selected rows or columns visible while scrolling through a long worksheet' describes Freeze Panes. 'Divides the worksheet window into separate panes that can be scrolled independently' describes Split."
+   },
+   {
+    "id": "FN-IT11-014",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which is a main purpose of filtering?",
+    "options": [
+     "Arrange appointment dates from oldest to newest in a list",
+     "Locate specific records in a large list quickly",
+     "Keep the heading row visible during a long scroll",
+     "Add a chart title and legend to a plotted worksheet range"
+    ],
+    "correct": 1,
+    "explain": "Filtering helps locate specific records in a large list quickly. 'Keep the heading row visible during a long scroll' describes Freeze Panes. 'Arrange appointment dates from oldest to newest in a list' describes ascending date sort. 'Add a chart title and legend to a plotted worksheet range' describes chart elements."
+   },
+   {
+    "id": "FN-IT11-015",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Where do you click to apply a filter?",
+    "options": [
+     "Open the Insert tab, then choose the Chart command in Illustrations",
+     "Open the View tab, then choose the Freeze Panes command",
+     "Open the Data tab, then choose the Filter command",
+     "Open the Home tab, then choose the Sort command in Editing"
+    ],
+    "correct": 2,
+    "explain": "A filter is applied by opening the Data tab and choosing the Filter command. 'Open the View tab, then choose the Freeze Panes command' describes freezing rows or columns. 'Open the Home tab, then choose the Sort command in Editing' describes sorting data. 'Open the Insert tab, then choose the Chart command in Illustrations' describes inserting a chart."
+   },
+   {
+    "id": "FN-IT11-016",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What appears after you click Filter?",
+    "options": [
+     "Chart elements appear automatically in the selected worksheet range",
+     "Locked rows appear that remain visible while scrolling down the sheet",
+     "Separate panes appear that can be scrolled independently on the sheet",
+     "Drop-down arrows appear in the column headings for filter choices"
+    ],
+    "correct": 3,
+    "explain": "After clicking Filter, drop-down arrows appear in the column headings for filter choices. 'Separate panes appear that can be scrolled independently on the sheet' describes Split. 'Locked rows appear that remain visible while scrolling down the sheet' describes Freeze Panes. 'Chart elements appear automatically in the selected worksheet range' describes chart insertion or chart elements."
+   },
+   {
+    "id": "FN-IT11-017",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which set lists types of filters?",
+    "options": [
+     "Text filters, number filters, date filters, and filter by color choices",
+     "Chart element choices, number filters, date filters, and filter by color choices",
+     "Text filters, freeze pane choices, date filters, and filter by color choices",
+     "Text filters, number filters, date filters, and sort order command choices"
+    ],
+    "correct": 0,
+    "explain": "Filter types include text filters, number filters, date filters, and filter by color choices. 'Text filters, number filters, date filters, and sort order command choices' includes sort order, which arranges records rather than filtering them. 'Text filters, freeze pane choices, date filters, and filter by color choices' includes freeze panes, which is a view command. 'Chart element choices, number filters, date filters, and filter by color choices' includes chart elements, which belong to charts."
+   },
+   {
+    "id": "FN-IT11-018",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which example belongs to Text Filters?",
+    "options": [
+     "Today or Yesterday for date values in a dedicated date column",
+     "Begins With or Contains for words and phrases in a text column",
+     "Greater Than or Between for numeric values in a number column filter",
+     "Top 10 or Above Average for numeric ranking in a number column"
+    ],
+    "correct": 1,
+    "explain": "Text Filters include Begins With or Contains for words and phrases in a text column. 'Greater Than or Between for numeric values in a number column filter' describes Number Filters. 'Today or Yesterday for date values in a dedicated date column' describes Date Filters. 'Top 10 or Above Average for numeric ranking in a number column' also describes Number Filters."
+   },
+   {
+    "id": "FN-IT11-019",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which example belongs to Number Filters?",
+    "options": [
+     "Equals Cell Color or Different Cell Color for formatting in any column",
+     "Begins With or Contains for words and phrases in a text column",
+     "Greater Than or Between for numeric values in a number column",
+     "This Month or Today for date values in a dedicated date column"
+    ],
+    "correct": 2,
+    "explain": "Number Filters include Greater Than or Between for numeric values in a number column. 'Begins With or Contains for words and phrases in a text column' describes Text Filters. 'This Month or Today for date values in a dedicated date column' describes Date Filters. 'Equals Cell Color or Different Cell Color for formatting in any column' describes Filter by Color."
+   },
+   {
+    "id": "FN-IT11-020",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "How do you clear an applied filter?",
+    "options": [
+     "On the View tab, choose Split to divide the window into scrollable panes",
+     "On the View tab, choose Freeze Panes to keep rows or columns visible while scrolling",
+     "On the Home tab, choose Sort to arrange records in ascending or descending order",
+     "On the Data tab, choose Clear to remove the applied filter conditions"
+    ],
+    "correct": 3,
+    "explain": "To clear an applied filter, choose Clear on the Data tab. 'On the View tab, choose Freeze Panes to keep rows or columns visible while scrolling' describes Freeze Panes. 'On the View tab, choose Split to divide the window into scrollable panes' describes Split. 'On the Home tab, choose Sort to arrange records in ascending or descending order' describes sorting."
+   },
+   {
+    "id": "FN-IT11-021",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which medical task fits filtering?",
+    "options": [
+     "Display patients from one department by applying a filter to the list",
+     "Add data labels to a medicine inventory chart by using Chart Elements commands",
+     "Keep marksheet headings visible by using Freeze Panes on the View tab while scrolling",
+     "Arrange admission dates from oldest to newest by using Sort on the data"
+    ],
+    "correct": 0,
+    "explain": "Filtering can display patients from one department by applying a filter to the list. 'Keep marksheet headings visible by using Freeze Panes on the View tab while scrolling' describes Freeze Panes. 'Arrange admission dates from oldest to newest by using Sort on the data' describes sorting. 'Add data labels to a medicine inventory chart by using Chart Elements commands' describes chart elements."
+   },
+   {
+    "id": "FN-IT11-022",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is a chart in Excel?",
+    "options": [
+     "A divided window that lets separate parts of the same sheet scroll independently",
+     "A graphical display of worksheet data using columns, lines, bars, or pies",
+     "A hidden set of records that fail the conditions chosen in an applied filter",
+     "A locked row or column that remains visible while scrolling through a sheet"
+    ],
+    "correct": 1,
+    "explain": "A chart is a graphical display of worksheet data using columns, lines, bars, or pies. 'A locked row or column that remains visible while scrolling through a sheet' describes Freeze Panes. 'A hidden set of records that fail the conditions chosen in an applied filter' describes filtering. 'A divided window that lets separate parts of the same sheet scroll independently' describes Split."
+   },
+   {
+    "id": "FN-IT11-023",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which is a main use of charts?",
+    "options": [
+     "Arrange text entries from A to Z with an ascending sort on the worksheet",
+     "Show the records that match a chosen condition with an applied filter",
+     "Identify trends and patterns in values by viewing them graphically",
+     "Keep column headings visible during a long scroll with Freeze Panes"
+    ],
+    "correct": 2,
+    "explain": "Charts are used to identify trends and patterns in values by viewing them graphically. 'Keep column headings visible during a long scroll with Freeze Panes' describes Freeze Panes. 'Show the records that match a chosen condition with an applied filter' describes filtering. 'Arrange text entries from A to Z with an ascending sort on the worksheet' describes sorting."
+   },
+   {
+    "id": "FN-IT11-024",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which set lists chart types?",
+    "options": [
+     "Column, line, bar, area, filter, and surface charts",
+     "Column, line, freeze, area, pie, and surface charts",
+     "Text, line, bar, area, pie, and number format charts",
+     "Column, line, bar, area, pie, and surface charts"
+    ],
+    "correct": 3,
+    "explain": "Chart types include column, line, bar, area, pie, and surface charts. 'Column, line, bar, area, filter, and surface charts' includes filter, which is a data command. 'Column, line, freeze, area, pie, and surface charts' includes freeze, which is a view command. 'Text, line, bar, area, pie, and number format charts' includes text and number format, which are not chart types."
+   },
+   {
+    "id": "FN-IT11-025",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Where do you edit a chart's layout and style?",
+    "options": [
+     "On the Chart Design tab, change layout, style, and chart elements",
+     "On the Data tab, change filters, sorting, and data validation settings",
+     "On the Home tab, change font, fill color, alignment, and cell styles",
+     "On the View tab, change freeze panes, split windows, and zoom level"
+    ],
+    "correct": 0,
+    "explain": "A chart's layout and style are edited on the Chart Design tab. 'On the View tab, change freeze panes, split windows, and zoom level' describes worksheet views. 'On the Data tab, change filters, sorting, and data validation settings' describes data tools. 'On the Home tab, change font, fill color, alignment, and cell styles' describes cell formatting."
+   },
+   {
+    "id": "FN-IT11-026",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "How do you add a chart element?",
+    "options": [
+     "Choose Split on the View tab to divide the window into separately scrolled panes",
+     "Choose Add Chart Element on the Chart Design tab for titles or legends",
+     "Choose Clear on the Data tab to remove an applied filter and show hidden records",
+     "Choose Freeze Panes on the View tab to keep rows or columns visible while scrolling"
+    ],
+    "correct": 1,
+    "explain": "A chart element is added by choosing Add Chart Element on the Chart Design tab for titles or legends. 'Choose Freeze Panes on the View tab to keep rows or columns visible while scrolling' describes Freeze Panes. 'Choose Clear on the Data tab to remove an applied filter and show hidden records' describes clearing a filter. 'Choose Split on the View tab to divide the window into separately scrolled panes' describes Split."
+   },
+   {
+    "id": "FN-IT11-027",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which items can be added as chart elements?",
+    "options": [
+     "Ascending order, descending order, and sorts belong to data arrangement",
+     "Text filters, number filters, and date filters belong to record selection",
+     "Chart titles, legends, and data labels can be added to a chart",
+     "Freeze panes, split windows, and filters belong to worksheet views"
+    ],
+    "correct": 2,
+    "explain": "Chart titles, legends, and data labels can be added as chart elements. 'Freeze panes, split windows, and filters belong to worksheet views' describes view and data commands. 'Ascending order, descending order, and sorts belong to data arrangement' describes sorting. 'Text filters, number filters, and date filters belong to record selection' describes filtering."
+   },
+   {
+    "id": "FN-IT11-028",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which data types can Excel sort?",
+    "options": [
+     "Legends, titles, labels, and chart element criteria",
+     "Splits, freezes, views, and window criteria",
+     "Charts, filters, panes, and formatting criteria",
+     "Text, numbers, dates, and other criteria"
+    ],
+    "correct": 3,
+    "explain": "Excel can sort text, numbers, dates, and other criteria. 'Charts, filters, panes, and formatting criteria' includes objects and commands rather than ordinary sort criteria. 'Legends, titles, labels, and chart element criteria' includes chart parts. 'Splits, freezes, views, and window criteria' includes worksheet view features."
+   },
+   {
+    "id": "FN-IT11-029",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is Descending Order for text?",
+    "options": [
+     "Z to A",
+     "Largest to smallest",
+     "A to Z",
+     "Newest to oldest"
+    ],
+    "correct": 0,
+    "explain": "Descending Order for text is Z to A. 'A to Z' is ascending order for text. 'Largest to smallest' is descending order for numbers. 'Newest to oldest' is descending order for dates."
+   },
+   {
+    "id": "FN-IT11-030",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is Ascending Order for numbers?",
+    "options": [
+     "Largest to smallest",
+     "Smallest to largest",
+     "Oldest to newest for dates",
+     "A to Z for text entries"
+    ],
+    "correct": 1,
+    "explain": "Ascending Order for numbers is smallest to largest. 'Largest to smallest' is descending order for numbers. 'A to Z for text entries' is ascending order for text. 'Oldest to newest for dates' is ascending order for dates."
+   },
+   {
+    "id": "FN-IT11-031",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What is Descending Order for dates?",
+    "options": [
+     "Largest to smallest for numbers",
+     "Oldest to newest",
+     "Newest to oldest",
+     "A to Z for text entries"
+    ],
+    "correct": 2,
+    "explain": "Descending Order for dates is newest to oldest. 'Oldest to newest' is ascending order for dates. 'A to Z for text entries' is ascending order for text. 'Largest to smallest for numbers' is descending order for numbers."
+   },
+   {
+    "id": "FN-IT11-032",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which medical task fits filtering?",
+    "options": [
+     "Insert a surface chart for vital signs by using Chart Tools commands",
+     "Keep attendance headings visible while scrolling by using Freeze Panes",
+     "Sort medicine names from A to Z by using an ascending text sort",
+     "Find patients within a selected age range by applying a filter"
+    ],
+    "correct": 3,
+    "explain": "Filtering can find patients within a selected age range by applying a filter. 'Keep attendance headings visible while scrolling by using Freeze Panes' describes Freeze Panes. 'Sort medicine names from A to Z by using an ascending text sort' describes sorting. 'Insert a surface chart for vital signs by using Chart Tools commands' describes chart insertion."
+   },
+   {
+    "id": "FN-IT11-033",
+    "type": "stepped",
+    "cat": "Advance Features of MS-Excel",
+    "q": "These steps freeze part of the sheet.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which tab do you open to begin freezing panes?",
+      "options": [
+       "View tab",
+       "Data tab",
+       "Home tab",
+       "Insert tab"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which command do you choose after opening that tab?",
+      "options": [
+       "Filter Records",
+       "Freeze Panes",
+       "Split Window",
+       "Sort Records"
+      ],
+      "correct": 1
+     }
+    ],
+    "explain": "For the prompt about the tab, the View tab contains Freeze Panes. 'Data tab' contains Filter and Clear. 'Home tab' contains basic formatting and Sort. 'Insert tab' contains charts and other objects. For the prompt about the command, Freeze Panes begins the freeze choices. 'Split Window' divides the window into scrollable panes. 'Filter Records' hides nonmatching records. 'Sort Records' arranges records in order."
+   },
+   {
+    "id": "FN-IT11-034",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which filter type uses Today or Yesterday?",
+    "options": [
+     "Text Filters include choices such as Begins With, Contains, and Equals",
+     "Filter by Color includes choices such as Orange, Blue, Green, and Purple",
+     "Date Filters include choices such as Today, Yesterday, and This Month",
+     "Number Filters include choices such as Greater Than, Between, and Top 10"
+    ],
+    "correct": 2,
+    "explain": "Date Filters include choices such as Today, Yesterday, and This Month. 'Text Filters include choices such as Begins With, Contains, and Equals' describes text conditions. 'Number Filters include choices such as Greater Than, Between, and Top 10' describes numeric conditions. 'Filter by Color includes choices such as Orange, Blue, Green, and Purple' describes formatting conditions."
+   },
+   {
+    "id": "FN-IT11-035",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does Filter by Color do?",
+    "options": [
+     "Arranges cells from the smallest value to the largest value",
+     "Locks the first row so headings remain visible while scrolling",
+     "Divides the window into separately scrolled panes on the sheet",
+     "Shows cells that share a chosen fill color or font color"
+    ],
+    "correct": 3,
+    "explain": "Filter by Color shows cells that share a chosen fill color or font color. 'Arranges cells from the smallest value to the largest value' describes ascending sort. 'Locks the first row so headings remain visible while scrolling' describes Freeze Top Row. 'Divides the window into separately scrolled panes on the sheet' describes Split."
+   },
+   {
+    "id": "FN-IT11-036",
+    "type": "matching",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Link each worksheet task to the sort order it uses.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Arrange staff names from A to Z"
+     },
+     {
+      "id": "2",
+      "text": "Arrange staff names from Z to A"
+     },
+     {
+      "id": "3",
+      "text": "Arrange ages from smallest to largest"
+     },
+     {
+      "id": "4",
+      "text": "Arrange ages from largest to smallest"
+     },
+     {
+      "id": "5",
+      "text": "Arrange visit dates from oldest to newest"
+     },
+     {
+      "id": "6",
+      "text": "Arrange visit dates from newest to oldest"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Ascending text"
+     },
+     {
+      "id": "B",
+      "text": "Descending text"
+     },
+     {
+      "id": "C",
+      "text": "Ascending numbers"
+     },
+     {
+      "id": "D",
+      "text": "Descending numbers"
+     },
+     {
+      "id": "E",
+      "text": "Ascending dates"
+     },
+     {
+      "id": "F",
+      "text": "Descending dates"
+     },
+     {
+      "id": "G",
+      "text": "Filter by color"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Arrange staff names from A to Z pairs with Ascending text. Arrange staff names from Z to A pairs with Descending text. Arrange ages from smallest to largest pairs with Ascending numbers. Arrange ages from largest to smallest pairs with Descending numbers. Arrange visit dates from oldest to newest pairs with Ascending dates. Arrange visit dates from newest to oldest pairs with Descending dates. 'Filter by color' fits none because it hides records by formatting color rather than arranging them in sort order."
+   },
+   {
+    "id": "FN-IT11-037",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which chart type is represented by a circular graphic divided into slices?",
+    "options": [
+     "Pie chart",
+     "Surface chart",
+     "Line chart",
+     "Column chart"
+    ],
+    "correct": 0,
+    "explain": "A pie chart is represented by a circular graphic divided into slices. 'Column chart' uses vertical bars to compare values. 'Line chart' connects points to show trends. 'Surface chart' displays data as a continuous surface."
+   },
+   {
+    "id": "FN-IT11-038",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What makes large datasets easier to read when headings must stay visible?",
+    "options": [
+     "Descending Sort reverses the current order of the records",
+     "Freeze Panes keeps headings visible while scrolling",
+     "Chart Legend identifies the colors used in a plotted chart",
+     "Clear Filter shows hidden records after conditions are removed"
+    ],
+    "correct": 1,
+    "explain": "Freeze Panes makes large datasets easier to read when headings must stay visible. 'Clear Filter shows hidden records after conditions are removed' describes removing a filter. 'Descending Sort reverses the current order of the records' describes sorting. 'Chart Legend identifies the colors used in a plotted chart' describes a chart element."
+   },
+   {
+    "id": "FN-IT11-039",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which medical example fits Freeze Panes?",
+    "options": [
+     "Arrange medicine inventory values from largest to smallest using sort",
+     "Show patients from one department by applying a filter to the list",
+     "Keep patient record headings visible while scrolling",
+     "Add a legend to a chart of vital signs using chart elements"
+    ],
+    "correct": 2,
+    "explain": "Freeze Panes fits keeping patient record headings visible while scrolling. 'Show patients from one department by applying a filter to the list' describes filtering. 'Arrange medicine inventory values from largest to smallest using sort' describes descending sort. 'Add a legend to a chart of vital signs using chart elements' describes chart formatting."
+   },
+   {
+    "id": "FN-IT11-040",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does clicking OK do in a filter dialog?",
+    "options": [
+     "Inserts the selected chart elements into the worksheet chart area automatically",
+     "Removes the filter and displays the hidden records again in the worksheet list",
+     "Locks the selected rows or columns so they remain visible while scrolling",
+     "Applies the chosen conditions to the list and hides nonmatching records"
+    ],
+    "correct": 3,
+    "explain": "Clicking OK applies the chosen conditions to the list and hides nonmatching records. 'Removes the filter and displays the hidden records again in the worksheet list' describes Clear. 'Locks the selected rows or columns so they remain visible while scrolling' describes Freeze Panes. 'Inserts the selected chart elements into the worksheet chart area automatically' describes Add Chart Element."
+   },
+   {
+    "id": "FN-IT11-041",
+    "type": "stepped",
+    "cat": "Advance Features of MS-Excel",
+    "q": "These steps apply a filter.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What do you select before applying a filter?",
+      "options": [
+       "The data range to be filtered",
+       "The print area to be set on the page",
+       "The formula bar to be edited in Excel",
+       "The chart title to be formatted"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which tab do you open after selecting the range?",
+      "options": [
+       "The Design tab",
+       "The Data tab",
+       "The View tab",
+       "The Insert tab"
+      ],
+      "correct": 1
+     }
+    ],
+    "explain": "For the prompt about what to select before applying a filter, the data range contains the records to filter. 'The chart title to be formatted' belongs to chart editing. 'The print area to be set on the page' belongs to page layout. 'The formula bar to be edited in Excel' belongs to cell entry. For the prompt about the tab after selecting the range, the Data tab contains Filter and Clear. 'The View tab' contains Freeze Panes and Split. 'The Design tab' appears for chart styling when a chart is selected. 'The Insert tab' adds charts, tables, and illustrations."
+   },
+   {
+    "id": "FN-IT11-042",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which purpose fits filtering a large dataset?",
+    "options": [
+     "Add a surface chart to the selected range by using Chart Tools",
+     "Keep the first row visible during a long scroll by using Freeze Panes",
+     "Focus on relevant records without deleting other records",
+     "Reverse the current order from Z to A by using a descending sort"
+    ],
+    "correct": 2,
+    "explain": "Filtering helps focus on relevant records without deleting other records. 'Keep the first row visible during a long scroll by using Freeze Panes' describes Freeze Panes. 'Reverse the current order from Z to A by using a descending sort' describes sorting. 'Add a surface chart to the selected range by using Chart Tools' describes chart insertion."
+   },
+   {
+    "id": "FN-IT11-043",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What can Split help you compare?",
+    "options": [
+     "Titles, legends, and data labels placed on a chart",
+     "Records that meet a chosen department condition in a filtered list",
+     "Values arranged from the smallest number to the largest number",
+     "Rows or columns far apart on one worksheet"
+    ],
+    "correct": 3,
+    "explain": "Split helps compare rows or columns far apart on one worksheet. 'Records that meet a chosen department condition in a filtered list' describes filtering. 'Values arranged from the smallest number to the largest number' describes ascending sort. 'Titles, legends, and data labels placed on a chart' describes chart elements."
+   },
+   {
+    "id": "FN-IT11-044",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which chart type would best compare monthly values with vertical bars?",
+    "options": [
+     "Column chart for comparing values",
+     "Line chart for showing trends over time",
+     "Pie chart for showing parts of a whole",
+     "Surface chart for showing continuous values"
+    ],
+    "correct": 0,
+    "explain": "A column chart best compares monthly values with vertical bars. 'Pie chart for showing parts of a whole' uses slices. 'Line chart for showing trends over time' connects points. 'Surface chart for showing continuous values' displays a continuous field."
+   },
+   {
+    "id": "FN-IT11-045",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "What does Clear do to a filter?",
+    "options": [
+     "Applies the chosen conditions to the list and hides nonmatching records temporarily",
+     "Displays the hidden records again after the filter conditions are removed",
+     "Locks the selected rows or columns so they remain visible while scrolling the sheet",
+     "Arranges the visible records from Z to A in descending text order on the worksheet"
+    ],
+    "correct": 1,
+    "explain": "Clear displays the hidden records again after the filter conditions are removed. 'Applies the chosen conditions to the list and hides nonmatching records temporarily' describes applying a filter. 'Locks the selected rows or columns so they remain visible while scrolling the sheet' describes Freeze Panes. 'Arranges the visible records from Z to A in descending text order on the worksheet' describes descending sort."
+   },
+   {
+    "id": "FN-IT11-046",
+    "type": "mcq",
+    "cat": "Advance Features of MS-Excel",
+    "q": "Which medical filtering example fits inventory?",
+    "options": [
+     "Keep attendance headings visible while scrolling by using Freeze Panes",
+     "Add a line chart to a department report by using Chart Tools commands",
+     "View selected medicines from a stock list by applying a filter",
+     "Sort patient ages from smallest to largest by using an ascending sort"
+    ],
+    "correct": 2,
+    "explain": "Filtering can view selected medicines from a stock list by applying a filter. 'Keep attendance headings visible while scrolling by using Freeze Panes' describes Freeze Panes. 'Sort patient ages from smallest to largest by using an ascending sort' describes sorting. 'Add a line chart to a department report by using Chart Tools commands' describes chart insertion."
+   }
+  ]
+ }
+}

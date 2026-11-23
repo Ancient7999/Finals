@@ -1,0 +1,652 @@
+{
+ "id": "finals-iths-lecture-13-assessment",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 13 – Medical Student Assessment",
+ "formSize": 35,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT13A-001",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "The word 'assess' comes from the Latin verb 'assidere', which means what?",
+    "options": [
+     "To sit with",
+     "To judge strictly",
+     "To measure progress",
+     "To grade formally"
+    ],
+    "correct": 0,
+    "explain": "The word 'assess' comes from the Latin verb 'assidere', meaning 'to sit with'. 'To judge strictly', 'to measure progress', and 'to grade formally' are incorrect meanings."
+   },
+   {
+    "id": "FN-IT13A-002",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Student assessment is defined as all procedures used to gain information about student learning and form what?",
+    "options": [
+     "Curriculum development plans for the next academic year",
+     "Value judgments concerning learning progress",
+     "Financial budgets concerning the institution and its departments",
+     "Teacher performance reviews concerning teaching quality"
+    ],
+    "correct": 1,
+    "explain": "Student assessment covers all procedures used to gain information about student learning and form value judgments concerning learning progress. Budgets, curriculum plans and teacher reviews are not part of this definition."
+   },
+   {
+    "id": "FN-IT13A-003",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "The phrase 'steering effect of assessment' refers to which concept?",
+    "options": [
+     "Assessment replaces instruction",
+     "Assessment is planned after instruction ends",
+     "Assessment drives learning",
+     "Assessment is a necessary evil"
+    ],
+    "correct": 2,
+    "explain": "The steering effect means assessment drives learning. Assessment does not replace instruction, and its planning starts with and goes parallel to planning for instruction rather than after it."
+   },
+   {
+    "id": "FN-IT13A-004",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Planning for student assessment must start with and go parallel to planning for what?",
+    "options": [
+     "Student housing",
+     "Graduation ceremonies",
+     "Extracurricular activities",
+     "Instruction"
+    ],
+    "correct": 3,
+    "explain": "Planning for assessment must go parallel to planning for instruction. It does not parallel planning for housing, activities, or ceremonies."
+   },
+   {
+    "id": "FN-IT13A-005",
+    "type": "matching",
+    "cat": "Medical Student Assessment",
+    "q": "Match each assessment type to its primary design purpose.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Norm-referenced assessment"
+     },
+     {
+      "id": "2",
+      "text": "Criterion-referenced assessment"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Assesses absolute achievement of a clearly defined domain"
+     },
+     {
+      "id": "B",
+      "text": "Assesses a student's relative standing among a known group"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A"
+    },
+    "explain": "Norm-referenced assessment assesses a student's relative standing among a known group. Criterion-referenced assessment assesses absolute achievement of a clearly defined domain."
+   },
+   {
+    "id": "FN-IT13A-006",
+    "type": "multi",
+    "cat": "Medical Student Assessment",
+    "q": "Which of the following are functions of student assessment?",
+    "options": [
+     "Aiding in relative ranking of students",
+     "Certifying competence",
+     "Aiding student motivation",
+     "Replacing teacher instruction"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Functions include certifying competence, aiding motivation, and aiding relative ranking. Replacing teacher instruction is not a function of assessment."
+   },
+   {
+    "id": "FN-IT13A-007",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Placement assessment is primarily done to achieve what goal?",
+    "options": [
+     "Decide at which level a student will be placed at the beginning of a course",
+     "Evaluate the effectiveness of the national curriculum across every school in the country",
+     "Grant final grades that decide whether a student graduates at the end of a course",
+     "Certify competence at the end of a semester so the student can progress to the next level"
+    ],
+    "correct": 0,
+    "explain": "Placement assessment measures knowledge or skills at the beginning of a course to decide the student's level. Certifying competence and granting final grades belong to summative assessment."
+   },
+   {
+    "id": "FN-IT13A-008",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Which statement accurately describes placement assessment?",
+    "options": [
+     "It is an exit exam used to judge final achievement at course end",
+     "It is an entry exam designed to avoid duplication of instruction",
+     "It allocates formal marks that rank students against each other",
+     "It is conducted after instruction is complete to certify competence"
+    ],
+    "correct": 1,
+    "explain": "Placement assessment is an entry exam designed to avoid duplication of instruction. Exit exams, formal marks for ranking and certifying competence after instruction describe summative assessment."
+   },
+   {
+    "id": "FN-IT13A-009",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Formative assessment is best described as which of the following?",
+    "options": [
+     "Assessment Without Learning",
+     "Assessment Against Learning",
+     "Assessment For Learning",
+     "Assessment Of Learning"
+    ],
+    "correct": 2,
+    "explain": "Formative assessment is known as 'Assessment For Learning'. It is not Assessment Of, Against, or Without Learning."
+   },
+   {
+    "id": "FN-IT13A-010",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Which characteristic applies to formative assessment?",
+    "options": [
+     "It is used to certify competence and grant grades",
+     "It is periodic and has formal marks allocated",
+     "It occurs at the end of the year with grades",
+     "It is continuous and has no marks allocated"
+    ],
+    "correct": 3,
+    "explain": "Formative assessment is continuous and has no marks allocated. Periodic assessment with formal marks, end-of-year grades and certifying competence describe summative assessment."
+   },
+   {
+    "id": "FN-IT13A-011",
+    "type": "stepped",
+    "cat": "Medical Student Assessment",
+    "q": "Compare formative and summative assessment characteristics.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which type of assessment occurs during instruction and has feedback as its central function?",
+      "options": [
+       "Formative",
+       "Placement",
+       "Summative",
+       "Norm-referenced"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which type of assessment occurs after instruction and is formal with marks allocated?",
+      "options": [
+       "Formative",
+       "Summative",
+       "Peer-assessment",
+       "Diagnostic"
+      ],
+      "correct": 1
+     }
+    ],
+    "explain": "Formative assessment occurs during instruction with feedback as its central function, while summative assessment occurs after instruction and is formal with marks allocated."
+   },
+   {
+    "id": "FN-IT13A-012",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Summative assessment is primarily done to achieve what?",
+    "options": [
+     "Provide immediate feedback for improvement",
+     "Discover gaps in knowledge during instruction",
+     "Certify competence or grant grades",
+     "Avoid duplication of instruction"
+    ],
+    "correct": 2,
+    "explain": "Summative assessment is primarily done to certify competence or grant grades. Discovering gaps, avoiding duplication, and providing immediate feedback are functions of formative or placement assessment."
+   },
+   {
+    "id": "FN-IT13A-013",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Knowledge (Cognition) is primarily assessed through which method?",
+    "options": [
+     "Peer-assessment group discussions",
+     "Observation with Likert scales",
+     "Clinical performance exams such as OSCE",
+     "Written tests (paper-and-pencil)"
+    ],
+    "correct": 3,
+    "explain": "Knowledge, or cognition, is primarily assessed through written paper-and-pencil tests. Clinical performance exams such as OSCE assess skills, and observation with Likert scales assesses attitudes."
+   },
+   {
+    "id": "FN-IT13A-014",
+    "type": "matching",
+    "cat": "Medical Student Assessment",
+    "q": "Match each paper-and-pencil test category to its examples.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Selection-Type"
+     },
+     {
+      "id": "2",
+      "text": "Supply-Type"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Short-Answer, Short Essay, Long Essay, Modified Essay"
+     },
+     {
+      "id": "B",
+      "text": "MCQ, True/False, Matching"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A"
+    },
+    "explain": "Selection-Type tests include MCQ, True/False, and Matching. Supply-Type tests include Short-Answer, Short Essay, Long Essay, and Modified Essay."
+   },
+   {
+    "id": "FN-IT13A-015",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Why are Multiple-Choice Questions (MCQs) the most common type for assessing knowledge?",
+    "options": [
+     "They can effectively tell 'who does know' and 'who does not'",
+     "They are effective in measuring problem-solving abilities and creation",
+     "They are an easy task to construct well for any teacher",
+     "They remove the influence of guessing on the scores students get"
+    ],
+    "correct": 0,
+    "explain": "MCQs are the most common type because they can effectively tell 'who does know' and 'who does not'. They are not easy to construct, they are not effective for problem-solving and creation, and guessing can influence scores."
+   },
+   {
+    "id": "FN-IT13A-016",
+    "type": "multi",
+    "cat": "Medical Student Assessment",
+    "q": "Which of the following are recognized problems with Multiple-Choice Questions (MCQs)?",
+    "options": [
+     "They are not suited to assessing knowledge in written tests",
+     "Constructing good MCQs is not an easy task",
+     "Scores can be influenced by guessing",
+     "They are not effective in measuring problem-solving abilities and creation"
+    ],
+    "correct": [
+     1,
+     2,
+     3
+    ],
+    "explain": "Problems with MCQs are that constructing good ones is not easy, they are not effective in measuring problem-solving abilities and creation, and guessing can influence scores. MCQs are the most common way of assessing knowledge, so the last option is false."
+   },
+   {
+    "id": "FN-IT13A-017",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Skills are assessed through practical and clinical exams, which are also known as what?",
+    "options": [
+     "Paper-and-pencil tests",
+     "Performance exams",
+     "Norm-referenced exams",
+     "Self-assessments"
+    ],
+    "correct": 1,
+    "explain": "Skills are assessed through practical and clinical exams, also known as performance exams. Paper-and-pencil tests assess knowledge, while norm-referenced and self-assessments are different classifications."
+   },
+   {
+    "id": "FN-IT13A-018",
+    "type": "matching",
+    "cat": "Medical Student Assessment",
+    "q": "Match each performance exam task type to its example.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Extended Response"
+     },
+     {
+      "id": "2",
+      "text": "Restricted Response"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "OSCE and OSPE"
+     },
+     {
+      "id": "B",
+      "text": "Long Case Examinations"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A"
+    },
+    "explain": "Extended Response tasks include Long Case Examinations. Restricted Response tasks include OSCE and OSPE."
+   },
+   {
+    "id": "FN-IT13A-019",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Which of the following is a scoring tool used for the assessment of skills?",
+    "options": [
+     "Likert scale",
+     "True/False key",
+     "Scoring Rubric",
+     "Modified Essay"
+    ],
+    "correct": 2,
+    "explain": "Scoring tools for skills include Rating Scale, Checklist, and Scoring Rubric. Likert scales are for attitudes, True/False is for knowledge, and Modified Essay is a supply-type test."
+   },
+   {
+    "id": "FN-IT13A-020",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Which domain of learning is considered the most difficult to assess?",
+    "options": [
+     "Knowledge",
+     "Cognition",
+     "Skills",
+     "Attitudes"
+    ],
+    "correct": 3,
+    "explain": "Attitudes are considered the most difficult domain to assess. Knowledge, skills, and cognition are relatively easier to assess with standard tools."
+   },
+   {
+    "id": "FN-IT13A-021",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Assessment of attitudes can be done through observation and the use of specific rating scales called what?",
+    "options": [
+     "Likert scales",
+     "Rubric scales",
+     "Norm-referenced scales",
+     "Checklist scales"
+    ],
+    "correct": 0,
+    "explain": "Assessment of attitudes can be done through observation and specific rating scales called Likert scales. Rubric, norm-referenced, and checklist scales are not the specific name for attitude rating scales mentioned."
+   },
+   {
+    "id": "FN-IT13A-022",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "When students assess their own performance, what type of assessment is this?",
+    "options": [
+     "Home-made exams",
+     "Self-assessment",
+     "National body assessment",
+     "Peer-assessment"
+    ],
+    "correct": 1,
+    "explain": "When students assess their own performance, it is called self-assessment. Peer-assessment is when students assess peers, and home-made or national exams are prepared by teachers or national bodies."
+   },
+   {
+    "id": "FN-IT13A-023",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "When students assess the performance of their peers, what type of assessment is this?",
+    "options": [
+     "Summative assessment",
+     "Formative assessment",
+     "Peer-assessment",
+     "Self-assessment"
+    ],
+    "correct": 2,
+    "explain": "When students assess the performance of their peers, it is called peer-assessment. Self-assessment is assessing oneself, while formative and summative refer to timing and purpose."
+   },
+   {
+    "id": "FN-IT13A-024",
+    "type": "multi",
+    "cat": "Medical Student Assessment",
+    "q": "Which of the following are characteristics of a good assessment?",
+    "options": [
+     "Cost",
+     "Educational Impact",
+     "Validity",
+     "Acceptability",
+     "Popularity",
+     "Reliability",
+     "Length"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    "explain": "The characteristics of a good assessment are validity, reliability, educational impact, cost and acceptability. Popularity and length are not among them."
+   },
+   {
+    "id": "FN-IT13A-025",
+    "type": "saq",
+    "cat": "Medical Student Assessment",
+    "q": "In the formula for assessment utility, Utility equals Validity multiplied by Reliability, Educational Impact, Cost, and what final factor?",
+    "answer": "Acceptability",
+    "accept": [
+     "Acceptability."
+    ],
+    "explain": "The formula for utility is Utility = Validity × Reliability × Educational Impact × Cost × Acceptability."
+   },
+   {
+    "id": "FN-IT13A-026",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Feedback is information about reactions to a product or performance, which is used as a basis for what?",
+    "options": [
+     "Certification",
+     "Punishment",
+     "Ranking",
+     "Improvement"
+    ],
+    "correct": 3,
+    "explain": "Feedback is information about reactions to a product or performance, used as a basis for improvement. It is not a basis for punishment, certification or ranking."
+   },
+   {
+    "id": "FN-IT13A-027",
+    "type": "multi",
+    "cat": "Medical Student Assessment",
+    "q": "Which of the following are characteristics of effective feedback?",
+    "options": [
+     "It should focus on both strengths and weaknesses",
+     "It should be specific",
+     "It should be immediate",
+     "It should be personal"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Effective feedback should be immediate, specific, and focus on both strengths and weaknesses. It should not be personal."
+   },
+   {
+    "id": "FN-IT13A-028",
+    "type": "stepped",
+    "cat": "Medical Student Assessment",
+    "q": "Identify the assessment types based on their descriptions.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which assessment is done at the beginning of a course to decide the student's level?",
+      "options": [
+       "Placement",
+       "Formative",
+       "Peer-assessment",
+       "Summative"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which assessment occurs during instruction to discover knowledge gaps?",
+      "options": [
+       "Peer-assessment",
+       "Formative",
+       "Placement",
+       "Summative"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "3",
+      "prompt": "Which assessment occurs at the end of a unit to certify competence?",
+      "options": [
+       "Formative",
+       "Placement",
+       "Summative",
+       "Peer-assessment"
+      ],
+      "correct": 2
+     }
+    ],
+    "explain": "Placement assessment is done at the beginning of a course to decide the student's level, formative assessment occurs during instruction to discover gaps, and summative assessment occurs at the end of a unit to certify competence."
+   },
+   {
+    "id": "FN-IT13A-029",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "Which of the following is an example of a Supply-Type paper-and-pencil test?",
+    "options": [
+     "Matching",
+     "Multiple-Choice Question",
+     "True/False",
+     "Short Essay"
+    ],
+    "correct": 3,
+    "explain": "Short Essay is a Supply-Type test. Multiple-Choice, True/False, and Matching are Selection-Type tests."
+   },
+   {
+    "id": "FN-IT13A-030",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "OSCE and OSPE are examples of which type of performance exam task?",
+    "options": [
+     "Restricted Response",
+     "Self-assessment task",
+     "Extended Response",
+     "Paper-and-pencil test"
+    ],
+    "correct": 0,
+    "explain": "OSCE and OSPE are Restricted Response performance exam tasks, while Long Case Examinations are Extended Response tasks. Paper-and-pencil tests and self-assessment are other kinds of assessment."
+   },
+   {
+    "id": "FN-IT13A-031",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "According to the conclusion, planning for student assessment should start with and go parallel to planning for what?",
+    "options": [
+     "Graduation",
+     "Instruction",
+     "Extracurricular activities",
+     "Student housing"
+    ],
+    "correct": 1,
+    "explain": "Planning for student assessment should start with and go parallel to planning for instruction. It does not parallel housing, activities, or graduation planning."
+   },
+   {
+    "id": "FN-IT13A-032",
+    "type": "matching",
+    "cat": "Medical Student Assessment",
+    "q": "Match each assessment carrier to its description.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Home-made exams"
+     },
+     {
+      "id": "2",
+      "text": "National bodies"
+     },
+     {
+      "id": "3",
+      "text": "Self-assessment"
+     },
+     {
+      "id": "4",
+      "text": "Peer-assessment"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Teachers within the institution prepare and implement"
+     },
+     {
+      "id": "B",
+      "text": "A national body prepares and implements nationwide"
+     },
+     {
+      "id": "C",
+      "text": "Students assess their own performance"
+     },
+     {
+      "id": "D",
+      "text": "Students assess the performance of their peers"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Home-made exams are prepared by teachers within the institution. National bodies prepare nationwide assessments. Self-assessment is students assessing themselves, and peer-assessment is students assessing peers."
+   },
+   {
+    "id": "FN-IT13A-033",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "In formative assessment, what is the central function?",
+    "options": [
+     "Granting grades",
+     "Relative ranking",
+     "Feedback",
+     "Certifying competence"
+    ],
+    "correct": 2,
+    "explain": "In formative assessment, feedback is the central function. Granting grades, relative ranking, and certifying competence are functions of summative assessment."
+   },
+   {
+    "id": "FN-IT13A-034",
+    "type": "mcq",
+    "cat": "Medical Student Assessment",
+    "q": "In summative assessment, marks are allocated, interpreted, and reported to whom?",
+    "options": [
+     "The parents as well as the future employers",
+     "The national body as well as the ministry",
+     "The teachers as well as the national body",
+     "The students themselves as well as the school"
+    ],
+    "correct": 3,
+    "explain": "In summative assessment, marks are allocated, interpreted and reported to the students themselves as well as the school."
+   },
+   {
+    "id": "FN-IT13A-035",
+    "type": "saq",
+    "cat": "Medical Student Assessment",
+    "q": "The Latin verb 'assidere', from which the word 'assess' comes, means to do what?",
+    "answer": "to sit with",
+    "accept": [
+     "To sit with",
+     "to sit with.",
+     "To sit with."
+    ],
+    "explain": "The Latin verb 'assidere' means 'to sit with'."
+   }
+  ]
+ }
+}

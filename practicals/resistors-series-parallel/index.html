@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="../embed.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resistors in series and parallel</title>
+<meta name="description" content="Interactive lesson: the equivalent resistance of resistors in series and in parallel, measured with an ammeter and a voltmeter and compared with the formulas.">
+<link rel="preload" href="fonts/Literata-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Ysabeau-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='11' width='28' height='10' rx='5' fill='%23c9a26e'/%3E%3Crect x='8' y='11' width='3' height='10' fill='%23b8261e'/%3E%3Crect x='13' y='11' width='3' height='10' fill='%23b8261e'/%3E%3Crect x='18' y='11' width='3' height='10' fill='%236b3a1c'/%3E%3Crect x='24' y='11' width='2.5' height='10' fill='%239a4b22'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../embed.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="cursor" class="hidden" aria-hidden="true"><svg width="30" height="34" viewBox="0 0 30 34"><circle class="cu-ring" cx="2" cy="2" r="6"/><path class="cu-tip" d="M2 2 L5.4 9.6 L8.8 8 Z"/><path class="cu-drop" d="M5.6 8.8 L9 7.2 L21.2 25.2 Q22.6 28.2 19.7 29.5 Q16.8 30.7 15.4 27.7 Z"/><path class="cu-shine" d="M8 9.8 L16.8 25.2"/><circle class="cu-core" cx="18.5" cy="27.3" r="1.7"/></svg></div>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="7" fill="var(--card)" stroke="var(--line-2)"/><path d="M4 15h4l1.5-4 3 8 3-8 3 8 3-8 1.5 4h3" fill="none" stroke="var(--acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="brand-t">Resistors in series &amp; parallel</div><div class="brand-s">Physics practical · Lab 10 A</div></div></div>
+    <div class="lab-tabs" id="lab-tabs" role="tablist" aria-label="Combination" data-at="0"><span class="lab-thumb" aria-hidden="true"></span><button type="button" class="lab-tab" role="tab" data-key="ser" aria-selected="true">Series</button><button type="button" class="lab-tab" role="tab" data-key="par" aria-selected="false">Parallel</button></div>
+    <div class="top-r"><div class="top-crumb" id="top-crumb"></div></div>
+  </header>
+  <nav class="rail" id="rail-nav" aria-label="Sections"></nav>
+  <main class="stage">
+
+    <!-- ===================== SER ===================== -->
+    <section class="view" id="view-ser-practical" data-title="Practical" data-lab="Series">
+      <div class="sheet wide">
+        <div class="prac-intro">
+          <p class="eyebrow">Lab 10 A · Series · Practical</p>
+          <h1 class="page-h">Resistors in series</h1>
+          <p class="lede">Two resistors, R₁ and R₂, are joined end to end so the same current passes through both. A voltmeter across the pair and an ammeter in the loop give V and I at five supply settings; the mean of V/I is the experimental R<sub>s</sub>, compared with R₁ + R₂.</p>
+          <button type="button" class="btn-tut" id="ser-tut"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 1.5v11l9-5.5z" fill="currentColor"/></svg>Start tutorial</button>
+        </div>
+        <div class="rig-frame rig tlock" id="ser-rig-frame"><svg id="ser-rig" viewBox="0 0 1000 600" role="img" aria-label="Power supply, ammeter, voltmeter and two resistors on a breadboard, with terminals to wire"></svg></div>
+        <p class="rig-msg" id="ser-msg" aria-live="polite"></p>
+        <div class="prac-mid">
+          <div class="panel tlock" id="ser-ctl">
+            <h2 class="panel-h">Supply and wiring</h2>
+            <div class="ctl-row"><label>Supply</label><button type="button" class="btn-quiet sm" id="ser-vdn" aria-label="Lower the supply voltage">− 2 V</button><b id="ser-vset" style="font:700 20px/1 var(--f-head);min-width:64px;text-align:center">2 V</b><button type="button" class="btn-quiet sm" id="ser-vup" aria-label="Raise the supply voltage">+ 2 V</button><button type="button" class="btn-main" id="ser-on" aria-pressed="false">Switch ON</button></div>
+            <p class="ctl-help small">Wires: press on one terminal and drag to another, or tap one terminal and then another. Tap a wire to remove it.</p>
+            <div class="ctl-btns"><button type="button" class="btn-quiet" id="ser-clear">Clear wires</button><button type="button" class="btn-quiet" id="ser-share" aria-pressed="false">Show the voltage across each resistor</button></div>
+            <p class="ctl-help small">Exploring: the voltage divides between R₁ and R₂. Moving the voltmeter across one resistor also shows its share.</p>
+            <p class="ex-out small" id="ser-share-out" aria-live="polite"></p>
+            <p class="status" id="ser-status"></p>
+          </div>
+          <div class="panel tlock" id="ser-rec">
+            <h2 class="panel-h">Readings</h2>
+            <p class="ctl-help">With the circuit correct and the supply on, Record reads both meters into the table. One row for each supply setting: 2, 4, 6, 8 and 10 V.</p>
+            <div class="rec-row"><button type="button" class="btn-main" id="ser-record">Record</button><button type="button" class="btn-quiet sm" id="ser-undo">Delete last</button></div>
+            <p class="rec-msg" id="ser-recmsg" aria-live="polite"></p>
+            <div class="table-wrap" style="margin-top:12px">
+              <table class="obs" id="ser-table">
+                <thead><tr><th>Supply voltage<span class="u">volt</span></th><th><i>V</i><span class="u">volt</span></th><th><i>I</i><span class="u">ampere</span></th><th><i>R</i><sub>s</sub> = <i>V</i>/<i>I</i><span class="u">ohm</span></th></tr></thead>
+                <tbody id="ser-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="prac-lower">
+          <div class="panel" id="ser-calc">
+            <div class="panel-head"><h2 class="panel-h">Calculation</h2><span class="panel-tag">R<sub>s</sub> = R<sub>1</sub> + R<sub>2</sub></span></div>
+            <div class="calc-rows tlock">
+              <div class="cr" id="ser-cr-R1"><label for="ser-in-R1">First resistor <span class="sym" tabindex="0" data-sym="R1"><i>R</i><sub>1</sub></span>, the labelled value <span class="u">Ω</span></label><input id="ser-in-R1" type="text" inputmode="decimal" autocomplete="off"></div><div class="cr" id="ser-cr-R2"><label for="ser-in-R2">Second resistor <span class="sym" tabindex="0" data-sym="R2"><i>R</i><sub>2</sub></span>, the labelled value <span class="u">Ω</span></label><input id="ser-in-R2" type="text" inputmode="decimal" autocomplete="off"></div><div class="cr" id="ser-cr-RT"><label for="ser-in-RT">Theoretical <span class="sym" tabindex="0" data-sym="RT"><i>R</i><sub>s</sub></span> = <span class="sym" tabindex="0" data-sym="R1p"><i>R</i><sub>1</sub></span> + <span class="sym" tabindex="0" data-sym="R2p"><i>R</i><sub>2</sub></span> <span class="u">Ω</span></label><input id="ser-in-RT" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="ser-w-RT"></div></div><div class="cr" id="ser-cr-RE"><label for="ser-in-RE">Experimental <span class="sym" tabindex="0" data-sym="RE"><i>R</i><sub>s</sub></span> = mean of the <span class="sym" tabindex="0" data-sym="VI"><i>V</i>/<i>I</i></span> column <span class="u">Ω</span></label><input id="ser-in-RE" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="ser-w-RE"></div></div><div class="cr" id="ser-cr-pe"><label for="ser-in-pe">Percentage error <span class="sym" tabindex="0" data-sym="pe">% error</span> = |<span class="sym" tabindex="0" data-sym="REp"><i>R</i><sub>exp</sub></span> − <span class="sym" tabindex="0" data-sym="RTp"><i>R</i><sub>th</sub></span>| ÷ <span class="sym" tabindex="0" data-sym="RTp2"><i>R</i><sub>th</sub></span> × 100 <span class="u">%</span></label><input id="ser-in-pe" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="ser-w-pe"></div></div>
+            </div>
+            <div class="calc-actions tlock"><button type="button" class="btn-main" id="ser-check">Check</button></div>
+            <div class="check-msg" id="ser-chk" aria-live="polite"></div>
+            <div class="result-box" id="ser-result" hidden></div>
+          </div>
+          <div class="panel" id="ser-graph-panel">
+            <div class="panel-head"><h2 class="panel-h">I–V graph</h2><span class="panel-tag">both combinations on the same axes</span></div>
+            <div class="graph-wrap"><svg id="ser-graph" viewBox="0 0 640 400" role="img" aria-label="Current against voltage for the series and the parallel pair"></svg></div>
+            <p class="ctl-help small">Points recorded on either tab appear here. The slope of each line is 1/R: the parallel pair has the smaller resistance, so its line is steeper.</p>
+          </div>
+        </div>
+        <div class="prac-foot tlock"><button type="button" class="btn-quiet" id="ser-reset">Start over</button></div>
+      </div>
+    </section>
+    <section class="view" id="view-ser-aim" data-title="Aim and outcomes" data-lab="Series">
+      <div class="sheet">
+        <p class="disclaimer">This site was prepared with the help of AI. Values, wording and figures may contain mistakes; the lab manual and the instructor take precedence.</p>
+        <p class="eyebrow">Lab 10 A</p>
+        <h1 class="page-h">Resistors in series and parallel</h1>
+        <figure class="aim-figure"><svg id="ser-aim-fig" viewBox="0 0 800 310" role="img" aria-label="Series circuit and parallel circuit, each with a supply, an ammeter and a voltmeter across the pair"></svg></figure>
+        <div class="aim-block"><div class="aim-label">Aim</div><p class="aim-text">To determine the equivalent resistance of resistors connected in series and parallel.</p></div>
+        <h2 class="sub-h">Intended learning outcomes</h2>
+        <ul class="outcomes">
+          <li>Determine the equivalent resistance in series and parallel combination.</li>
+          <li>Represent the data with accuracy and analyse experimental error.</li>
+        </ul>
+        <h2 class="sub-h">Medical perspectives</h2>
+        <div class="med-row">
+          <div class="med"><svg class="med-ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="5" fill="var(--aqua-pale)" stroke="var(--aqua)" stroke-width="2.4"/><path d="M14 40h8l3-8 4 12 3-10h6M40 24h10M45 19v10" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Designing medical electronic circuits</h3><p>Resistor networks set the gain of amplifiers, divide voltages down for sensors and limit currents to safe values. Their equivalent resistance decides how much current each part of the circuit draws.</p></div>
+          <div class="med"><svg class="med-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54C14 42 8 32 8 23c0-7 5-12 12-12 5 0 9 3 12 7 3-4 7-7 12-7 7 0 12 5 12 12 0 9-6 19-24 31z" fill="var(--acc-pale)" stroke="var(--acc)" stroke-width="2.4"/><path d="M16 30h9l3-6 4 12 3-8h13" fill="none" stroke="var(--aqua-2)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pacemakers and monitors</h3><p>A pacemaker's output stage and the input of an ECG or patient monitor rely on precise series and parallel resistances: they shape the pacing pulse and keep the tiny heart signals from being loaded down.</p></div>
+          <div class="med"><svg class="med-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l24 10v14c0 14-10 24-24 28C18 54 8 44 8 30V16z" fill="var(--acc-pale)" stroke="var(--acc)" stroke-width="2.4"/><path d="M34 16l-10 18h8l-4 14 12-20h-8z" fill="var(--acc)"/></svg><h3>Controlling current and voltage</h3><p>A series resistor limits the current through a device; a parallel (shunt) resistor diverts part of it. Voltage dividers set the reference voltages that equipment such as infusion pumps and defibrillators work from.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="view" id="view-ser-theory" data-title="Theory" data-lab="Series">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Series · Theory</p>
+        <h1 class="page-h">Resistors end to end</h1>
+        <h2 class="sub-h first">One path: the same current, shared voltage</h2>
+        <p>In series the resistors are joined end to end, so there is only one path. Charge cannot build up anywhere, so the <b>same current</b> <i>I</i> passes through each resistor. Each takes a share of the voltage, <i>V</i><sub>1</sub> = <i>I R</i><sub>1</sub> and <i>V</i><sub>2</sub> = <i>I R</i><sub>2</sub>, and the shares add up to the voltage across the pair.</p>
+        <ol class="deriv">
+          <li>The voltages add along the path.<span class="eqn">V = V₁ + V₂</span></li>
+          <li>Each share is I times its resistance, with the same I.<span class="eqn">V = I R₁ + I R₂ = I (R₁ + R₂)</span></li>
+          <li>The equivalent resistance is V ÷ I.<span class="eqn">R<sub>s</sub> = R₁ + R₂ + R₃ + …</span></li>
+        </ol>
+        <p class="note">R<sub>s</sub> is always larger than the largest resistor. For 100 Ω and 220 Ω, R<sub>s</sub> = 320 Ω.</p>
+        <h2 class="sub-h">Voltage division</h2>
+        <p>The share of each resistor is in proportion to its resistance: <i>V</i><sub>1</sub> = <i>V</i> × <i>R</i><sub>1</sub> ÷ (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>). This is the voltage divider used in sensors and reference circuits.</p>
+        <div class="explorer">
+          <div class="ex-view"><svg id="ser-th-svg" viewBox="0 0 740 260" role="img" aria-label="Circuit with R1 = 100 ohm and an adjustable R2, with the shares shown as bars"></svg></div>
+          <div class="ex-side">
+            <div class="ctl"><label for="ser-th-r2">R₂ <b id="ser-th-r2v">220 Ω</b></label><input type="range" id="ser-th-r2" min="20" max="470" step="10" value="220"></div>
+            <div class="ctl"><label for="ser-th-v">Supply <b id="ser-th-vv">6 V</b></label><input type="range" id="ser-th-v" min="2" max="10" step="1" value="6"></div>
+            <div class="ex-out" id="ser-th-out" aria-live="polite"></div>
+            <p class="ex-note">R₁ is fixed at 100 Ω; ideal meters and supply.</p>
+          </div>
+        </div>
+        
+        <h2 class="sub-h">Where the meters go</h2>
+        <div class="two-notes">
+          <div class="side-note"><div class="sn-k">Ammeter: in series</div><p>The ammeter must carry the current it measures, so it goes in the loop, before the resistors, where the whole current passes. Its resistance is very small, so it barely changes the current. Connected across a resistor it would short-circuit it.</p></div>
+          <div class="side-note"><div class="sn-k">Voltmeter: in parallel</div><p>The voltmeter compares the potential at two points, so it is joined across the whole combination. Its resistance is very large, so it draws almost no current. Placed in series it would block the current; across one resistor only it would read that resistor's share.</p></div>
+        </div>
+        <h2 class="sub-h">Real resistors: colour bands and tolerance</h2>
+        <div class="fig-grid">
+          <figure class="fig-box"><svg id="ser-th-bands" viewBox="0 0 620 190" role="img" aria-label="Colour bands of a 100 ohm and a 220 ohm resistor"></svg></figure>
+          <div class="fig-text">
+            <p>The first two bands are digits, the third is the power of ten that multiplies them, and the band set apart is the <b>tolerance</b>. Brown = 1, black = 0, red = 2; gold = ± 5 %.</p>
+            <p>A resistor labelled 100 Ω ± 5 % may be anywhere from 95 Ω to 105 Ω, so small differences between the theoretical and experimental values are expected even with perfect readings.</p>
+          </div>
+        </div>
+        <h2 class="sub-h">Internal resistance of the supply</h2>
+        <div class="fig-grid">
+          <figure class="fig-box"><svg id="ser-th-int" viewBox="0 0 500 230" role="img" aria-label="A real supply as an EMF in series with a small internal resistance"></svg></figure>
+          <div class="fig-text">
+            <p>A real supply behaves like an EMF <i>E</i> in series with a small internal resistance <i>r</i>. When current flows, part of the EMF is used inside, so the terminal voltage is <i>V</i> = <i>E</i> − <i>I r</i>.</p>
+            <p>That is why the voltmeter reads a little less than the supply setting, and more so in parallel, where the current is larger. It does not spoil the result: <i>R</i> = <i>V</i>/<i>I</i> uses the measured <i>V</i> across the resistors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="view" id="view-ser-method" data-title="Method" data-lab="Series">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Series · Method</p>
+        <h1 class="page-h">Series combination: procedure</h1>
+        <h2 class="sub-h first">Equipment and symbols</h2>
+        <div class="table-wrap"><table class="sym-t"><thead><tr><th>Equipment</th><th>Symbol</th><th>Name and role</th></tr></thead><tbody><tr><td class="ic"><svg id="ser-eq-0" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="ser-sy-0" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Battery (power supply)</b><br>Provides the EMF that drives the current; its setting is changed in steps.</td></tr><tr><td class="ic"><svg id="ser-eq-1" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="ser-sy-1" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Voltmeter</b><br>Measures the potential difference across the whole combination; connected in parallel.</td></tr><tr><td class="ic"><svg id="ser-eq-2" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="ser-sy-2" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Ammeter</b><br>Measures the total current; connected in series.</td></tr><tr><td class="ic"><svg id="ser-eq-3" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="ser-sy-3" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Resistors</b><br>R₁ = 100 Ω and R₂ = 220 Ω, read from their colour bands.</td></tr></tbody></table></div>
+        <h2 class="sub-h">Steps</h2>
+        <div class="method-wrap">
+          <ol class="steps" id="ser-steps"><li><button type="button" class="step"><span class="sn">1</span><span>Connect R₁ and R₂ end to end, with the power supply, ammeter and voltmeter as in the circuit: the ammeter in the loop, the voltmeter across both resistors.</span></button></li><li><button type="button" class="step"><span class="sn">2</span><span>Switch on the supply so the current is established. Note the ammeter and voltmeter readings: the voltmeter gives V across the two ends of the series pair, the ammeter the current I through it.</span></button></li><li><button type="button" class="step"><span class="sn">3</span><span>Repeat for different currents by changing the supply voltage, recording both meters each time.</span></button></li></ol>
+          <div class="step-view"><div class="step-fig"><svg id="ser-step-svg" viewBox="0 0 520 360" aria-hidden="true"></svg></div><p class="step-cap" id="ser-step-cap" aria-live="polite"></p></div>
+        </div>
+        <div class="tips"><div class="tips-label">Good practice</div><ul>
+          <li>Check every connection and the meter polarity before switching on: current enters each meter at its + (red) terminal.</li>
+          <li>Read each needle from directly in front of the scale, using the mirror strip, to avoid parallax.</li>
+          <li>Switch off between readings so the resistors do not warm up and change value.</li>
+          <li>Use the voltmeter reading, not the supply setting, for V.</li>
+        </ul></div>
+        <div class="tips safety"><div class="tips-label">Care</div><ul>
+          <li>Never connect the ammeter directly across the supply or across a resistor.</li>
+          <li>Keep to the low voltages of the bench supply and keep the bench dry.</li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="view" id="view-ser-obs" data-title="Observation and calculation" data-lab="Series">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Series · Observation and calculation</p>
+        <h1 class="page-h">From readings to R<sub>s</sub></h1>
+        <p class="ex-head"><span class="ex-badge">Example values</span></p>
+        <p class="note" style="margin-top:0;margin-bottom:22px">A worked example for resistors labelled 100 Ω and 220 Ω, chosen to be physically consistent. V is a little below each supply setting because of the supply's internal resistance, and the resistors sit within their 5 % tolerance.</p>
+        <div class="formula-card"><div class="big-eq"><i>R</i><sub>s</sub> = <i>R</i><sub>1</sub> + <i>R</i><sub>2</sub></div><p>Experimental value: the mean of <i>R</i> = <i>V</i>/<i>I</i> over the table.</p></div>
+        <h2 class="sub-h">Observation table: series combination</h2>
+        <div class="table-wrap"><table class="obs" id="ser-ex-table">
+          <thead><tr><th>Supply voltage<span class="u">volt</span></th><th><i>V</i><span class="u">volt</span></th><th><i>I</i><span class="u">ampere</span></th><th><i>R</i><sub>s</sub> = <i>V</i>/<i>I</i><span class="u">ohm</span></th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+        <h2 class="sub-h">Calculation</h2>
+        <div class="calc" id="ser-ex-calc"></div>
+        <h2 class="sub-h">Result</h2>
+        <div class="table-wrap"><table class="res-t" id="ser-ex-res"></table></div>
+        <h2 class="sub-h">Common slips</h2>
+        <div class="slips"><div class="slip"><h3>Parallel formula for series</h3><p>In series the resistances simply add: 100 + 220 = 320 Ω. Reciprocals belong to parallel.</p></div>
+          <div class="slip"><h3>Milliamperes as amperes</h3><p>6.18 mA is 0.00618 A. Using 6.18 makes R a thousand times too small.</p></div>
+          <div class="slip"><h3>Sum instead of mean</h3><p>The experimental value is the mean of the five V/I values, not their sum.</p></div>
+          <div class="slip"><h3>Voltmeter across one resistor</h3><p>Across R₁ alone it reads only V₁, the share of R₁. For R<sub>s</sub> it goes across both.</p></div></div>
+      </div>
+    </section>
+    <section class="view" id="view-ser-mcq" data-title="MCQs" data-lab="Series">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Series · MCQs</p>
+        <h1 class="page-h">Check understanding</h1>
+        <div class="mcq-bar"><span class="mcq-score" id="ser-mcq-score"></span><button type="button" class="btn-quiet sm" id="ser-mcq-reset">Reset</button></div>
+        <ol class="mcq-list" id="ser-mcq-list"></ol>
+        <div class="page-end with-extras">
+          <div class="extras"><button type="button" class="extras-toggle" aria-expanded="false" aria-haspopup="true">Optional extras ▴</button>
+            <div class="extras-panel" role="menu"><a role="menuitem" href="https://grokipedia.com/page/Series_and_parallel_circuits" target="_blank" rel="noopener">Series and parallel circuits<small>Grokipedia</small></a><a role="menuitem" href="https://grokipedia.com/page/Voltage_divider" target="_blank" rel="noopener">Voltage divider<small>Grokipedia</small></a><a role="menuitem" href="https://grokipedia.com/page/Color_code" target="_blank" rel="noopener">Colour codes, including resistor bands<small>Grokipedia</small></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== PAR ===================== -->
+    <section class="view" id="view-par-practical" data-title="Practical" data-lab="Parallel">
+      <div class="sheet wide">
+        <div class="prac-intro">
+          <p class="eyebrow">Lab 10 A · Parallel · Practical</p>
+          <h1 class="page-h">Resistors in parallel</h1>
+          <p class="lede">Two resistors, R₁ and R₂, are joined side by side between the same two junctions, so the current divides between them. A voltmeter across the pair and an ammeter before the junction give V and I at five supply settings; the mean of V/I is the experimental R<sub>p</sub>, compared with 1 ÷ (1/R₁ + 1/R₂).</p>
+          <button type="button" class="btn-tut" id="par-tut"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 1.5v11l9-5.5z" fill="currentColor"/></svg>Start tutorial</button>
+        </div>
+        <div class="rig-frame rig tlock" id="par-rig-frame"><svg id="par-rig" viewBox="0 0 1000 600" role="img" aria-label="Power supply, ammeter, voltmeter and two resistors on a breadboard, with terminals to wire"></svg></div>
+        <p class="rig-msg" id="par-msg" aria-live="polite"></p>
+        <div class="prac-mid">
+          <div class="panel tlock" id="par-ctl">
+            <h2 class="panel-h">Supply and wiring</h2>
+            <div class="ctl-row"><label>Supply</label><button type="button" class="btn-quiet sm" id="par-vdn" aria-label="Lower the supply voltage">− 2 V</button><b id="par-vset" style="font:700 20px/1 var(--f-head);min-width:64px;text-align:center">2 V</b><button type="button" class="btn-quiet sm" id="par-vup" aria-label="Raise the supply voltage">+ 2 V</button><button type="button" class="btn-main" id="par-on" aria-pressed="false">Switch ON</button></div>
+            <p class="ctl-help small">Wires: press on one terminal and drag to another, or tap one terminal and then another. Tap a wire to remove it.</p>
+            <div class="ctl-btns"><button type="button" class="btn-quiet" id="par-clear">Clear wires</button><button type="button" class="btn-quiet" id="par-share" aria-pressed="false">Show the current in each branch</button></div>
+            <p class="ctl-help small">Exploring: the current divides between the branches. Moving the ammeter into one branch also shows its branch current.</p>
+            <p class="ex-out small" id="par-share-out" aria-live="polite"></p>
+            <p class="status" id="par-status"></p>
+          </div>
+          <div class="panel tlock" id="par-rec">
+            <h2 class="panel-h">Readings</h2>
+            <p class="ctl-help">With the circuit correct and the supply on, Record reads both meters into the table. One row for each supply setting: 2, 4, 6, 8 and 10 V.</p>
+            <div class="rec-row"><button type="button" class="btn-main" id="par-record">Record</button><button type="button" class="btn-quiet sm" id="par-undo">Delete last</button></div>
+            <p class="rec-msg" id="par-recmsg" aria-live="polite"></p>
+            <div class="table-wrap" style="margin-top:12px">
+              <table class="obs" id="par-table">
+                <thead><tr><th>Supply voltage<span class="u">volt</span></th><th><i>V</i><span class="u">volt</span></th><th><i>I</i><span class="u">ampere</span></th><th><i>R</i><sub>p</sub> = <i>V</i>/<i>I</i><span class="u">ohm</span></th></tr></thead>
+                <tbody id="par-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="prac-lower">
+          <div class="panel" id="par-calc">
+            <div class="panel-head"><h2 class="panel-h">Calculation</h2><span class="panel-tag">1/R<sub>p</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub></span></div>
+            <div class="calc-rows tlock">
+              <div class="cr" id="par-cr-R1"><label for="par-in-R1">First resistor <span class="sym" tabindex="0" data-sym="R1"><i>R</i><sub>1</sub></span>, the labelled value <span class="u">Ω</span></label><input id="par-in-R1" type="text" inputmode="decimal" autocomplete="off"></div><div class="cr" id="par-cr-R2"><label for="par-in-R2">Second resistor <span class="sym" tabindex="0" data-sym="R2"><i>R</i><sub>2</sub></span>, the labelled value <span class="u">Ω</span></label><input id="par-in-R2" type="text" inputmode="decimal" autocomplete="off"></div><div class="cr" id="par-cr-inv"><label for="par-in-inv"><span class="sym" tabindex="0" data-sym="inv">1/<i>R</i><sub>p</sub></span> = 1/<span class="sym" tabindex="0" data-sym="R1p"><i>R</i><sub>1</sub></span> + 1/<span class="sym" tabindex="0" data-sym="R2p"><i>R</i><sub>2</sub></span> <span class="u">1/Ω</span></label><input id="par-in-inv" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="par-w-inv"></div></div><div class="cr" id="par-cr-RT"><label for="par-in-RT">Theoretical <span class="sym" tabindex="0" data-sym="RT"><i>R</i><sub>p</sub></span> = 1 ÷ <span class="sym" tabindex="0" data-sym="invp">(1/<i>R</i><sub>p</sub>)</span> <span class="u">Ω</span></label><input id="par-in-RT" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="par-w-RT"></div></div><div class="cr" id="par-cr-RE"><label for="par-in-RE">Experimental <span class="sym" tabindex="0" data-sym="RE"><i>R</i><sub>p</sub></span> = mean of the <span class="sym" tabindex="0" data-sym="VI"><i>V</i>/<i>I</i></span> column <span class="u">Ω</span></label><input id="par-in-RE" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="par-w-RE"></div></div><div class="cr" id="par-cr-pe"><label for="par-in-pe">Percentage error <span class="sym" tabindex="0" data-sym="pe">% error</span> = |<span class="sym" tabindex="0" data-sym="REp"><i>R</i><sub>exp</sub></span> − <span class="sym" tabindex="0" data-sym="RTp"><i>R</i><sub>th</sub></span>| ÷ <span class="sym" tabindex="0" data-sym="RTp2"><i>R</i><sub>th</sub></span> × 100 <span class="u">%</span></label><input id="par-in-pe" type="text" inputmode="decimal" autocomplete="off"><div class="cr-work" id="par-w-pe"></div></div>
+            </div>
+            <div class="calc-actions tlock"><button type="button" class="btn-main" id="par-check">Check</button></div>
+            <div class="check-msg" id="par-chk" aria-live="polite"></div>
+            <div class="result-box" id="par-result" hidden></div>
+          </div>
+          <div class="panel" id="par-graph-panel">
+            <div class="panel-head"><h2 class="panel-h">I–V graph</h2><span class="panel-tag">both combinations on the same axes</span></div>
+            <div class="graph-wrap"><svg id="par-graph" viewBox="0 0 640 400" role="img" aria-label="Current against voltage for the series and the parallel pair"></svg></div>
+            <p class="ctl-help small">Points recorded on either tab appear here. The slope of each line is 1/R: the parallel pair has the smaller resistance, so its line is steeper.</p>
+          </div>
+        </div>
+        <div class="prac-foot tlock"><button type="button" class="btn-quiet" id="par-reset">Start over</button></div>
+      </div>
+    </section>
+    <section class="view" id="view-par-aim" data-title="Aim and outcomes" data-lab="Parallel">
+      <div class="sheet">
+        <p class="disclaimer">This site was prepared with the help of AI. Values, wording and figures may contain mistakes; the lab manual and the instructor take precedence.</p>
+        <p class="eyebrow">Lab 10 A</p>
+        <h1 class="page-h">Resistors in series and parallel</h1>
+        <figure class="aim-figure"><svg id="par-aim-fig" viewBox="0 0 800 310" role="img" aria-label="Series circuit and parallel circuit, each with a supply, an ammeter and a voltmeter across the pair"></svg></figure>
+        <div class="aim-block"><div class="aim-label">Aim</div><p class="aim-text">To determine the equivalent resistance of resistors connected in series and parallel.</p></div>
+        <h2 class="sub-h">Intended learning outcomes</h2>
+        <ul class="outcomes">
+          <li>Determine the equivalent resistance in series and parallel combination.</li>
+          <li>Represent the data with accuracy and analyse experimental error.</li>
+        </ul>
+        <h2 class="sub-h">Medical perspectives</h2>
+        <div class="med-row">
+          <div class="med"><svg class="med-ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="40" rx="5" fill="var(--aqua-pale)" stroke="var(--aqua)" stroke-width="2.4"/><path d="M14 40h8l3-8 4 12 3-10h6M40 24h10M45 19v10" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Designing medical electronic circuits</h3><p>Resistor networks set the gain of amplifiers, divide voltages down for sensors and limit currents to safe values. Their equivalent resistance decides how much current each part of the circuit draws.</p></div>
+          <div class="med"><svg class="med-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54C14 42 8 32 8 23c0-7 5-12 12-12 5 0 9 3 12 7 3-4 7-7 12-7 7 0 12 5 12 12 0 9-6 19-24 31z" fill="var(--acc-pale)" stroke="var(--acc)" stroke-width="2.4"/><path d="M16 30h9l3-6 4 12 3-8h13" fill="none" stroke="var(--aqua-2)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Pacemakers and monitors</h3><p>A pacemaker's output stage and the input of an ECG or patient monitor rely on precise series and parallel resistances: they shape the pacing pulse and keep the tiny heart signals from being loaded down.</p></div>
+          <div class="med"><svg class="med-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l24 10v14c0 14-10 24-24 28C18 54 8 44 8 30V16z" fill="var(--acc-pale)" stroke="var(--acc)" stroke-width="2.4"/><path d="M34 16l-10 18h8l-4 14 12-20h-8z" fill="var(--acc)"/></svg><h3>Controlling current and voltage</h3><p>A series resistor limits the current through a device; a parallel (shunt) resistor diverts part of it. Voltage dividers set the reference voltages that equipment such as infusion pumps and defibrillators work from.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="view" id="view-par-theory" data-title="Theory" data-lab="Parallel">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Parallel · Theory</p>
+        <h1 class="page-h">Resistors side by side</h1>
+        <h2 class="sub-h first">Several paths: the same voltage, shared current</h2>
+        <p>In parallel the resistors share both ends, so each branch joins the same two junctions and has the <b>same voltage</b> <i>V</i> across it. The current divides at the first junction, <i>I</i><sub>1</sub> = <i>V</i>/<i>R</i><sub>1</sub> and <i>I</i><sub>2</sub> = <i>V</i>/<i>R</i><sub>2</sub>, and the branch currents meet again at the second.</p>
+        <ol class="deriv">
+          <li>The branch currents add.<span class="eqn">I = I₁ + I₂</span></li>
+          <li>Each branch current is V divided by its resistance, with the same V.<span class="eqn">I = V/R₁ + V/R₂ = V (1/R₁ + 1/R₂)</span></li>
+          <li>Dividing by V gives the reciprocal of the equivalent resistance.<span class="eqn">1/R<sub>p</sub> = 1/R₁ + 1/R₂ + 1/R₃ + …</span></li>
+          <li>For two resistors this can be written as the product over the sum.<span class="eqn">R<sub>p</sub> = R₁ R₂ ÷ (R₁ + R₂)</span></li>
+        </ol>
+        <h2 class="sub-h">Why R<sub>p</sub> is smaller than the smallest resistor</h2>
+        <p>Every branch is an extra path. With the same voltage across it, an added branch can only let more current through, and a larger current for the same V means a smaller resistance. For 100 Ω and 220 Ω, R<sub>p</sub> = 22 000 ÷ 320 ≈ 68.75 Ω, below 100 Ω.</p>
+        <h2 class="sub-h">Current division</h2>
+        <p>The current splits in inverse proportion to resistance: <i>I</i><sub>1</sub> = <i>I</i> × <i>R</i><sub>2</sub> ÷ (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>). The smaller resistor takes the larger current.</p>
+        <div class="explorer">
+          <div class="ex-view"><svg id="par-th-svg" viewBox="0 0 740 260" role="img" aria-label="Circuit with R1 = 100 ohm and an adjustable R2, with the shares shown as bars"></svg></div>
+          <div class="ex-side">
+            <div class="ctl"><label for="par-th-r2">R₂ <b id="par-th-r2v">220 Ω</b></label><input type="range" id="par-th-r2" min="20" max="470" step="10" value="220"></div>
+            <div class="ctl"><label for="par-th-v">Supply <b id="par-th-vv">6 V</b></label><input type="range" id="par-th-v" min="2" max="10" step="1" value="6"></div>
+            <div class="ex-out" id="par-th-out" aria-live="polite"></div>
+            <p class="ex-note">R₁ is fixed at 100 Ω; ideal meters and supply.</p>
+          </div>
+        </div>
+        
+        <h2 class="sub-h">Where the meters go</h2>
+        <div class="two-notes">
+          <div class="side-note"><div class="sn-k">Ammeter: in series</div><p>The ammeter must carry the current it measures, so it goes in the loop, before the resistors, where the whole current passes. Its resistance is very small, so it barely changes the current. Connected across a resistor it would short-circuit it.</p></div>
+          <div class="side-note"><div class="sn-k">Voltmeter: in parallel</div><p>The voltmeter compares the potential at two points, so it is joined across the whole combination. Its resistance is very large, so it draws almost no current. Placed in series it would block the current; across one resistor only it would read that resistor's share.</p></div>
+        </div>
+        <h2 class="sub-h">Real resistors: colour bands and tolerance</h2>
+        <div class="fig-grid">
+          <figure class="fig-box"><svg id="par-th-bands" viewBox="0 0 620 190" role="img" aria-label="Colour bands of a 100 ohm and a 220 ohm resistor"></svg></figure>
+          <div class="fig-text">
+            <p>The first two bands are digits, the third is the power of ten that multiplies them, and the band set apart is the <b>tolerance</b>. Brown = 1, black = 0, red = 2; gold = ± 5 %.</p>
+            <p>A resistor labelled 100 Ω ± 5 % may be anywhere from 95 Ω to 105 Ω, so small differences between the theoretical and experimental values are expected even with perfect readings.</p>
+          </div>
+        </div>
+        <h2 class="sub-h">Internal resistance of the supply</h2>
+        <div class="fig-grid">
+          <figure class="fig-box"><svg id="par-th-int" viewBox="0 0 500 230" role="img" aria-label="A real supply as an EMF in series with a small internal resistance"></svg></figure>
+          <div class="fig-text">
+            <p>A real supply behaves like an EMF <i>E</i> in series with a small internal resistance <i>r</i>. When current flows, part of the EMF is used inside, so the terminal voltage is <i>V</i> = <i>E</i> − <i>I r</i>.</p>
+            <p>That is why the voltmeter reads a little less than the supply setting, and more so in parallel, where the current is larger. It does not spoil the result: <i>R</i> = <i>V</i>/<i>I</i> uses the measured <i>V</i> across the resistors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="view" id="view-par-method" data-title="Method" data-lab="Parallel">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Parallel · Method</p>
+        <h1 class="page-h">Parallel combination: procedure</h1>
+        <h2 class="sub-h first">Equipment and symbols</h2>
+        <div class="table-wrap"><table class="sym-t"><thead><tr><th>Equipment</th><th>Symbol</th><th>Name and role</th></tr></thead><tbody><tr><td class="ic"><svg id="par-eq-0" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="par-sy-0" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Battery (power supply)</b><br>Provides the EMF that drives the current; its setting is changed in steps.</td></tr><tr><td class="ic"><svg id="par-eq-1" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="par-sy-1" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Voltmeter</b><br>Measures the potential difference across the whole combination; connected in parallel.</td></tr><tr><td class="ic"><svg id="par-eq-2" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="par-sy-2" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Ammeter</b><br>Measures the total current; connected in series.</td></tr><tr><td class="ic"><svg id="par-eq-3" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td class="ic"><svg id="par-sy-3" viewBox="0 0 120 60" aria-hidden="true"></svg></td><td><b>Resistors</b><br>R₁ = 100 Ω and R₂ = 220 Ω, read from their colour bands.</td></tr></tbody></table></div>
+        <h2 class="sub-h">Steps</h2>
+        <div class="method-wrap">
+          <ol class="steps" id="par-steps"><li><button type="button" class="step"><span class="sn">1</span><span>Connect R₁ and R₂ side by side between two junctions, with the power supply, ammeter and voltmeter as in the circuit: the ammeter before the junction, the voltmeter across the pair.</span></button></li><li><button type="button" class="step"><span class="sn">2</span><span>Switch on the supply so the current is established. Note the ammeter and voltmeter readings: the voltmeter gives V across the parallel pair, the ammeter the total current I through it.</span></button></li><li><button type="button" class="step"><span class="sn">3</span><span>Repeat for different currents by changing the supply voltage, recording both meters each time.</span></button></li></ol>
+          <div class="step-view"><div class="step-fig"><svg id="par-step-svg" viewBox="0 0 520 360" aria-hidden="true"></svg></div><p class="step-cap" id="par-step-cap" aria-live="polite"></p></div>
+        </div>
+        <div class="tips"><div class="tips-label">Good practice</div><ul>
+          <li>Check every connection and the meter polarity before switching on: current enters each meter at its + (red) terminal.</li>
+          <li>Read each needle from directly in front of the scale, using the mirror strip, to avoid parallax.</li>
+          <li>Switch off between readings so the resistors do not warm up and change value.</li>
+          <li>Use the voltmeter reading, not the supply setting, for V.</li>
+        </ul></div>
+        <div class="tips safety"><div class="tips-label">Care</div><ul>
+          <li>Never connect the ammeter directly across the supply or across a resistor.</li>
+          <li>Keep to the low voltages of the bench supply and keep the bench dry.</li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="view" id="view-par-obs" data-title="Observation and calculation" data-lab="Parallel">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Parallel · Observation and calculation</p>
+        <h1 class="page-h">From readings to R<sub>p</sub></h1>
+        <p class="ex-head"><span class="ex-badge">Example values</span></p>
+        <p class="note" style="margin-top:0;margin-bottom:22px">A worked example for resistors labelled 100 Ω and 220 Ω, chosen to be physically consistent. V is a little below each supply setting because of the supply's internal resistance, and the resistors sit within their 5 % tolerance.</p>
+        <div class="formula-card"><div class="big-eq"><span class="frac"><span>1</span><span><i>R</i><sub>p</sub></span></span> = <span class="frac"><span>1</span><span><i>R</i><sub>1</sub></span></span> + <span class="frac"><span>1</span><span><i>R</i><sub>2</sub></span></span></div><p>Experimental value: the mean of <i>R</i> = <i>V</i>/<i>I</i> over the table.</p></div>
+        <h2 class="sub-h">Observation table: parallel combination</h2>
+        <div class="table-wrap"><table class="obs" id="par-ex-table">
+          <thead><tr><th>Supply voltage<span class="u">volt</span></th><th><i>V</i><span class="u">volt</span></th><th><i>I</i><span class="u">ampere</span></th><th><i>R</i><sub>p</sub> = <i>V</i>/<i>I</i><span class="u">ohm</span></th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+        <h2 class="sub-h">Calculation</h2>
+        <div class="calc" id="par-ex-calc"></div>
+        <h2 class="sub-h">Result</h2>
+        <div class="table-wrap"><table class="res-t" id="par-ex-res"></table></div>
+        <h2 class="sub-h">Common slips</h2>
+        <div class="slips"><div class="slip"><h3>Adding the resistances</h3><p>100 + 220 = 320 Ω is the series value. In parallel R<sub>p</sub> must come out below 100 Ω.</p></div>
+          <div class="slip"><h3>Forgetting to invert</h3><p>1/100 + 1/220 = 0.014545 /Ω is 1/R<sub>p</sub>. R<sub>p</sub> itself is 1 ÷ 0.014545 ≈ 68.75 Ω.</p></div>
+          <div class="slip"><h3>1 ÷ (R₁ + R₂)</h3><p>The reciprocals are taken first and then added; 1 ÷ 320 is a different number.</p></div>
+          <div class="slip"><h3>Ammeter in one branch</h3><p>In one branch it reads only that branch current. For R<sub>p</sub> it carries the total current, before the junction.</p></div></div>
+      </div>
+    </section>
+    <section class="view" id="view-par-mcq" data-title="MCQs" data-lab="Parallel">
+      <div class="sheet">
+        <p class="eyebrow">Lab 10 A · Parallel · MCQs</p>
+        <h1 class="page-h">Check understanding</h1>
+        <div class="mcq-bar"><span class="mcq-score" id="par-mcq-score"></span><button type="button" class="btn-quiet sm" id="par-mcq-reset">Reset</button></div>
+        <ol class="mcq-list" id="par-mcq-list"></ol>
+        <div class="page-end with-extras">
+          <div class="extras"><button type="button" class="extras-toggle" aria-expanded="false" aria-haspopup="true">Optional extras ▴</button>
+            <div class="extras-panel" role="menu"><a role="menuitem" href="https://grokipedia.com/page/Series_and_parallel_circuits" target="_blank" rel="noopener">Series and parallel circuits<small>Grokipedia</small></a><a role="menuitem" href="https://grokipedia.com/page/Current_divider" target="_blank" rel="noopener">Current divider<small>Grokipedia</small></a><a role="menuitem" href="https://en.wikipedia.org/wiki/Artificial_cardiac_pacemaker" target="_blank" rel="noopener">Artificial cardiac pacemaker<small>Wikipedia</small></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="tut-bar" id="tut-bar" hidden role="region" aria-label="Tutorial">
+  <div class="tut-main"><div class="tut-title" id="tut-title"></div><div class="tut-text" id="tut-text" aria-live="polite"></div><div class="tut-f" id="tut-f"></div></div>
+  <div class="tut-ctl">
+    <button type="button" class="tut-btn" id="tut-prev" title="Previous step (←)">‹ Previous step</button>
+    <button type="button" class="tut-btn" id="tut-next" title="Next step (→)">Next step ›</button>
+    <button type="button" class="tut-btn tut-pause" id="tut-pause" aria-pressed="false" title="Pause (Space)"><svg class="ti i-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2" width="3.2" height="10" rx="1"/><rect x="8.3" y="2" width="3.2" height="10" rx="1"/></svg><svg class="ti i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 1.8v10.4l8.5-5.2z"/></svg><span class="tl">Pause</span></button>
+    <label class="tut-speed">Speed <select id="tut-speed" aria-label="Tutorial speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label>
+    <button type="button" class="tut-btn stop" id="tut-stop">■ Stop</button>
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/tutor.js"></script>
+<script src="js/mcq.js"></script>
+<script src="js/rsp.js"></script>
+<script src="js/bench.js"></script>
+<script>SOL.boot();</script>
+</body>
+</html>

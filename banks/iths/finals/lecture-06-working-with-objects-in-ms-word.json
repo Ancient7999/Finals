@@ -1,0 +1,744 @@
+{
+ "id": "finals-iths-lecture-06",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 6 – Working with Objects in MS-Word",
+ "formSize": 41,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT06-001",
+    "type": "stepped",
+    "cat": "Working with Objects in MS-Word",
+    "q": "MS-Word offers several options for changing the way images appear in your document.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which tab contains options for adding a frame, making corrections, and changing color or brightness?",
+      "options": [
+       "Format tab",
+       "Layout tab",
+       "Insert tab",
+       "Home tab"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "On the Format tab, which groups contain these picture adjustment options?",
+      "options": [
+       "Tables and Illustrations",
+       "Adjust and Picture Styles",
+       "Font and Paragraph",
+       "Page Setup"
+      ],
+      "correct": 1
+     }
+    ],
+    "explain": "Image adjustments such as frames, corrections, color, brightness, and artistic effects are located in the Adjust and Picture Styles groups on the Format tab."
+   },
+   {
+    "id": "FN-IT06-002",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What does cropping an image do?",
+    "options": [
+     "Adds a decorative border around the picture edge",
+     "Lowers the picture resolution to reduce file size",
+     "Removes a portion of the picture to focus content",
+     "Changes the color balance and brightness levels"
+    ],
+    "correct": 2,
+    "explain": "Cropping removes a portion of the picture to focus content. Adding a border describes a frame, changing color describes adjustment, and lowering resolution describes compression."
+   },
+   {
+    "id": "FN-IT06-003",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "How does MS-Word reduce the file size of a document that contains pictures?",
+    "options": [
+     "Applying 3-D rotation effects to the pictures",
+     "Moving pictures into separate floating text boxes",
+     "Converting pictures into WordArt text effects",
+     "Compressing pictures and deleting cropped areas"
+    ],
+    "correct": 3,
+    "explain": "Compressing pictures lowers their resolution and deletes cropped areas, which reduces file size. Converting to WordArt changes styling, moving changes placement, and 3-D rotation changes orientation."
+   },
+   {
+    "id": "FN-IT06-004",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which shapes are useful for creating a diagram that shows a timeline or process?",
+    "options": [
+     "Flowchart shapes for timelines and processes",
+     "Equation shapes for mathematical expressions",
+     "Callout shapes for annotations and comments",
+     "Basic geometry shapes for simple drawn figures"
+    ],
+    "correct": 0,
+    "explain": "Flowchart shapes are used for timelines and processes. Callout, basic geometry, and equation shapes serve other specific purposes in MS-Word."
+   },
+   {
+    "id": "FN-IT06-005",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which list contains only shapes that can be added in MS-Word?",
+    "options": [
+     "Pictures, text boxes, SmartArt, tables",
+     "Arrows, callouts, squares, stars, flowchart",
+     "Frames, corrections, color, brightness, effects",
+     "Headers, footers, margins, columns, page numbers"
+    ],
+    "correct": 1,
+    "explain": "Arrows, callouts, squares, stars, and flowchart shapes are shapes. The other lists name other objects, picture adjustments, or page elements."
+   },
+   {
+    "id": "FN-IT06-006",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which action is a shape effect?",
+    "options": [
+     "Move a text box",
+     "Apply a quick style to text",
+     "Change the shape fill color",
+     "Add a row or column"
+    ],
+    "correct": 2,
+    "explain": "Shape effects include resize, order, style, fill color, outline, shadow, and 3-D effects. Moving a text box, applying WordArt, and adding table rows are other object actions."
+   },
+   {
+    "id": "FN-IT06-007",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What are text boxes useful for?",
+    "options": [
+     "Showing trends over time",
+     "Displaying numerical data in rows",
+     "Communicating ideas with SmartArt",
+     "Drawing attention to specific text"
+    ],
+    "correct": 3,
+    "explain": "Text boxes draw attention to specific text and let the author move that text around the page. The other options describe tables, line charts, and SmartArt."
+   },
+   {
+    "id": "FN-IT06-008",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which action is a text box effect?",
+    "options": [
+     "Use 3-D Rotation",
+     "Change the SmartArt layout",
+     "Add a border to a table",
+     "Crop an image"
+    ],
+    "correct": 0,
+    "explain": "Text box effects include move, resize, fill color, outline, style, shadow, and 3-D Rotation. Cropping, table borders, and SmartArt layout changes belong to other objects."
+   },
+   {
+    "id": "FN-IT06-009",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What is WordArt?",
+    "options": [
+     "A predefined graphic layout for communicating ideas",
+     "A set of effects applied to text inside a text box",
+     "A chart that compares values with vertical column bars",
+     "A grid of cells arranged in labeled rows and columns"
+    ],
+    "correct": 1,
+    "explain": "WordArt is a set of effects applied to text inside a text box. The other options describe a table, SmartArt, and a column chart."
+   },
+   {
+    "id": "FN-IT06-010",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which action is a WordArt effect?",
+    "options": [
+     "Add a row or column to a table grid object",
+     "Compress a picture to lower its resolution",
+     "Convert regular text into WordArt styling",
+     "Change the SmartArt layout and color scheme"
+    ],
+    "correct": 2,
+    "explain": "Converting regular text into WordArt styling is a WordArt effect. 'Add a row or column to a table grid object' describes table editing, 'Change the SmartArt layout and color scheme' describes SmartArt formatting, and 'Compress a picture to lower its resolution' describes picture compression."
+   },
+   {
+    "id": "FN-IT06-011",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What is SmartArt?",
+    "options": [
+     "Decorative effects applied to text inside a box",
+     "A chart tool that uses horizontal bars for names",
+     "A range of source cells that update a chart view",
+     "A set of predefined graphic layouts for ideas"
+    ],
+    "correct": 3,
+    "explain": "SmartArt is a set of predefined graphic layouts for ideas. The other options describe a bar chart, WordArt, and chart source data."
+   },
+   {
+    "id": "FN-IT06-012",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which action changes SmartArt organization?",
+    "options": [
+     "Promote or demote shapes",
+     "Add a border to a table",
+     "Move a text box",
+     "Crop an image"
+    ],
+    "correct": 0,
+    "explain": "SmartArt organization actions include add a shape, promote or demote shapes, rearrange shapes, and change the layout. The other actions belong to pictures, tables, and text boxes."
+   },
+   {
+    "id": "FN-IT06-013",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What is a table in MS-Word?",
+    "options": [
+     "Decorative effects applied to text inside a box",
+     "A grid of cells arranged in rows and columns",
+     "A chart that compares values with vertical bars",
+     "A set of predefined graphic layouts for ideas"
+    ],
+    "correct": 1,
+    "explain": "A table is a grid of cells arranged in rows and columns. The other options describe SmartArt, WordArt, and a column chart."
+   },
+   {
+    "id": "FN-IT06-014",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What are tables useful for?",
+    "options": [
+     "Showing the relationship between two numerical variables",
+     "Filling the areas under trend lines in charts",
+     "Presenting text information and numerical data",
+     "Drawing attention to specific text in the document"
+    ],
+    "correct": 2,
+    "explain": "Tables are useful for presenting text information and numerical data. The other options describe scatter charts, text boxes, and area charts."
+   },
+   {
+    "id": "FN-IT06-015",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which action is a table feature?",
+    "options": [
+     "Use 3-D Rotation",
+     "Crop a picture",
+     "Apply a quick style",
+     "Add a row or column"
+    ],
+    "correct": 3,
+    "explain": "Table features include modifying tables, adding or deleting rows and columns, applying table styles, and adding borders. The other actions belong to pictures, WordArt, and text boxes."
+   },
+   {
+    "id": "FN-IT06-016",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What does a chart allow a reader to do?",
+    "options": [
+     "See the meaning behind numbers and compare trends",
+     "Move text around freely within the document layout",
+     "Promote or demote graphic shapes in SmartArt layouts",
+     "Lower picture resolution for smaller email attachments"
+    ],
+    "correct": 0,
+    "explain": "A chart allows a reader to see the meaning behind numbers and compare trends. The other options describe text boxes, picture compression, and SmartArt organization."
+   },
+   {
+    "id": "FN-IT06-017",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which chart type is most suitable for comparing values across categories?",
+    "options": [
+     "Pie chart",
+     "Column chart",
+     "Doughnut chart",
+     "Line chart"
+    ],
+    "correct": 1,
+    "explain": "Column charts compare values across categories with vertical columns. Doughnut charts show parts of a whole as a ring, line charts show trends, and pie charts show parts of a whole."
+   },
+   {
+    "id": "FN-IT06-018",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which chart type is most suitable when category names are long?",
+    "options": [
+     "Column chart",
+     "Line chart",
+     "Bar chart",
+     "Pie chart"
+    ],
+    "correct": 2,
+    "explain": "Bar charts use horizontal bars, which gives long category names more space. Column charts use vertical columns, line charts show trends, and pie charts show parts of a whole."
+   },
+   {
+    "id": "FN-IT06-019",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which chart type is most suitable for showing how parts make a whole?",
+    "options": [
+     "Line chart",
+     "Scatter chart",
+     "Column chart",
+     "Pie chart"
+    ],
+    "correct": 3,
+    "explain": "Pie charts show how categories make up a whole. Column charts compare categories with vertical bars, line charts show trends, and scatter charts relate two numerical variables."
+   },
+   {
+    "id": "FN-IT06-020",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which chart type is most suitable for showing trends over time?",
+    "options": [
+     "Line chart",
+     "Pie chart",
+     "Scatter chart",
+     "Bar chart"
+    ],
+    "correct": 0,
+    "explain": "Line charts connect data points to show trends over time. Bar charts handle long category names, pie charts show parts of a whole, and scatter charts relate two numerical variables."
+   },
+   {
+    "id": "FN-IT06-021",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which chart type fills the areas under plotted lines?",
+    "options": [
+     "Line chart",
+     "Area chart",
+     "Scatter chart",
+     "Bar chart"
+    ],
+    "correct": 1,
+    "explain": "Area charts fill the regions under plotted lines. Line charts show the same trend without filled areas, bar charts use horizontal bars, and scatter charts plot relationships between variables."
+   },
+   {
+    "id": "FN-IT06-022",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which chart type is most suitable for relating two numerical variables?",
+    "options": [
+     "Line chart",
+     "Doughnut chart",
+     "Scatter chart",
+     "Pie chart"
+    ],
+    "correct": 2,
+    "explain": "Scatter charts show the relationship between two numerical variables. Line charts show trends over time, and pie and doughnut charts show parts of a whole."
+   },
+   {
+    "id": "FN-IT06-023",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "A chart changes automatically when a range of cells changes. What is that range called?",
+    "options": [
+     "Chart legend",
+     "Data series",
+     "Category axis",
+     "Source data"
+    ],
+    "correct": 3,
+    "explain": "Source data is the range of cells that builds the chart and updates it when values change. The legend identifies colors, data series are the plotted rows or columns, and the category axis identifies categories."
+   },
+   {
+    "id": "FN-IT06-024",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What does the legend of a chart do?",
+    "options": [
+     "Identifies what each plotted color represents",
+     "Identifies each data series on the horizontal axis",
+     "Connects data points to show trends over time",
+     "Represents the values or units of source data"
+    ],
+    "correct": 0,
+    "explain": "The legend identifies what each plotted color represents. The value axis represents values or units, the category axis identifies categories, and line charts connect data points."
+   },
+   {
+    "id": "FN-IT06-025",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What is the vertical axis of a chart often called?",
+    "options": [
+     "X axis",
+     "Y axis",
+     "Category axis",
+     "Horizontal axis"
+    ],
+    "correct": 1,
+    "explain": "The vertical axis is often called the Y axis. The horizontal axis is the X axis, the category axis identifies data series, and the value axis shows values or units."
+   },
+   {
+    "id": "FN-IT06-026",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What are data series in a chart?",
+    "options": [
+     "The range of cells that update the chart automatically",
+     "The chart key that identifies what each color represents",
+     "The actual charted values, usually rows or columns",
+     "The axis that represents values or units of source data"
+    ],
+    "correct": 2,
+    "explain": "Data series are the actual charted values, usually rows or columns of source data. The range of cells is source data, the chart key is the legend, and the axis representing units is the value axis."
+   },
+   {
+    "id": "FN-IT06-027",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What does the value axis represent?",
+    "options": [
+     "The horizontal parts of the chart frame and labels",
+     "Each data series displayed on the category axis",
+     "What each plotted color on the chart represents",
+     "The values or units of the source data"
+    ],
+    "correct": 3,
+    "explain": "The value axis represents the values or units of the source data. The category axis displays data series, the legend shows what colors represent, and the horizontal parts are the category or X axis."
+   },
+   {
+    "id": "FN-IT06-028",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What does the category axis identify?",
+    "options": [
+     "Each data series shown in the chart",
+     "The values or units of the source data",
+     "The range of cells that build the chart",
+     "What each plotted color represents"
+    ],
+    "correct": 0,
+    "explain": "The category axis identifies each data series shown in the chart. The value axis shows values or units, the legend shows what colors represent, and source data is the range of cells."
+   },
+   {
+    "id": "FN-IT06-029",
+    "type": "matching",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Link each chart type to its best use.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Column chart"
+     },
+     {
+      "id": "2",
+      "text": "Bar chart"
+     },
+     {
+      "id": "3",
+      "text": "Pie chart"
+     },
+     {
+      "id": "4",
+      "text": "Line chart"
+     },
+     {
+      "id": "5",
+      "text": "Scatter chart"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Best for comparing distinct groups"
+     },
+     {
+      "id": "B",
+      "text": "Best when labels are lengthy"
+     },
+     {
+      "id": "C",
+      "text": "Best for displaying percentages"
+     },
+     {
+      "id": "D",
+      "text": "Best for tracking changes over time"
+     },
+     {
+      "id": "E",
+      "text": "Best for two numerical variables"
+     },
+     {
+      "id": "F",
+      "text": "Has filled regions beneath plotted values"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Column charts compare distinct groups. Bar charts suit lengthy labels. Pie charts display percentages. Line charts track changes over time. Scatter charts relate two numerical variables. The remaining option describes area charts."
+   },
+   {
+    "id": "FN-IT06-030",
+    "type": "stepped",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Charts contain parts that help readers interpret data.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which chart part tells what each plotted color means?",
+      "options": [
+       "Category axis",
+       "Legend",
+       "Title",
+       "Source data"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "2",
+      "prompt": "The legend tells what colors mean. Which chart part represents amounts or units?",
+      "options": [
+       "Category axis",
+       "Data series",
+       "Value axis",
+       "Title"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "3",
+      "prompt": "The value axis shows amounts. Which chart part contains actual charted rows or columns?",
+      "options": [
+       "Legend",
+       "Axis",
+       "Source data",
+       "Data series"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "The legend tells what each plotted color means. The value axis represents amounts or units of source data. Data series are actual charted values, usually rows or columns. Titles, category axes, source data, and axes are other chart parts."
+   },
+   {
+    "id": "FN-IT06-031",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which list contains shape effects?",
+    "options": [
+     "Resize, order, style, fill, outline, shadow, 3-D",
+     "Pictures, text boxes, SmartArt, and tables",
+     "Frames, corrections, color, brightness, effects",
+     "Add, promote, demote shapes, change layouts"
+    ],
+    "correct": 0,
+    "explain": "Shape effects include resize, order, style, fill, outline, shadow, and 3-D effects. The other lists name objects, picture adjustments, or SmartArt organization actions."
+   },
+   {
+    "id": "FN-IT06-032",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Besides applying a quick style and converting regular text, which action is a WordArt effect?",
+    "options": [
+     "Add a row or column",
+     "Transform the text",
+     "Crop an image",
+     "Move a text box"
+    ],
+    "correct": 1,
+    "explain": "WordArt effects are applying a quick style, converting regular text into WordArt, and transforming text. Cropping, table rows, and moving text boxes belong to other objects."
+   },
+   {
+    "id": "FN-IT06-033",
+    "type": "stepped",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Picture tools can change appearance and document size.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which action removes a portion of a picture to focus on specific content?",
+      "options": [
+       "Resize",
+       "Rotate",
+       "Crop",
+       "Frame"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "Cropping removes a portion of a picture. Which action lowers resolution and deletes cropped areas?",
+      "options": [
+       "Remove Background",
+       "Resize",
+       "Rotate",
+       "Compress"
+      ],
+      "correct": 3
+     },
+     {
+      "id": "3",
+      "prompt": "Compressing lowers resolution and deletes cropped areas. Why is this feature useful before emailing a document?",
+      "options": [
+       "It makes large high-resolution pictures easier to attach",
+       "It automatically converts the picture into a WordArt object",
+       "It automatically adds a decorative frame to the image",
+       "It automatically rearranges the layout of the surrounding text"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Cropping removes a portion of a picture. Compressing lowers resolution and deletes cropped areas. This feature is useful before emailing because it makes large high-resolution pictures easier to attach. The other options describe unrelated object actions."
+   },
+   {
+    "id": "FN-IT06-034",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Besides showing how categories make up a whole, what is a pie chart useful for displaying?",
+    "options": [
+     "Long category names",
+     "Percentages or proportions",
+     "Trends over time",
+     "Relationships between two variables"
+    ],
+    "correct": 1,
+    "explain": "Pie charts show how categories make up a whole and are useful for displaying percentages or proportions. Long names suit bar charts, trends suit line charts, and two variables suit scatter charts."
+   },
+   {
+    "id": "FN-IT06-035",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Besides relating two numerical variables, where is a scatter chart useful?",
+    "options": [
+     "Presenting rows and columns",
+     "Drawing attention to text",
+     "Research and data analysis",
+     "Creating timeline diagrams"
+    ],
+    "correct": 2,
+    "explain": "Scatter charts relate two numerical variables and are useful in research and data analysis. Flowchart shapes suit timelines, text boxes draw attention to text, and tables present rows and columns."
+   },
+   {
+    "id": "FN-IT06-036",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "What is the horizontal axis of a chart often called?",
+    "options": [
+     "Y axis",
+     "Legend",
+     "Value axis",
+     "X axis"
+    ],
+    "correct": 3,
+    "explain": "The horizontal axis is often referred to as the X axis. The vertical axis is the Y axis, the value axis shows values or units, and the legend identifies colors."
+   },
+   {
+    "id": "FN-IT06-037",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which item is listed as a part of a chart?",
+    "options": [
+     "Title",
+     "Flowchart shape",
+     "Cropped area",
+     "Frame"
+    ],
+    "correct": 0,
+    "explain": "Chart parts include source data, title, legend, axis, data series, value axis, and category axis. Frames, cropped areas, and flowchart shapes belong to pictures or shapes."
+   },
+   {
+    "id": "FN-IT06-038",
+    "type": "matching",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Link each chart part to its meaning.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Source data"
+     },
+     {
+      "id": "2",
+      "text": "Legend"
+     },
+     {
+      "id": "3",
+      "text": "Value axis"
+     },
+     {
+      "id": "4",
+      "text": "Data series"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Cell range that updates automatically"
+     },
+     {
+      "id": "B",
+      "text": "Chart key for plotted colors"
+     },
+     {
+      "id": "C",
+      "text": "Represents amounts or units"
+     },
+     {
+      "id": "D",
+      "text": "Actual charted rows or columns"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Source data is the cell range that updates the chart. The legend is the chart key for plotted colors. The value axis represents amounts or units. Data series are actual charted rows or columns."
+   },
+   {
+    "id": "FN-IT06-039",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Besides adding rows or columns, which action is a feature of tables?",
+    "options": [
+     "Transform the text into WordArt styling",
+     "Delete a row or column from the grid",
+     "Rearrange shapes on the same level",
+     "Change the picture compression level"
+    ],
+    "correct": 1,
+    "explain": "Table features include modifying tables, adding or deleting rows and columns, applying table styles, and adding borders. Changing picture compression, transforming text, and rearranging shapes belong to other objects."
+   },
+   {
+    "id": "FN-IT06-040",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Besides promoting or demoting shapes, which action changes SmartArt organization?",
+    "options": [
+     "Change the picture compression level",
+     "Transform the text into WordArt styling",
+     "Rearrange shapes on the same level",
+     "Resize the shape to fit the document page"
+    ],
+    "correct": 2,
+    "explain": "SmartArt organization actions include adding a shape, promoting or demoting shapes, rearranging shapes on the same level, and changing the layout. Changing picture compression, transforming text, and resizing shapes belong to other objects."
+   },
+   {
+    "id": "FN-IT06-041",
+    "type": "mcq",
+    "cat": "Working with Objects in MS-Word",
+    "q": "Which list contains text box effects?",
+    "options": [
+     "Crop, compress, frame, and artistic effects",
+     "Apply styles, convert text, and transform text",
+     "Add rows, delete columns, and add borders",
+     "Move, resize, shadow, and 3-D Rotation"
+    ],
+    "correct": 3,
+    "explain": "Text box effects include move, resize, change fill color, change outline, change style, shadow effects, and 3-D Rotation. The other lists describe picture adjustments, table features, or WordArt effects."
+   }
+  ]
+ }
+}

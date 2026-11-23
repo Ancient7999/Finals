@@ -1,0 +1,849 @@
+{
+ "id": "finals-english-unit6-efm",
+ "subject": "English for Medicine",
+ "subjectId": "engl101",
+ "title": "Unit 6: Biology, Biochemistry & Pharmacology",
+ "formSize": 54,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENM6-001",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is biology?",
+    "options": [
+     "The study of living organisms.",
+     "The study of chemical processes of living organisms.",
+     "The study of interactions of drugs with living organisms.",
+     "The science that studies how drugs work."
+    ],
+    "correct": 0,
+    "explain": "Biology is the study of living organisms. Biochemistry studies chemical processes of living organisms, and pharmacology studies interactions of drugs with living organisms."
+   },
+   {
+    "id": "FN-ENM6-002",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is biochemistry?",
+    "options": [
+     "The study of living organisms.",
+     "The study of chemical processes of living organisms.",
+     "The study of interactions of drugs with living organisms.",
+     "The science that studies how drugs affect the body."
+    ],
+    "correct": 1,
+    "explain": "Biochemistry is the study of chemical processes of living organisms. Biology studies living organisms, and pharmacology studies drug interactions."
+   },
+   {
+    "id": "FN-ENM6-003",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is pharmacology?",
+    "options": [
+     "The study of living organisms.",
+     "The study of chemical processes of living organisms.",
+     "The study of interactions of drugs with living organisms.",
+     "The smallest body unit."
+    ],
+    "correct": 2,
+    "explain": "Pharmacology is the study of interactions of drugs with living organisms. It is also the science that studies how drugs work and how they affect the body."
+   },
+   {
+    "id": "FN-ENM6-004",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does pharmacology study?",
+    "options": [
+     "How drugs work and how they affect the body.",
+     "The structure of the body only.",
+     "Chemical processes unrelated to drugs.",
+     "Living organisms without drugs."
+    ],
+    "correct": 0,
+    "explain": "Pharmacology is the science that studies how drugs work and how they affect the body. Autonomic pharmacology studies the effects of drugs on the autonomic nervous system."
+   },
+   {
+    "id": "FN-ENM6-005",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is autonomic pharmacology mainly concerned with?",
+    "options": [
+     "The effects of drugs on different parts of the autonomic nervous system.",
+     "How drugs work in general.",
+     "Early medicines discovered by trial and error.",
+     "Chemical processes of living organisms."
+    ],
+    "correct": 0,
+    "explain": "Autonomic pharmacology studies the effects of drugs on different parts of the autonomic nervous system. Pharmacology in general studies how drugs work and affect the body."
+   },
+   {
+    "id": "FN-ENM6-006",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "How did scientists discover many early medicines?",
+    "options": [
+     "Through trial and error.",
+     "Through modern laboratory synthesis only.",
+     "By studying the autonomic nervous system exclusively.",
+     "By analyzing chemical processes."
+    ],
+    "correct": 0,
+    "explain": "Many early medicines were discovered through trial and error."
+   },
+   {
+    "id": "FN-ENM6-007",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does the verb immobilize mean?",
+    "options": [
+     "To make something or someone able to move again",
+     "To make something or someone unable to move",
+     "To make something or someone move more quickly",
+     "To make something or someone unable to feel pain"
+    ],
+    "correct": 1,
+    "explain": "Immobilize means to make something or someone unable to move. The related adjective is immobile."
+   },
+   {
+    "id": "FN-ENM6-008",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is a suppressant?",
+    "options": [
+     "A drug or other substance which prevents or restrains something.",
+     "A man-made substance.",
+     "Something that makes one unable to move.",
+     "The study of drug interactions."
+    ],
+    "correct": 0,
+    "explain": "A suppressant is a drug or other substance which prevents or restrains something. The related verb is suppress."
+   },
+   {
+    "id": "FN-ENM6-009",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does synthesize mean?",
+    "options": [
+     "To make or form something by combining parts or elements.",
+     "To make unable to move.",
+     "To prevent or restrain something.",
+     "To study living organisms."
+    ],
+    "correct": 0,
+    "explain": "Synthesize means to make or form something by combining parts or elements. Synthetic means man-made and is the opposite of natural."
+   },
+   {
+    "id": "FN-ENM6-010",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does synthetic mean?",
+    "options": [
+     "Man-made.",
+     "Natural.",
+     "Unable to move.",
+     "Related to body structure."
+    ],
+    "correct": 0,
+    "explain": "Synthetic means man-made and is the opposite of natural. It relates to the verb synthesize."
+   },
+   {
+    "id": "FN-ENM6-011",
+    "type": "matching",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Link each drug type to its usage.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Analgesic"
+     },
+     {
+      "id": "2",
+      "text": "Antibiotic"
+     },
+     {
+      "id": "3",
+      "text": "Antiviral"
+     },
+     {
+      "id": "4",
+      "text": "Antibacterial"
+     },
+     {
+      "id": "5",
+      "text": "Antiseptic"
+     },
+     {
+      "id": "6",
+      "text": "Anesthetic"
+     },
+     {
+      "id": "7",
+      "text": "Relaxant"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Drugs used to treat viral infections"
+     },
+     {
+      "id": "B",
+      "text": "Antimicrobial substances applied to living tissue or skin to clean wounds and reduce the possibility of infection"
+     },
+     {
+      "id": "C",
+      "text": "Drugs used to relieve pain"
+     },
+     {
+      "id": "D",
+      "text": "An agent used to provide a local or general loss of sensation and hence to prevent pain"
+     },
+     {
+      "id": "E",
+      "text": "Drugs used to treat infections caused by bacteria but not viruses"
+     },
+     {
+      "id": "F",
+      "text": "Drugs used to treat bacterial infections or clean surfaces"
+     },
+     {
+      "id": "G",
+      "text": "A drug used to promote relaxation or reduce tension"
+     }
+    ],
+    "correct_pairs": {
+     "1": "C",
+     "2": "E",
+     "3": "A",
+     "4": "F",
+     "5": "B",
+     "6": "D",
+     "7": "G"
+    },
+    "explain": "Analgesics relieve pain. Antibiotics treat bacterial infections but not viruses. Antivirals treat viral infections. Antibacterials treat bacterial infections or clean surfaces. Antiseptics are applied to living tissue to clean wounds. Anesthetics cause loss of sensation. Relaxants promote relaxation."
+   },
+   {
+    "id": "FN-ENM6-012",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What are painkillers?",
+    "options": [
+     "Medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains.",
+     "Agents that always eliminate all sensation completely.",
+     "Drugs used only for treating viral infections.",
+     "Substances applied only to clean surfaces."
+    ],
+    "correct": 0,
+    "explain": "Painkillers are medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains. An analgesic achieves analgesia, relief from pain."
+   },
+   {
+    "id": "FN-ENM6-013",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "How do analgesics differ from anesthetics?",
+    "options": [
+     "Analgesics relieve pain while anesthetics temporarily affect and may eliminate sensation.",
+     "Both completely eliminate sensation in exactly the same way.",
+     "Analgesics are only creams and anesthetics are only pills.",
+     "They are identical in every way and purpose."
+    ],
+    "correct": 0,
+    "explain": "Painkillers or analgesics are different from anesthetics, which temporarily affect and in some instances completely eliminate sensation."
+   },
+   {
+    "id": "FN-ENM6-014",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does the word relieve mean?",
+    "options": [
+     "Lessen.",
+     "Increase.",
+     "Raise.",
+     "Strengthen."
+    ],
+    "correct": 0,
+    "explain": "Relieve means lessen. Painkillers reduce or relieve pain."
+   },
+   {
+    "id": "FN-ENM6-015",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "How can painkillers be taken?",
+    "options": [
+     "By mouth as liquids or pills, by injections, or via the back passage (the anus).",
+     "Taken only by injection into the body.",
+     "Taken only by mouth as liquids or pills.",
+     "Taken only as creams, ointments, or patches."
+    ],
+    "correct": 0,
+    "explain": "They can be taken by mouth as liquids or pills, by injections, or via the back passage (the anus). Some are also available as creams, ointments, or patches."
+   },
+   {
+    "id": "FN-ENM6-016",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What are over-the-counter painkillers?",
+    "options": [
+     "Painkillers that can be bought from a pharmacy or shop without a prescription.",
+     "Painkillers that always require a prescription from a GP.",
+     "Medicines that have no advantages or risks at all.",
+     "Drugs used only for treating neuropathic pain."
+    ],
+    "correct": 0,
+    "explain": "Over-the-counter painkillers can be bought from a pharmacy or shop without needing a prescription from your GP."
+   },
+   {
+    "id": "FN-ENM6-017",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Are painkillers always safe to take with no side effects?",
+    "options": [
+     "No, each has advantages and risks.",
+     "Yes, they have no side effects.",
+     "Yes, they only relieve pain without risks.",
+     "Only OTC ones are always safe."
+    ],
+    "correct": 0,
+    "explain": "There are many different pain medicines, and each one has advantages and risks."
+   },
+   {
+    "id": "FN-ENM6-018",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is true about analgesic choice?",
+    "options": [
+     "It is determined by the type of pain, and some types respond better to certain medicines.",
+     "The same analgesic is highly effective for all types of pain including neuropathic.",
+     "Everyone has the exact same response to every pain reliever.",
+     "Traditional analgesics are always best for neuropathic pain."
+    ],
+    "correct": 0,
+    "explain": "Some types of pain respond better to certain medicines than others. Each person may have a slightly different response. For neuropathic pain, traditional analgesics are less effective, and there is often benefit from tricyclic antidepressants and anticonvulsants."
+   },
+   {
+    "id": "FN-ENM6-019",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does the phrase as directed mean for medicines?",
+    "options": [
+     "The same way the doctor prescribed the drug for you.",
+     "The same direction of the pharmacy you go to.",
+     "The number of times you visit the hospital.",
+     "The same doses of the drug you think you need to take."
+    ],
+    "correct": 0,
+    "explain": "As directed means the same way the doctor prescribed the drug for you. Always take medicines as directed for best results."
+   },
+   {
+    "id": "FN-ENM6-020",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is a synonym of the word purpose?",
+    "options": [
+     "Function.",
+     "Analysis.",
+     "Prescription.",
+     "Feature."
+    ],
+    "correct": 0,
+    "explain": "Purpose means function. Every medicine has a different purpose, so each needs to be taken as prescribed."
+   },
+   {
+    "id": "FN-ENM6-021",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Should medications always be taken at the same time every day after meals?",
+    "options": [
+     "No.",
+     "Yes."
+    ],
+    "correct": 0,
+    "explain": "Medicines should be taken at set times, such as each morning with breakfast or right before bed. Some may need certain times or with food. Ask your doctor."
+   },
+   {
+    "id": "FN-ENM6-022",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do even when you feel fine?",
+    "options": [
+     "Do not skip pills or stop taking a medicine.",
+     "Stop the medicine immediately.",
+     "Skip doses to save money.",
+     "Share the medicine with others."
+    ],
+    "correct": 0,
+    "explain": "Do not skip pills or stop taking a medicine, even when you feel fine. Each medicine has a different purpose and needs to be taken as prescribed."
+   },
+   {
+    "id": "FN-ENM6-023",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Which is a way to stay on schedule with medicine?",
+    "options": [
+     "Take your medicine at set times and use reminders like a pillbox or alarm.",
+     "Take medicines at different times every single day.",
+     "Refill your prescription only after you finish all pills.",
+     "Put all of your medicine in checked luggage when traveling."
+    ],
+    "correct": 0,
+    "explain": "Take medicine at set times. Find ways to remind yourself using a pillbox, alarm, or note on the bathroom mirror. Refill while you still have plenty left."
+   },
+   {
+    "id": "FN-ENM6-024",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do when traveling with medicine?",
+    "options": [
+     "Keep all medicines in your carry-on bag and bring copies of prescriptions.",
+     "Put all medicines in your checked luggage only.",
+     "Leave all prescriptions at home when you travel.",
+     "Share your medicines with travel companions."
+    ],
+    "correct": 0,
+    "explain": "When traveling, keep all medicines in your carry-on bag in case you and your checked luggage get separated. Also, bring copies of each of your prescriptions."
+   },
+   {
+    "id": "FN-ENM6-025",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "How can you make sure you do not run out of medicine?",
+    "options": [
+     "Know when it needs to be refilled, use a medicine planner, calendar reminder, or smart device alert.",
+     "Refill the prescription only after the last pill is gone.",
+     "Rely only on your memory without any tools or reminders.",
+     "Stop taking the medicine as soon as you feel better."
+    ],
+    "correct": 0,
+    "explain": "Know when your medicine needs to be refilled so you do not run out. Using a medicine planner, writing a reminder on your calendar, or setting an alert helps. Certain suppliers such as mail order pharmacies may take longer."
+   },
+   {
+    "id": "FN-ENM6-026",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is a safety tip for taking medicines?",
+    "options": [
+     "Never share medicine with anyone.",
+     "Share medicine if someone has the same problem.",
+     "Split pills to save money.",
+     "Store medicines in a steamy bathroom."
+    ],
+    "correct": 0,
+    "explain": "Never share medicine with anyone. Also, do not split pills to save money, store in a cool dry dark place, and tell providers about allergies or other medicines."
+   },
+   {
+    "id": "FN-ENM6-027",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Where should medicines be stored?",
+    "options": [
+     "In a cool, dry, dark place.",
+     "In a hot area.",
+     "In a steamy bathroom.",
+     "In direct sunlight."
+    ],
+    "correct": 0,
+    "explain": "Store medicines in a cool, dry, dark place. Do not store them in a steamy bathroom."
+   },
+   {
+    "id": "FN-ENM6-028",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do if you have allergies to any medicine?",
+    "options": [
+     "Tell your doctor and pharmacist.",
+     "Take the medicine anyway.",
+     "Share it with family.",
+     "Dispose of it without asking."
+    ],
+    "correct": 0,
+    "explain": "Tell your doctor and pharmacist if you have allergies to any medicine. Also ask for a fact sheet when starting a new medicine."
+   },
+   {
+    "id": "FN-ENM6-029",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do about old or expired medicine?",
+    "options": [
+     "Ask your pharmacy how you should dispose of it.",
+     "Throw it in the trash without asking.",
+     "Share it with others.",
+     "Keep it indefinitely."
+    ],
+    "correct": 0,
+    "explain": "Ask your pharmacy how you should dispose of old or expired medicine."
+   },
+   {
+    "id": "FN-ENM6-030",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "When adding a new medicine, what should you do?",
+    "options": [
+     "Review all your medicines regularly and ask questions such as if there is another way to treat the condition.",
+     "Stop all other medications immediately without asking.",
+     "Assume you need every medicine forever and never review them.",
+     "Avoid talking to your healthcare provider about your medicines."
+    ],
+    "correct": 0,
+    "explain": "Review all your medicines regularly with your healthcare provider. Ask if there is another way to treat the condition, if you really need any other medicine, how long to take each, and if any are no longer needed."
+   },
+   {
+    "id": "FN-ENM6-031",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Should you stop other medications when taking a new drug?",
+    "options": [
+     "No.",
+     "Yes."
+    ],
+    "correct": 0,
+    "explain": "When taking a new drug, you should not automatically stop the other medications. Review all medicines and ask your healthcare provider."
+   },
+   {
+    "id": "FN-ENM6-032",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What are drug side effects?",
+    "options": [
+     "The unwanted results of a medicine.",
+     "The beneficial results of a drug.",
+     "The harmless impacts a medication can cause.",
+     "The feedback a doctor gives about a medicine."
+    ],
+    "correct": 0,
+    "explain": "Some medicines can cause side effects, such as nausea or dizziness. These are unwanted results. Tell your doctor so they may change the dosage or schedule."
+   },
+   {
+    "id": "FN-ENM6-033",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do if you have side effects from medicine?",
+    "options": [
+     "Tell your doctor, keep taking it as directed, and talk to your healthcare team.",
+     "Stop the medicine without telling anyone at all.",
+     "Ignore the side effects completely and continue.",
+     "Share the medicine to see if others have the same effects."
+    ],
+    "correct": 0,
+    "explain": "Tell your doctor if you have any side effects. They may change the dosage or schedule. Be sure to keep taking your medicine as directed, and always talk to your healthcare team. Your feedback helps find the best plan."
+   },
+   {
+    "id": "FN-ENM6-034",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is athlete's foot?",
+    "options": [
+     "A fungal infection that is contagious and affects the skin on the foot and sometimes the hands.",
+     "A beneficial condition that athletes always develop.",
+     "A type of painkiller used for muscle aches.",
+     "An anesthetic used for biopsies and procedures."
+    ],
+    "correct": 0,
+    "explain": "Athlete's foot is a fungal infection that is contagious and affects the skin on the foot, and sometimes the hands. It often occurs due to moisture or contaminated public pools and locker rooms."
+   },
+   {
+    "id": "FN-ENM6-035",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do once athlete's foot is identified?",
+    "options": [
+     "Follow the doctor's instructions.",
+     "Ignore the treatment.",
+     "Increase interaction with others who have it.",
+     "Walk around recklessly."
+    ],
+    "correct": 0,
+    "explain": "Once it is identified, following the doctor's instructions is crucial as ignoring the treatment can cause a lot of pain and swelling. It is not as serious as death, but one cannot walk around recklessly. Reduce interaction with those who have the infection."
+   },
+   {
+    "id": "FN-ENM6-036",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Walking on wet grass in the morning is described as what?",
+    "options": [
+     "Therapeutic.",
+     "Special only.",
+     "Toxic.",
+     "Contaminated."
+    ],
+    "correct": 0,
+    "explain": "It is therapeutic to walk on wet grass as the morning begins. It can relax your mind."
+   },
+   {
+    "id": "FN-ENM6-037",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What are used to numb an area that needs to be severely treated, such as biopsies?",
+    "options": [
+     "Anesthetics.",
+     "Relaxants.",
+     "Analgesics only.",
+     "Antibiotics."
+    ],
+    "correct": 0,
+    "explain": "Anesthetics are used to numb an area that needs to be severely treated, such as biopsies."
+   },
+   {
+    "id": "FN-ENM6-038",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Being exposed to chemicals can cause high levels of what in the body?",
+    "options": [
+     "Toxicity.",
+     "Bacteria.",
+     "Paralysis.",
+     "Therapeutic effects."
+    ],
+    "correct": 0,
+    "explain": "Being exposed to chemicals can cause high levels of toxicity in the body."
+   },
+   {
+    "id": "FN-ENM6-039",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Kidney stone is a serious what of holding the urine in too long?",
+    "options": [
+     "Side effect.",
+     "Paralysis.",
+     "Therapeutic result.",
+     "Analgesic."
+    ],
+    "correct": 0,
+    "explain": "Kidney stone is a serious side effect of holding the urine in too long."
+   },
+   {
+    "id": "FN-ENM6-040",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Any material with specific harmful properties is called a what?",
+    "options": [
+     "Contaminant.",
+     "Substance without harm.",
+     "Relaxant.",
+     "Suppressant."
+    ],
+    "correct": 0,
+    "explain": "Any material with specific harmful properties is called a contaminant. If consumed, it can cause several negative effects on the body."
+   },
+   {
+    "id": "FN-ENM6-041",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is a cell?",
+    "options": [
+     "The smallest body unit.",
+     "A type of drug.",
+     "A chemical process.",
+     "A pain reliever."
+    ],
+    "correct": 0,
+    "explain": "A cell is the smallest body unit. The related adjective is cellular."
+   },
+   {
+    "id": "FN-ENM6-042",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does anatomical relate to?",
+    "options": [
+     "The body structure.",
+     "Chemical processes only.",
+     "Drug interactions.",
+     "Viral infections."
+    ],
+    "correct": 0,
+    "explain": "Anatomical is related to the body structure. It is the adjective form related to anatomy."
+   },
+   {
+    "id": "FN-ENM6-043",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What are contaminants also called in the word forms?",
+    "options": [
+     "Pollutants.",
+     "Analgesics.",
+     "Anesthetics.",
+     "Relaxants."
+    ],
+    "correct": 0,
+    "explain": "Contaminants are also called pollutants. The verb is contaminate and the adjective is contaminated."
+   },
+   {
+    "id": "FN-ENM6-044",
+    "type": "stepped",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Work with the term analgesic.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What does analgesic mean?",
+      "options": [
+       "Drugs used to relieve pain.",
+       "Drugs used to treat viral infections.",
+       "An agent for loss of sensation.",
+       "A drug to promote relaxation."
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "How do painkillers or analgesics differ from anesthetics?",
+      "options": [
+       "They relieve pain but do not temporarily eliminate sensation like anesthetics.",
+       "They are the same as anesthetics.",
+       "They only clean surfaces.",
+       "They treat bacterial infections."
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "An analgesic is a drug used to relieve pain. Painkillers reduce or relieve aches and pains and are different from anesthetics, which temporarily affect and may eliminate sensation."
+   },
+   {
+    "id": "FN-ENM6-045",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Which statement about neuropathic pain is true?",
+    "options": [
+     "Traditional analgesics are less effective, and benefit often comes from tricyclic antidepressants and anticonvulsants.",
+     "The same analgesic is highly effective for neuropathic pain and all other types.",
+     "Neuropathic pain always responds best to OTC painkillers alone.",
+     "No other drug classes help with neuropathic pain."
+    ],
+    "correct": 0,
+    "explain": "For neuropathic pain, traditional analgesics are less effective, and there is often benefit from classes of drugs that are not normally considered analgesics, such as tricyclic antidepressants and anticonvulsants."
+   },
+   {
+    "id": "FN-ENM6-046",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you do if you are having trouble paying for your medicine?",
+    "options": [
+     "Talk to your doctor. Do not split pills to save money.",
+     "Split the pills to save money.",
+     "Share the medicine with others.",
+     "Stop taking it without consulting anyone."
+    ],
+    "correct": 0,
+    "explain": "Do not split your pills to save money. Talk to your doctor if you are having trouble paying for your medicine."
+   },
+   {
+    "id": "FN-ENM6-047",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is recommended regarding interaction with people who have athlete's foot?",
+    "options": [
+     "Reduce interaction because it can pass on if you are not careful.",
+     "Increase interaction to build immunity.",
+     "Ignore the infection completely.",
+     "Share shoes with them."
+    ],
+    "correct": 0,
+    "explain": "It is recommended to reduce interaction with those with the infection as it can pass on to you if you are not careful. The infection is contagious."
+   },
+   {
+    "id": "FN-ENM6-048",
+    "type": "saq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What does the adjective synthetic mean?",
+    "answer": "Man-made",
+    "accept": [
+     "man-made"
+    ],
+    "explain": "Synthetic means man-made and is the opposite of natural. It relates to the verb synthesize, to make or form something by combining parts or elements."
+   },
+   {
+    "id": "FN-ENM6-049",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What can a family member or friend help with when taking more than one medicine?",
+    "options": [
+     "Organizing your pills to prevent dangerous mistakes.",
+     "Deciding the dose without a doctor.",
+     "Sharing their own medicines.",
+     "Stopping all medicines when you feel fine."
+    ],
+    "correct": 0,
+    "explain": "Get help organizing your pills if you need it. A family member or friend can help prevent you from making a mistake that could be dangerous to your health."
+   },
+   {
+    "id": "FN-ENM6-050",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you ask for when you start a new medicine?",
+    "options": [
+     "A fact sheet or other patient information.",
+     "Permission to split the pills.",
+     "A list of people to share it with.",
+     "Advice to stop all other medicines."
+    ],
+    "correct": 0,
+    "explain": "Ask your pharmacist or doctor for a fact sheet or other patient information when you start a new medicine."
+   },
+   {
+    "id": "FN-ENM6-051",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you give to a family member or close friend?",
+    "options": [
+     "A copy of your medicine list.",
+     "Your actual pills.",
+     "Only your expired medicines.",
+     "A list of doctors to avoid."
+    ],
+    "correct": 0,
+    "explain": "Give a copy of your medicine list to a family member or close friend. Hold copies of each other’s lists in case of emergency."
+   },
+   {
+    "id": "FN-ENM6-052",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What should you tell your healthcare providers?",
+    "options": [
+     "If you are taking any other supplements or over-the-counter medicines.",
+     "Only the names of prescription medicines.",
+     "Nothing about other products you take.",
+     "Only about medicines you plan to share."
+    ],
+    "correct": 0,
+    "explain": "Make sure you tell your healthcare providers if you are taking any other supplements or medicines over the counter."
+   },
+   {
+    "id": "FN-ENM6-053",
+    "type": "mcq",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "What is the adjective form related to immobilize?",
+    "options": [
+     "Immobile.",
+     "Immobilizing.",
+     "Mobility.",
+     "Suppressant."
+    ],
+    "correct": 0,
+    "explain": "Immobilize means to make something or someone unable to move. The related adjective is immobile."
+   },
+   {
+    "id": "FN-ENM6-054",
+    "type": "multi",
+    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
+    "q": "Which of the following are correct noun, verb, and adjective sets?",
+    "options": [
+     "Analysis, analyze, analytical.",
+     "Anatomy, anatomize, anatomical.",
+     "Cell, cellular, cellular.",
+     "Characteristics, characterize, characteristic.",
+     "Contaminants, contaminate, contaminated.",
+     "Investigation, investigate, investigational."
+    ],
+    "correct": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "explain": "Analysis/analyze/analytical, anatomy/anatomize/anatomical, characteristics/characterize/characteristic, and contaminants/contaminate/contaminated are the noun-verb-adjective sets given. Cell has no verb form, and investigation has no verb or adjective form shown."
+   }
+  ]
+ }
+}

@@ -1,0 +1,3494 @@
+{
+ "id": "finals-medphys-practical",
+ "subject": "Medical Physics",
+ "subjectId": "medphys",
+ "title": "Practical",
+ "formSize": 83,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-MPP-001",
+    "type": "matching",
+    "cat": "Practical 1: Vernier Caliper",
+    "q": "Link each quantity to its formula in the vernier caliper experiment.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Volume of the rectangular object"
+     },
+     {
+      "id": "2",
+      "text": "Density of the object"
+     },
+     {
+      "id": "3",
+      "text": "Total reading"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "V = l × b × h"
+     },
+     {
+      "id": "B",
+      "text": "m/V"
+     },
+     {
+      "id": "C",
+      "text": "TR = MSR + (VSR × L.C)"
+     },
+     {
+      "id": "D",
+      "text": "V = (4/3)π(d/2)³"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "The volume is V = l × b × h, the density is mass divided by volume, m/V, and the total reading is TR = MSR + (VSR × L.C). The sphere formula V = (4/3)π(d/2)³ belongs to the micrometer."
+   },
+   {
+    "id": "FN-MPP-002",
+    "type": "matching",
+    "cat": "Practical 2: Micrometer",
+    "q": "Link each quantity to its formula in the micrometer experiment.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Volume of the sphere"
+     },
+     {
+      "id": "2",
+      "text": "Density of the sphere"
+     },
+     {
+      "id": "3",
+      "text": "Total reading"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "V = (4/3)π(d/2)³"
+     },
+     {
+      "id": "B",
+      "text": "m/V"
+     },
+     {
+      "id": "C",
+      "text": "TR = PSR + (HSR × L.C)"
+     },
+     {
+      "id": "D",
+      "text": "V = l × b × h"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "The sphere volume is V = (4/3)π(d/2)³, the density is m/V, and the total reading is TR = PSR + (HSR × L.C). The box formula V = l × b × h belongs to the vernier caliper."
+   },
+   {
+    "id": "FN-MPP-003",
+    "type": "matching",
+    "cat": "Practical 3: Hooke's Law",
+    "q": "In the spring constant formula K = g × (1/s), link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "K"
+     },
+     {
+      "id": "2",
+      "text": "g"
+     },
+     {
+      "id": "3",
+      "text": "s"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Spring constant"
+     },
+     {
+      "id": "B",
+      "text": "Acceleration due to gravity"
+     },
+     {
+      "id": "C",
+      "text": "Slope of the graph"
+     },
+     {
+      "id": "D",
+      "text": "Extension of the spring"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "In K = g × (1/s), K is the spring constant, g is the acceleration due to gravity and s is the slope of the load–extension graph. The extension is ΔL, not s."
+   },
+   {
+    "id": "FN-MPP-004",
+    "type": "matching",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "In the simple pendulum relations, link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "g"
+     },
+     {
+      "id": "2",
+      "text": "S"
+     },
+     {
+      "id": "3",
+      "text": "L"
+     },
+     {
+      "id": "4",
+      "text": "T"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Acceleration due to gravity"
+     },
+     {
+      "id": "B",
+      "text": "Slope of the graph"
+     },
+     {
+      "id": "C",
+      "text": "Length of the pendulum"
+     },
+     {
+      "id": "D",
+      "text": "Time period of one oscillation"
+     },
+     {
+      "id": "E",
+      "text": "Time for ten oscillations"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Here g = 4π²/S, so g is the acceleration due to gravity and S the slope. L is the pendulum length and T the time period of one oscillation, found from T = T₁₀/10. The time for ten oscillations is T₁₀."
+   },
+   {
+    "id": "FN-MPP-005",
+    "type": "matching",
+    "cat": "Practical 5: Viscosity",
+    "q": "In the viscosity relation η = (2/9)(ρ_s − ρ_L)g × (1/s), link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "η"
+     },
+     {
+      "id": "2",
+      "text": "ρ_s"
+     },
+     {
+      "id": "3",
+      "text": "ρ_L"
+     },
+     {
+      "id": "4",
+      "text": "s"
+     },
+     {
+      "id": "5",
+      "text": "v"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Coefficient of viscosity"
+     },
+     {
+      "id": "B",
+      "text": "Density of the sphere"
+     },
+     {
+      "id": "C",
+      "text": "Density of the liquid"
+     },
+     {
+      "id": "D",
+      "text": "Slope of the graph"
+     },
+     {
+      "id": "E",
+      "text": "Velocity of the sphere"
+     },
+     {
+      "id": "F",
+      "text": "Distance between the marks X and Y"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "η is the coefficient of viscosity, ρ_s and ρ_L are the densities of the sphere and liquid, s is the slope and v is the sphere's velocity, v = D/t. The distance between X and Y is D."
+   },
+   {
+    "id": "FN-MPP-006",
+    "type": "matching",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "Link each wave quantity to its formula in the oscilloscope experiment.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Full vertical swing of the trace"
+     },
+     {
+      "id": "2",
+      "text": "Amplitude"
+     },
+     {
+      "id": "3",
+      "text": "Period of the wave"
+     },
+     {
+      "id": "4",
+      "text": "Frequency"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "V_PP = Y deflection × volts/div"
+     },
+     {
+      "id": "B",
+      "text": "A = V_PP/2"
+     },
+     {
+      "id": "C",
+      "text": "T = X deflection × Time/div"
+     },
+     {
+      "id": "D",
+      "text": "f = 1/T"
+     },
+     {
+      "id": "E",
+      "text": "f = T"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "The peak-to-peak value is V_PP = Y deflection × volts/div, the amplitude is A = V_PP/2, the period is T = X deflection × Time/div and the frequency is f = 1/T. Frequency is the reciprocal of the period, not f = T."
+   },
+   {
+    "id": "FN-MPP-007",
+    "type": "matching",
+    "cat": "Practical 7B: Absorption Coefficient",
+    "q": "Link each quantity to its relation in the lead absorption experiment.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Absorption relation"
+     },
+     {
+      "id": "2",
+      "text": "Initial source counts"
+     },
+     {
+      "id": "3",
+      "text": "Counts after the absorber"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "ln(I₀/I) = μX"
+     },
+     {
+      "id": "B",
+      "text": "I₀ = I_OAV − I_BG"
+     },
+     {
+      "id": "C",
+      "text": "I = I_AV − I_BG"
+     },
+     {
+      "id": "D",
+      "text": "I = I_OAV + I_BG"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "The absorption relation is ln(I₀/I) = μX. The initial counts are I₀ = I_OAV − I_BG and the counts after the absorber are I = I_AV − I_BG. Background counts are subtracted, never added."
+   },
+   {
+    "id": "FN-MPP-008",
+    "type": "matching",
+    "cat": "Practical 8: Surface Tension",
+    "q": "In the surface tension formula γ = hrρg/(2cos θ), link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "h"
+     },
+     {
+      "id": "2",
+      "text": "r"
+     },
+     {
+      "id": "3",
+      "text": "ρ"
+     },
+     {
+      "id": "4",
+      "text": "g"
+     },
+     {
+      "id": "5",
+      "text": "θ"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Height of the liquid column"
+     },
+     {
+      "id": "B",
+      "text": "Radius of the capillary tube"
+     },
+     {
+      "id": "C",
+      "text": "Density of the liquid"
+     },
+     {
+      "id": "D",
+      "text": "Acceleration due to gravity"
+     },
+     {
+      "id": "E",
+      "text": "Angle of contact"
+     },
+     {
+      "id": "F",
+      "text": "Volume of the liquid"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "In γ = hrρg/(2cos θ), h is the height of the liquid column, r the radius of the capillary tube, ρ the density of the liquid, g the acceleration due to gravity and θ the angle of contact."
+   },
+   {
+    "id": "FN-MPP-009",
+    "type": "matching",
+    "cat": "Practical 9: Ohm's Law",
+    "q": "In the Ohm's law relations R = 1/S and R = V/I, link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "R"
+     },
+     {
+      "id": "2",
+      "text": "S"
+     },
+     {
+      "id": "3",
+      "text": "V"
+     },
+     {
+      "id": "4",
+      "text": "I"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Resistance"
+     },
+     {
+      "id": "B",
+      "text": "Slope of the graph"
+     },
+     {
+      "id": "C",
+      "text": "Potential difference"
+     },
+     {
+      "id": "D",
+      "text": "Current"
+     },
+     {
+      "id": "E",
+      "text": "Power"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "R is the resistance, S the slope of the current–voltage graph, V the potential difference and I the current. Resistance is found from R = 1/S or R = V/I."
+   },
+   {
+    "id": "FN-MPP-010",
+    "type": "matching",
+    "cat": "Practical 10A: Resistors in Series and Parallel",
+    "q": "Link each resistance to its formula for resistors in series and parallel.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Theoretical series resistance"
+     },
+     {
+      "id": "2",
+      "text": "Theoretical parallel resistance"
+     },
+     {
+      "id": "3",
+      "text": "Experimental series resistance"
+     },
+     {
+      "id": "4",
+      "text": "Experimental parallel resistance"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "R_s = R₁ + R₂ + R₃ + …"
+     },
+     {
+      "id": "B",
+      "text": "1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …"
+     },
+     {
+      "id": "C",
+      "text": "R_s = V/I"
+     },
+     {
+      "id": "D",
+      "text": "R_p = V/I"
+     },
+     {
+      "id": "E",
+      "text": "R_s = R₁ × R₂ × R₃"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "The theoretical values are R_s = R₁ + R₂ + R₃ + … in series and 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + … in parallel. The experimental values come from R_s = V/I and R_p = V/I. Series resistances add, they do not multiply."
+   },
+   {
+    "id": "FN-MPP-011",
+    "type": "matching",
+    "cat": "Practical 10B: Boyle's Law",
+    "q": "In Boyle's law, link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "P"
+     },
+     {
+      "id": "2",
+      "text": "V"
+     },
+     {
+      "id": "3",
+      "text": "1/V"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Pressure of the gas"
+     },
+     {
+      "id": "B",
+      "text": "Volume of the gas"
+     },
+     {
+      "id": "C",
+      "text": "Reciprocal of the volume"
+     },
+     {
+      "id": "D",
+      "text": "Temperature of the gas"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "Boyle's law states P ∝ 1/V at constant temperature. P is the pressure, V the volume and 1/V the reciprocal of the volume. Temperature is kept constant, not represented by these symbols."
+   },
+   {
+    "id": "FN-MPP-012",
+    "type": "matching",
+    "cat": "Practical 11: Focal Length of Convex Lens",
+    "q": "In the lens formula 1/F = 1/U + 1/V, link each symbol to what it represents.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "F"
+     },
+     {
+      "id": "2",
+      "text": "U"
+     },
+     {
+      "id": "3",
+      "text": "V"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Focal length of the lens"
+     },
+     {
+      "id": "B",
+      "text": "Object distance"
+     },
+     {
+      "id": "C",
+      "text": "Image distance"
+     },
+     {
+      "id": "D",
+      "text": "Power of the lens"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "In 1/F = 1/U + 1/V, F is the focal length, U the object distance and V the image distance. The power of the lens is a separate quantity, measured in dioptre."
+   },
+   {
+    "id": "FN-MPP-013",
+    "type": "matching",
+    "cat": "Practical 12: Force Table",
+    "q": "Link each force to its formula in the force table experiment.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Resultant of two forces"
+     },
+     {
+      "id": "2",
+      "text": "Force from a hanging mass"
+     },
+     {
+      "id": "3",
+      "text": "Equilibrant force"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "F_R = √(F₁² + F₂² + 2F₁F₂cos θ)"
+     },
+     {
+      "id": "B",
+      "text": "F = mg"
+     },
+     {
+      "id": "C",
+      "text": "F_E = mg"
+     },
+     {
+      "id": "D",
+      "text": "F_R = F₁ + F₂"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "The resultant is F_R = √(F₁² + F₂² + 2F₁F₂cos θ). A hanging mass gives F = mg and the equilibrant is F_E = mg. Forces add as vectors, so the resultant is not the simple sum F₁ + F₂."
+   },
+   {
+    "id": "FN-MPP-014",
+    "type": "stepped",
+    "cat": "Practical 1: Vernier Caliper",
+    "q": "Units used in the vernier caliper experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the volume?",
+      "options": [
+       "cm³",
+       "cm",
+       "g/cm³",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Volume is in cm³. Which unit is used for the density?",
+      "options": [
+       "g/cm³",
+       "cm³",
+       "cm",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Density is in g/cm³. Which unit is used for the main scale reading?",
+      "options": [
+       "cm",
+       "cm³",
+       "g/cm³",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "The main scale reading is in cm. Which unit is used for the vernier scale reading?",
+      "options": [
+       "div",
+       "cm",
+       "cm³",
+       "mm"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Volume is in cm³, density in g/cm³, the main scale reading in cm and the vernier scale reading in div, a count of divisions. The least count is 0.01 cm."
+   },
+   {
+    "id": "FN-MPP-015",
+    "type": "stepped",
+    "cat": "Practical 2: Micrometer",
+    "q": "Units used in the micrometer experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the pitch scale reading?",
+      "options": [
+       "mm",
+       "cm",
+       "div",
+       "cm³"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "The pitch scale reading is in mm. Which unit is used for the mass?",
+      "options": [
+       "Gram",
+       "mm",
+       "cm³",
+       "g/cm³"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Mass is in gram. Which unit is used for the volume?",
+      "options": [
+       "cm³",
+       "mm",
+       "cm",
+       "g/cm³"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Volume is in cm³. Which unit is used for the density?",
+      "options": [
+       "g/cm³",
+       "cm³",
+       "mm",
+       "gram"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The pitch scale reading is in mm, the mass in gram, the volume in cm³ and the density in g/cm³. The least count is 0.01 mm."
+   },
+   {
+    "id": "FN-MPP-016",
+    "type": "stepped",
+    "cat": "Practical 3: Hooke's Law",
+    "q": "Units used in the Hooke's law experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the load?",
+      "options": [
+       "Gram",
+       "cm",
+       "dyne/cm",
+       "mm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Load is in gram. Which unit is used for the extension?",
+      "options": [
+       "cm",
+       "gram",
+       "dyne/cm",
+       "mm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Extension is in cm. Which unit is used for the spring constant?",
+      "options": [
+       "dyne/cm",
+       "cm",
+       "gram",
+       "dyne"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The load is in gram, the extension in cm and the spring constant in dyne/cm."
+   },
+   {
+    "id": "FN-MPP-017",
+    "type": "stepped",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "Units used in the simple pendulum experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the length L?",
+      "options": [
+       "cm",
+       "s",
+       "s²",
+       "cm/s²"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Length is in cm. Which unit is used for the time of ten oscillations?",
+      "options": [
+       "s",
+       "cm",
+       "s²",
+       "cm/s²"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Time is in s. Which unit is used for T²?",
+      "options": [
+       "s²",
+       "s",
+       "cm",
+       "cm/s²"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "T² is in s². Which unit is used for the acceleration due to gravity?",
+      "options": [
+       "cm/s²",
+       "s²",
+       "cm",
+       "s"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The length L is in cm, the time in s, T² in s² and the acceleration due to gravity in cm/s²."
+   },
+   {
+    "id": "FN-MPP-018",
+    "type": "stepped",
+    "cat": "Practical 5: Viscosity",
+    "q": "Units used in the viscosity experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the velocity v?",
+      "options": [
+       "cm/s",
+       "cm",
+       "cm²",
+       "poise"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Velocity is in cm/s. Which unit is used for r²?",
+      "options": [
+       "cm²",
+       "cm/s",
+       "cm",
+       "poise"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "r² is in cm². Which unit is used for the density?",
+      "options": [
+       "g/cm³",
+       "cm²",
+       "cm/s",
+       "poise"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Density is in g/cm³. Which unit is used for the viscosity?",
+      "options": [
+       "Poise",
+       "g/cm³",
+       "cm/s",
+       "cm²"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The velocity v is in cm/s, r² in cm², the density in g/cm³ and the viscosity in poise."
+   },
+   {
+    "id": "FN-MPP-019",
+    "type": "stepped",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "Units used in the oscilloscope experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the amplitude?",
+      "options": [
+       "Volt",
+       "Second",
+       "Hertz",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Amplitude is in volt. Which unit is used for the time period?",
+      "options": [
+       "Second",
+       "Volt",
+       "Hertz",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Time period is in second. Which unit is used for the frequency?",
+      "options": [
+       "Hertz",
+       "Second",
+       "Volt",
+       "div"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The amplitude is in volt, the time period in second and the frequency in hertz."
+   },
+   {
+    "id": "FN-MPP-020",
+    "type": "stepped",
+    "cat": "Practical 7B: Absorption Coefficient",
+    "q": "Units used in the lead absorption experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the absorber thickness X?",
+      "options": [
+       "cm",
+       "C/min",
+       "V",
+       "mm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Thickness is in cm. Which unit is used for the counts?",
+      "options": [
+       "C/min",
+       "cm",
+       "V",
+       "min"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Counts are in C/min. Which unit is used for the operating voltage?",
+      "options": [
+       "V",
+       "cm",
+       "C/min",
+       "min"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The absorber thickness X is in cm, the counts in C/min, counts per minute, and the operating voltage in V, about 500 V."
+   },
+   {
+    "id": "FN-MPP-021",
+    "type": "stepped",
+    "cat": "Practical 8: Surface Tension",
+    "q": "Units used in the surface tension experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the height h?",
+      "options": [
+       "cm",
+       "g/cm³",
+       "degree",
+       "dyne/cm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Height is in cm. Which unit is used for the density?",
+      "options": [
+       "g/cm³",
+       "cm",
+       "degree",
+       "dyne/cm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Density is in g/cm³. Which unit is used for the angle of contact?",
+      "options": [
+       "Degree",
+       "g/cm³",
+       "cm",
+       "dyne/cm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Angle of contact is in degree. Which unit is used for the surface tension?",
+      "options": [
+       "dyne/cm",
+       "degree",
+       "g/cm³",
+       "cm"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The height h is in cm, the density in g/cm³, the angle of contact in degree and the surface tension in dyne/cm."
+   },
+   {
+    "id": "FN-MPP-022",
+    "type": "stepped",
+    "cat": "Practical 9: Ohm's Law",
+    "q": "Units used in the Ohm's law experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the potential difference?",
+      "options": [
+       "Volt",
+       "Ampere",
+       "Ohm",
+       "Hz"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Potential difference is in volt. Which unit is used for the current?",
+      "options": [
+       "Ampere",
+       "Volt",
+       "Ohm",
+       "Hz"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Current is in ampere. Which unit is used for the resistance?",
+      "options": [
+       "Ohm",
+       "Ampere",
+       "Volt",
+       "Hz"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The potential difference is in volt, the current in ampere and the resistance in ohm."
+   },
+   {
+    "id": "FN-MPP-023",
+    "type": "stepped",
+    "cat": "Practical 10A: Resistors in Series and Parallel",
+    "q": "Units used in the resistors in series and parallel experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the supply voltage?",
+      "options": [
+       "Volt",
+       "Ampere",
+       "Ohm",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Supply voltage is in volt. Which unit is used for the current?",
+      "options": [
+       "Ampere",
+       "Volt",
+       "Ohm",
+       "div"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Current is in ampere. Which unit is used for the equivalent resistance?",
+      "options": [
+       "Ohm",
+       "Ampere",
+       "Volt",
+       "div"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The supply voltage is in volt, the current in ampere and the equivalent resistance in ohm."
+   },
+   {
+    "id": "FN-MPP-024",
+    "type": "stepped",
+    "cat": "Practical 10B: Boyle's Law",
+    "q": "Units used in the Boyle's law experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the pressure?",
+      "options": [
+       "atms",
+       "cm³",
+       "cm⁻³",
+       "cm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Pressure is in atms. Which unit is used for the volume?",
+      "options": [
+       "cm³",
+       "atms",
+       "cm⁻³",
+       "cm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Volume is in cm³. Which unit is used for 1/V?",
+      "options": [
+       "cm⁻³",
+       "cm³",
+       "atms",
+       "cm"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The pressure is in atms, the volume in cm³ and the reciprocal 1/V in cm⁻³."
+   },
+   {
+    "id": "FN-MPP-025",
+    "type": "stepped",
+    "cat": "Practical 11: Focal Length of Convex Lens",
+    "q": "Units used in the focal length of convex lens experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the focal length F?",
+      "options": [
+       "cm",
+       "cm⁻¹",
+       "dioptre",
+       "mm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Focal length is in cm. Which unit is used for 1/U?",
+      "options": [
+       "cm⁻¹",
+       "cm",
+       "dioptre",
+       "mm"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "1/U is in cm⁻¹. Which unit is used for the power of the lens?",
+      "options": [
+       "Dioptre",
+       "cm⁻¹",
+       "cm",
+       "mm"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The focal length F is in cm, the reciprocal 1/U in cm⁻¹ and the power of the lens in dioptre."
+   },
+   {
+    "id": "FN-MPP-026",
+    "type": "stepped",
+    "cat": "Practical 12: Force Table",
+    "q": "Units used in the force table experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which unit is used for the mass?",
+      "options": [
+       "kg",
+       "N",
+       "Degree",
+       "g"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Mass is in kg. Which unit is used for the force?",
+      "options": [
+       "N",
+       "kg",
+       "Degree",
+       "g"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Force is in N. Which unit is used for the angle?",
+      "options": [
+       "Degree",
+       "N",
+       "kg",
+       "g"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The mass is in kg, the force in N and the angle in degree."
+   },
+   {
+    "id": "FN-MPP-027",
+    "type": "matching",
+    "cat": "Practical: Aims",
+    "q": "Link each experiment to its aim.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Vernier caliper"
+     },
+     {
+      "id": "2",
+      "text": "Micrometer"
+     },
+     {
+      "id": "3",
+      "text": "Hooke's law"
+     },
+     {
+      "id": "4",
+      "text": "Simple pendulum"
+     },
+     {
+      "id": "5",
+      "text": "Viscosity"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Measure a rectangular block's length, breadth and height, then its volume and density."
+     },
+     {
+      "id": "B",
+      "text": "Measure a small sphere's diameter, volume and density."
+     },
+     {
+      "id": "C",
+      "text": "Verify a spring's load–extension relation and find its spring constant."
+     },
+     {
+      "id": "D",
+      "text": "Determine the acceleration due to gravity from oscillations."
+     },
+     {
+      "id": "E",
+      "text": "Determine glycerin's coefficient of internal friction by Stokes' method."
+     },
+     {
+      "id": "F",
+      "text": "Measure the amplitude and frequency of a wave."
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "The vernier caliper measures a block's dimensions, volume and density; the micrometer measures a sphere's. Hooke's law verifies the spring relation and finds the spring constant, the simple pendulum finds gravity, and viscosity finds glycerin's coefficient by Stokes' method."
+   },
+   {
+    "id": "FN-MPP-028",
+    "type": "matching",
+    "cat": "Practical: Aims",
+    "q": "Link each experiment to its aim.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Oscilloscope"
+     },
+     {
+      "id": "2",
+      "text": "G.M. counter experiment"
+     },
+     {
+      "id": "3",
+      "text": "Capillary rise method"
+     },
+     {
+      "id": "4",
+      "text": "Ohm's law"
+     },
+     {
+      "id": "5",
+      "text": "Resistors in series and parallel"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Measure a wave's amplitude, time period and frequency."
+     },
+     {
+      "id": "B",
+      "text": "Determine the absorption coefficient in lead for gamma radiation."
+     },
+     {
+      "id": "C",
+      "text": "Determine the surface tension of a liquid."
+     },
+     {
+      "id": "D",
+      "text": "Verify the current–voltage relation and find an unknown resistance."
+     },
+     {
+      "id": "E",
+      "text": "Find the combined opposition to current for two circuit arrangements."
+     },
+     {
+      "id": "F",
+      "text": "Determine the acceleration due to gravity."
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "The oscilloscope measures a wave's amplitude, period and frequency; the G.M. counter experiment finds lead's absorption coefficient; capillary rise finds surface tension; Ohm's law verifies the current–voltage relation; and series–parallel resistors find the combined resistance."
+   },
+   {
+    "id": "FN-MPP-029",
+    "type": "matching",
+    "cat": "Practical: Aims",
+    "q": "Link each experiment to its aim.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Boyle's law"
+     },
+     {
+      "id": "2",
+      "text": "U-V method"
+     },
+     {
+      "id": "3",
+      "text": "Force table"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Verify the pressure–volume relation and determine atmospheric pressure."
+     },
+     {
+      "id": "B",
+      "text": "Determine the focal length of a convex lens and calculate its power."
+     },
+     {
+      "id": "C",
+      "text": "Understand the basis for addition of vectors."
+     },
+     {
+      "id": "D",
+      "text": "Measure a sphere's diameter and density."
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C"
+    },
+    "explain": "Boyle's law verifies the pressure–volume relation and finds atmospheric pressure, the U-V method finds a convex lens's focal length and power, and the force table shows how vectors add."
+   },
+   {
+    "id": "FN-MPP-030",
+    "type": "matching",
+    "cat": "Practical: Medical Uses",
+    "q": "Link each experiment to a medical application it supports.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Vernier caliper"
+     },
+     {
+      "id": "2",
+      "text": "Micrometer"
+     },
+     {
+      "id": "3",
+      "text": "Hooke's law"
+     },
+     {
+      "id": "4",
+      "text": "Simple pendulum"
+     },
+     {
+      "id": "5",
+      "text": "Viscosity"
+     },
+     {
+      "id": "6",
+      "text": "Oscilloscope"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Measuring dimensions of surgical tools, implants and prosthetics."
+     },
+     {
+      "id": "B",
+      "text": "Measuring very small thickness such as surgical needles and membranes."
+     },
+     {
+      "id": "C",
+      "text": "Understanding the elasticity of muscles, tendons and ligaments."
+     },
+     {
+      "id": "D",
+      "text": "Modeling biological rhythms and timing rehabilitation exercises."
+     },
+     {
+      "id": "E",
+      "text": "Assessing blood flow resistance in hypertension."
+     },
+     {
+      "id": "F",
+      "text": "Recording ECG, EEG and EMG signals from the body."
+     },
+     {
+      "id": "G",
+      "text": "Planning radiation therapy."
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "The vernier caliper sizes surgical tools and implants, the micrometer measures tiny thicknesses, Hooke's law models tissue elasticity, the pendulum models biological rhythms, viscosity relates to blood flow in hypertension, and the oscilloscope records ECG, EEG and EMG signals."
+   },
+   {
+    "id": "FN-MPP-031",
+    "type": "matching",
+    "cat": "Practical: Medical Uses",
+    "q": "Link each experiment to a medical application it supports.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "G.M. counter experiment"
+     },
+     {
+      "id": "2",
+      "text": "Capillary rise method"
+     },
+     {
+      "id": "3",
+      "text": "Ohm's law"
+     },
+     {
+      "id": "4",
+      "text": "Resistors in series and parallel"
+     },
+     {
+      "id": "5",
+      "text": "Boyle's law"
+     },
+     {
+      "id": "6",
+      "text": "Force table"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Planning radiation therapy and understanding X-ray and CT imaging."
+     },
+     {
+      "id": "B",
+      "text": "Understanding alveoli stability and surfactant in the lungs."
+     },
+     {
+      "id": "C",
+      "text": "Bioimpedance devices and electrical safety in medical equipment."
+     },
+     {
+      "id": "D",
+      "text": "Designing pacemakers and monitors to control current and voltage."
+     },
+     {
+      "id": "E",
+      "text": "Understanding breathing, ventilators and anesthesia machines."
+     },
+     {
+      "id": "F",
+      "text": "Analyzing balance in joints and muscles, and posture in physiotherapy."
+     },
+     {
+      "id": "G",
+      "text": "Measuring bone thickness in research."
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "The G.M. counter experiment underlies radiation therapy and X-ray/CT imaging, capillary rise relates to alveoli and surfactant, Ohm's law to bioimpedance and safety, series–parallel resistors to pacemakers and monitors, Boyle's law to breathing and ventilators, and the force table to joint and muscle balance."
+   },
+   {
+    "id": "FN-MPP-032",
+    "type": "matching",
+    "cat": "Practical: Key Terms",
+    "q": "Link each term to its meaning.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Equilibrant"
+     },
+     {
+      "id": "2",
+      "text": "Spirometer"
+     },
+     {
+      "id": "3",
+      "text": "Zero error"
+     },
+     {
+      "id": "4",
+      "text": "Background counts"
+     },
+     {
+      "id": "5",
+      "text": "Density"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "The third force that balances the other two."
+     },
+     {
+      "id": "B",
+      "text": "Records the volume of gas the lungs inhale and exhale over time."
+     },
+     {
+      "id": "C",
+      "text": "The reading shown when the movable jaw touches the fixed jaw."
+     },
+     {
+      "id": "D",
+      "text": "The reading recorded with no radiation source present."
+     },
+     {
+      "id": "E",
+      "text": "Mass divided by volume."
+     },
+     {
+      "id": "F",
+      "text": "The time for ten complete oscillations."
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "The equilibrant is the third force that balances the other two. A spirometer records the gas volume the lungs inhale and exhale over time. Zero error is the reading when the jaws touch, background counts are taken with no source, and density is mass divided by volume."
+   },
+   {
+    "id": "FN-MPP-033",
+    "type": "matching",
+    "cat": "Practical: Medical Uses",
+    "q": "Link each additional medical perspective to the experiment it belongs to.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Determining thickness of bones or tissues in research"
+     },
+     {
+      "id": "2",
+      "text": "Used in orthopaedics for precise measurements"
+     },
+     {
+      "id": "3",
+      "text": "Used in biomedical labs for cell layer or tissue thickness"
+     },
+     {
+      "id": "4",
+      "text": "Precision manufacturing of medical devices"
+     },
+     {
+      "id": "5",
+      "text": "Designing prosthetics and orthopaedic supports"
+     },
+     {
+      "id": "6",
+      "text": "Studying mechanical properties of bones"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Vernier caliper"
+     },
+     {
+      "id": "B",
+      "text": "Micrometer"
+     },
+     {
+      "id": "C",
+      "text": "Hooke's law"
+     },
+     {
+      "id": "D",
+      "text": "Oscilloscope"
+     },
+     {
+      "id": "E",
+      "text": "Surface tension"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "B",
+     "4": "B",
+     "5": "C",
+     "6": "C"
+    },
+    "explain": "The vernier caliper sizes bones, tissues and orthopaedic work; the micrometer handles cell layers, tissue thickness and device manufacture; Hooke's law covers prosthetic supports and bone mechanics. Oscilloscope and surface tension are unpaired distractors here."
+   },
+   {
+    "id": "FN-MPP-034",
+    "type": "matching",
+    "cat": "Practical: Medical Uses",
+    "q": "Link each additional medical perspective to the experiment it belongs to.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Basis for studying periodic motion in physiology, such as limb movement"
+     },
+     {
+      "id": "2",
+      "text": "Studying the flow of IV fluids and drug delivery"
+     },
+     {
+      "id": "3",
+      "text": "Important in understanding circulation"
+     },
+     {
+      "id": "4",
+      "text": "Monitoring of electrical signals in the body"
+     },
+     {
+      "id": "5",
+      "text": "Diagnosing neurological and cardiac conditions"
+     },
+     {
+      "id": "6",
+      "text": "Distinguishing various tissues by radiation absorption"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Simple pendulum"
+     },
+     {
+      "id": "B",
+      "text": "Viscosity"
+     },
+     {
+      "id": "C",
+      "text": "Oscilloscope"
+     },
+     {
+      "id": "D",
+      "text": "G.M. counter"
+     },
+     {
+      "id": "E",
+      "text": "Boyle's law"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "B",
+     "4": "C",
+     "5": "C",
+     "6": "D"
+    },
+    "explain": "The pendulum models limb periodic motion; viscosity covers IV flow and circulation; the oscilloscope monitors body signals and diagnoses cardiac and neurological conditions; the G.M. counter distinguishes tissues by absorption. Boyle's law is an unpaired distractor."
+   },
+   {
+    "id": "FN-MPP-035",
+    "type": "matching",
+    "cat": "Practical: Medical Uses",
+    "q": "Link each additional medical perspective to the experiment it belongs to.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Relevant in respiratory disorders"
+     },
+     {
+      "id": "2",
+      "text": "The electrical resistance of body tissues"
+     },
+     {
+      "id": "3",
+      "text": "Designing medical electronic circuits"
+     },
+     {
+      "id": "4",
+      "text": "Helps control current and voltage in equipment"
+     },
+     {
+      "id": "5",
+      "text": "Important in respiratory physiology"
+     },
+     {
+      "id": "6",
+      "text": "Correction of presbyopia with contact and spectacle vision aids"
+     },
+     {
+      "id": "7",
+      "text": "Balance among joints and muscles"
+     },
+     {
+      "id": "8",
+      "text": "Helps analyse posture and movement"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Surface tension"
+     },
+     {
+      "id": "B",
+      "text": "Ohm's law"
+     },
+     {
+      "id": "C",
+      "text": "Resistors in series and parallel"
+     },
+     {
+      "id": "D",
+      "text": "Boyle's law"
+     },
+     {
+      "id": "E",
+      "text": "Focal length of convex lens"
+     },
+     {
+      "id": "F",
+      "text": "Force table"
+     },
+     {
+      "id": "G",
+      "text": "Micrometer"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "C",
+     "5": "D",
+     "6": "E",
+     "7": "F",
+     "8": "F"
+    },
+    "explain": "Surface tension bears on respiratory disorders, Ohm's law on tissue resistance, the resistor experiment on circuit design and current control, Boyle's law on respiratory physiology, the lens on presbyopia optics, and the force table on joint balance and posture. The micrometer is an unpaired distractor."
+   },
+   {
+    "id": "FN-MPP-036",
+    "type": "matching",
+    "cat": "Practical 9: Ohm's Law",
+    "q": "Link each circuit symbol to what it does in the Ohm's law setup.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "A zigzag line"
+     },
+     {
+      "id": "2",
+      "text": "A circle containing the letter V"
+     },
+     {
+      "id": "3",
+      "text": "A circle containing the letter A"
+     },
+     {
+      "id": "4",
+      "text": "A set of long and short parallel lines"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "The component of unknown resistance"
+     },
+     {
+      "id": "B",
+      "text": "Reads the potential difference"
+     },
+     {
+      "id": "C",
+      "text": "Reads the current"
+     },
+     {
+      "id": "D",
+      "text": "The power supply"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "The zigzag is the resistor whose resistance is found, the circled V is the voltmeter reading potential difference, the circled A is the ammeter reading current, and the long‑short lines are the battery or power supply."
+   },
+   {
+    "id": "FN-MPP-037",
+    "type": "stepped",
+    "cat": "Practical 1: Vernier Caliper",
+    "q": "Procedure in the vernier caliper experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What is determined before any measurement is taken?",
+      "options": [
+       "The least count",
+       "The total reading",
+       "The volume",
+       "The mass"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "After the least count, the movable jaw is closed against the fixed jaw to find what?",
+      "options": [
+       "Zero error",
+       "The slope",
+       "The density",
+       "The breadth"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Once the zero error is noted, the main scale reading is taken just before which mark?",
+      "options": [
+       "The zero mark of the vernier scale",
+       "The last vernier division",
+       "The fixed jaw",
+       "The coinciding division"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "With the main scale reading taken, the vernier scale reading is the division that does what to a main scale division?",
+      "options": [
+       "Coincides with it",
+       "Precedes it",
+       "Follows it",
+       "Doubles it"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The least count is found first, then the closed jaws give the zero error. The main scale reading is the value just before the vernier zero, and the vernier scale reading is the division coinciding with a main scale division."
+   },
+   {
+    "id": "FN-MPP-038",
+    "type": "stepped",
+    "cat": "Practical 2: Micrometer",
+    "q": "Procedure in the micrometer experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What is found before the sphere is measured?",
+      "options": [
+       "The least count",
+       "The mass",
+       "The volume",
+       "The density"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "After the least count, the screw tip is brought close to the stud to find what?",
+      "options": [
+       "Zero error",
+       "The pitch",
+       "The head scale",
+       "The mean"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "With zero error corrected, the object is held between which two parts?",
+      "options": [
+       "The stud and the screw",
+       "The two jaws",
+       "The pitch and head scales",
+       "The base line and the screw"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Held between the stud and the screw, the divisions visible on the pitch scale give which reading?",
+      "options": [
+       "The pitch scale reading",
+       "The head scale reading",
+       "The total reading",
+       "The least count"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "Alongside the pitch scale reading, the head scale division on the base line gives which reading?",
+      "options": [
+       "The head scale reading",
+       "The pitch scale reading",
+       "The zero error",
+       "The diameter"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "After pairing the pitch scale reading with the head scale reading at different positions, what is calculated to give the diameter?",
+      "options": [
+       "Their mean",
+       "Their sum",
+       "The slope",
+       "The zero error"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "7",
+      "prompt": "Besides the diameter, what else is measured, and with what instrument?",
+      "options": [
+       "Mass, with a balance",
+       "Volume, with a micrometer",
+       "Density, with a balance",
+       "Time, with a stopwatch"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Least count and zero error come first, the sphere sits between stud and screw, the pitch and head scales give PSR and HSR, five positions are averaged for the diameter, and the mass is taken on a balance."
+   },
+   {
+    "id": "FN-MPP-039",
+    "type": "stepped",
+    "cat": "Practical 3: Hooke's Law",
+    "q": "Procedure in the Hooke's law experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Before loading, the pointer position of the spring is recorded at its what state?",
+      "options": [
+       "Relaxed",
+       "Stretched to maximum",
+       "Broken",
+       "Compressed"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "From the relaxed state, the pan is loaded successively with which set of masses?",
+      "options": [
+       "0, 20, 40, 60 and 80 grams",
+       "10, 20, 30, 40 and 50 grams",
+       "5, 10, 15, 20 and 25 grams",
+       "20, 40, 60, 80 and 100 grams"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "After loading the pan from 0 to 80 grams, plotting load against extension verifies Hooke's law when the graph is what?",
+      "options": [
+       "A straight line",
+       "A curve",
+       "A circle",
+       "A hyperbola"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The relaxed pointer position is the baseline, the pan is loaded 0 to 80 g in steps of 20 g, and a straight load–extension line verifies Hooke's law."
+   },
+   {
+    "id": "FN-MPP-040",
+    "type": "stepped",
+    "cat": "Practical 5: Viscosity",
+    "q": "Procedure in the viscosity experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The diameters of the spheres are measured accurately with which instrument?",
+      "options": [
+       "A micrometer",
+       "A vernier caliper",
+       "A balance",
+       "A stopwatch"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "After measuring the sphere diameters with a micrometer and releasing a sphere, the stopwatch times its travel between which marks?",
+      "options": [
+       "X and Y",
+       "the surface and the bottom",
+       "two cylinders",
+       "the meniscus and the table"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "The distance between X and Y, divided by that time, gives the sphere's what?",
+      "options": [
+       "Velocity",
+       "Radius",
+       "Density",
+       "Slope"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Using the velocities and radii, which graph is plotted to find the slope S?",
+      "options": [
+       "r² versus v",
+       "v versus t",
+       "r versus D",
+       "D versus t"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Sphere diameters come from a micrometer, the timer records travel from X to Y, v = D/t, and plotting r² against v gives the slope used for the viscosity."
+   },
+   {
+    "id": "FN-MPP-041",
+    "type": "stepped",
+    "cat": "Practical 8: Surface Tension",
+    "q": "Procedure in the capillary rise experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The capillary is cleaned with the solution to be used, then dipped inside the what?",
+      "options": [
+       "given liquid",
+       "glycerin cylinder",
+       "lead absorber",
+       "pendulum bob"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "After dipping the capillary in the given liquid, what is measured inside the capillary tube?",
+      "options": [
+       "The height of the liquid column",
+       "the radius of the tube",
+       "the angle of contact",
+       "the density"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "The measured heights h₁, h₂ and h₃ are combined by taking their what?",
+      "options": [
+       "average",
+       "sum",
+       "slope",
+       "least count"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The cleaned capillary is dipped in the liquid, the risen column height h is read three times, and the three heights are averaged before applying the surface tension formula."
+   },
+   {
+    "id": "FN-MPP-042",
+    "type": "stepped",
+    "cat": "Practical 9: Ohm's Law",
+    "q": "Verification and result in the Ohm's law experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Plotting potential difference against current verifies Ohm's law when the graph is what?",
+      "options": [
+       "A straight line",
+       "A curve",
+       "A circle",
+       "A hyperbola"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "From that straight‑line graph, the unknown resistance is found as R equal to what?",
+      "options": [
+       "1/S",
+       "S",
+       "V × I",
+       "I/V"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "After taking R = 1/S from the graph, the result reports theoretical, experimental and which third value?",
+      "options": [
+       "graphical",
+       "average",
+       "minimum",
+       "nominal"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "A straight V–I line verifies Ohm's law, the resistance is the reciprocal of the slope R = 1/S, and the result lists theoretical, experimental and graphical values."
+   },
+   {
+    "id": "FN-MPP-043",
+    "type": "stepped",
+    "cat": "Practical 10B: Boyle's Law",
+    "q": "Procedure in the Boyle's law experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The air pump is connected to the inlet of which part?",
+      "options": [
+       "the oil reservoir",
+       "the lead absorber",
+       "the capillary tube",
+       "the glycerin cylinder"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "After connecting the pump to the oil reservoir and closing the valve, the air is left for a minute to reach what?",
+      "options": [
+       "room temperature",
+       "maximum pressure",
+       "zero volume",
+       "boiling point"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Once the air is at room temperature, reading volume and pressure is repeated to obtain at least how many pairs?",
+      "options": [
+       "five",
+       "two",
+       "three",
+       "ten"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "After obtaining at least five pairs, the final graph plots pressure against which quantity?",
+      "options": [
+       "the inverse of volume (1/V)",
+       "volume",
+       "temperature",
+       "1/temperature"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The pump feeds the oil reservoir, the trapped air is allowed to return to room temperature so temperature stays constant, at least five P–V pairs are taken, and P is plotted against 1/V."
+   },
+   {
+    "id": "FN-MPP-044",
+    "type": "stepped",
+    "cat": "Practical 11: Focal Length of Convex Lens",
+    "q": "Procedure in the U–V focal length experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The lamp house is first placed at an object distance beyond which point?",
+      "options": [
+       "2F",
+       "F",
+       "the lens",
+       "the screen"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "With the object beyond 2F, a sharp diminished image is obtained by adjusting the position of the what?",
+      "options": [
+       "screen",
+       "lamp",
+       "needle",
+       "mirror"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "After measuring the image distance on the screen and the object distance, 1/v is plotted against what?",
+      "options": [
+       "1/u",
+       "u",
+       "v",
+       "F"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "After plotting 1/v against 1/u, the focal length is found from the axis intercepts by taking their what?",
+      "options": [
+       "mean",
+       "sum",
+       "product",
+       "slope"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The object starts beyond 2F, the screen is moved for a sharp diminished image, 1/v is plotted against 1/u, and the mean axis intercept gives the focal length."
+   },
+   {
+    "id": "FN-MPP-045",
+    "type": "multi",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "Which quantities are shown acting on or resolved at the bob in the simple pendulum diagram?",
+    "options": [
+     "Tension T",
+     "mg sin θ",
+     "mg cos θ",
+     "Least count",
+     "Angle of contact"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "The diagram labels the string tension T and the two resolved weight components mg sin θ and mg cos θ at the bob. Least count and angle of contact belong to other experiments."
+   },
+   {
+    "id": "FN-MPP-046",
+    "type": "multi",
+    "cat": "Practical 12: Force Table",
+    "q": "Which methods are used to obtain the resultant or unknown forces in the force table experiment?",
+    "options": [
+     "Theoretical formula F_R = √(F₁² + F₂² + 2F₁F₂cosθ)",
+     "Experimental value F_E = mg",
+     "Graphical value F_G",
+     "Analytical method",
+     "Capillary rise method"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "explain": "The force table compares a theoretical resultant, an experimental equilibrant F_E = mg, a graphical resultant F_G and an analytical solution. Capillary rise belongs to the surface tension experiment."
+   },
+   {
+    "id": "FN-MPP-047",
+    "type": "multi",
+    "cat": "Practical 10A: Resistors in Series and Parallel",
+    "q": "Which statements are true for the resistor combinations?",
+    "options": [
+     "In series the same current flows through each resistor.",
+     "In series the voltages add.",
+     "In parallel the same voltage is across each branch.",
+     "In parallel the branch currents add.",
+     "In series the same voltage is across each resistor."
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "explain": "Series carries one current while the voltages add, and parallel shares one voltage while the branch currents add. The last statement reverses the series rule and is false."
+   },
+   {
+    "id": "FN-MPP-048",
+    "type": "saq",
+    "cat": "Practical 1: Vernier Caliper",
+    "q": "State the least count of the vernier caliper, with its unit.",
+    "answer": "0.01 cm",
+    "accept": [],
+    "explain": "The vernier caliper least count is 0.01 cm, used in TR = MSR + (VSR × L.C)."
+   },
+   {
+    "id": "FN-MPP-049",
+    "type": "saq",
+    "cat": "Practical 2: Micrometer",
+    "q": "State the least count of the micrometer, with its unit.",
+    "answer": "0.01 mm",
+    "accept": [],
+    "explain": "The micrometer least count is 0.01 mm, used in TR = PSR + (HSR × L.C)."
+   },
+   {
+    "id": "FN-MPP-050",
+    "type": "saq",
+    "cat": "Practical 7B: Absorption Coefficient",
+    "q": "To approximately what voltage is the G.M. counter raised in the absorption experiment?",
+    "answer": "500 V",
+    "accept": [
+     "500",
+     "500V",
+     "500 Volt",
+     "500 Volts"
+    ],
+    "explain": "The voltage is raised gradually to the operating voltage of about 500 V before counts are recorded."
+   },
+   {
+    "id": "FN-MPP-051",
+    "type": "saq",
+    "cat": "Practical 5: Viscosity",
+    "q": "Name the liquid with which the cylinder is filled in the viscosity experiment.",
+    "answer": "glycerin",
+    "accept": [],
+    "explain": "The vertical cylinder is filled with glycerin, the liquid whose coefficient of viscosity is found by Stokes' method."
+   },
+   {
+    "id": "FN-MPP-052",
+    "type": "saq",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "In the simple pendulum, the period of one oscillation is the timed run divided by the number of oscillations in that run. How many oscillations does the standard method time?",
+    "answer": "10",
+    "accept": [
+     "ten"
+    ],
+    "explain": "The standard method times a run of ten oscillations. The period of one oscillation is that time divided by ten, i.e. T = T₁₀/10."
+   },
+   {
+    "id": "FN-MPP-053",
+    "type": "saq",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "In the simple pendulum, the length L is measured from the centre of suspension to the centre of the ___.",
+    "answer": "bob",
+    "accept": [
+     "the bob"
+    ],
+    "explain": "L runs from the centre of suspension to the centre of the bob, the mass at the end of the thread."
+   },
+   {
+    "id": "FN-MPP-054",
+    "type": "mcq",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "In the simple pendulum experiment, which graph is plotted to obtain the slope S?",
+    "options": [
+     "L versus T²",
+     "T versus L",
+     "T² versus 1/L",
+     "L versus T"
+    ],
+    "correct": 0,
+    "explain": "L is plotted against T² so the slope S gives g = 4π²/S. The other pairings are not the method's graph."
+   },
+   {
+    "id": "FN-MPP-055",
+    "type": "mcq",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "On the oscilloscope, which waveform is selected first on the function generator?",
+    "options": [
+     "Triangular",
+     "Square",
+     "Sinusoidal",
+     "Sawtooth"
+    ],
+    "correct": 0,
+    "explain": "The method selects the triangular wave first, then repeats the measurements for the square and sinusoidal waves. The sawtooth waveform is not traced."
+   },
+   {
+    "id": "FN-MPP-056",
+    "type": "mcq",
+    "cat": "Practical 7B: Absorption Coefficient",
+    "q": "In the lead absorption experiment, which graph gives the absorption coefficient as its slope?",
+    "options": [
+     "X versus ln(I₀/I)",
+     "r² versus v",
+     "L versus T²",
+     "1/v versus 1/u"
+    ],
+    "correct": 0,
+    "explain": "Thickness X is plotted against ln(I₀/I), and the slope equals the absorption coefficient μ. The other graphs belong to viscosity, the pendulum and the lens."
+   },
+   {
+    "id": "FN-MPP-057",
+    "type": "mcq",
+    "cat": "Practical 8: Surface Tension",
+    "q": "The Young–Laplace relation for an idealised spherical alveolus is which of these?",
+    "options": [
+     "ΔP = 2γ / r",
+     "γ = hrρg / (2 cos θ)",
+     "P ∝ 1/V",
+     "1/F = 1/U + 1/V"
+    ],
+    "correct": 0,
+    "explain": "For a spherical alveolus the inner pressure is ΔP = 2γ/r. The other relations are the capillary‑rise formula, Boyle's law and the lens formula."
+   },
+   {
+    "id": "FN-MPP-058",
+    "type": "mcq",
+    "cat": "Practical 12: Force Table",
+    "q": "In the force table experiment, which instrument is used in the first setup step?",
+    "options": [
+     "spirit level",
+     "stopwatch",
+     "micrometer",
+     "balance"
+    ],
+    "correct": 0,
+    "explain": "The first step levels the table with a spirit level. The stopwatch, micrometer and balance are instruments of other experiments."
+   },
+   {
+    "id": "FN-MPP-059",
+    "type": "mcq",
+    "cat": "Practical 10A: Resistors in Series and Parallel",
+    "q": "Which relation gives the equivalent resistance of resistors in parallel?",
+    "options": [
+     "1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …",
+     "R_s = R₁ + R₂ + R₃ + …",
+     "R_p = R₁ + R₂ + R₃ + …",
+     "1/R_s = 1/R₁ + 1/R₂ + 1/R₃ + …"
+    ],
+    "correct": 0,
+    "explain": "In parallel the reciprocals add, 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …; in series the resistances add directly. The mixed subscripts are wrong."
+   },
+   {
+    "id": "FN-MPP-060",
+    "type": "mcq",
+    "cat": "Practical 2: Micrometer",
+    "q": "In the micrometer, the total reading is found from which relation?",
+    "options": [
+     "TR = PSR + (HSR × L.C)",
+     "TR = MSR + (VSR × L.C)",
+     "TR = PSR × HSR + L.C",
+     "TR = MSR × VSR + L.C"
+    ],
+    "correct": 0,
+    "explain": "The micrometer uses TR = PSR + (HSR × L.C); the MSR and VSR form belongs to the vernier caliper. The multiplied versions are not correct."
+   },
+   {
+    "id": "FN-MPP-061",
+    "type": "mcq",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "In which experiment is the acceleration due to gravity found from g = 4π²/S?",
+    "options": [
+     "Simple pendulum",
+     "Hooke's law",
+     "Viscosity",
+     "Ohm's law"
+    ],
+    "correct": 0,
+    "explain": "g = 4π²/S is the simple pendulum relation, with S the slope of L versus T². Hooke's law, viscosity and Ohm's law use other slope formulas."
+   },
+   {
+    "id": "FN-MPP-062",
+    "type": "mcq",
+    "cat": "Practical 8: Surface Tension",
+    "q": "Which formula gives the surface tension by the capillary rise method?",
+    "options": [
+     "γ = hrρg / (2 cos θ)",
+     "ΔP = 2γ / r",
+     "η = (2/9)(ρ_s − ρ_L)g·(1/s)",
+     "R = 1/S"
+    ],
+    "correct": 0,
+    "explain": "Capillary rise gives γ = hrρg/(2 cos θ). The others are the Young–Laplace alveolus relation, the viscosity formula and the Ohm's law resistance."
+   },
+   {
+    "id": "FN-MPP-063",
+    "type": "mcq",
+    "cat": "Practical 5: Viscosity",
+    "q": "In the viscosity relation η = (2/9)(ρ_s − ρ_L)g·(1/s), the slope s comes from plotting which pair?",
+    "options": [
+     "r² versus v",
+     "load versus extension",
+     "L versus T²",
+     "X versus ln(I₀/I)"
+    ],
+    "correct": 0,
+    "explain": "The viscosity slope s is read from the r² versus v graph. Load–extension is Hooke's law, L–T² is the pendulum, and X–ln(I₀/I) is the absorption experiment."
+   },
+   {
+    "id": "FN-MPP-064",
+    "type": "mcq",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "On the oscilloscope front panel, which item is a knob rather than a button?",
+    "options": [
+     "The focus knob",
+     "The intensity button",
+     "The volt/division button",
+     "The time/division button"
+    ],
+    "correct": 0,
+    "explain": "The focus is the knob; intensity, volts/division and time/division are buttons. The focus knob sharpens the trace on the screen."
+   },
+   {
+    "id": "FN-MPP-065",
+    "type": "saq",
+    "cat": "Practical 1: Vernier Caliper",
+    "q": "In the vernier caliper experiment, which formula gives the volume of the rectangular object?",
+    "answer": "V = l × b × h",
+    "accept": [
+     "V = l * b * h"
+    ],
+    "explain": "The volume of a rectangular object is length times breadth times height, V = l × b × h. The three dimensions come from the vernier caliper total readings.",
+    "symbols": [
+     "×",
+     "÷"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-066",
+    "type": "saq",
+    "cat": "Practical 2: Micrometer",
+    "q": "In the micrometer experiment, which formula gives the volume of the sphere?",
+    "answer": "V = (4/3)π(d/2)³",
+    "accept": [
+     "V = 4/3 π(d/2)³",
+     "V = (4/3)*pi*(d/2)^3"
+    ],
+    "explain": "The volume of a sphere is found from its diameter as V = (4/3)π(d/2)³, where d/2 is the radius. The diameter is the mean micrometer total reading.",
+    "symbols": [
+     "π",
+     "³",
+     "²"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-067",
+    "type": "saq",
+    "cat": "Practical 1 & 2: Density",
+    "q": "Which formula gives the density of an object from its mass and volume, used in both the vernier caliper and micrometer experiments?",
+    "answer": "m/V",
+    "accept": [],
+    "explain": "Density is mass divided by volume, m/V. The same relation is used for the block in the vernier caliper experiment and the sphere in the micrometer experiment.",
+    "symbols": [
+     "/",
+     "×"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-068",
+    "type": "saq",
+    "cat": "Practical 3: Hooke's Law",
+    "q": "In the Hooke's law experiment, which formula gives the spring constant?",
+    "answer": "K = g × (1/s)",
+    "accept": [
+     "K = g/s",
+     "K = g * (1/s)"
+    ],
+    "explain": "The spring constant is K = g × (1/s), the gravity term divided by the slope of the load–extension graph. A straight line through the points verifies Hooke's law.",
+    "symbols": [
+     "×",
+     "÷"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-069",
+    "type": "saq",
+    "cat": "Practical 4: Simple Pendulum",
+    "q": "In the simple pendulum experiment, which formula gives the acceleration due to gravity?",
+    "answer": "g = 4π²/S",
+    "accept": [
+     "g = 4*pi^2/S"
+    ],
+    "explain": "Acceleration due to gravity is g = 4π²/S, with S the slope of the L versus T² graph. The period T is the ten‑oscillation time divided by ten.",
+    "symbols": [
+     "π",
+     "²",
+     "³"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-070",
+    "type": "saq",
+    "cat": "Practical 5: Viscosity",
+    "q": "In the viscosity experiment, which formula gives the coefficient of viscosity?",
+    "answer": "η = (2/9)(ρ_s − ρ_L)g × (1/s)",
+    "accept": [
+     "η = 2/9(ρ_s−ρ_L)g/s",
+     "eta = (2/9)(rho_s - rho_L)g * (1/s)"
+    ],
+    "explain": "The coefficient of viscosity is η = (2/9)(ρ_s − ρ_L)g × (1/s), using the density difference of sphere and liquid and the slope of the r² versus v graph. The velocity v is the distance between marks X and Y divided by the travel time.",
+    "symbols": [
+     "η",
+     "ρ_s",
+     "ρ_L",
+     "−",
+     "×",
+     "γ"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-071",
+    "type": "saq",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "In the oscilloscope experiment, which formula gives the peak-to-peak voltage of the trace?",
+    "answer": "V_PP = Y deflection × volts/div",
+    "accept": [
+     "V_PP = Y deflection * volts/div"
+    ],
+    "explain": "The peak-to-peak voltage is the vertical deflection in divisions multiplied by the volts-per-division setting, V_PP = Y deflection × volts/div. Dividing this value by two gives the amplitude.",
+    "symbols": [
+     "V_PP",
+     "×",
+     "V_rms"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-072",
+    "type": "saq",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "In the oscilloscope experiment, which formula gives the amplitude of the wave?",
+    "answer": "A = V_PP/2",
+    "accept": [],
+    "explain": "The amplitude is half the peak-to-peak value, A = V_PP/2. The peak-to-peak value itself comes from the vertical deflection times the volts-per-division setting.",
+    "symbols": [
+     "V_PP",
+     "V_rms"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-073",
+    "type": "saq",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "In the oscilloscope experiment, which formula gives the time period of the wave?",
+    "answer": "T = X deflection × Time/div",
+    "accept": [
+     "T = X deflection * Time/div"
+    ],
+    "explain": "The time period is the horizontal deflection in divisions multiplied by the time-per-division setting, T = X deflection × Time/div. Its reciprocal gives the frequency.",
+    "symbols": [
+     "×",
+     "÷"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-074",
+    "type": "saq",
+    "cat": "Practical 6: Oscilloscope",
+    "q": "In the oscilloscope experiment, which formula gives the frequency of the wave?",
+    "answer": "f = 1/T",
+    "accept": [],
+    "explain": "The frequency is the reciprocal of the period, f = 1/T, in hertz. The period T comes from the horizontal deflection times the time-per-division setting.",
+    "symbols": [
+     "/",
+     "λ"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-075",
+    "type": "saq",
+    "cat": "Practical 7B: Absorption Coefficient",
+    "q": "In the lead absorption experiment, which is the absorption relation?",
+    "answer": "ln(I₀/I) = μX",
+    "accept": [
+     "ln(I_0/I) = muX"
+    ],
+    "explain": "The absorption relation is ln(I₀/I) = μX, so a plot of thickness X against the log count ratio has a slope equal to the absorption coefficient μ. Both I₀ and I are background-corrected counts.",
+    "symbols": [
+     "ln",
+     "I₀",
+     "μ",
+     "λ"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-076",
+    "type": "saq",
+    "cat": "Practical 8: Surface Tension",
+    "q": "In the capillary rise experiment, which formula gives the surface tension of the liquid?",
+    "answer": "γ = hrρg/(2cos θ)",
+    "accept": [
+     "gamma = h*r*rho*g/(2*cos theta)"
+    ],
+    "explain": "Surface tension by capillary rise is γ = hrρg/(2cos θ), with h the column height and r the tube radius. The angle of contact θ enters the denominator through cos θ.",
+    "symbols": [
+     "γ",
+     "ρ",
+     "cos",
+     "θ",
+     "η"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-077",
+    "type": "saq",
+    "cat": "Practical 9: Ohm's Law",
+    "q": "In the Ohm's law experiment, which formula gives the resistance from the graph?",
+    "answer": "R = 1/S",
+    "accept": [],
+    "explain": "From the straight current–voltage graph the resistance is the reciprocal of the slope, R = 1/S. Ohm's law is verified when that graph is a straight line.",
+    "symbols": [
+     "/",
+     "Ω"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-078",
+    "type": "saq",
+    "cat": "Practical 9: Ohm's Law",
+    "q": "In the Ohm's law experiment, which formula gives the resistance from the meter readings?",
+    "answer": "R = V/I",
+    "accept": [],
+    "explain": "The resistance can also be taken directly from the meter readings as R = V/I. This is the experimental value, compared with the graphical value 1/S.",
+    "symbols": [
+     "/",
+     "Ω"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-079",
+    "type": "saq",
+    "cat": "Practical 10A: Resistors in Series and Parallel",
+    "q": "In the resistors experiment, which formula gives the equivalent resistance for resistors in series?",
+    "answer": "R_s = R₁ + R₂ + R₃ + …",
+    "accept": [
+     "R_s = R_1 + R_2 + R_3 + ..."
+    ],
+    "explain": "In series the resistances add, R_s = R₁ + R₂ + R₃ + …. The same current flows through each resistor while the voltages add.",
+    "symbols": [
+     "R_s",
+     "R₁",
+     "R₂",
+     "R₃",
+     "…",
+     "R_p"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-080",
+    "type": "saq",
+    "cat": "Practical 10A: Resistors in Series and Parallel",
+    "q": "In the resistors experiment, which formula gives the equivalent resistance for resistors in parallel?",
+    "answer": "1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …",
+    "accept": [
+     "1/R_p = 1/R_1 + 1/R_2 + 1/R_3 + ..."
+    ],
+    "explain": "In parallel the reciprocals add, 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …. Each branch shares the same voltage while the currents add.",
+    "symbols": [
+     "R_p",
+     "R₁",
+     "R₂",
+     "R₃",
+     "…",
+     "R_s"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-081",
+    "type": "saq",
+    "cat": "Practical 10B: Boyle's Law",
+    "q": "In the Boyle's law experiment, which relation expresses how the pressure of a gas depends on its volume?",
+    "answer": "P ∝ 1/V",
+    "accept": [
+     "P α 1/V"
+    ],
+    "explain": "Boyle's law states that at constant temperature pressure varies inversely with volume, P ∝ 1/V. Plotting P against 1/V gives a straight line.",
+    "symbols": [
+     "∝",
+     "≈"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-082",
+    "type": "saq",
+    "cat": "Practical 11: Focal Length of Convex Lens",
+    "q": "In the convex lens experiment, which is the lens formula?",
+    "answer": "1/F = 1/U + 1/V",
+    "accept": [],
+    "explain": "The lens formula is 1/F = 1/U + 1/V, with U the object distance and V the image distance. A plot of 1/v against 1/u is a straight line whose intercepts give F.",
+    "symbols": [
+     "/",
+     "×"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-083",
+    "type": "saq",
+    "cat": "Practical 12: Force Table",
+    "q": "In the force table experiment, which formula gives the resultant of two forces?",
+    "answer": "F_R = √(F₁² + F₂² + 2F₁F₂ cosθ)",
+    "accept": [
+     "F_R = sqrt(F_1^2 + F_2^2 + 2F_1F_2 cos theta)"
+    ],
+    "explain": "The resultant of two forces is F_R = √(F₁² + F₂² + 2F₁F₂ cosθ). Each hanging mass supplies a force F = mg, and the equilibrant balances the two.",
+    "symbols": [
+     "F_R",
+     "√",
+     "F₁",
+     "F₂",
+     "²",
+     "cos",
+     "θ",
+     "sin"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   }
+  ]
+ },
+ "cardsOverlap": true,
+ "cards": [
+  {
+   "id": "p1-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 1: Vernier Caliper",
+    "Practical 1 & 2: Density"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p1"
+  },
+  {
+   "id": "p1-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 1: Vernier Caliper",
+    "Practical 1 & 2: Density"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p1"
+  },
+  {
+   "id": "p2-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 2: Micrometer",
+    "Practical 1 & 2: Density"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p2"
+  },
+  {
+   "id": "p2-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 2: Micrometer",
+    "Practical 1 & 2: Density"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p2"
+  },
+  {
+   "id": "p3-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 3: Hooke's Law"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p3"
+  },
+  {
+   "id": "p3-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 3: Hooke's Law"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p3"
+  },
+  {
+   "id": "p4-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 4: Simple Pendulum"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p4"
+  },
+  {
+   "id": "p4-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 4: Simple Pendulum"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p4"
+  },
+  {
+   "id": "p5-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 5: Viscosity"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p5"
+  },
+  {
+   "id": "p5-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 5: Viscosity"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p5"
+  },
+  {
+   "id": "p6-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 6: Oscilloscope"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p6"
+  },
+  {
+   "id": "p6-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 6: Oscilloscope"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p6"
+  },
+  {
+   "id": "p7b-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 7B: Absorption Coefficient"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p7b"
+  },
+  {
+   "id": "p7b-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 7B: Absorption Coefficient"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p7b"
+  },
+  {
+   "id": "p8-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 8: Surface Tension"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p8"
+  },
+  {
+   "id": "p8-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 8: Surface Tension"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p8"
+  },
+  {
+   "id": "p9-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 9: Ohm's Law"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p9"
+  },
+  {
+   "id": "p9-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 9: Ohm's Law"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p9"
+  },
+  {
+   "id": "p10a-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 10A: Resistors in Series and Parallel"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p10a"
+  },
+  {
+   "id": "p10a-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 10A: Resistors in Series and Parallel"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p10a"
+  },
+  {
+   "id": "p10b-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 10B: Boyle's Law"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p10b"
+  },
+  {
+   "id": "p10b-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 10B: Boyle's Law"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p10b"
+  },
+  {
+   "id": "p11-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 11: Focal Length of Convex Lens"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p11"
+  },
+  {
+   "id": "p11-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 11: Focal Length of Convex Lens"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p11"
+  },
+  {
+   "id": "p12-q",
+   "title": "Questions",
+   "cats": [
+    "Practical 12: Force Table"
+   ],
+   "excludeTags": [
+    "formula"
+   ],
+   "group": "p12"
+  },
+  {
+   "id": "p12-f",
+   "title": "Formula answers (typed)",
+   "cats": [
+    "Practical 12: Force Table"
+   ],
+   "onlyTags": [
+    "formula"
+   ],
+   "group": "p12"
+  },
+  {
+   "id": "general-q",
+   "title": "Questions",
+   "cats": [
+    "Practical: Aims",
+    "Practical: Key Terms",
+    "Practical: Medical Uses"
+   ],
+   "group": "general"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1",
+   "num": "1",
+   "title": "Vernier Caliper",
+   "formulas": [
+    "prVernierTR",
+    "prBlockDensity"
+   ],
+   "devices": [
+    {
+     "title": "Vernier caliper",
+     "src": "practicals/vernier-caliper/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "num": "2",
+   "title": "Micrometer",
+   "formulas": [
+    "prMicrometerTR",
+    "prSphereDensity"
+   ],
+   "devices": [
+    {
+     "title": "Micrometer screw gauge",
+     "src": "practicals/micrometer/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "num": "3",
+   "title": "Hooke's Law",
+   "formulas": [
+    "prHookeK"
+   ],
+   "devices": [
+    {
+     "title": "Spring, pan and pointer",
+     "src": "practicals/hookes-law/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "num": "4",
+   "title": "Simple Pendulum",
+   "formulas": [
+    "prPendulum"
+   ],
+   "devices": [
+    {
+     "title": "Simple pendulum and stopwatch",
+     "src": "practicals/simple-pendulum/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "num": "5",
+   "title": "Viscosity (Stokes)",
+   "formulas": [
+    "prStokes"
+   ],
+   "devices": [
+    {
+     "title": "Falling-ball viscometer",
+     "src": "practicals/viscosity/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "num": "6",
+   "title": "Oscilloscope",
+   "formulas": [
+    "prCRO"
+   ],
+   "devices": [
+    {
+     "title": "CRO and function generator",
+     "src": "practicals/oscilloscope/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p7a",
+   "num": "7A",
+   "title": "Equipotential Lines",
+   "formulas": [
+    "coulomb"
+   ],
+   "devices": [
+    {
+     "title": "Tray, plates and voltmeter probe",
+     "src": "practicals/equipotential-lines/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p7b",
+   "num": "7B",
+   "title": "Absorption Coefficient",
+   "formulas": [
+    "prGamma"
+   ],
+   "devices": [
+    {
+     "title": "G.M. counter and lead absorbers",
+     "src": "practicals/gamma-absorption/index.html",
+     "view": "practical"
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "num": "8",
+   "title": "Surface Tension",
+   "formulas": [
+    "prSurfaceTension"
+   ],
+   "devices": [
+    {
+     "title": "Capillary rise",
+     "src": "practicals/surface-tension-ohms-law/index.html",
+     "view": "st-practical"
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "num": "9",
+   "title": "Ohm's Law",
+   "formulas": [
+    "prOhm"
+   ],
+   "devices": [
+    {
+     "title": "Ohm’s law circuit",
+     "src": "practicals/surface-tension-ohms-law/index.html",
+     "view": "ohm-practical"
+    }
+   ]
+  },
+  {
+   "id": "p10a",
+   "num": "10A",
+   "title": "Resistors in Series and Parallel",
+   "formulas": [
+    "prSeriesParallel"
+   ],
+   "devices": [
+    {
+     "title": "Series circuit",
+     "src": "practicals/resistors-series-parallel/index.html",
+     "view": "ser-practical"
+    },
+    {
+     "title": "Parallel circuit",
+     "src": "practicals/resistors-series-parallel/index.html",
+     "view": "par-practical"
+    }
+   ]
+  },
+  {
+   "id": "p10b",
+   "num": "10B",
+   "title": "Boyle's Law",
+   "formulas": [
+    "prBoyle"
+   ],
+   "devices": [
+    {
+     "title": "Boyle’s law apparatus",
+     "src": "practicals/boyles-law/index.html",
+     "view": "boy-practical"
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "num": "11",
+   "title": "Focal Length of Convex Lens",
+   "formulas": [
+    "prLens"
+   ],
+   "devices": [
+    {
+     "title": "Optical bench",
+     "src": "practicals/convex-lens/index.html",
+     "view": "lens-practical"
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "num": "12",
+   "title": "Force Table",
+   "formulas": [
+    "prForceTable"
+   ],
+   "devices": [
+    {
+     "title": "Force table",
+     "src": "practicals/force-table/index.html",
+     "view": "ft-practical"
+    }
+   ]
+  },
+  {
+   "id": "general",
+   "num": "",
+   "title": "Aims, Key Terms & Medical Uses",
+   "formulas": [],
+   "devices": []
+  }
+ ]
+}

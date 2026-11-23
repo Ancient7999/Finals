@@ -1,0 +1,53 @@
+/* Theme: heather and copper. Muted heather-grey surfaces, warm copper accent, slate blue as the second colour. */
+:root{
+  color-scheme:light;
+  --bg:#d5d1db; --paper:#e3e0e7; --paper-2:#dcd8e1; --paper-3:#cdc8d4; --card:#ebe9ef; --card-rgb:235,233,239;
+  --line:#c8c2cf; --line-2:#b3acbc;
+  --ink:#1e1a25; --ink-2:#38323f; --muted:#5a5363;
+  --acc:#9a4b22; --acc-2:#773817; --acc-3:#cf8b5f; --acc-pale:#e9dbd4; --acc-line:#d3b3a1; --acc-rgb:154,75,34; --on-acc:#fdf8f5;
+  --aqua:#3d5d84; --aqua-2:#2c4566; --aqua-pale:#dbe0ea; --aqua-rgb:61,93,132; --copper:#a5622f;
+  --slate:#5c566a; --slate-2:#3d3848; --slate-3:#958ea0; --slate-pale:#dedae4; --slate-rgb:92,86,106;
+  --good:#2f6b46; --good-pale:#d9e6dc; --good-ink:#1f4a30; --bad:#a8382f; --bad-pale:#f0dbd8; --bad-ink:#6f231d; --bad-line:#dcb2ad;
+  --warn:#9b6a12; --warn-pale:#efe4cf; --warn-ink:#5c3f08; --shadow-rgb:40,30,50;
+  --rig-bg:#e6e3ea; --bg-line-rgb:154,75,34; --bg-line2-rgb:61,93,132; --plot:#f2f0f4; --plot-dot:#c9c3d0; --plot-grid:#dcd7e1;
+  --r:10px; --top:64px;
+  --f-head:'Literata',Georgia,serif; --f-body:'Ysabeau Office',system-ui,sans-serif;
+}
+
+/* ---------- refined surfaces ---------- */
+body{font-size:18px;line-height:1.66;letter-spacing:.002em;font-feature-settings:"lnum" 1,"tnum" 0}
+.page-h{font-weight:700;letter-spacing:-.02em}
+.sub-h{font-weight:650;letter-spacing:-.01em}
+.eyebrow{letter-spacing:.16em}
+.sheet{border-radius:20px;border-color:var(--line);background:var(--paper);box-shadow:0 1px 0 rgba(255,255,255,.45) inset,0 28px 60px -42px rgba(var(--shadow-rgb),.45)}
+.sheet::before{display:none}
+.panel{border-radius:14px;background:var(--card);box-shadow:0 1px 2px rgba(var(--shadow-rgb),.06)}
+.rig-frame{border-radius:16px;background-color:var(--rig-bg);background-image:radial-gradient(rgba(var(--slate-rgb),.12) 1px,transparent 1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-main{border-radius:10px;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 6px 16px -9px rgba(var(--acc-rgb),.8)}
+.btn-quiet{border-radius:10px}
+.tut-bar{border-radius:20px}
+.lab-tabs{background:var(--paper-3)}
+.topbar{background:rgba(var(--card-rgb),.82)}
+input,select,textarea{color:var(--ink);background:#f6f5f8}
+.top-r{justify-self:end;display:flex;align-items:center;gap:14px;min-width:0;max-width:100%}
+@media (max-width:980px){ .topbar{grid-template-columns:auto 1fr} .top-r{display:none} }
+.tag-exp{display:inline-block;font:600 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--aqua-2);background:var(--aqua-pale);border-radius:6px;padding:5px 8px;margin-right:6px}
+
+/* ---------- apparatus materials ---------- */
+:root{
+  --rg-bench-1:#cfcad5; --rg-bench-2:#c1bbc8; --rg-bench-3:#aea7b6; --rg-cast:.22;
+  --rg-glass-tint:#dcedf0; --rg-glass-edge:#86aab4; --rg-glass-hi:#ffffff; --rg-glass-op:.42;
+  --rg-water-1:#9fd2ea; --rg-water-2:#3f8fc3; --rg-water-3:#2a6f9f; --rg-water-line:#2b75aa;
+  --rg-steel-1:#fdfefe; --rg-steel-2:#c9d1d4; --rg-steel-3:#7d898e; --rg-steel-4:#59656a;
+  --rg-iron-1:#4b5653; --rg-iron-2:#2b3331; --rg-iron-hi:#76817e;
+  --rg-ivory-1:#fffdf7; --rg-ivory-2:#eee7d4; --rg-print:#1f2427; --rg-print-red:#b23a32;
+  --rg-case-1:#f1eff3; --rg-case-2:#d9d5de; --rg-case-3:#b2abba; --rg-case-edge:#958ea0;
+  --rg-bake-1:#3e3a45; --rg-bake-2:#24212a; --rg-bake-edge:#141218;
+  --rg-face-1:#fffcf3; --rg-face-2:#efe8d7; --rg-mirror-1:#f4f7f8; --rg-mirror-2:#aeb9bd;
+  --rg-lcd-bg:#120e0b; --rg-lcd-on:#ffb066; --rg-lcd-ghost:#2a1d14;
+  --rg-board-1:#f7f5ef; --rg-board-2:#e6e2d8; --rg-board-edge:#c7c1b2; --rg-hole:#47433a; --rg-rail-r:#c8453b; --rg-rail-b:#2f62a3;
+  --rg-res-1:#d9c7a3; --rg-res-2:#efe1c3; --rg-res-3:#b89c6d;
+  --rg-res2-1:#a9c3d6; --rg-res2-2:#cfe0ec; --rg-res2-3:#7b9bb3;
+  --rg-plastic-1:#f7fafb; --rg-plastic-2:#dfe8ea; --rg-cork:#c9a272; --rg-rubber:#2a302f;
+  --rg-tag-bg:#f4f2f6; --rg-tag-ink:#1e1a25; --rg-tag-line:#b9b2c2;
+}

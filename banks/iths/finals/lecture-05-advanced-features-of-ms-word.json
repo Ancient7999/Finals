@@ -1,0 +1,877 @@
+{
+ "id": "finals-iths-lecture-05",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lecture 5 – Advanced Features of MS Word",
+ "formSize": 49,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT05-001",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "What is a template?",
+    "options": [
+     "A predesigned document",
+     "A method for moving content",
+     "A tool for locating text",
+     "Formatted text for emphasis"
+    ],
+    "correct": 0,
+    "explain": "A template is a predesigned document used to start a new document quickly. Formatted text emphasizes content. A tool for locating text describes Find. A method for moving content describes Drag and Drop."
+   },
+   {
+    "id": "FN-IT05-002",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Templates with custom formatting and designs save _____.",
+    "options": [
+     "predefined styles",
+     "time and effort",
+     "section breaks",
+     "special symbols"
+    ],
+    "correct": 1,
+    "explain": "Templates with custom formatting and designs save time and effort. Special symbols are font options. Section breaks organize pages. Predefined styles format headings and text."
+   },
+   {
+    "id": "FN-IT05-003",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Formatted text draws attention and emphasizes _____.",
+    "options": [
+     "hyperlink destination addresses",
+     "footer page number fields",
+     "important information",
+     "cover page title blocks"
+    ],
+    "correct": 2,
+    "explain": "Formatted text emphasizes important information. Cover page title blocks appear on the first page. Footer page number fields aid navigation. Hyperlink destination addresses connect to websites or email."
+   },
+   {
+    "id": "FN-IT05-004",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "In MS Word, font options include size, color, and _____.",
+    "options": [
+     "column layouts",
+     "endnote references",
+     "section breaks",
+     "special symbols"
+    ],
+    "correct": 3,
+    "explain": "Font options include special symbols. Section breaks change document structure. Column layouts arrange text. Endnote references add notes at document ends."
+   },
+   {
+    "id": "FN-IT05-005",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which feature locates specific text and replaces it with new text?",
+    "options": [
+     "Find and Replace",
+     "Undo and Redo",
+     "Headers and Footers",
+     "Columns and Styles"
+    ],
+    "correct": 0,
+    "explain": "Find and Replace locates specific text and replaces it with new text. Undo and Redo reverse or repeat actions. Headers and Footers place page information. Columns and Styles arrange or format text."
+   },
+   {
+    "id": "FN-IT05-006",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which feature does Ctrl + F open?",
+    "options": [
+     "New Comment",
+     "Find",
+     "Find and Replace",
+     "Styles"
+    ],
+    "correct": 1,
+    "explain": "Ctrl + F opens Find. Ctrl + H opens Find and Replace. New Comment is opened from Review. Styles are opened from Home."
+   },
+   {
+    "id": "FN-IT05-007",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which feature does Ctrl + H open?",
+    "options": [
+     "Document Protection",
+     "Page Number",
+     "Find and Replace",
+     "Header / Footer"
+    ],
+    "correct": 2,
+    "explain": "Ctrl + H opens Find and Replace. Document Protection restricts editing. Header / Footer places information at page tops or bottoms. Page Number helps navigation."
+   },
+   {
+    "id": "FN-IT05-008",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Drag and drop avoids cut and paste by _____.",
+    "options": [
+     "undoing previous actions",
+     "changing page formatting",
+     "finding and replacing text",
+     "moving content directly"
+    ],
+    "correct": 3,
+    "explain": "Drag and Drop moves content directly. Finding and replacing text describes Find and Replace. Undoing previous actions describes Undo. Changing page formatting describes breaks."
+   },
+   {
+    "id": "FN-IT05-009",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which MS Word feature reverses the previous action?",
+    "options": [
+     "Undo",
+     "Repeat or Redo",
+     "Find and Replace",
+     "Drag and Drop"
+    ],
+    "correct": 0,
+    "explain": "Undo reverses the previous action. Repeat or Redo repeats an action. Find and Replace substitutes text. Drag and Drop moves content directly."
+   },
+   {
+    "id": "FN-IT05-010",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which MS Word feature repeats an action after Undo reverses it?",
+    "options": [
+     "Cut or Paste",
+     "Repeat or Redo",
+     "Drag and Drop",
+     "Find and Replace"
+    ],
+    "correct": 1,
+    "explain": "Repeat or Redo repeats an action after Undo reverses it. Cut or Paste describes manual editing operations. Find and Replace substitutes text. Drag and Drop moves content directly."
+   },
+   {
+    "id": "FN-IT05-011",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Superscript reduces characters and places them _____.",
+    "options": [
+     "below the baseline",
+     "in the header area",
+     "above the baseline",
+     "at the page bottom"
+    ],
+    "correct": 2,
+    "explain": "Superscript places reduced characters above the baseline. Below the baseline describes subscript. Page bottom describes footers or footnotes. Header area describes headers."
+   },
+   {
+    "id": "FN-IT05-012",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which description matches superscript?",
+    "options": [
+     "Text crossed by one or two middle lines",
+     "A small 2 lowered below the baseline",
+     "A large first letter wrapping paragraph text",
+     "A small 3 raised above the baseline"
+    ],
+    "correct": 3,
+    "explain": "A small 3 raised above the baseline matches superscript. A small 2 lowered below the baseline matches subscript. One or two middle lines match strikethrough. A large first letter matches drop cap."
+   },
+   {
+    "id": "FN-IT05-013",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Subscript reduces characters and places them _____.",
+    "options": [
+     "below the baseline",
+     "above the baseline",
+     "at the page top",
+     "in the document footer area"
+    ],
+    "correct": 0,
+    "explain": "Subscript places reduced characters below the baseline. Page top describes headers. Above the baseline describes superscript. Document footer area describes footers."
+   },
+   {
+    "id": "FN-IT05-014",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which description matches subscript?",
+    "options": [
+     "A small 3 raised above the baseline",
+     "A small 2 lowered below the baseline",
+     "Text crossed by one or two middle lines",
+     "A large first letter wrapping paragraph text"
+    ],
+    "correct": 1,
+    "explain": "A small 2 lowered below the baseline matches subscript. A small 3 raised above the baseline matches superscript. One or two middle lines match strikethrough. A large first letter matches drop cap."
+   },
+   {
+    "id": "FN-IT05-015",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Strikethrough displays text with one or two middle lines, giving it the appearance of _____.",
+    "options": [
+     "having been enlarged as a drop cap",
+     "having been linked to a website",
+     "having been crossed out",
+     "having been locked from editing"
+    ],
+    "correct": 2,
+    "explain": "Strikethrough gives text the appearance of having been crossed out. Enlargement describes drop cap. Website links describe hyperlinks. Locked editing describes protection."
+   },
+   {
+    "id": "FN-IT05-016",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "A drop cap makes the first letter much larger, with remaining paragraph text _____.",
+    "options": [
+     "becoming a review comment",
+     "moving into the footer",
+     "turning into a saved style",
+     "wrapping to the right"
+    ],
+    "correct": 3,
+    "explain": "A drop cap makes remaining paragraph text wrap to the right. Footer text belongs at the page bottom. Comments store reviewer notes. Styles apply saved formatting."
+   },
+   {
+    "id": "FN-IT05-017",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "A drop cap applies to the first letter in which document unit?",
+    "options": [
+     "Paragraph",
+     "Footnote area",
+     "Column layout",
+     "Header area"
+    ],
+    "correct": 0,
+    "explain": "A drop cap applies to the first letter in a paragraph. Header area appears at the page top. Column layout arranges text. Footnote area appears at the page bottom."
+   },
+   {
+    "id": "FN-IT05-018",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "An attractive first page of a document is usually called what?",
+    "options": [
+     "Endnote",
+     "Cover Page",
+     "Drop Cap",
+     "Section Break"
+    ],
+    "correct": 1,
+    "explain": "The attractive first page is a Cover Page. Drop Cap enlarges a first letter. Section Break divides document parts. Endnote places a reference at the end."
+   },
+   {
+    "id": "FN-IT05-019",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "A cover page includes title, subject, author, and _____.",
+    "options": [
+     "review comments",
+     "document headers",
+     "publisher name",
+     "saved styles"
+    ],
+    "correct": 2,
+    "explain": "A cover page includes publisher name. Document headers appear at page tops. Review comments store notes. Saved styles format text."
+   },
+   {
+    "id": "FN-IT05-020",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Adding hyperlinks to text can provide access to websites and _____.",
+    "options": [
+     "column layouts",
+     "strikethrough lines",
+     "page numbers",
+     "email addresses"
+    ],
+    "correct": 3,
+    "explain": "Hyperlinks provide access to email addresses. Column layouts arrange text. Strikethrough lines mark text. Page numbers aid navigation."
+   },
+   {
+    "id": "FN-IT05-021",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Adding breaks to a document can make it organized and improve _____.",
+    "options": [
+     "the flow of text",
+     "page numbering",
+     "cover design",
+     "document protection"
+    ],
+    "correct": 0,
+    "explain": "Breaks improve the flow of text. Page numbering aids navigation. Cover design formats the first page. Document protection restricts editing."
+   },
+   {
+    "id": "FN-IT05-022",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "A page break or section break can change pagination or _____.",
+    "options": [
+     "footnote location",
+     "document formatting",
+     "predefined style names",
+     "document protection"
+    ],
+    "correct": 1,
+    "explain": "Breaks can change pagination or document formatting. Document protection restricts editing. Footnote location is set by footnote insertion. Predefined style names identify formatting sets."
+   },
+   {
+    "id": "FN-IT05-023",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Multiple columns arrange text like a newspaper or _____.",
+    "options": [
+     "template",
+     "comment",
+     "magazine",
+     "hyperlink"
+    ],
+    "correct": 2,
+    "explain": "Multiple columns resemble a newspaper or magazine. A template starts documents. A hyperlink connects to destinations. A comment stores reviewer notes."
+   },
+   {
+    "id": "FN-IT05-024",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Layout → Columns arranges text into _____.",
+    "options": [
+     "review comments",
+     "document sections",
+     "page headers",
+     "vertical blocks"
+    ],
+    "correct": 3,
+    "explain": "Columns arrange text into vertical blocks. Page headers appear at page tops. Review comments store notes. Document sections are divided by breaks."
+   },
+   {
+    "id": "FN-IT05-025",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which set lists the column examples?",
+    "options": [
+     "One column, Two columns, Three columns",
+     "One column, Two columns, Normal style",
+     "One column, Heading 1, Three columns",
+     "Title style, Two columns, Three columns"
+    ],
+    "correct": 0,
+    "explain": "Column examples are One column, Two columns, and Three columns. Title style, Heading 1, and Normal style are style names."
+   },
+   {
+    "id": "FN-IT05-026",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Headers appear at the top of pages, while footers appear at the what?",
+    "options": [
+     "Center",
+     "Bottom",
+     "Right",
+     "Left"
+    ],
+    "correct": 1,
+    "explain": "Footers appear at the bottom. Left, right, and center do not name the footer position."
+   },
+   {
+    "id": "FN-IT05-027",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which set lists items that headers and footers can contain?",
+    "options": [
+     "Document title, Formatted text, Institution name, Date, Page numbers",
+     "Document title, Author name, Institution name, Date, Drop caps",
+     "Document title, Author name, Institution name, Date, Page numbers",
+     "Template, Author name, Institution name, Date, Page numbers"
+    ],
+    "correct": 2,
+    "explain": "Headers and footers can contain Document title, Author name, Institution name, Date, and Page numbers. Template, Formatted text, and Drop caps are not listed header or footer items."
+   },
+   {
+    "id": "FN-IT05-028",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Insert → Header / Footer places information _____.",
+    "options": [
+     "at section endings",
+     "in cover page titles",
+     "inside reviewer comments",
+     "at page tops or bottoms"
+    ],
+    "correct": 3,
+    "explain": "Header / Footer places information at page tops or bottoms. Reviewer comments store notes. Endnotes appear at section endings. Cover page titles appear on the first page."
+   },
+   {
+    "id": "FN-IT05-029",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Page numbers help readers navigate through _____.",
+    "options": [
+     "lengthy documents",
+     "multi-column layouts",
+     "document headers",
+     "predesigned templates"
+    ],
+    "correct": 0,
+    "explain": "Page numbers help readers navigate lengthy documents. Predesigned templates start documents. Multi-column layouts arrange text. Document headers appear at page tops."
+   },
+   {
+    "id": "FN-IT05-030",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Insert → Page Number helps readers _____.",
+    "options": [
+     "arrange text in columns",
+     "navigate lengthy documents",
+     "restrict unauthorized document editing",
+     "leave review comments"
+    ],
+    "correct": 1,
+    "explain": "Page numbers help readers navigate lengthy documents. Columns arrange text. Comments leave review notes. Protection restricts unauthorized editing."
+   },
+   {
+    "id": "FN-IT05-031",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Footnotes provide additional information or references at the bottom of a what?",
+    "options": [
+     "Document",
+     "Section",
+     "Page",
+     "Header"
+    ],
+    "correct": 2,
+    "explain": "Footnotes appear at the bottom of a page. Endnotes may appear at the end of a document or section. A header appears at the top of a page."
+   },
+   {
+    "id": "FN-IT05-032",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Endnotes provide additional information at the end of the document or _____.",
+    "options": [
+     "column",
+     "page",
+     "formatting style",
+     "section"
+    ],
+    "correct": 3,
+    "explain": "Endnotes appear at the end of the document or a section. Footnotes appear at the bottom of a page. Columns arrange text. Formatting styles apply saved formats."
+   },
+   {
+    "id": "FN-IT05-033",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "References → Insert Footnote places additional information _____.",
+    "options": [
+     "at the page bottom",
+     "inside a review comment",
+     "at the end of a section",
+     "at the top of a page"
+    ],
+    "correct": 0,
+    "explain": "Footnotes appear at the page bottom. Endnotes appear at the end of a document or section. Headers appear at the page top. Comments store reviewer notes."
+   },
+   {
+    "id": "FN-IT05-034",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Academic and research documents use which features for references at page bottoms or document ends?",
+    "options": [
+     "Columns and Styles",
+     "Footnotes and Endnotes",
+     "Comments and Protection",
+     "Headers and Footers"
+    ],
+    "correct": 1,
+    "explain": "Footnotes and Endnotes provide references at page bottoms or document ends. Comments add review notes, protection restricts editing, headers and footers show page details, and columns and styles arrange or format text."
+   },
+   {
+    "id": "FN-IT05-035",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Comments allow users to add notes or suggestions without changing _____.",
+    "options": [
+     "the suggested editing remarks",
+     "the review comment notes",
+     "the original document text",
+     "the collaborative feedback entries"
+    ],
+    "correct": 2,
+    "explain": "Comments add notes without changing the original document text. They create review notes, editing suggestions, and collaborative feedback."
+   },
+   {
+    "id": "FN-IT05-036",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Review → New Comment adds notes or suggestions _____.",
+    "options": [
+     "in header areas",
+     "at page bottoms",
+     "through password protection",
+     "without changing text"
+    ],
+    "correct": 3,
+    "explain": "New Comment adds notes without changing text. Footnotes appear at page bottoms. Headers appear in header areas. Password protection restricts editing."
+   },
+   {
+    "id": "FN-IT05-037",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Comments are useful for feedback, proofreading, and _____.",
+    "options": [
+     "collaborative editing",
+     "password protection",
+     "automatic Table of Contents",
+     "special symbols"
+    ],
+    "correct": 0,
+    "explain": "Comments support collaborative editing. Password protection restricts editing. Automatic Table of Contents is generated from styles. Special symbols are inserted characters."
+   },
+   {
+    "id": "FN-IT05-038",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Styles apply consistent formatting to _____.",
+    "options": [
+     "columns and breaks",
+     "headings and text",
+     "comments and protection",
+     "headers and footers"
+    ],
+    "correct": 1,
+    "explain": "Styles apply consistent formatting to headings and text. Headers and footers show page information. Comments and protection support review and security. Columns and breaks arrange or paginate text."
+   },
+   {
+    "id": "FN-IT05-039",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which set lists the style examples?",
+    "options": [
+     "Template, Heading 1, Heading 2, Subtitle, Normal",
+     "Title, Drop Cap, Heading 2, Subtitle, Normal",
+     "Title, Heading 1, Heading 2, Subtitle, Normal",
+     "Title, Heading 1, Heading 2, Subtitle, Comment"
+    ],
+    "correct": 2,
+    "explain": "Style examples are Title, Heading 1, Heading 2, Subtitle, and Normal. Template is a document starter. Drop Cap is a text effect. Comment is a review note."
+   },
+   {
+    "id": "FN-IT05-040",
+    "type": "matching",
+    "cat": "Advanced Features of MS Word",
+    "q": "Link each document need to the style advantage it matches.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Apply the same heading look throughout a document"
+     },
+     {
+      "id": "2",
+      "text": "Format repeated text elements quickly"
+     },
+     {
+      "id": "3",
+      "text": "Find a place in a long document"
+     },
+     {
+      "id": "4",
+      "text": "Create a list of headings with page numbers"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Maintains consistent formatting"
+     },
+     {
+      "id": "B",
+      "text": "Saves time"
+     },
+     {
+      "id": "C",
+      "text": "Makes navigation easier"
+     },
+     {
+      "id": "D",
+      "text": "Helps generate an automatic Table of Contents"
+     },
+     {
+      "id": "E",
+      "text": "Restricts editing through password protection"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Consistent heading looks maintain formatting. Quick repeated formatting saves time. Finding a place supports navigation. A heading list supports an automatic Table of Contents. Password protection is not a style advantage."
+   },
+   {
+    "id": "FN-IT05-041",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Home → Styles is used to _____.",
+    "options": [
+     "add new comments for reviewers",
+     "protect documents from editing",
+     "insert page numbers into footers",
+     "format headings and text"
+    ],
+    "correct": 3,
+    "explain": "Home → Styles is used to format headings and text. Page numbers are inserted from Insert. New comments are added from Review. Protection restricts editing."
+   },
+   {
+    "id": "FN-IT05-042",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "MS Word protects documents from unauthorized _____.",
+    "options": [
+     "editing",
+     "formatting",
+     "printing",
+     "linking"
+    ],
+    "correct": 0,
+    "explain": "Protection prevents unauthorized editing. Printing produces output. Formatting changes appearance. Linking connects to destinations."
+   },
+   {
+    "id": "FN-IT05-043",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which set lists the document protection examples?",
+    "options": [
+     "Restrict editing, Password protection, Normal formatting",
+     "Restrict editing, Password protection, Read-only access",
+     "Restrict editing, Heading formatting, Read-only access",
+     "Title formatting, Password protection, Read-only access"
+    ],
+    "correct": 1,
+    "explain": "Document protection examples are Restrict editing, Password protection, and Read-only access. Title formatting, Heading formatting, and Normal formatting are style-related terms."
+   },
+   {
+    "id": "FN-IT05-044",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Review → Protect helps users _____.",
+    "options": [
+     "apply heading styles",
+     "insert page numbers",
+     "restrict editing",
+     "add new comments"
+    ],
+    "correct": 2,
+    "explain": "Protect helps users restrict editing. Page numbers are inserted from Insert. Heading styles are applied from Home. New comments are added from Review."
+   },
+   {
+    "id": "FN-IT05-045",
+    "type": "matching",
+    "cat": "Advanced Features of MS Word",
+    "q": "Link each document need to its menu path.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Set text into one, two, or three vertical blocks"
+     },
+     {
+      "id": "2",
+      "text": "Put title and date in top or bottom margins"
+     },
+     {
+      "id": "3",
+      "text": "Help readers find a place in a long document"
+     },
+     {
+      "id": "4",
+      "text": "Add supporting text at the bottom of one page"
+     },
+     {
+      "id": "5",
+      "text": "Leave feedback without editing the text"
+     },
+     {
+      "id": "6",
+      "text": "Use one saved look for titles and headings"
+     },
+     {
+      "id": "7",
+      "text": "Limit changes with a password"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Layout → Columns"
+     },
+     {
+      "id": "B",
+      "text": "Insert → Header / Footer"
+     },
+     {
+      "id": "C",
+      "text": "Insert → Page Number"
+     },
+     {
+      "id": "D",
+      "text": "References → Insert Footnote"
+     },
+     {
+      "id": "E",
+      "text": "Review → New Comment"
+     },
+     {
+      "id": "F",
+      "text": "Home → Styles"
+     },
+     {
+      "id": "G",
+      "text": "Review → Protect"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F",
+     "7": "G"
+    },
+    "explain": "Vertical blocks use Layout → Columns. Top and bottom margins use Insert → Header / Footer. Finding a place uses Insert → Page Number. Supporting text below the line uses References → Insert Footnote. Feedback uses Review → New Comment. Saved looks use Home → Styles. Password limits use Review → Protect."
+   },
+   {
+    "id": "FN-IT05-046",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Which shortcut opens Find and Replace?",
+    "options": [
+     "Ctrl + L",
+     "Ctrl + F",
+     "Ctrl + U",
+     "Ctrl + H"
+    ],
+    "correct": 3,
+    "explain": "Ctrl + H opens Find and Replace. Ctrl + F opens Find. Ctrl + U and Ctrl + L are other shortcut keys."
+   },
+   {
+    "id": "FN-IT05-047",
+    "type": "matching",
+    "cat": "Advanced Features of MS Word",
+    "q": "Link each text effect to the formatting feature.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Raises a small character above the baseline"
+     },
+     {
+      "id": "2",
+      "text": "Lowers a small character below the baseline"
+     },
+     {
+      "id": "3",
+      "text": "Marks text with a single middle line"
+     },
+     {
+      "id": "4",
+      "text": "Marks text with two middle lines"
+     },
+     {
+      "id": "5",
+      "text": "Enlarges the first paragraph letter"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Superscript"
+     },
+     {
+      "id": "B",
+      "text": "Subscript"
+     },
+     {
+      "id": "C",
+      "text": "Strikethrough"
+     },
+     {
+      "id": "D",
+      "text": "Double Strikethrough"
+     },
+     {
+      "id": "E",
+      "text": "Drop Cap"
+     },
+     {
+      "id": "F",
+      "text": "Cover Page"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Raising above the baseline is Superscript. Lowering below the baseline is Subscript. A single middle line is Strikethrough. Two middle lines are Double Strikethrough. An enlarged first paragraph letter is Drop Cap. Cover Page is a first-page design."
+   },
+   {
+    "id": "FN-IT05-048",
+    "type": "mcq",
+    "cat": "Advanced Features of MS Word",
+    "q": "Proofing, printing, and _____ are uses of MS Word features.",
+    "options": [
+     "publishing",
+     "inserting",
+     "formatting",
+     "protecting"
+    ],
+    "correct": 0,
+    "explain": "Proofing, printing, and publishing are uses of MS Word features. Formatting, inserting, and protecting are specific Word actions."
+   },
+   {
+    "id": "FN-IT05-049",
+    "type": "stepped",
+    "cat": "Advanced Features of MS Word",
+    "q": "(10)³ and H₂O use small characters.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which format is shown by the 3 in (10)³?",
+      "options": [
+       "Drop Cap",
+       "Superscript",
+       "Subscript",
+       "Strikethrough"
+      ],
+      "correct": 1
+     },
+     {
+      "id": "2",
+      "prompt": "Where does Superscript place the reduced character?",
+      "options": [
+       "Beside a large letter",
+       "Below the baseline",
+       "Above the baseline",
+       "Through the middle"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "3",
+      "prompt": "Which format places the 2 in H₂O below the baseline instead of above the baseline?",
+      "options": [
+       "Drop Cap",
+       "Strikethrough",
+       "Cover Page",
+       "Subscript"
+      ],
+      "correct": 3
+     }
+    ],
+    "explain": "The 3 in (10)³ is superscript. Superscript places reduced characters above the baseline. The 2 in H₂O is subscript, which places reduced characters below the baseline. Strikethrough crosses text out, and Drop Cap enlarges a first letter."
+   }
+  ]
+ }
+}

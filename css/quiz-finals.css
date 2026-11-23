@@ -193,7 +193,6 @@ body.formula-mode .finals-q .formula-hint-box{font-size:.98rem}
 .finals-q .modal-card{background:linear-gradient(145deg,rgba(20,32,56,.94),rgba(10,17,31,.96));backdrop-filter:blur(24px);border:1px solid color-mix(in srgb,var(--cyan) 42%,var(--border));border-radius:28px;padding:44px 42px 38px;max-width:520px;width:100%;text-align:center;box-shadow:0 24px 80px rgba(0,0,0,.5),0 0 48px var(--mood-glow)}
 .finals-q .modal-card h3{font-size:clamp(1.65rem,3vw,2rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px;color:var(--gold)}
 .finals-q .modal-card p{color:var(--text-dim);font-size:1.08rem;line-height:1.65;margin:0 auto 26px;max-width:30rem}
-.finals-q .modal-card .break-clock{font-family:var(--mono);font-size:2.8rem;font-weight:700;color:var(--cyan-bright);letter-spacing:2px;margin:8px 0 4px}
 .finals-q .toast{position:fixed;bottom:max(88px,calc(16px + 4.5rem));left:50%;transform:translateX(-50%) translateY(20px);z-index:90;background:rgba(14,22,40,.55);backdrop-filter:blur(16px);border:1px solid var(--border);color:var(--text);padding:12px 22px;border-radius:999px;font-family:var(--mono);font-size:.92rem;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;box-shadow:0 8px 28px rgba(0,0,0,.45)}
 .finals-q .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (max-width:900px){
@@ -888,3 +887,22 @@ body.finals-calc-shown .kbd-calc-only{display:inline}
 .law-panel .lesson-card .lesson-body h3{font-size:.92rem;margin:12px 0 4px}
 .law-panel .lesson-card .lesson-body table{width:100%;border-collapse:collapse;font-size:.88rem;margin:8px 0;display:block;overflow-x:auto}
 .law-panel .lesson-card .lesson-body th,.law-panel .lesson-card .lesson-body td{border:1px solid rgba(var(--accent-0-rgb),.22);padding:5px 8px;text-align:left;vertical-align:top}
+
+/* formula symbol buttons above a typed answer (bank "symbols") */
+.finals-q .saq-symbols{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 2px}
+.finals-q .saq-sym{min-width:44px;min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--border,rgba(255,255,255,.25));background:rgba(255,255,255,.06);color:inherit;font:600 1.05rem/1 var(--mono,ui-monospace,monospace);cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.finals-q .saq-sym:hover{background:rgba(255,255,255,.14)}
+.finals-q .saq-sym:active{transform:translateY(1px)}
+
+/* —— Medical Physics Practical: one section per device —— */
+.finals-q .lesson-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:6px 0 4px}
+.finals-q .lesson-title{margin:0;font-size:clamp(1.1rem,2.4vw,1.5rem)}
+.finals-q .lesson-card .lesson-name{font-weight:600;margin:4px 0 6px;font-size:1rem;line-height:1.3}
+.finals-q .lesson-formulas{opacity:.8;margin-top:4px;line-height:1.4;white-space:normal}
+.finals-q .device-card .form-letter::before{content:'🔬 ';}
+/* the device view is a fixed full-viewport panel, so scrollIntoView inside a device can't scroll the page and hide the header */
+#practicalView.active{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;overflow:hidden;max-width:none;margin:0;padding:12px clamp(10px,2vw,24px) 10px;box-sizing:border-box}
+#practicalView .header{flex:0 0 auto;margin-bottom:10px}
+#practicalView .practical-frame-wrap{position:relative;flex:1 1 auto;min-height:0;width:100%;border-radius:14px;overflow:hidden;border:1px solid var(--border,rgba(255,255,255,.12));background:#fff}
+#practicalView iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:600px){#practicalView.active{padding:8px 8px 6px}#practicalView .header h1{font-size:1.15rem;margin:0}#practicalView .header .sub{font-size:.72rem}#practicalView .header-right{gap:6px;margin-top:6px}#practicalView .fs-btn{padding:6px 11px;font-size:.78rem}#practicalView .fs-key{display:none}#practicalView .practical-frame-wrap{border-radius:10px}}

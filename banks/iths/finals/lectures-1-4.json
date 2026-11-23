@@ -1,0 +1,1134 @@
+{
+ "id": "finals-iths-lectures-1-4",
+ "subject": "ITHS 101",
+ "subjectId": "iths101",
+ "title": "Lectures 1–4",
+ "formSize": 64,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-IT0104-001",
+    "cat": "ITHS_L1_L4",
+    "q": "What is e-learning?",
+    "explain": "E-learning uses electronic and digital technologies, usually with connected devices and network access. The records system choice describes student information software. The browser component choice describes plug-in support. The storage service choice describes cloud storage.",
+    "options": [
+     "Learning delivered through digital devices and networks.",
+     "A storage service for folders on remote servers.",
+     "A records system for enrollment, grades, and aid.",
+     "A browser component for websites and attached files."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-002",
+    "cat": "ITHS_L1_L4",
+    "q": "Which item is not a basic requirement for e-learning?",
+    "explain": "A printer is not a basic requirement. Updated hardware, updated software, internet access, a microphone, office applications, and a prepared browser support e-learning.",
+    "options": [
+     "A strong internet connection and working microphone.",
+     "A printer for producing hard copies of lessons.",
+     "Microsoft Office applications and a prepared browser.",
+     "Updated computer hardware and current software."
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-003",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement describes the concept of e-learning?",
+    "explain": "The concept centers on accessibility, flexibility, interactivity, and convenience. Substituting automatic scoring, requiring campus attendance, or storing printed textbooks offline does not describe that concept.",
+    "options": [
+     "It stores printed textbooks in local folders without network access.",
+     "It substitutes teacher feedback with automatic scoring.",
+     "It uses technology to make learning accessible, flexible, and interactive.",
+     "It requires campus attendance for graded activities and materials."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-004",
+    "cat": "ITHS_L1_L4",
+    "q": "Which set consists entirely of e-learning platforms?",
+    "explain": "Moodle, Canvas, edX, and Coursera deliver online education. The other sets name browsers, storage or records tools, and messaging services.",
+    "options": [
+     "Skype, WhatsApp, Viber, and Snapchat.",
+     "Dropbox, OneDrive, Google Drive, and Banner.",
+     "Chrome, Firefox, Safari, and Opera.",
+     "Moodle, Canvas, edX, and Coursera."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-005",
+    "cat": "ITHS_L1_L4",
+    "q": "What is the primary function of a web browser?",
+    "explain": "A web browser finds and displays websites published on servers. Registration, quiz creation, and folder synchronization belong to other systems.",
+    "options": [
+     "It finds and displays websites published on servers.",
+     "It creates quizzes and collects assignment files.",
+     "It manages student registration and financial aid.",
+     "It synchronizes local folders with cloud storage."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-006",
+    "cat": "ITHS_L1_L4",
+    "q": "Which browser plugin is matched to the function it supports?",
+    "explain": "Adobe PDF Reader supports viewing and printing PDF files inside a browser window. Java supports applets, Adobe Flash Player supports Flash video and rich interactive media, and Apple QuickTime supports audio and video formats. Note: Adobe Flash Player is discontinued, but this still came up in the real exam.",
+    "options": [
+     "Adobe Flash Player stores files on remote servers and syncs devices.",
+     "Adobe PDF Reader views and prints PDF files in a browser window.",
+     "Apple QuickTime delivers live classes and breakout rooms.",
+     "Java displays PDF documents and submits online forms."
+    ],
+    "correct": 1,
+    "badges": [
+     {
+      "text": "Discontinued",
+      "tone": "amber"
+     }
+    ],
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-007",
+    "cat": "ITHS_L1_L4",
+    "q": "What does Apple QuickTime provide in an e-learning setting?",
+    "explain": "Apple QuickTime provides access to multiple audio and video formats. Flash media, PDF form submission, and student records belong to other tools. Note: Adobe Flash Player is discontinued, but this still came up in the real exam.",
+    "options": [
+     "Filling and submitting PDF forms online.",
+     "Management of registration and financial aid.",
+     "Access to multiple audio and video formats.",
+     "Access to Flash video and rich interactive media."
+    ],
+    "correct": 2,
+    "badges": [
+     {
+      "text": "Discontinued",
+      "tone": "amber"
+     }
+    ],
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-008",
+    "cat": "ITHS_L1_L4",
+    "q": "How does a bookmark differ from a hyperlink?",
+    "explain": "A bookmark stores a link for later access, while a hyperlink connects to another place in the same document or to another document. Image saving, password storage, folder opening, and file transfer describe other operations.",
+    "options": [
+     "A bookmark opens a local folder, and a hyperlink stores a password.",
+     "A bookmark saves a screenshot of the page, and a hyperlink opens the page in a different browser.",
+     "A hyperlink sends a file to the internet, and a bookmark receives a file.",
+     "A bookmark stores a link for later access, and a hyperlink connects to another location."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-009",
+    "cat": "ITHS_L1_L4",
+    "q": "What is a learning management system?",
+    "explain": "A learning management system creates, manages, organizes, and delivers online learning. Student records, browser plug-ins, and cloud storage describe other tools.",
+    "options": [
+     "Software that creates, manages, organizes, and delivers online learning.",
+     "A browser component that opens websites and attached files.",
+     "A student records system that tracks enrollment, grades, schedules, and financial aid.",
+     "A storage service that copies folders across remote servers."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-010",
+    "cat": "ITHS_L1_L4",
+    "q": "Which action is typically performed by a teacher in a learning management system?",
+    "explain": "Teachers post announcements for the class. Attempting quizzes, following a course after enrollment, and submitting work for grading are learner actions.",
+    "options": [
+     "Following a course after enrollment.",
+     "Posting announcements for the class.",
+     "Attempting a quiz within its time limit.",
+     "Submitting a video clip for grading."
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-011",
+    "cat": "ITHS_L1_L4",
+    "q": "Which action is typically performed by a student in a learning management system?",
+    "explain": "Students download presentation files and PDF files. Managing files and URLs, adding resources, and creating quizzes are teacher actions.",
+    "options": [
+     "Managing files and URLs.",
+     "Adding resources and activities to the course page.",
+     "Downloading presentation files and PDF files.",
+     "Creating a quiz with a time limit and a passing score."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-012",
+    "cat": "ITHS_L1_L4",
+    "q": "Which practice strengthens an e-learning account?",
+    "explain": "A strong unique password and two-factor authentication reduce unauthorized access. Sharing credentials, staying logged in on shared machines, and using unfamiliar login pages increase risk.",
+    "options": [
+     "Enter credentials on an unfamiliar login page.",
+     "Stay logged in on a shared laboratory computer after class to save time.",
+     "Share the password with a trusted classmate in case you forget it.",
+     "Use a strong unique password and enable two-factor authentication."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-013",
+    "cat": "ITHS_L1_L4",
+    "q": "After valid login details are entered, what normally appears?",
+    "explain": "After sign-in, the dashboard presents courses and account areas. Compatibility notices, the Quick Access Toolbar, and Backstage view belong to document software.",
+    "options": [
+     "A dashboard with courses and account areas.",
+     "A Quick Access Toolbar with save commands.",
+     "A Backstage view for pinning documents.",
+     "A compatibility notice for older file formats."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-014",
+    "cat": "ITHS_L1_L4",
+    "q": "Which e-learning advantage refers to reduced travel and printing expenses?",
+    "explain": "Reduced travel and printing expenses describe savings in time and cost. Device access, quick feedback, and digital skill growth are other advantages.",
+    "options": [
+     "Easy access through computers, tablets, and phones.",
+     "Time and cost savings from reduced travel and printing.",
+     "Digital skill growth through online communication.",
+     "Quick feedback from quizzes and online assignments."
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-015",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement defines uploading?",
+    "explain": "Uploading sends data from a local computer to an internet destination. Downloading receives data from the internet. Printing and cache deletion are local operations.",
+    "options": [
+     "Printing a document from a local drive.",
+     "Receiving data from the internet onto a local device.",
+     "Sending data or a file from a computer to the internet.",
+     "Deleting a cached copy from a browser."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-016",
+    "cat": "ITHS_L1_L4",
+    "q": "Which files can students submit in an assignment activity?",
+    "explain": "Assignments accept electronic files such as word documents, spreadsheets, images, audio, and video clips. Executable programs, paper materials, and browser plugins are not assignment submission types.",
+    "options": [
+     "Browser plugins, operating system updates, and fonts.",
+     "Printed photographs, handwritten notes, and paper forms.",
+     "Executable programs, device drivers, and system files.",
+     "Word documents, spreadsheets, images, audio, and video clips."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-017",
+    "cat": "ITHS_L1_L4",
+    "q": "Which quiz setting is matched to its function?",
+    "explain": "Passing Score sets the minimum result needed to pass. Time Limits control duration, Randomize Answers changes choice order, and Answer Feedback explains responses.",
+    "options": [
+     "Passing Score sets the minimum result needed to pass.",
+     "Randomize Answers explains why a response is correct or wrong.",
+     "Answer Feedback controls how long an attempt may last.",
+     "Time Limits change the order of questions for each learner."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-018",
+    "cat": "ITHS_L1_L4",
+    "q": "Which quiz setting changes the order of answer choices for each learner?",
+    "explain": "Randomize Answers changes the order of answer choices. Randomize Questions changes question order, while Passing Score and Time Limits control scoring and duration.",
+    "options": [
+     "Time Limits",
+     "Randomize Answers",
+     "Randomize Questions",
+     "Passing Score"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-019",
+    "cat": "ITHS_L1_L4",
+    "q": "What is a survey used for in a learning management system?",
+    "explain": "Surveys collect opinions about pace, level, and technical quality. Graded submission, video hosting, and document creation belong to other tools.",
+    "options": [
+     "Submitting graded assignment files to the teacher for review and marking.",
+     "Creating a blank document with a cover page.",
+     "Collecting opinions about pace, level, and technical quality.",
+     "Storing videos on remote servers."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-020",
+    "cat": "ITHS_L1_L4",
+    "q": "Which feature enables private written communication between selected users?",
+    "explain": "Messages provide private written communication between selected users. Forums support group discussion, quizzes assess knowledge, and calendars track dates.",
+    "options": [
+     "Forum",
+     "Calendar",
+     "Quiz",
+     "Message"
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-021",
+    "cat": "ITHS_L1_L4",
+    "q": "Which e-learning content type is a recorded demonstration of a computer screen?",
+    "explain": "A screencast records a computer screen to demonstrate a task. A webinar is a live meeting, a simulation imitates a process, and an ebook is a digital book.",
+    "options": [
+     "Screencast",
+     "Webinar",
+     "Simulation",
+     "eBook"
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-022",
+    "cat": "ITHS_L1_L4",
+    "q": "Which component of digital learning includes quizzes, assignments, tests, and electronic feedback?",
+    "explain": "Online assessment covers quizzes, assignments, tests, and electronic feedback. Materials, communication, and interactive learning name other components.",
+    "options": [
+     "Digital learning materials",
+     "Online assessment",
+     "Interactive learning",
+     "Online communication"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-023",
+    "cat": "ITHS_L1_L4",
+    "q": "Which learning management system benefit describes serving growing numbers of learners and varied schedules?",
+    "explain": "Scalability and flexibility describe capacity for growing numbers of learners and varied schedules. Centralized management, outcomes, and efficiency name other benefits.",
+    "options": [
+     "Improved learning outcomes",
+     "Centralized management",
+     "Scalability and flexibility",
+     "Increased efficiency"
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-024",
+    "cat": "ITHS_L1_L4",
+    "q": "What is Banner in a college setting?",
+    "explain": "Banner manages registration, academic history, course and section data, scheduling, and financial aid records. Cloud storage, video conferencing, and course delivery belong to other tools.",
+    "options": [
+     "A cloud service that stores files on remote servers.",
+     "A video conferencing platform for live meetings and chat.",
+     "A learning management system where teachers post assignments, quizzes, and course files.",
+     "A student information system for registration, history, scheduling, and aid."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-025",
+    "cat": "ITHS_L1_L4",
+    "q": "What is required to open Banner?",
+    "explain": "Banner requires its own account, separate from other computer accounts. A generic email password, a survey, and a Zoom license do not establish that identity.",
+    "options": [
+     "A Banner account established separately from other accounts.",
+     "A generic college email password shared with other accounts.",
+     "An active Zoom meeting license linked to the student email.",
+     "A completed teacher evaluation survey for the current term."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-026",
+    "cat": "ITHS_L1_L4",
+    "q": "Which mobile application opens Banner on a phone or tablet?",
+    "explain": "Ellucian Go provides mobile access to Banner. Google Meet, BigBlueButton, and U Meeting are conferencing tools.",
+    "options": [
+     "U Meeting",
+     "Ellucian Go",
+     "Google Meet",
+     "BigBlueButton"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-027",
+    "cat": "ITHS_L1_L4",
+    "q": "Which item is not a Banner feature?",
+    "explain": "File synchronization belongs to cloud storage. Academic history, course registration, and request for services are Banner functions.",
+    "options": [
+     "Academic history stores completed coursework records.",
+     "Course registration handles enrollment in sections.",
+     "File synchronization keeps cloud copies identical.",
+     "Request for services supports administrative petitions."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-028",
+    "cat": "ITHS_L1_L4",
+    "q": "Why move from paper to electronic communication?",
+    "explain": "Electronic communication helps connections occur while saving time and money. Printing volume, legal risk, and webcam requirements describe costs or unrelated needs.",
+    "options": [
+     "It removes legal value from transmitted data.",
+     "It requires a webcam for every written message.",
+     "It increases printing volume and physical storage needs.",
+     "It helps connections occur while saving time and money."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-029",
+    "cat": "ITHS_L1_L4",
+    "q": "What is a website?",
+    "explain": "A website is a collection of pages and related content under a common domain, published on a server. Real-time messaging, cloud folders, and webcam meetings describe other tools.",
+    "options": [
+     "A collection of web pages identified by a domain and published on a server.",
+     "A real-time message sent from one user to another.",
+     "A video meeting that requires a webcam and microphone for each participant who joins.",
+     "A cloud folder synchronized across devices."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-030",
+    "cat": "ITHS_L1_L4",
+    "q": "What is instant messaging?",
+    "explain": "Instant messaging sends real-time messages from one user to another over a network. Websites, social spaces, and voice calls describe other services.",
+    "options": [
+     "A voice connection between users that relies on microphones and speakers.",
+     "A process of sending real-time messages from one user to another.",
+     "A collection of pages under a common domain.",
+     "A social space for reconnecting with friends."
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-031",
+    "cat": "ITHS_L1_L4",
+    "q": "What is social networking used for?",
+    "explain": "Social networking helps members reconnect and meet people with similar interests. Text exchange, file storage, and voice calls describe other services.",
+    "options": [
+     "Sending real-time text messages across a network.",
+     "Holding audio meetings with microphones and speakers.",
+     "Reconnecting with friends and meeting members with similar interests.",
+     "Storing files on remote servers and syncing them across your laptop and phone."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-032",
+    "cat": "ITHS_L1_L4",
+    "q": "What additional device is required for video conferencing?",
+    "explain": "Video conferencing requires a webcam so participants can see each other. Printers, scanners, and projectors do not provide visual capture.",
+    "options": [
+     "Projector",
+     "Printer",
+     "Scanner",
+     "Webcam"
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-033",
+    "cat": "ITHS_L1_L4",
+    "q": "How can a user join a Zoom meeting?",
+    "explain": "Zoom meetings can be joined by entering a meeting ID, clicking an invitation link, or using a web browser. Plugins, cloud sync, and Banner registration do not provide meeting access.",
+    "options": [
+     "By entering a meeting ID or clicking an invitation link.",
+     "By registering through Banner with the course reference number.",
+     "By syncing Dropbox folders that hold the meeting details.",
+     "By installing Adobe Flash Player and opening the meeting file."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-034",
+    "cat": "ITHS_L1_L4",
+    "q": "Which Microsoft Teams area organizes conversations and tasks into specific topics or projects?",
+    "explain": "Channels organize conversations and tasks by topic or project. Activity shows notifications, Chats holds conversations, and Teams lists memberships.",
+    "options": [
+     "Teams",
+     "Channels",
+     "Chats",
+     "Activity"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-035",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement describes an advantage of electronic communication?",
+    "explain": "Speedy transmission and wide coverage are advantages. Infrastructure cost, distorted faxed data, and undelivered data are disadvantages.",
+    "options": [
+     "Data may remain unretrieved after a system fault.",
+     "High investment is needed for infrastructural development.",
+     "Messages move quickly and reach wide coverage.",
+     "Faxed data may be distorted and weaken legal value."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-036",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement describes a disadvantage of electronic communication?",
+    "explain": "Distorted faxed data can weaken legal value. Fast transmission, wide coverage, and feedback exchange are advantages.",
+    "options": [
+     "Coverage may extend to remote locations.",
+     "Feedback may be exchanged quickly with distant users in other countries.",
+     "Messages may travel quickly across networks.",
+     "Faxed data may be distorted and weaken legal value."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-037",
+    "cat": "ITHS_L1_L4",
+    "q": "What causes undelivered data in electronic communication?",
+    "explain": "Undelivered data results from system error or technology fault. Coverage, cost, and feedback exchange describe benefits.",
+    "options": [
+     "System error or fault with the technology.",
+     "Wide coverage across regions.",
+     "Exchange of feedback through discussion forums.",
+     "Low cost of sending messages."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-038",
+    "cat": "ITHS_L1_L4",
+    "q": "What is Dropbox?",
+    "explain": "Dropbox stores, accesses, shares, and synchronizes files across devices through remote servers. Student records, webinars, and course delivery belong to other systems.",
+    "options": [
+     "A student information system for academic records.",
+     "A cloud storage and sharing service that syncs files across devices.",
+     "A learning management system where teachers create quizzes and discussion forums.",
+     "A video conferencing tool for webinars and chat."
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-039",
+    "cat": "ITHS_L1_L4",
+    "q": "What is file synchronization?",
+    "explain": "File synchronization keeps copies identical across devices, so an update on one device appears on the others. Uploading, downloading, and format conversion describe other operations.",
+    "options": [
+     "Sending a file from a computer to the internet.",
+     "Receiving a file from the internet onto a computer.",
+     "Keeping multiple copies of files identical across devices.",
+     "Converting a document into a portable format such as PDF before sharing."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-040",
+    "cat": "ITHS_L1_L4",
+    "q": "Which Google Drive file type is used to collect and organize data?",
+    "explain": "Forms collect and organize response data. Documents compose text, Drawings create graphics, and Presentations build slideshows.",
+    "options": [
+     "Drawings",
+     "Presentations",
+     "Documents",
+     "Forms"
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-041",
+    "cat": "ITHS_L1_L4",
+    "q": "Which Google Drive file type is used to create simple vector graphics or diagrams?",
+    "explain": "Drawings create simple vector graphics or diagrams. Documents compose text, Spreadsheets organize rows and columns, and Forms collect responses.",
+    "options": [
+     "Drawings",
+     "Forms",
+     "Spreadsheets",
+     "Documents"
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-042",
+    "cat": "ITHS_L1_L4",
+    "q": "Which OneDrive feature lets multiple users edit Office documents together?",
+    "explain": "Real-time coauthoring lets multiple users edit Office documents together. Backup, search, and remote storage keep files available but do not define simultaneous editing.",
+    "options": [
+     "Quick file search by name",
+     "Real-time coauthoring",
+     "Remote storage",
+     "Automatic backup"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-043",
+    "cat": "ITHS_L1_L4",
+    "q": "Which cloud productivity platform includes Word, Excel, PowerPoint, Outlook, OneDrive, and Teams?",
+    "explain": "Microsoft 365 is the cloud productivity platform containing Word, Excel, PowerPoint, Outlook, OneDrive, and Teams. Banner, Google Classroom, and Zoom serve records, courses, and meetings.",
+    "options": [
+     "Google Classroom",
+     "Zoom",
+     "Microsoft 365",
+     "Banner"
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-044",
+    "cat": "ITHS_L1_L4",
+    "q": "What is Microsoft Word used to do?",
+    "explain": "Word creates, edits, formats, saves, prints, and shares documents. Records, meetings, and cloud storage belong to other systems.",
+    "options": [
+     "Manage registration, academic history, and financial aid.",
+     "Host video meetings and instant messaging chats.",
+     "Store files on remote servers and sync devices.",
+     "Create, edit, format, save, print, and share documents."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-045",
+    "cat": "ITHS_L1_L4",
+    "q": "Which documents is Microsoft Word commonly used to manage in medical settings?",
+    "explain": "Word supports patient records, treatment plans, reports, forms, and administrative paperwork. Webinar transcripts, sync logs, and quiz reports belong to other systems.",
+    "options": [
+     "Patient records, treatment plans, reports, forms, and paperwork.",
+     "Live webinar recordings, breakout room transcripts, and chat logs.",
+     "Quiz randomization reports and passing scores.",
+     "Cloud synchronization logs and device backups."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-046",
+    "cat": "ITHS_L1_L4",
+    "q": "Which action belongs to text editing rather than text formatting?",
+    "explain": "Pasting text moves existing content, which is editing. Font size, bold, and highlighting change appearance, which is formatting.",
+    "options": [
+     "Apply bold.",
+     "Paste text.",
+     "Highlight text.",
+     "Change font size."
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-047",
+    "cat": "ITHS_L1_L4",
+    "q": "Adjusting indentation belongs to which Microsoft Word feature?",
+    "explain": "Indentation controls paragraph position. Editing moves content, text formatting changes character appearance, and insert features add objects.",
+    "options": [
+     "Insert features",
+     "Text formatting",
+     "Paragraph formatting",
+     "Text editing"
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-048",
+    "cat": "ITHS_L1_L4",
+    "q": "Which item belongs to Insert features in Microsoft Word?",
+    "explain": "Header and footer are inserted page elements. Line and paragraph spacing belongs to paragraph formatting, bold belongs to text formatting, and undo belongs to editing.",
+    "options": [
+     "Undo",
+     "Bold",
+     "Line and paragraph spacing",
+     "Header and footer"
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-049",
+    "cat": "ITHS_L1_L4",
+    "q": "What does Ctrl+N do in Microsoft Word?",
+    "explain": "Ctrl+N creates a new document. Ctrl+S saves, Ctrl+P prints, and Ctrl+Z undoes.",
+    "options": [
+     "Creates a new document.",
+     "Saves the current document.",
+     "Undoes the last action.",
+     "Prints the current document."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-050",
+    "cat": "ITHS_L1_L4",
+    "q": "Which feature saves time when starting a new project by providing a ready-made layout?",
+    "explain": "A template supplies a ready-made layout, which speeds the start of a project. Zooming changes magnification, the ruler guides margins, and Read Mode changes viewing style.",
+    "options": [
+     "Zooming",
+     "Template",
+     "Read Mode",
+     "Ruler"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-051",
+    "cat": "ITHS_L1_L4",
+    "q": "What is a cover page in a document?",
+    "explain": "A cover page is the first page of a document. Last, middle, and second page positions describe other locations.",
+    "options": [
+     "The second page of a document.",
+     "The last page of a document.",
+     "The first page of a document.",
+     "The middle page of a document."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-052",
+    "cat": "ITHS_L1_L4",
+    "q": "Which command creates a copy while keeping the original document unchanged?",
+    "explain": "Save As writes a separate copy and leaves the original intact. Save and AutoSave update the current file, and zooming changes display size.",
+    "options": [
+     "AutoSave",
+     "Zoom",
+     "Save",
+     "Save As"
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-053",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement about pinning and compatibility mode is correct?",
+    "explain": "Pinning adds a frequent document to Backstage view, and compatibility mode appears for files created in earlier versions. PDF conversion, deletion, ribbon maximization, font changes, and cover page creation describe other operations.",
+    "options": [
+     "Pinning adds a frequent document to Backstage view, and compatibility mode appears for files created in earlier versions.",
+     "Pinning creates a copy of the file with a new name, and compatibility mode maximizes the Ribbon for documents made in newer versions.",
+     "Pinning converts a file to PDF, and compatibility mode deletes the original.",
+     "Pinning hides the ruler, and compatibility mode changes the font size."
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-054",
+    "cat": "ITHS_L1_L4",
+    "q": "Which commands appear by default on the Quick Access Toolbar?",
+    "explain": "The Quick Access Toolbar shows Save, Undo, and Redo by default. Clipboard, character styling, and file commands are not the default trio.",
+    "options": [
+     "New, Open, and Print",
+     "Save, Undo, and Redo",
+     "Bold, Italic, and Underline",
+     "Cut, Copy, and Paste"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-055",
+    "cat": "ITHS_L1_L4",
+    "q": "Auto-hide Ribbon is mainly useful when you want to:",
+    "explain": "Auto-hide Ribbon displays the document full screen and hides the Ribbon, maximizing viewing space. Table insertion, margin changes, and printing are separate commands.",
+    "options": [
+     "Change the page margins quickly.",
+     "Print a document with fewer clicks.",
+     "Maximize document viewing space.",
+     "Insert a table into the document."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-056",
+    "cat": "ITHS_L1_L4",
+    "q": "In a Microsoft Word document, where is the ruler located?",
+    "explain": "The Ruler sits at the top and left of the document and supports precise adjustment. The bottom bar is the Status Bar, and middle or right positions do not define it.",
+    "options": [
+     "Bottom of the document window.",
+     "Middle and to the right of the document window.",
+     "Middle of the document window.",
+     "Top and to the left of the document."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-057",
+    "cat": "ITHS_L1_L4",
+    "q": "Which item is not a key Microsoft Word toolbar?",
+    "explain": "The key toolbars are Ribbon, Quick Access Toolbar, and Status Bar. Backstage view handles file commands and is not a key toolbar.",
+    "options": [
+     "Backstage view",
+     "Status Bar",
+     "Quick Access Toolbar",
+     "Ribbon"
+    ],
+    "correct": 0,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-058",
+    "cat": "ITHS_L1_L4",
+    "q": "Which view is best for viewing large amounts of text in full screen?",
+    "explain": "Read Mode opens the document full screen for viewing large amounts of text. Print Layout mirrors printed pages, Web Layout mimics a webpage, and Backstage view handles file commands.",
+    "options": [
+     "Backstage view",
+     "Read Mode",
+     "Print Layout",
+     "Web Layout"
+    ],
+    "correct": 1,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-059",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement correctly describes what a Word display option is used for?",
+    "explain": "Read Mode suits full-screen reading. Print Layout shows printed page appearance, Web Layout displays a webpage, and Backstage view handles file-level commands.",
+    "options": [
+     "Web Layout shows the default printed page.",
+     "Print Layout displays the document as a webpage.",
+     "Read Mode opens the document full screen for reading.",
+     "Backstage view is mainly for reading long passages."
+    ],
+    "correct": 2,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-060",
+    "cat": "ITHS_L1_L4",
+    "q": "Which statement matches a Word interface element to its purpose?",
+    "explain": "The Status Bar shows page number and word count, and the Ribbon contains tabs with command groups. Pinning, margin adjustment, and Quick Access Toolbar commands belong to other elements.",
+    "options": [
+     "Ruler shows page count, and Quick Access holds command tabs.",
+     "Status Bar stores pinned files, and Ribbon adjusts margins.",
+     "Quick Access adjusts margins, and Ruler stores pinned files.",
+     "Status Bar shows page count, and Ribbon holds command tabs."
+    ],
+    "correct": 3,
+    "type": "mcq"
+   },
+   {
+    "id": "FN-IT0104-061",
+    "cat": "ITHS_L1_L4",
+    "q": "Match each e-learning type to its defining feature.",
+    "explain": "Synchronous learning happens in real time, asynchronous learning uses recorded materials at chosen times, blended learning joins classroom and online work, mobile learning uses handheld devices, self-paced learning controls rate and order, and collaborative learning relies on shared online work.",
+    "type": "matching",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Synchronous e-learning"
+     },
+     {
+      "id": "2",
+      "text": "Asynchronous e-learning"
+     },
+     {
+      "id": "3",
+      "text": "Blended learning"
+     },
+     {
+      "id": "4",
+      "text": "Mobile learning"
+     },
+     {
+      "id": "5",
+      "text": "Self-paced learning"
+     },
+     {
+      "id": "6",
+      "text": "Collaborative e-learning"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Learner controls rate and order."
+     },
+     {
+      "id": "B",
+      "text": "Classroom sessions join online tasks."
+     },
+     {
+      "id": "C",
+      "text": "Handheld devices deliver lessons."
+     },
+     {
+      "id": "D",
+      "text": "Live sessions allow immediate exchange."
+     },
+     {
+      "id": "E",
+      "text": "Recorded materials support study at chosen times."
+     },
+     {
+      "id": "F",
+      "text": "Shared online work builds group products."
+     }
+    ],
+    "correct_pairs": {
+     "1": "D",
+     "2": "E",
+     "3": "B",
+     "4": "C",
+     "5": "A",
+     "6": "F"
+    }
+   },
+   {
+    "id": "FN-IT0104-062",
+    "cat": "ITHS_L1_L4",
+    "q": "Match each learning management system area or path to its role.",
+    "explain": "The dashboard is the main page, My Courses lists enrollments, Calendar tracks deadlines and events, Notifications display alerts, User Profile stores account settings, and course access moves from dashboard to My Courses to the chosen course.",
+    "type": "matching",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Dashboard"
+     },
+     {
+      "id": "2",
+      "text": "My Courses"
+     },
+     {
+      "id": "3",
+      "text": "Calendar"
+     },
+     {
+      "id": "4",
+      "text": "Notifications"
+     },
+     {
+      "id": "5",
+      "text": "User Profile"
+     },
+     {
+      "id": "6",
+      "text": "Course access path"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Stores personal information and account settings."
+     },
+     {
+      "id": "B",
+      "text": "Lists enrolled courses."
+     },
+     {
+      "id": "C",
+      "text": "Moves from dashboard to My Courses to the chosen course."
+     },
+     {
+      "id": "D",
+      "text": "Main page presenting courses and account areas."
+     },
+     {
+      "id": "E",
+      "text": "Displays alerts from teachers and the platform."
+     },
+     {
+      "id": "F",
+      "text": "Shows assignment deadlines, quiz dates, and course events."
+     }
+    ],
+    "correct_pairs": {
+     "1": "D",
+     "2": "B",
+     "3": "F",
+     "4": "E",
+     "5": "A",
+     "6": "C"
+    }
+   },
+   {
+    "id": "FN-IT0104-063",
+    "cat": "ITHS_L1_L4",
+    "q": "Match each learning management system activity to its function.",
+    "explain": "Assignments collect files for review and grades, forums support threaded discussion, quizzes score attempts with limits and feedback, surveys gather opinions, chat supports live clarification, and messages provide private communication.",
+    "type": "matching",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Assignment"
+     },
+     {
+      "id": "2",
+      "text": "Forum"
+     },
+     {
+      "id": "3",
+      "text": "Quiz"
+     },
+     {
+      "id": "4",
+      "text": "Survey"
+     },
+     {
+      "id": "5",
+      "text": "Chat"
+     },
+     {
+      "id": "6",
+      "text": "Message"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Private notes move between chosen users."
+     },
+     {
+      "id": "B",
+      "text": "Threaded posts support group discussion."
+     },
+     {
+      "id": "C",
+      "text": "Collected files receive review and grades."
+     },
+     {
+      "id": "D",
+      "text": "Scored items use limits and feedback."
+     },
+     {
+      "id": "E",
+      "text": "Opinions gauge pace, level, and quality."
+     },
+     {
+      "id": "F",
+      "text": "Live text room clarifies questions."
+     }
+    ],
+    "correct_pairs": {
+     "1": "C",
+     "2": "B",
+     "3": "D",
+     "4": "E",
+     "5": "F",
+     "6": "A"
+    }
+   },
+   {
+    "id": "FN-IT0104-064",
+    "cat": "ITHS_L1_L4",
+    "q": "Match each electronic communication or cloud process to its description.",
+    "explain": "A website is a domain-based collection of pages, instant messaging is real-time text exchange, social networking supports shared interests, audio conferencing uses microphones and speakers, video conferencing adds webcams, and file synchronization keeps copies identical.",
+    "type": "matching",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Website"
+     },
+     {
+      "id": "2",
+      "text": "Instant messaging"
+     },
+     {
+      "id": "3",
+      "text": "Social networking"
+     },
+     {
+      "id": "4",
+      "text": "Audio conferencing"
+     },
+     {
+      "id": "5",
+      "text": "Video conferencing"
+     },
+     {
+      "id": "6",
+      "text": "File synchronization"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Voice links rely on microphones and speakers."
+     },
+     {
+      "id": "B",
+      "text": "Domain-linked pages sit on a server."
+     },
+     {
+      "id": "C",
+      "text": "Visual calls require webcams for participants."
+     },
+     {
+      "id": "D",
+      "text": "Copies stay identical across linked devices."
+     },
+     {
+      "id": "E",
+      "text": "Real-time text crosses a network."
+     },
+     {
+      "id": "F",
+      "text": "Members meet around shared interests."
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "E",
+     "3": "F",
+     "4": "A",
+     "5": "C",
+     "6": "D"
+    }
+   }
+  ]
+ }
+}
