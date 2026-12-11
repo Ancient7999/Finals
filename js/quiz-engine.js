@@ -1257,7 +1257,7 @@ async function loadBankWithExtras(mainPath, extraPaths){
 }
 
 (function wireQuizPrefs(){
-  ['prefShuffleQ','prefShuffleC','prefLinkFirst'].forEach(id=>{
+  ['prefShuffleQ','prefShuffleC','prefLinkFirst','prefHideLinkBurst'].forEach(id=>{
     const el=document.getElementById(id);
     if(!el) return;
     const key='skel_'+id;
@@ -3147,6 +3147,8 @@ function relayoutWires(){
 addEventListener('scroll',relayoutWires,true);
 addEventListener('resize',relayoutWires);
 function celebrateLink(x,y){
+  const hideBurstEl=document.getElementById('prefHideLinkBurst');
+  const hideBurst=!!(hideBurstEl && hideBurstEl.checked); // Quiz settings → Hide linking emoji burst (on by default)
   const bits=['😊','😄','🤩','🥳','🌸','🌺','🌼','🌷','💮','✨','🌻','💐'];
   for(let i=0;i<16;i++){
     const el=document.createElement('span'); el.className='float-bit'; el.textContent=bits[i%bits.length];
@@ -3155,7 +3157,7 @@ function celebrateLink(x,y){
     el.style.setProperty('--dur',(900+Math.random()*800)+'ms');
     el.style.setProperty('--scale',(0.75+Math.random()*0.9).toFixed(2));
     el.style.setProperty('--spin',((Math.random()*50)-20)+'deg');
-    document.body.appendChild(el); setTimeout(()=>el.remove(),1900);
+    if(!hideBurst){ document.body.appendChild(el); setTimeout(()=>el.remove(),1900); }
   }
   spawnFireworkBurst(x, Math.max(40,y-40), 18);
 }

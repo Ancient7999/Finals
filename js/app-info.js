@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.80',
+      date: '11/12/2026',
+      changes: [
+        'Added a Quiz Settings toggle to hide the linking question emoji burst (on by default).'
+      ]
+    },
+    {
       version: '0.79',
       date: '11/12/2026',
       changes: [
