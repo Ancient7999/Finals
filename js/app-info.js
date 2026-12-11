@@ -6,6 +6,17 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.72',
+      date: '11/12/2026',
+      changes: [
+        'Added OSPE badges and a Device Identification picture quiz to Medical Physics Practical.',
+        'Changed English to follow the study order, with locked placeholders for units not added yet.',
+        'Changed English, Study Skills, Medical Terminology and ITHS to be grouped by PT1, PT2 and ESE.',
+        'Changed underscore subscripts to real subscripts, such as ρₛ and Vₚₚ.',
+        'Added keyboard answers for subscripts, such as rho_s and Vpp.'
+      ]
+    },
+    {
       version: '0.71',
       date: '11/12/2026',
       changes: [

@@ -2998,11 +2998,377 @@
      "zero error is nil"
     ],
     "explain": "When the screw tip meets the stud with no offset, the lab book records 'zero error nil'; otherwise the zero correction is applied to each total reading."
+   },
+   {
+    "id": "FN-MPP-092",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-01.webp",
+    "alt": "An instrument with a main scale, a sliding scale and two jaws, beside a tray of numbered blocks and a digital balance.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Identify the instrument at this OSPE station and what it is used for.",
+      "options": [
+       "Micrometer screw gauge, to measure the diameter of a small sphere",
+       "Spherometer, to measure the radius of curvature of a curved surface",
+       "Vernier caliper, to measure the dimensions of a block",
+       "Metre rule with a sliding jaw, to measure the length of a thin wire"
+      ],
+      "correct": 2,
+      "explain": "The picture shows a vernier caliper: a main scale in cm, a sliding vernier scale and jaws that grip the block. Its readings give l, b and h, so V = l × b × h and the density is m/V. A micrometer screw gauge has a thimble and spindle instead of a sliding jaw."
+     }
+    ],
+    "explain": "The picture shows a vernier caliper: a main scale in cm, a sliding vernier scale and jaws that grip the block. Its readings give l, b and h, so V = l × b × h and the density is m/V. A micrometer screw gauge has a thimble and spindle instead of a sliding jaw."
+   },
+   {
+    "id": "FN-MPP-093",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-02.webp",
+    "alt": "A C-shaped frame with a spindle, a sleeve scale and a rotating thimble, beside four numbered spheres and a digital balance.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Identify the instrument at this OSPE station.",
+      "options": [
+       "Micrometer screw gauge",
+       "Vernier caliper with a depth rod",
+       "Spherometer",
+       "Screw-type pressure gauge with a dial"
+      ],
+      "correct": 0,
+      "explain": "The C-shaped frame, spindle, sleeve with a main scale and rotating thimble with a circular scale mark a micrometer screw gauge. It measures small lengths, such as the diameter of a sphere, to a least count of 0.01 mm. A vernier caliper has a sliding jaw instead of a thimble."
+     }
+    ],
+    "explain": "The C-shaped frame, spindle, sleeve with a main scale and rotating thimble with a circular scale mark a micrometer screw gauge. It measures small lengths, such as the diameter of a sphere, to a least count of 0.01 mm. A vernier caliper has a sliding jaw instead of a thimble."
+   },
+   {
+    "id": "FN-MPP-094",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-03.webp",
+    "alt": "A stand holding a coiled spring with a pan and pointer in front of a vertical scale, beside a rack of slotted masses.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "options": [
+       "The acceleration due to gravity from a swinging bob",
+       "The surface tension of water from the rise in a fine tube",
+       "The coefficient of viscosity from the fall of steel spheres",
+       "The spring constant K of the spring"
+      ],
+      "correct": 3,
+      "explain": "This is the Hooke's law setup: a spring hangs from a stand with a pan and pointer in front of a cm scale, and slotted masses are added one at a time. The extension is read for each load, and the slope of the graph gives the spring constant from K = g × (1/s)."
+     }
+    ],
+    "explain": "This is the Hooke's law setup: a spring hangs from a stand with a pan and pointer in front of a cm scale, and slotted masses are added one at a time. The extension is read for each load, and the slope of the graph gives the spring constant from K = g × (1/s)."
+   },
+   {
+    "id": "FN-MPP-095",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-04.webp",
+    "alt": "A small bob hanging on a thread from a clamp in front of a tall vertical scale, with angle marks either side of it.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which experiment is set up at this OSPE station?",
+      "options": [
+       "Hooke's law, to find the spring constant from the added load",
+       "Simple pendulum, to find the acceleration due to gravity",
+       "Viscosity, to find how fast a sphere falls through glycerin",
+       "Force table, to find the resultant of two concurrent forces"
+      ],
+      "correct": 1,
+      "explain": "A bob on a thread swings from a fixed clamp in front of a length scale, with small angle marks at the sides. The period T is timed for different lengths L, and the slope of the graph gives the acceleration due to gravity from g = 4π²/S."
+     }
+    ],
+    "explain": "A bob on a thread swings from a fixed clamp in front of a length scale, with small angle marks at the sides. The period T is timed for different lengths L, and the slope of the graph gives the acceleration due to gravity from g = 4π²/S."
+   },
+   {
+    "id": "FN-MPP-096",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-05.webp",
+    "alt": "A tall cylinder of yellow liquid beside a vertical cm scale, with three small steel spheres and a magnet next to it.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "options": [
+       "The surface tension of the liquid in the cylinder",
+       "The density of the liquid",
+       "The coefficient of viscosity of the liquid",
+       "The pressure of the air trapped above the liquid level"
+      ],
+      "correct": 2,
+      "explain": "Steel spheres are dropped into a tall cylinder of glycerin and their terminal velocity is timed over a marked distance on the scale. The magnet lifts the spheres back out. The slope of the graph gives the coefficient of viscosity from η = (2/9)(ρₛ − ρₗ)g × (1/s)."
+     }
+    ],
+    "explain": "Steel spheres are dropped into a tall cylinder of glycerin and their terminal velocity is timed over a marked distance on the scale. The magnet lifts the spheres back out. The slope of the graph gives the coefficient of viscosity from η = (2/9)(ρₛ − ρₗ)g × (1/s)."
+   },
+   {
+    "id": "FN-MPP-097",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-06.webp",
+    "alt": "A dark display grid with a triangular wave trace and V and t controls under it.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Identify the instrument whose screen is shown at this OSPE station.",
+      "options": [
+       "Electrocardiograph",
+       "Cathode ray oscilloscope (CRO)",
+       "Digital multimeter on its AC voltage range",
+       "Function generator output display panel"
+      ],
+      "correct": 1,
+      "explain": "The grid of divisions with a voltage axis and a time axis, plus volts/div and time/div settings, belong to a cathode ray oscilloscope. Counting divisions gives Vₚₚ = Y × volts/div and T = X × time/div, so f = 1/T. The function generator feeds the wave into it but does not draw the trace."
+     }
+    ],
+    "explain": "The grid of divisions with a voltage axis and a time axis, plus volts/div and time/div settings, belong to a cathode ray oscilloscope. Counting divisions gives Vₚₚ = Y × volts/div and T = X × time/div, so f = 1/T. The function generator feeds the wave into it but does not draw the trace."
+   },
+   {
+    "id": "FN-MPP-098",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-07.webp",
+    "alt": "A tray with a negative plate on the left, a positive plate on the right, a cm grid between them and a probe lead.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "What is the aim of the experiment set up at this OSPE station?",
+      "options": [
+       "To find the resistance of a resistor from a V–I graph",
+       "To find the equivalent resistance of resistors in parallel",
+       "To find the force between two charges using a spring balance",
+       "To map equipotential lines in an electric field"
+      ],
+      "correct": 3,
+      "explain": "Two plates of opposite charge sit in a tray over a cm grid, and a voltmeter probe is moved to find points of equal potential. Joining those points maps the equipotential lines, which run at right angles to the electric field lines between the plates."
+     }
+    ],
+    "explain": "Two plates of opposite charge sit in a tray over a cm grid, and a voltmeter probe is moved to find points of equal potential. Joining those points maps the equipotential lines, which run at right angles to the electric field lines between the plates."
+   },
+   {
+    "id": "FN-MPP-099",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-08.webp",
+    "alt": "A fine glass tube clamped upright in a beaker of water with a small scale, and a magnifier showing the water level.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "options": [
+       "The surface tension of water by capillary rise",
+       "The density of water from its mass and volume",
+       "The coefficient of viscosity of water in the beaker",
+       "The atmospheric pressure from the water column height"
+      ],
+      "correct": 0,
+      "explain": "A capillary tube of known bore radius stands in water, and the height h of the rise is read on the scale through the magnifier. The surface tension follows from γ = hrρg/(2cos θ), the capillary rise method."
+     }
+    ],
+    "explain": "A capillary tube of known bore radius stands in water, and the height h of the rise is read on the scale through the magnifier. The surface tension follows from γ = hrρg/(2cos θ), the capillary rise method."
+   },
+   {
+    "id": "FN-MPP-100",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-09.webp",
+    "alt": "A DC power supply, an ammeter, a voltmeter and one resistor on a breadboard.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which experiment is set up at this OSPE station?",
+      "options": [
+       "Resistors in series, adding two resistances together",
+       "Ohm's law, finding R from the V–I readings",
+       "Equipotential lines, using a voltmeter probe on a tray",
+       "Boyle's law, reading the pressure on a gauge dial"
+      ],
+      "correct": 1,
+      "explain": "One resistor on a breadboard is connected to a variable DC supply, with an ammeter in series and a voltmeter across it. The current is read for each voltage, and the resistance is found from R = V/I or from the graph as R = 1/S."
+     }
+    ],
+    "explain": "One resistor on a breadboard is connected to a variable DC supply, with an ammeter in series and a voltmeter across it. The current is read for each voltage, and the resistance is found from R = V/I or from the graph as R = 1/S."
+   },
+   {
+    "id": "FN-MPP-101",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-10.webp",
+    "alt": "A DC power supply, an ammeter, a voltmeter and two labelled resistors R₁ and R₂ on a breadboard.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which experiment is set up at this OSPE station?",
+      "options": [
+       "Ohm's law for a single resistor",
+       "Capillary rise of water in a tube",
+       "Resistors in series and parallel",
+       "Mapping equipotential lines on a tray"
+      ],
+      "correct": 2,
+      "explain": "Two resistors, R₁ and R₂, sit on the breadboard with a DC supply, an ammeter and a voltmeter. Their combined resistance is measured and compared with Rₛ = R₁ + R₂ in series and with 1/Rₚ = 1/R₁ + 1/R₂ once they are rewired in parallel. The Ohm's law circuit uses one resistor."
+     }
+    ],
+    "explain": "Two resistors, R₁ and R₂, sit on the breadboard with a DC supply, an ammeter and a voltmeter. Their combined resistance is measured and compared with Rₛ = R₁ + R₂ in series and with 1/Rₚ = 1/R₁ + 1/R₂ once they are rewired in parallel. The Ohm's law circuit uses one resistor."
+   },
+   {
+    "id": "FN-MPP-102",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-11.webp",
+    "alt": "A glass tube of trapped air above oil beside a volume scale, connected to an oil reservoir, a pressure gauge in atm, a valve and an air pump.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which law is verified with the apparatus at this OSPE station?",
+      "options": [
+       "Charles's law, V ∝ T",
+       "Ohm's law, V ∝ I for a resistor",
+       "Coulomb's law, F ∝ q₁q₂/r²",
+       "Boyle's law, P ∝ 1/V"
+      ],
+      "correct": 3,
+      "explain": "The pump raises the pressure on the oil, which squeezes the trapped air in the tube. The volume is read on the scale and the pressure on the gauge, and at constant temperature P ∝ 1/V, which is Boyle's law."
+     }
+    ],
+    "explain": "The pump raises the pressure on the oil, which squeezes the trapped air in the tube. The volume is read on the scale and the pressure on the gauge, and at constant temperature P ∝ 1/V, which is Boyle's law."
+   },
+   {
+    "id": "FN-MPP-103",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-12.webp",
+    "alt": "A lamp, a lens on a holder and a screen standing on an optical bench with a cm scale, with views of the object, a reading loupe and the screen above.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "options": [
+       "The focal length of the lens",
+       "The refractive index of the glass of the lens",
+       "The intensity of the lamp",
+       "The radius of curvature of the screen surface"
+      ],
+      "correct": 0,
+      "explain": "The lamp acts as the object, and the screen is moved along the optical bench until a sharp image forms. The object distance U and image distance V are read on the scale, and the focal length follows from the lens formula 1/F = 1/U + 1/V."
+     }
+    ],
+    "explain": "The lamp acts as the object, and the screen is moved along the optical bench until a sharp image forms. The object distance U and image distance V are read on the scale, and the focal length follows from the lens formula 1/F = 1/U + 1/V."
+   },
+   {
+    "id": "FN-MPP-104",
+    "type": "stepped",
+    "cat": "Practical: OSPE Device Identification",
+    "tags": [
+     "ospe"
+    ],
+    "q": "Look at the picture.",
+    "image": "banks/medphys/img/ospe/device-13.webp",
+    "alt": "A circular table marked in degrees, with strings over pulleys to hanging masses, a central ring and pin, and a spirit level.",
+    "imageSize": "large",
+    "steps": [
+     {
+      "id": "device",
+      "prompt": "Which experiment is set up at this OSPE station?",
+      "options": [
+       "Simple pendulum, timing a bob swung through small angles",
+       "Hooke's law, reading the extension of a loaded spring",
+       "Force table, finding the resultant of concurrent forces",
+       "Oscilloscope, reading the period of a wave in divisions"
+      ],
+      "correct": 2,
+      "explain": "Strings run from a central ring over pulleys on a circular table marked in degrees, each carrying a hanging mass. The table is levelled with a spirit level first, and the forces are balanced when the ring sits centred on the pin. The resultant follows from Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ)."
+     }
+    ],
+    "explain": "Strings run from a central ring over pulleys on a circular table marked in degrees, each carrying a hanging mass. The table is levelled with a spirit level first, and the forces are balanced when the ring sits centred on the pin. The resultant follows from Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ)."
    }
   ]
  },
  "cardsOverlap": true,
  "cards": [
+  {
+   "id": "ospe-q",
+   "title": "Device Identification",
+   "cats": [
+    "Practical: OSPE Device Identification"
+   ],
+   "group": "ospe",
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "Practice for the OSPE stations: identifying apparatus and taking readings",
+     "tone": "green"
+    }
+   ]
+  },
   {
    "id": "p1-q",
    "title": "Questions",
@@ -3306,6 +3672,21 @@
  ],
  "lessons": [
   {
+   "id": "ospe",
+   "num": "",
+   "label": "Device Pictures",
+   "title": "Device Identification",
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "Practice for the OSPE stations: identifying apparatus and taking readings",
+     "tone": "green"
+    }
+   ],
+   "formulas": [],
+   "devices": []
+  },
+  {
    "id": "p1",
    "num": "1",
    "title": "Vernier Caliper",
@@ -3318,6 +3699,13 @@
      "title": "Vernier caliper",
      "src": "practicals/vernier-caliper/index.html",
      "view": "practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },
@@ -3335,6 +3723,13 @@
      "src": "practicals/micrometer/index.html",
      "view": "practical"
     }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
+    }
    ]
   },
   {
@@ -3349,6 +3744,13 @@
      "title": "Spring, pan and pointer",
      "src": "practicals/hookes-law/index.html",
      "view": "practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },
@@ -3365,6 +3767,13 @@
      "src": "practicals/simple-pendulum/index.html",
      "view": "practical"
     }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
+    }
    ]
   },
   {
@@ -3379,6 +3788,13 @@
      "title": "Falling-ball viscometer",
      "src": "practicals/viscosity/index.html",
      "view": "practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },
@@ -3395,6 +3811,13 @@
      "src": "practicals/oscilloscope/index.html",
      "view": "practical"
     }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
+    }
    ]
   },
   {
@@ -3409,6 +3832,13 @@
      "title": "Tray, plates and voltmeter probe",
      "src": "practicals/equipotential-lines/index.html",
      "view": "practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },
@@ -3425,6 +3855,13 @@
      "src": "practicals/surface-tension-ohms-law/index.html",
      "view": "st-practical"
     }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
+    }
    ]
   },
   {
@@ -3439,6 +3876,13 @@
      "title": "Ohm’s law circuit",
      "src": "practicals/surface-tension-ohms-law/index.html",
      "view": "ohm-practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },
@@ -3460,6 +3904,13 @@
      "src": "practicals/resistors-series-parallel/index.html",
      "view": "par-practical"
     }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
+    }
    ]
   },
   {
@@ -3474,6 +3925,13 @@
      "title": "Boyle’s law apparatus",
      "src": "practicals/boyles-law/index.html",
      "view": "boy-practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },
@@ -3490,6 +3948,13 @@
      "src": "practicals/convex-lens/index.html",
      "view": "lens-practical"
     }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
+    }
    ]
   },
   {
@@ -3504,6 +3969,13 @@
      "title": "Force table",
      "src": "practicals/force-table/index.html",
      "view": "ft-practical"
+    }
+   ],
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "This device is an OSPE station: practise its readings in the virtual device",
+     "tone": "green"
     }
    ]
   },

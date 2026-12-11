@@ -17,60 +17,116 @@
           "comingSoon": false,
           "lectures": [
             {
-              "id": "unit3-efm",
-              "title": "Unit 3: Basic Principles + Digestive, Respiratory & Circulatory Systems",
-              "bank": "banks/english/finals/unit3-efm.json",
-              "status": "ready",
+              "id": "grammar-u9-pronouns",
+              "title": "Grammar Unit 9: Pronouns",
+              "bank": null,
+              "status": "soon",
               "draft": false,
-              "group": "English for Medicine"
+              "group": "PT1 & ESE"
             },
             {
-              "id": "unit5-efm",
-              "title": "Unit 5: Causes and Effects of Disease",
-              "bank": "banks/english/finals/unit5-efm.json",
-              "status": "ready",
+              "id": "grammar-u1-simple-present",
+              "title": "Grammar Unit 1: Simple Present",
+              "bank": null,
+              "status": "soon",
               "draft": false,
-              "group": "English for Medicine"
+              "group": "PT1 & ESE"
             },
             {
-              "id": "unit6-efm",
-              "title": "Unit 6: Biology, Biochemistry & Pharmacology",
-              "bank": "banks/english/finals/unit6-efm.json",
-              "status": "ready",
-              "draft": true,
-              "group": "English for Medicine"
+              "id": "grammar-u2-present-progressive",
+              "title": "Grammar Unit 2: Present Progressive",
+              "bank": null,
+              "status": "soon",
+              "draft": false,
+              "group": "PT1 & ESE"
+            },
+            {
+              "id": "efm-u1-what-is-medicine",
+              "title": "English for Medicine Unit 1: What is Medicine?",
+              "bank": null,
+              "status": "soon",
+              "draft": false,
+              "group": "PT1 & ESE"
             },
             {
               "id": "unit3-imperatives",
-              "title": "Unit 3: Imperatives and Let’s",
+              "title": "Grammar Unit 3: Imperatives and Let’s",
               "bank": "banks/english/finals/unit3-imperatives.json",
               "status": "ready",
               "draft": false,
-              "group": "Grammar"
+              "group": "PT2 & ESE"
             },
             {
               "id": "unit4-past-simple",
-              "title": "Unit 4: Past Simple and Time Clauses",
+              "title": "Grammar Unit 4: Simple Past and Time Clauses",
               "bank": "banks/english/finals/unit4-past-simple.json",
               "status": "ready",
               "draft": false,
-              "group": "Grammar"
+              "group": "PT2 & ESE"
             },
             {
               "id": "unit5-used-to",
-              "title": "Unit 5: Used to",
+              "title": "Grammar Unit 5: Simple Past / Used to",
               "bank": "banks/english/finals/unit5-used-to.json",
               "status": "ready",
               "draft": false,
-              "group": "Grammar"
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "unit3-efm",
+              "title": "English for Medicine Unit 3: Basic Principles in Medicine + Digestive, Respiratory & Circulatory Systems",
+              "bank": "banks/english/finals/unit3-efm.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "unit5-efm",
+              "title": "English for Medicine Unit 5: Causes and Effects of Disease",
+              "bank": "banks/english/finals/unit5-efm.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "grammar-u7-count-noncount",
+              "title": "Grammar Unit 7: Count and Non-Count Nouns",
+              "bank": null,
+              "status": "soon",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "grammar-u8-articles",
+              "title": "Grammar Unit 8: Articles",
+              "bank": null,
+              "status": "soon",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "unit6-efm",
+              "title": "English for Medicine Unit 6: Biology, Biochemistry and Pharmacology",
+              "bank": "banks/english/finals/unit6-efm.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "grammar-u13-adjectives",
+              "title": "Grammar Unit 13: Adjectives",
+              "bank": null,
+              "status": "soon",
+              "draft": false,
+              "group": "ESE"
             },
             {
               "id": "writing-skills-sentence-structure-present-simple",
-              "title": "Writing Skills & Sentence Structure",
+              "title": "Writing Skills: Sentence Structure and Present Simple",
               "bank": "banks/english/finals/writing-skills-sentence-structure-present-simple.json",
               "status": "ready",
               "draft": false,
-              "group": "Grammar"
+              "group": "ESE"
             }
           ]
         },
@@ -150,7 +206,7 @@
               "bank": "banks/medterm/finals/lecture-01.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec02",
@@ -158,7 +214,7 @@
               "bank": "banks/medterm/finals/lecture-02.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec03",
@@ -166,7 +222,7 @@
               "bank": "banks/medterm/finals/lecture-03.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec04",
@@ -174,7 +230,7 @@
               "bank": "banks/medterm/finals/lecture-04.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec05",
@@ -182,7 +238,7 @@
               "bank": "banks/medterm/finals/lecture-05.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec06",
@@ -190,7 +246,7 @@
               "bank": "banks/medterm/finals/lecture-06.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec07",
@@ -198,7 +254,7 @@
               "bank": "banks/medterm/finals/lecture-07.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec08",
@@ -206,7 +262,7 @@
               "bank": "banks/medterm/finals/lecture-08.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec09",
@@ -214,7 +270,7 @@
               "bank": "banks/medterm/finals/lecture-09.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec10",
@@ -222,7 +278,7 @@
               "bank": "banks/medterm/finals/lecture-10.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec11",
@@ -230,7 +286,7 @@
               "bank": "banks/medterm/finals/lecture-11.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec12-13",
@@ -238,7 +294,7 @@
               "bank": "banks/medterm/finals/lecture-12-13.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec14-15",
@@ -246,7 +302,7 @@
               "bank": "banks/medterm/finals/lecture-14-15.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec16-17",
@@ -254,47 +310,7 @@
               "bank": "banks/medterm/finals/lecture-16-17.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
-            },
-            {
-              "id": "lec18-20",
-              "title": "Lectures 18, 19 & 20 – Nervous System",
-              "bank": "banks/medterm/finals/lecture-18-20.json",
-              "status": "ready",
-              "draft": true,
-              "group": "Lectures"
-            },
-            {
-              "id": "lec21-22",
-              "title": "Lectures 21 & 22 – Gastrointestinal System (GIT)",
-              "bank": "banks/medterm/finals/lecture-21-22.json",
-              "status": "ready",
-              "draft": true,
-              "group": "Lectures"
-            },
-            {
-              "id": "lec23-24",
-              "title": "Lectures 23 & 24 – Urinary System",
-              "bank": "banks/medterm/finals/lecture-23-24.json",
-              "status": "ready",
-              "draft": true,
-              "group": "Lectures"
-            },
-            {
-              "id": "lec25-26",
-              "title": "Lectures 25 & 26 – Male Reproductive System",
-              "bank": "banks/medterm/finals/lecture-25-26.json",
-              "status": "ready",
-              "draft": true,
-              "group": "Lectures"
-            },
-            {
-              "id": "lec27-28",
-              "title": "Lectures 27 & 28 – Female Reproductive System",
-              "bank": "banks/medterm/finals/lecture-27-28.json",
-              "status": "ready",
-              "draft": true,
-              "group": "Lectures"
+              "group": "PT2 & ESE"
             },
             {
               "id": "cells14-15",
@@ -302,7 +318,47 @@
               "bank": "banks/medterm/finals/cell-specifications.json",
               "status": "ready",
               "draft": false,
-              "group": "Lectures"
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec18-20",
+              "title": "Lectures 18, 19 & 20 – Nervous System",
+              "bank": "banks/medterm/finals/lecture-18-20.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec21-22",
+              "title": "Lectures 21 & 22 – Gastrointestinal System (GIT)",
+              "bank": "banks/medterm/finals/lecture-21-22.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec23-24",
+              "title": "Lectures 23 & 24 – Urinary System",
+              "bank": "banks/medterm/finals/lecture-23-24.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec25-26",
+              "title": "Lectures 25 & 26 – Male Reproductive System",
+              "bank": "banks/medterm/finals/lecture-25-26.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec27-28",
+              "title": "Lectures 27 & 28 – Female Reproductive System",
+              "bank": "banks/medterm/finals/lecture-27-28.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "mixed-medterm-saq",
@@ -458,7 +514,7 @@
         {
           "id": "medphys-practical-finals",
           "title": "Medical Physics Practical",
-          "subtitle": "Practicals 1–12 · questions, formulas and a virtual device for each",
+          "subtitle": "Practicals 1–12 · questions, formulas, a virtual device for each and OSPE device identification",
           "locked": false,
           "draft": false,
           "comingSoon": false,
@@ -484,105 +540,120 @@
               "title": "Lecture 1 – Learning Styles",
               "bank": "banks/studyskills/lecture-1-learning-styles.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec2",
               "title": "Lecture 2 – Goals",
               "bank": "banks/studyskills/lecture-2-goals-remake.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec3",
               "title": "Lecture 3 – Time Management",
               "bank": "banks/studyskills/lecture-3-time-management.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec4",
               "title": "Lecture 4 – Writing and Presentation",
               "bank": "banks/studyskills/lecture-4-writing-presentation-remake.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT1 & ESE"
             },
             {
               "id": "lec5",
               "title": "Lecture 5 – Teamwork and Small Group Learning",
               "bank": "banks/studyskills/lecture-5-teamwork-and-small-group-learning.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec6",
               "title": "Lecture 6 – Adult and Independent Learning",
               "bank": "banks/studyskills/lecture-6-adult-independent-learning.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec7",
               "title": "Lecture 7 – Tips for Good Study Habits",
               "bank": "banks/studyskills/lecture-7-tips-for-studying.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec8",
               "title": "Lecture 8 – Effective Note-Taking Strategies",
               "bank": "banks/studyskills/lecture-8-note-taking-strategies.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec9",
               "title": "Lecture 9 – Boosting Memory and Increasing Concentration",
               "bank": "banks/studyskills/lecture-9-memory-concentration.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
             },
             {
               "id": "lec10",
               "title": "Lecture 10 – Strengthening Comprehension",
               "bank": "banks/studyskills/lecture-10-comprehension.json",
               "status": "ready",
-              "draft": false
-            },
-            {
-              "id": "lec11",
-              "title": "Lecture 11 – Test Preparation and Taking Skills",
-              "bank": "banks/studyskills/lecture-11-test-prep.json",
-              "status": "ready",
-              "draft": false
-            },
-            {
-              "id": "lec12",
-              "title": "Lecture 12 – Using Technology in Health Professions Education",
-              "bank": "banks/studyskills/lecture-12-tech-health.json",
-              "status": "ready",
-              "draft": false
-            },
-            {
-              "id": "lec13",
-              "title": "Lecture 13 – Medical Student Assessment",
-              "bank": "banks/studyskills/lecture-13-medical-student-assessment.json",
-              "status": "ready",
-              "draft": false
-            },
-            {
-              "id": "lec14",
-              "title": "Lecture 14 – Critical Thinking",
-              "bank": "banks/studyskills/lecture-14-critical-thinking.json",
-              "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
             },
             {
               "id": "mixed-studyskills-lec5-10",
               "title": "Mixed Study Skills – Lectures 5 to 10",
               "bank": "banks/studyskills/mixed-5-10.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec11",
+              "title": "Lecture 11 – Test Preparation and Taking Skills",
+              "bank": "banks/studyskills/lecture-11-test-prep.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "lec12",
+              "title": "Lecture 12 – Using Technology in Health Professions Education",
+              "bank": "banks/studyskills/lecture-12-tech-health.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "lec13",
+              "title": "Lecture 13 – Medical Student Assessment",
+              "bank": "banks/studyskills/lecture-13-medical-student-assessment.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "lec14",
+              "title": "Lecture 14 – Critical Thinking",
+              "bank": "banks/studyskills/lecture-14-critical-thinking.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
             }
           ],
           "week": "Week 16-18"
@@ -601,84 +672,96 @@
               "title": "Lectures 1–4",
               "bank": "banks/iths/finals/lectures-1-4.json",
               "status": "ready",
-              "draft": false
+              "draft": false,
+              "group": "PT & ESE"
             },
             {
               "id": "lec5",
               "title": "Lecture 5 – Advanced Features of MS Word",
               "bank": "banks/iths/finals/lecture-05-advanced-features-of-ms-word.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec6",
               "title": "Lecture 6 – Working with Objects in MS-Word",
               "bank": "banks/iths/finals/lecture-06-working-with-objects-in-ms-word.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec7",
               "title": "Lecture 7 – Introduction to MS-PowerPoint",
               "bank": "banks/iths/finals/lecture-07-introduction-to-ms-powerpoint.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec8",
               "title": "Lecture 8 – Advanced Features of PowerPoint",
               "bank": "banks/iths/finals/lecture-08-advanced-features-of-powerpoint.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec9",
               "title": "Lecture 9 – Introduction to MS-Excel",
               "bank": "banks/iths/finals/lecture-09-introduction-to-ms-excel.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec10",
               "title": "Lecture 10 – Advanced Features of MS Excel",
               "bank": "banks/iths/finals/lecture-10-advanced-features-of-ms-excel.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec11",
               "title": "Lecture 11 – Advance Features of MS-Excel",
               "bank": "banks/iths/finals/lecture-11-advance-features-of-ms-excel.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec12",
               "title": "Lecture 12 – Introduction to SDL (Saudi Digital Library)",
               "bank": "banks/iths/finals/lecture-12-introduction-to-sdl.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec13",
               "title": "Lecture 13 – Internet Search",
               "bank": "banks/iths/finals/lecture-13-internet-search.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec13a",
               "title": "Lecture 13 – Medical Student Assessment",
               "bank": "banks/iths/finals/lecture-13-medical-student-assessment.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             },
             {
               "id": "lec14",
               "title": "Lecture 14 – Introduction to Integrated Scientific Drawing Software (ChemDraw)",
               "bank": "banks/iths/finals/lecture-14-chemdraw.json",
               "status": "ready",
-              "draft": true
+              "draft": true,
+              "group": "ESE"
             }
           ]
         }

@@ -1,5 +1,5 @@
 /* Medical Physics Practical — one section per device/practical.
- * The bank lists "lessons" [{id, num, title, formulas:[generator keys], devices:[{title, src, view}]}]
+ * The bank lists "lessons" [{id, num, label?, title, badges?, formulas:[generator keys], devices:[{title, src, view}]}]
  * and cards grouped by lesson id ({group}). The sets screen shows a tile per practical; a tile opens
  * its section: 1 · Questions (bank cards), 2 · Formulas (typed formula answers + random calculations),
  * 3 · Practical (the virtual device from practicals/<device>/, opened in embed mode). */
@@ -9,7 +9,9 @@
   const matId = () => (window.__activeMaterial && window.__activeMaterial.id) || '';
   function heading(host, text) { const h = document.createElement('div'); h.className = 'section-h'; h.textContent = text; host.appendChild(h); }
   function grid(host) { const g = document.createElement('div'); g.className = 'grid'; host.appendChild(g); return g; }
-  function lessonLabel(L) { return (L.num ? 'Practical ' + L.num + ' · ' : '') + L.title; }
+  function lessonLabel(L) { return (L.label ? L.label + ' · ' : L.num ? 'Practical ' + L.num + ' · ' : '') + L.title; }
+  // lesson "badges": [{text, tip, tone}] (e.g. OSPE) show on its tile and on its virtual device cards
+  function badgesHTML(list) { const B = window.StudyBadges; if (!B || !Array.isArray(list) || !list.length) return ''; const h = list.map(b => B.html(b)).join(''); return h ? '<div class="card-badges">' + h + '</div>' : ''; }
 
   function render(host, ctx) {
     const lessons = ctx.lessons || [];
@@ -42,7 +44,7 @@
       heading(host, n + ' · Practical'); const g = grid(host);
       L.devices.forEach((d, i) => {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'card device-card'; b.dataset.card = 'device-' + L.id + '-' + i;
-        b.innerHTML = '<div class="card-top"><span class="form-letter">' + esc(d.title) + '</span></div><div class="card-sub">Virtual device · take the readings and fill the table</div>';
+        b.innerHTML = '<div class="card-top"><span class="form-letter">' + esc(d.title) + '</span></div>' + badgesHTML(L.badges) + '<div class="card-sub">Virtual device · take the readings and fill the table</div>';
         b.addEventListener('click', () => openDevice(L, d));
         g.appendChild(b);
       });
@@ -58,7 +60,7 @@
       if ((L.formulas || []).length) parts.push('calculations'); if ((L.devices || []).length) parts.push((L.devices.length > 1 ? L.devices.length + ' devices' : 'virtual device'));
       let done = 0; try { done = pool.length - ctx.remainingOf(pool).length; } catch (e) {}
       const b = document.createElement('button'); b.type = 'button'; b.className = 'card lesson-card'; b.dataset.card = 'lesson:' + L.id;
-      b.innerHTML = '<div class="card-top"><span class="form-letter">' + esc(L.num ? 'Practical ' + L.num : 'General') + '</span></div>' +
+      b.innerHTML = '<div class="card-top"><span class="form-letter">' + esc(L.label || (L.num ? 'Practical ' + L.num : 'General')) + '</span></div>' + badgesHTML(L.badges) +
         '<div class="lesson-name">' + esc(L.title) + '</div><div class="card-sub">' + esc(parts.join(' · ')) + '</div>' +
         (pool.length ? '<div class="card-stats"><div class="card-pct">' + (pool.length - done) + ' left</div><div class="card-meta">' + done + ' solved / ' + pool.length + '</div></div>' : '');
       b.addEventListener('click', () => { open = L.id; openMat = matId(); window.StudyQuiz.renderSets(); window.scrollTo(0, 0); });
