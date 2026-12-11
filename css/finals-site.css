@@ -54,7 +54,10 @@ html.finals-basic *,html.finals-basic *::before,html.finals-basic *::after{anima
 html.finals-basic .float-bit{animation:floatBloom var(--dur,1200ms) linear forwards!important;filter:none!important}
 html.finals-basic :is(#fxCanvas,#finalsFx,#finalsGlass,#finalsGridGlow,.friend-cursor-aura,#cursor,.brushCursor){display:none!important}
 html.finals-basic body{background:var(--bg,#0b0f14)!important}
-html.finals-basic :is(.portal-card,#materialCards .portal-card,.modal-card,.chat-dock,.timer-dock,.finals-upd-card,.study-confirm-card){background:var(--col-bg-card,#121820)!important;border-color:rgba(var(--accent-0-rgb),.35)!important}
+html.finals-basic :is(.modal-card,.chat-dock,.timer-dock,.finals-upd-card,.study-confirm-card){background:var(--col-bg-card,#121820)!important;border-color:rgba(var(--accent-0-rgb),.35)!important}
+/* cards sit a little see-through on the page colour (no blur, so it stays light) */
+html.finals-basic :is(.portal-card,#materialCards .portal-card){background:rgba(18,24,32,.74)!important;border-color:rgba(var(--accent-0-rgb),.35)!important}
+html.finals-basic .finals-q .card:is(:hover,:focus-visible){box-shadow:none!important;transform:none}
 html.finals-basic #materialCards .portal-card.finals-dim{border-color:rgba(148,163,184,.25)!important}
 html.finals-basic .portal-card:hover:not(.locked){transform:none}
 html.finals-basic .portal-card:focus-visible{outline:2px solid var(--accent-0)}

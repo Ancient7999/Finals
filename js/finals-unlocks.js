@@ -316,7 +316,11 @@
 
   /* the unlock pop-up: Finals's achievement pop-up, in the accent colour */
   var queue = [], showing = false, UNLOCK_POPUP_MS = 13500;
-  function popup(u) { queue.push(u); if (!showing) next(); }
+  function popup(u) {
+    // Settings → Timer box → Hide achievement notifications (on by default): the unlock is already saved, only the pop-up is skipped
+    if (global.FinalsPrefs && typeof FinalsPrefs.hideAchievements === 'function' && FinalsPrefs.hideAchievements()) return;
+    queue.push(u); if (!showing) next();
+  }
   function next() {
     var u = queue.shift(); if (!u) { showing = false; return; }
     showing = true;

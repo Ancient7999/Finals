@@ -6,6 +6,17 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.71',
+      date: '11/12/2026',
+      changes: [
+        'Changed the default theme to Basic theme with a sky blue accent.',
+        'Changed Basic theme cards to be slightly transparent.',
+        'Changed the Pomodoro timer, quotes, emojis and Timer box to be hidden by default.',
+        'Added a Hide achievement notifications setting, on by default.',
+        'Marked the English Speaking Test as finished.'
+      ]
+    },
+    {
       version: '0.7',
       date: '11/12/2026',
       changes: [

@@ -168,19 +168,24 @@
     { id: 'finalsPomoOff', key: 'finals_pomo_disabled', cls: 'finals-pomo-off' },
     { id: 'finalsHideQuotes', key: 'finals_hide_quotes', cls: 'finals-hide-quotes' },
     { id: 'finalsHideEmojis', key: 'finals_hide_emojis', cls: 'finals-hide-emojis' },
-    { id: 'finalsHideDock', key: 'finals_hide_dock', cls: 'finals-hide-dock' }
+    { id: 'finalsHideDock', key: 'finals_hide_dock', cls: 'finals-hide-dock' },
+    { id: 'finalsHideAchievements', key: 'finals_hide_achievements', cls: 'finals-hide-achievements' }
   ];
   function get(k) { try { return localStorage.getItem(k) === '1'; } catch (e) { return false; } }
+  /* Timer box switches and the Basic theme are ON until the user turns them off: no saved value means on, and
+     an explicit '0' (switch turned off) is kept across reloads. */
+  function pref(k) { try { return localStorage.getItem(k) !== '0'; } catch (e) { return true; } }
   function set(k, on) { try { localStorage.setItem(k, on ? '1' : '0'); } catch (e) {} }
   var root = document.documentElement;
   /* Drop the leftover timed-lock flag. Settings → Accent Color has Lock accent and (once the 🔒 emoji is
      unlocked) Lock emoji, saved as finals_mood_lock: it keeps the chosen emoji through automatic changes. */
   try { localStorage.removeItem('finals_mood_lock_until'); } catch (e) {}
-  PREFS.forEach(function (p) { root.classList.toggle(p.cls, get(p.key)); });
+  PREFS.forEach(function (p) { root.classList.toggle(p.cls, pref(p.key)); });
   try { root.classList.toggle('finals-accent-locked', get('finals_accent_lock')); } catch (e) {}
-  global.FinalsPrefs = { muted: function () { return false; }, disabled: function () { return get('finals_pomo_disabled'); },
+  global.FinalsPrefs = { muted: function () { return false; }, disabled: function () { return pref('finals_pomo_disabled'); },
+    hideAchievements: function () { return pref('finals_hide_achievements'); },
     // no automatic mood colours while the timer is off or the Timer box is hidden
-    moodFrozen: function () { return get('finals_pomo_disabled') || get('finals_hide_dock'); },
+    moodFrozen: function () { return pref('finals_pomo_disabled') || pref('finals_hide_dock'); },
     moodLocked: function () { return get('finals_mood_lock'); },
     accentLocked: function () { return get('finals_accent_lock'); } };
   try { var gotU = JSON.parse(localStorage.getItem('finals_emoji_unlocked_v1') || '{}') || {};
@@ -189,10 +194,10 @@
     var lk = JSON.parse(localStorage.getItem('finals_look_v1') || '{}') || {};
     if (gotU['look:a'] && (lk.fx || lk.e) && !root.classList.contains('finals-basic')) root.classList.add('finals-fx');
     if (gotU['look:b'] && lk.mc && lk.mc.on) root.classList.add('finals-mc', 'finals-mc-' + (lk.mc.mode || 'gradient')); } catch (e) {}
-  /* Basic theme (Settings → Theme, saved as finals_basic_theme; off by default): a plainer, lighter page. The accent
+  /* Basic theme (Settings → Theme, saved as finals_basic_theme; on by default, '0' once turned off): a plainer, lighter page. The accent
      colour still works; the custom cursor and the heavy effects are off while it is on (css/finals-site.css). */
   var BASIC = 'finals_basic_theme';
-  function basicOn() { try { return global.localStorage.getItem(BASIC) === '1'; } catch (e) { return false; } }
+  function basicOn() { try { return global.localStorage.getItem(BASIC) !== '0'; } catch (e) { return true; } }
   function cursorPref() { try { var c = global.localStorage.getItem('finals_custom_cursor'); return !(c === '0' || c === 'false' || c === 'off'); } catch (e) { return true; } }
   function applyBasic() {
     var on = basicOn();
@@ -245,7 +250,7 @@
   /* quiz order switches in Settings mirror the Quiz settings panel above the banks */
   var MIRROR = {};
   function sync() {
-    PREFS.forEach(function (p) { var el = document.getElementById(p.id); if (el) el.checked = get(p.key); });
+    PREFS.forEach(function (p) { var el = document.getElementById(p.id); if (el) el.checked = pref(p.key); });
     Object.keys(MIRROR).forEach(function (m) { var a = document.getElementById(m), b = document.getElementById(MIRROR[m]); if (a && b) a.checked = b.checked; });
   }
   document.addEventListener('change', function (e) {
@@ -273,6 +278,6 @@
   };
   global.addEventListener('load', function () {
     sync();
-    if (get('finals_pomo_disabled') && typeof global.setPomodoroEnabled === 'function') global.setPomodoroEnabled(false);
+    if (pref('finals_pomo_disabled') && typeof global.setPomodoroEnabled === 'function') global.setPomodoroEnabled(false);
   });
 })(window);

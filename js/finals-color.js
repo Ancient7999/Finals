@@ -7,7 +7,8 @@
   var root = document.documentElement, KEY = 'finals_color_owner', busy = false, last = '', ready = false;
   var MOOD_VARS = ['--cyan', '--cyan-bright', '--teal', '--gold', '--accent', '--border', '--mood-glow', '--bg-glow', '--bg', '--bg2'];
   function accentLocked() { try { return localStorage.getItem('finals_accent_lock') === '1'; } catch (e) { return false; } }
-  function owner() { try { return localStorage.getItem(KEY) || 'mood'; } catch (e) { return 'mood'; } }
+  /* a fresh visit starts with the default accent (Sky); the mood only takes the colour over once an emoji is chosen */
+  function owner() { try { return localStorage.getItem(KEY) || 'accent'; } catch (e) { return 'accent'; } }
   function setOwner(o) { try { localStorage.setItem(KEY, o); } catch (e) {} root.setAttribute('data-color-owner', o); }
   function cs(v) { return getComputedStyle(root).getPropertyValue(v).trim(); }
   function hex(c) {

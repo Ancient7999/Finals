@@ -3,6 +3,7 @@ html.finals-hide-dock #timerDock{display:none!important}
 html.finals-hide-quotes #globalTimerMode,html.finals-hide-quotes #globalTimerAuthor{display:none!important}
 html.finals-hide-emojis #liveMoodBtn,html.finals-hide-emojis #moodTray{display:none!important}
 html.finals-pomo-off #globalTimerDisplay{display:none!important}
+html.finals-hide-achievements :is(#achievement-popup,#finals-unlock-popup){display:none!important}
 #portalView .online-panel,#portalView .portal-tabs,#portalView #materialsLabel{display:none!important}
 .finals-menu-link{display:inline-block;margin:0 0 14px;font-size:.85rem;color:var(--cyan-bright,#67e8f9);text-decoration:none}
 .finals-menu-link:hover{text-decoration:underline}

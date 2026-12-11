@@ -4,6 +4,7 @@
  * Testing: quiz.html?examNow=2026-12-13T09:30:00%2B03:00 pretends it is that moment. */
 (function () {
   const EXAMS = [
+    { mat: 'speaking-test-finals', title: 'English Speaking Test', start: '2026-12-06T13:00:00+03:00', end: '2026-12-06T16:00:00+03:00' },
     { mat: 'medphys-practical-finals', title: 'Medical Physics Practical Exam', start: '2026-12-13T09:00:00+03:00', end: '2026-12-13T10:00:00+03:00', place: 'Lab No. 619' },
     { mat: 'iths-finals', title: 'ITHS Practical Exam', start: '2026-12-14T09:00:00+03:00', end: '2026-12-14T10:00:00+03:00', place: 'Lab No. 108' },
     { mat: 'medphys-practical-finals', title: 'Medical Physics (OSPE)', start: '2026-12-15T12:15:00+03:00', end: '2026-12-15T13:00:00+03:00' },
