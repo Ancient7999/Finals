@@ -2787,7 +2787,7 @@
     "id": "FN-MP4-032",
     "type": "mcq",
     "cat": "Chapter 4: Doppler Effect",
-    "q": "A stationary source emits sound at frequency f. An observer moves toward the source with speed v_D. If v is the speed of sound, which formula gives the observed frequency?",
+    "q": "A stationary source emits sound at frequency f. An observer moves toward the source with speed \\(v_{D}\\). If v is the speed of sound, which formula gives the observed frequency?",
     "options": [
      "f' = f × (v / (v - \\(v_D\\)))",
      "f' = f × ((v + \\(v_D\\)) / v)",
@@ -2842,14 +2842,14 @@
      "chapter": "ch4",
      "key": "mach",
      "worked": {
-      "equation": "Ma = v_S / v",
-      "rearranged": "v_S = Ma × v",
+      "equation": "Ma = \\(v_{S}\\) / v",
+      "rearranged": "\\(v_{S}\\) = Ma × v",
       "givens": [
        "Ma = 2.3",
        "v = 340 m/s"
       ],
-      "substitution": "v_S = 2.3 × 340 m/s",
-      "result": "v_S = 782 m/s"
+      "substitution": "\\(v_{S}\\) = 2.3 × 340 m/s",
+      "result": "\\(v_{S}\\) = 782 m/s"
      }
     }
    },
@@ -2982,13 +2982,13 @@
      "chapter": "ch4",
      "key": "tempConvert",
      "worked": {
-      "equation": "T_F = (9/5) T_C + 32",
+      "equation": "\\(T_{F}\\) = (9/5) \\(T_{C}\\) + 32",
       "rearranged": "",
       "givens": [
-       "T_C = 39 °C"
+       "\\(T_{C}\\) = 39 °C"
       ],
-      "substitution": "T_F = (9/5) × 39 + 32 = 70.2 + 32",
-      "result": "T_F = 102.2 °F"
+      "substitution": "\\(T_{F}\\) = (9/5) × 39 + 32 = 70.2 + 32",
+      "result": "\\(T_{F}\\) = 102.2 °F"
      }
     }
    },
@@ -3009,13 +3009,13 @@
      "chapter": "ch4",
      "key": "tempConvert",
      "worked": {
-      "equation": "T_K = T_C + 273",
+      "equation": "\\(T_{K}\\) = \\(T_{C}\\) + 273",
       "rearranged": "",
       "givens": [
-       "T_C = 15 °C"
+       "\\(T_{C}\\) = 15 °C"
       ],
-      "substitution": "T_K = 15 + 273",
-      "result": "T_K = 288 K"
+      "substitution": "\\(T_{K}\\) = 15 + 273",
+      "result": "\\(T_{K}\\) = 288 K"
      }
     }
    },
@@ -3036,13 +3036,13 @@
      "chapter": "ch4",
      "key": "tempConvert",
      "worked": {
-      "equation": "T_K = T_C + 273",
-      "rearranged": "T_C = T_K − 273",
+      "equation": "\\(T_{K}\\) = \\(T_{C}\\) + 273",
+      "rearranged": "\\(T_{C}\\) = \\(T_{K}\\) − 273",
       "givens": [
-       "T_K = 300 K"
+       "\\(T_{K}\\) = 300 K"
       ],
-      "substitution": "T_C = 300 − 273",
-      "result": "T_C = 27 °C"
+      "substitution": "\\(T_{C}\\) = 300 − 273",
+      "result": "\\(T_{C}\\) = 27 °C"
      }
     }
    },
@@ -3077,13 +3077,13 @@
      "chapter": "ch4",
      "key": "tempConvert",
      "worked": {
-      "equation": "T_F = (9/5) T_C + 32",
+      "equation": "\\(T_{F}\\) = (9/5) \\(T_{C}\\) + 32",
       "rearranged": "",
       "givens": [
-       "T_C = 37 °C"
+       "\\(T_{C}\\) = 37 °C"
       ],
-      "substitution": "T_F = (9/5) × 37 + 32 = 66.6 + 32",
-      "result": "T_F = 98.6 °F"
+      "substitution": "\\(T_{F}\\) = (9/5) × 37 + 32 = 66.6 + 32",
+      "result": "\\(T_{F}\\) = 98.6 °F"
      }
     }
    },
@@ -3698,13 +3698,13 @@
      "chapter": "ch4",
      "key": "tempConvert",
      "worked": {
-      "equation": "T_F = (9/5) T_C + 32",
+      "equation": "\\(T_{F}\\) = (9/5) \\(T_{C}\\) + 32",
       "rearranged": "",
       "givens": [
-       "T_C = 35 °C"
+       "\\(T_{C}\\) = 35 °C"
       ],
-      "substitution": "T_F = (9/5) × 35 + 32 = 63 + 32",
-      "result": "T_F = 95 °F"
+      "substitution": "\\(T_{F}\\) = (9/5) × 35 + 32 = 63 + 32",
+      "result": "\\(T_{F}\\) = 95 °F"
      }
     }
    },

@@ -10,18 +10,7 @@ Foundational **hydrostatics**: fluids that are not flowing. Density describes ho
 
 ### Topics map
 
-| Topic | Core idea |
-|-------|-----------|
-| Fluids | Flow; continuously deform under shear |
-| Density ρ | m / V |
-| Specific gravity | ρ / ρ_water, no units |
-| Pressure | F/A; at depth P = ρgh |
-| Atmospheric pressure | ≈ 1.013 × 10⁵ Pa |
-| Barometer | Torricelli; 76 cm Hg |
-| Manometer | U-tube; P_abs = P_atm + ρgΔh |
-| Absolute vs gauge | P_abs = P_atm + P_gauge |
-| Pascal | Confined fluid transmits ΔP equally |
-| Buoyancy | F_B = weight of fluid displaced |
+<div class="md-html"><table><thead><tr><th>Topic</th><th>Core idea</th></tr></thead><tbody><tr><td>Fluids</td><td>Flow; continuously deform under shear</td></tr><tr><td>Density ρ</td><td>m / V</td></tr><tr><td>Specific gravity</td><td>ρ / ρ<sub>water</sub>, no units</td></tr><tr><td>Pressure</td><td>F/A; at depth P = ρgh</td></tr><tr><td>Atmospheric pressure</td><td>≈ 1.013 × 10⁵ Pa</td></tr><tr><td>Barometer</td><td>Torricelli; 76 cm Hg</td></tr><tr><td>Manometer</td><td>U-tube; P<sub>abs</sub> = P<sub>atm</sub> + ρgΔh</td></tr><tr><td>Absolute vs gauge</td><td>P<sub>abs</sub> = P<sub>atm</sub> + P<sub>gauge</sub></td></tr><tr><td>Pascal</td><td>Confined fluid transmits ΔP equally</td></tr><tr><td>Buoyancy</td><td>F<sub>B</sub> = weight of fluid displaced</td></tr></tbody></table></div>
 
 **Study tip:** Formulas are simple — connect each one to the **picture**: a column of fluid, a U-tube, pistons or a submerged object.
 
@@ -57,14 +46,9 @@ Given m = 2.7 kg, V = 1 × 10⁻³ m³
 
 ### Specific gravity
 
-```
-Specific gravity = ρ_substance / ρ_water
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="Specific gravity = ρ_{substance} / ρ_{water}">Specific gravity <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">ρ<sub>substance</sub></span><span class="fx-den">ρ<sub>water</sub></span></span></span></div></div>
 
-```example
-Given ρ_substance = 2700 kg/m³, ρ_water = 1000 kg/m³
-SG = 2700 / 1000 = 2.7, no units
-```
+<div class="fx-example"><span class="fx-example-head">Example</span><span class="fx-ex-line">Given ρ<sub>substance</sub> = 2700 kg/m³, ρ<sub>water</sub> = 1000 kg/m³</span><span class="fx-ex-line">SG = 2700 / 1000 = 2.7, no units</span></div>
 
 **How specific gravity is made:** divide the substance’s density by water’s density. Both have the same units, so they cancel — SG is a pure number. Water: ρ = 1000 kg/m³ = 1 g/cm³ → SG = 1 by definition. SG = 2 means “twice as dense as water.”
 
@@ -132,11 +116,9 @@ Here P often means the **gauge** contribution from the liquid column; see absolu
 
 ### Gauge pressure at depth
 
-```
-P_G = ρ g h
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="P_{G} = ρ g h"><i>P</i><sub><i>G</i></sub> <span class="fx-op">=</span> ρ <i>g</i> <i>h</i></span></div></div>
 
-**How gauge pressure at depth is made:** this is the same ρgh product, but named P_G to stress that it is the *extra* pressure from the liquid column alone — relative to the atmosphere at the free surface, not including atmospheric pressure. ρ, g, and h mean the same as above.
+<div class="md-html"><p><strong>How gauge pressure at depth is made:</strong> this is the same ρgh product, but named P<sub>G</sub> to stress that it is the <em>extra</em> pressure from the liquid column alone — relative to the atmosphere at the free surface, not including atmospheric pressure. ρ, g, and h mean the same as above.</p></div>
 
 ### Worked examples
 
@@ -144,13 +126,13 @@ P_G = ρ g h
 P = 1.05 × 10⁵ Pa on a table 1.5 m × 2 m → A = 3 m² → F = PA = 3.15 × 10⁵ N.
 
 **Diver depth from gauge**  
-P_G = 1.96 × 10⁵ Pa; fresh water ρ = 1000 kg/m³.  
-h = P_G/(ρg) = 1.96×10⁵/(1000×9.8) = 20.0 m.
+<div class="md-html"><p>P<sub>G</sub> = 1.96 × 10⁵ Pa; fresh water ρ = 1000 kg/m³.  </p></div>
+<div class="md-html"><p>h = P<sub>G</sub>/(ρg) = 1.96×10⁵/(1000×9.8) = 20.0 m.</p></div>
 
 **Ocean at 800 m**  
-ρ = 1000 kg/m³; h = 800 m; P_atm = 1.013 × 10⁵ Pa.  
-P_G = ρgh = 1000×9.8×800 = 7.84 × 10⁶ Pa.  
-P_abs = P_atm + P_G = 1.013×10⁵ + 7.84×10⁶ ≈ 7.94 × 10⁶ Pa.
+<div class="md-html"><p>ρ = 1000 kg/m³; h = 800 m; P<sub>atm</sub> = 1.013 × 10⁵ Pa.  </p></div>
+<div class="md-html"><p>P<sub>G</sub> = ρgh = 1000×9.8×800 = 7.84 × 10⁶ Pa.  </p></div>
+<div class="md-html"><p>P<sub>abs</sub> = P<sub>atm</sub> + P<sub>G</sub> = 1.013×10⁵ + 7.84×10⁶ ≈ 7.94 × 10⁶ Pa.</p></div>
 
 ---
 
@@ -187,9 +169,7 @@ Blood pressures in mmHg look "small" because mmHg is a large unit relative to th
 
 Any liquid can work, but denser liquids need shorter columns.
 
-```
-For water: h = P_atm / (ρ g) = (1.013×10⁵) / (1000 × 9.8) ≈ 10.33 m
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-title">For water</span><span class="fx-formula" data-fx="h = P_{atm} / (ρ g) = (1.013×10⁵) / (1000 × 9.8) ≈ 10.33 m"><i>h</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>P</i><sub>atm</sub></span><span class="fx-den">ρ <i>g</i></span></span> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">1.013×10⁵</span><span class="fx-den">(1000 × 9.8) ≈ 10.33 m</span></span></span></div></div>
 
 **How this height is made:** rearrange P = ρgh to h = P/(ρg). Plug in atmospheric pressure, water’s density, and g — that is how tall a water column must be to match 1 atm. A water barometer would be > 10 m tall. Mercury is about 13.6 times denser than water, so it needs only ~0.76 m.
 
@@ -208,37 +188,23 @@ For water: h = P_atm / (ρ g) = (1.013×10⁵) / (1000 × 9.8) ≈ 10.33 m
 
 At the same height in a continuous static fluid, pressures match. For the absolute pressure of the gas:
 
-```
-P_abs = P_atm + ρ g Δh
-P_gauge = ρ g Δh
-P_abs = P_atm + P_gauge
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="P_{abs} = P_{atm} + ρ g Δh"><i>P</i><sub>abs</sub> <span class="fx-op">=</span> <i>P</i><sub>atm</sub> + ρ <i>g</i> Δ<i>h</i></span></div><div class="fx-row"><span class="fx-formula" data-fx="P_{gauge} = ρ g Δh"><i>P</i><sub>gauge</sub> <span class="fx-op">=</span> ρ <i>g</i> Δ<i>h</i></span></div><div class="fx-row"><span class="fx-formula" data-fx="P_{abs} = P_{atm} + P_{gauge}"><i>P</i><sub>abs</sub> <span class="fx-op">=</span> <i>P</i><sub>atm</sub> + <i>P</i><sub>gauge</sub></span></div></div>
 
-```example
-Given P_atm = 1.013 × 10⁵ Pa, water Δh = 0.5 m
-P_gauge = 1000 × 9.8 × 0.5 = 4900 Pa
-P_abs = 101 300 + 4900 = 106 200 Pa ≈ 1.06 × 10⁵ Pa
-```
+<div class="fx-example"><span class="fx-example-head">Example</span><span class="fx-ex-line">Given P<sub>atm</sub> = 1.013 × 10⁵ Pa, water Δh = 0.5 m</span><span class="fx-ex-line">P<sub>gauge</sub> = 1000 × 9.8 × 0.5 = 4900 Pa</span><span class="fx-ex-line">P<sub>abs</sub> = 101 300 + 4900 = 106 200 Pa ≈ 1.06 × 10⁵ Pa</span></div>
 
 **How each variant is made:** keep them separate.
-- **P_gauge = ρ g Δh:** the manometer’s height difference Δh tells you how much the gas pressure exceeds, or falls short of, the open-limb atmosphere. Multiply density × g × that height difference.
-- **P_abs = P_atm + ρ g Δh:** absolute pressure of the gas is atmosphere plus that gauge contribution — you add the two because the open limb already sits at P_atm, and the liquid column accounts for the rest.
-- **P_abs = P_atm + P_gauge:** same idea without writing ρgΔh — absolute always means “atmosphere plus whatever the gauge reads.”
+<div class="md-html"><ul><li><strong>P<sub>gauge</sub> = ρ g Δh:</strong> the manometer’s height difference Δh tells you how much the gas pressure exceeds, or falls short of, the open-limb atmosphere. Multiply density × g × that height difference.</li><li><strong>P<sub>abs</sub> = P<sub>atm</sub> + ρ g Δh:</strong> absolute pressure of the gas is atmosphere plus that gauge contribution — you add the two because the open limb already sits at P<sub>atm</sub>, and the liquid column accounts for the rest.</li><li><strong>P<sub>abs</sub> = P<sub>atm</sub> + P<sub>gauge</sub>:</strong> same idea without writing ρgΔh — absolute always means “atmosphere plus whatever the gauge reads.”</li></ul></div>
 
-| Term | Meaning |
-|------|---------|
-| **Gauge pressure** | Extra pressure from the fluid column / relative to atmosphere |
-| **Absolute pressure** | Includes atmospheric pressure |
-| If P_gauge = 0 | P_abs = P_atm |
+<div class="md-html"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Gauge pressure</strong></td><td>Extra pressure from the fluid column / relative to atmosphere</td></tr><tr><td><strong>Absolute pressure</strong></td><td>Includes atmospheric pressure</td></tr><tr><td>If P<sub>gauge</sub> = 0</td><td>P<sub>abs</sub> = P<sub>atm</sub></td></tr></tbody></table></div>
 
 ### Worked examples
 
 **Lake absolute pressure**  
-h = 20 m; ρ = 1000; g = 9.8; P_atm = 1.013×10⁵ Pa.  
-P_G = 1.96×10⁵ Pa; P_abs = 2.973×10⁵ Pa.
+<div class="md-html"><p>h = 20 m; ρ = 1000; g = 9.8; P<sub>atm</sub> = 1.013×10⁵ Pa.  </p></div>
+<div class="md-html"><p>P<sub>G</sub> = 1.96×10⁵ Pa; P<sub>abs</sub> = 2.973×10⁵ Pa.</p></div>
 
 **Seawater 250 m**  
-ρ = 1025 kg/m³ → P_G ≈ 2.51×10⁶ Pa; P_abs ≈ 2.61×10⁶ Pa.
+<div class="md-html"><p>ρ = 1025 kg/m³ → P<sub>G</sub> ≈ 2.51×10⁶ Pa; P<sub>abs</sub> ≈ 2.61×10⁶ Pa.</p></div>
 
 ---
 
@@ -248,10 +214,7 @@ P_G = 1.96×10⁵ Pa; P_abs = 2.973×10⁵ Pa.
 
 If an external pressure is applied to a **confined** fluid, the pressure at **every point** in the fluid increases by that amount.
 
-```
-P_in = P_out
-Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="P_{in} = P_{out}"><i>P</i><sub>in</sub> <span class="fx-op">=</span> <i>P</i><sub>out</sub></span></div><div class="fx-row"><span class="fx-formula" data-fx="Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ"><span class="fx-frac"><span class="fx-num"><i>F</i>ᵢₙ</span><span class="fx-den"><i>A</i>ᵢₙ</span></span> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>F</i>ₒᵤₜ</span><span class="fx-den"><i>A</i>ₒᵤₜ</span></span></span></div></div>
 
 ```example
 Given Fᵢₙ = 100 N, Aᵢₙ = 0.01 m², Aₒᵤₜ = 0.5 m²
@@ -259,8 +222,7 @@ Fₒᵤₜ = Fᵢₙ × Aₒᵤₜ / Aᵢₙ = 100 × 0.5 / 0.01 = 5000 N
 ```
 
 **How each Pascal form is made:**
-- **P_in = P_out:** a confined fluid transmits an applied pressure change equally, so pressure at the input piston equals pressure at the output piston.
-- **Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ:** write each pressure as force ÷ area. Same P on both sides means the forces scale with their areas. Small force on a small piston → same pressure → large force on a large piston.
+<div class="md-html"><ul><li><strong>P<sub>in</sub> = P<sub>out</sub>:</strong> a confined fluid transmits an applied pressure change equally, so pressure at the input piston equals pressure at the output piston.</li><li><strong>Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ:</strong> write each pressure as force ÷ area. Same P on both sides means the forces scale with their areas. Small force on a small piston → same pressure → large force on a large piston.</li></ul></div>
 
 ### Applications
 
@@ -291,53 +253,37 @@ Aᵢₙ = 0.025 m²; Aₒᵤₜ = 1.5 m²; Fᵢₙ = 200 N → Fₒᵤₜ = 12,0
 
 ### Why buoyancy exists
 
-A submerged object feels higher pressure on its **bottom** than on its **top**, because pressure increases with depth. Net force is **upward** — the **buoyant force** F_B.
+<div class="md-html"><p>A submerged object feels higher pressure on its <strong>bottom</strong> than on its <strong>top</strong>, because pressure increases with depth. Net force is <strong>upward</strong> — the <strong>buoyant force</strong> F<sub>B</sub>.</p></div>
 
 ### Archimedes' principle
 
-```
-F_B = weight of the fluid displaced by the object
-F_B = m_fluid g = ρ_fluid × V_displaced × g
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="F_{B} = weight of the fluid displaced by the object"><i>F</i><sub><i>B</i></sub> <span class="fx-op">=</span> weight of the fluid displaced by the object</span><span class="fx-legend"><span class="fx-chip"><span class="fx-chip-sym"><i>F</i><sub><i>B</i></sub></span> m<sub>fluid</sub> g = ρ<sub>fluid</sub> × V<sub>displaced</sub> × g</span></span></div></div>
 
-```example
-Given V_displaced = 2 × 10⁻³ m³ of water, ρ_fluid = 1000 kg/m³
-F_B = 1000 × 2 × 10⁻³ × 9.8 = 19.6 N
-```
+<div class="fx-example"><span class="fx-example-head">Example</span><span class="fx-ex-line">Given V<sub>displaced</sub> = 2 × 10⁻³ m³ of water, ρ<sub>fluid</sub> = 1000 kg/m³</span><span class="fx-ex-line">F<sub>B</sub> = 1000 × 2 × 10⁻³ × 9.8 = 19.6 N</span></div>
 
 **How buoyancy is assembled:**
-- Words first: buoyant force equals the **weight of the fluid displaced**, not the weight of the object.
-- Weight is mass × g, so F_B = m_fluid g.
-- Mass of displaced fluid is density × displaced volume: m_fluid = ρ_fluid × V_displaced.
-- Combine: F_B = ρ_fluid × V_displaced × g.
+<div class="md-html"><ul><li>Words first: buoyant force equals the <strong>weight of the fluid displaced</strong>, not the weight of the object.</li><li>Weight is mass × g, so F<sub>B</sub> = m<sub>fluid</sub> g.</li><li>Mass of displaced fluid is density × displaced volume: m<sub>fluid</sub> = ρ<sub>fluid</sub> × V<sub>displaced</sub>.</li><li>Combine: F<sub>B</sub> = ρ<sub>fluid</sub> × V<sub>displaced</sub> × g.</li></ul></div>
 
 ### Apparent weight
 
-```
-Apparent weight = Actual weight − F_B
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="Apparent weight = Actual weight − F_{B}">Apparent weight <span class="fx-op">=</span> Actual weight − <i>F</i><sub><i>B</i></sub></span></div></div>
 
-```example
-Given actual weight 50 N, F_B = 19.6 N
-Apparent weight = 50 − 19.6 = 30.4 N
-```
+<div class="fx-example"><span class="fx-example-head">Example</span><span class="fx-ex-line">Given actual weight 50 N, F<sub>B</sub> = 19.6 N</span><span class="fx-ex-line">Apparent weight = 50 − 19.6 = 30.4 N</span></div>
 
-**How apparent weight is made:** actual weight pulls down; buoyant force pushes up. What a scale or your hand feels underwater is the difference: W − F_B. Subtracting F_B from weight is why submerged objects feel lighter.
+<div class="md-html"><p><strong>How apparent weight is made:</strong> actual weight pulls down; buoyant force pushes up. What a scale or your hand feels underwater is the difference: W − F<sub>B</sub>. Subtracting F<sub>B</sub> from weight is why submerged objects feel lighter.</p></div>
 
-- If F_B > weight → object rises or floats, displacing fluid until equilibrium.  
-- If F_B < weight → object sinks, but still feels lighter by F_B.  
-- If equal → neutrally buoyant.
+<div class="md-html"><ul><li>If F<sub>B</sub> &gt; weight → object rises or floats, displacing fluid until equilibrium.  </li><li>If F<sub>B</sub> &lt; weight → object sinks, but still feels lighter by F<sub>B</sub>.  </li><li>If equal → neutrally buoyant.</li></ul></div>
 
 ### Worked example
 
 Fully submerged box V = 0.40 m³ in fresh water ρ = 1000 kg/m³.  
-F_B = ρVg = 1000 × 0.40 × 9.8 = **3920 N**.
+<div class="md-html"><p>F<sub>B</sub> = ρVg = 1000 × 0.40 × 9.8 = <strong>3920 N</strong>.</p></div>
 
 ### Absolute pressure on a swimmer
 
-10 m below fresh water surface; P_atm = 1.013×10⁵ Pa.  
-P_G = ρgh = 1000×9.8×10 = 9.80×10⁴ Pa.  
-P_abs = P_atm + P_G ≈ 1.99×10⁵ Pa.
+<div class="md-html"><p>10 m below fresh water surface; P<sub>atm</sub> = 1.013×10⁵ Pa.  </p></div>
+<div class="md-html"><p>P<sub>G</sub> = ρgh = 1000×9.8×10 = 9.80×10⁴ Pa.  </p></div>
+<div class="md-html"><p>P<sub>abs</sub> = P<sub>atm</sub> + P<sub>G</sub> ≈ 1.99×10⁵ Pa.</p></div>
 
 ---
 
@@ -355,21 +301,7 @@ P_abs = P_atm + P_G ≈ 1.99×10⁵ Pa.
 
 ## 11. Formula sheet — Chapter 2
 
-```
-ρ = m / V                              ← mass ÷ volume
-SG = ρ / ρ_water                       ← density ÷ water’s density, a pure number
-P = F / A                              ← force ÷ area
-P_G at depth h = ρ g h                ← liquid-column gauge only
-ΔP = ρ g Δh                            ← pressure difference for height change Δh
-1 atm = 1.013 × 10⁵ Pa = 760 mmHg ≈ 760 torr
-≈ 1 mmHg ≈ 133.3 Pa
-P_abs = P_atm + P_gauge                ← absolute = atmosphere + gauge
-Manometer: P_abs = P_atm + ρ g Δh      ← open U-tube form of the same idea
-Pascal: Fᵢₙ/Aᵢₙ = Fₒᵤₜ/Aₒᵤₜ        ← equal pressures → forces scale with area
-F_B = ρ_fluid V_displaced g            ← weight of displaced fluid
-Apparent weight = W − F_B              ← true weight minus buoyancy
-Water barometer height ≈ 10.33 m; Hg ≈ 0.76 m
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="ρ = m / V">ρ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>m</i></span><span class="fx-den">V</span></span></span><span class="fx-note">mass ÷ volume</span></div><div class="fx-row"><span class="fx-formula" data-fx="SG = ρ / ρ_{water}"><i>SG</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">ρ</span><span class="fx-den">ρ<sub>water</sub></span></span></span><span class="fx-note">density ÷ water’s density, a pure number</span></div><div class="fx-row"><span class="fx-formula" data-fx="P = F / A"><i>P</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>F</i></span><span class="fx-den"><i>A</i></span></span></span><span class="fx-note">force ÷ area</span></div><div class="fx-row"><span class="fx-formula" data-fx="P_{G} at depth h = ρ g h"><i>P</i><sub><i>G</i></sub> at depth <i>h</i> <span class="fx-op">=</span> ρ <i>g</i> <i>h</i></span><span class="fx-note">liquid-column gauge only</span></div><div class="fx-row"><span class="fx-formula" data-fx="ΔP = ρ g Δh">Δ<i>P</i> <span class="fx-op">=</span> ρ <i>g</i> Δ<i>h</i></span><span class="fx-note">pressure difference for height change Δh</span></div><div class="fx-row"><span class="fx-formula" data-fx="1 atm = 1.013 × 10⁵ Pa = 760 mmHg ≈ 760 torr">1 atm <span class="fx-op">=</span> 1.013 × 10⁵ Pa <span class="fx-op">=</span> 760 mmHg ≈ 760 torr</span></div><div class="fx-row fx-text"><span class="fx-plain">≈ 1 mmHg ≈ 133.3 Pa</span></div><div class="fx-row"><span class="fx-formula" data-fx="P_{abs} = P_{atm} + P_{gauge}"><i>P</i><sub>abs</sub> <span class="fx-op">=</span> <i>P</i><sub>atm</sub> + <i>P</i><sub>gauge</sub></span><span class="fx-note">absolute = atmosphere + gauge</span></div><div class="fx-row"><span class="fx-title">Manometer</span><span class="fx-formula" data-fx="P_{abs} = P_{atm} + ρ g Δh"><i>P</i><sub>abs</sub> <span class="fx-op">=</span> <i>P</i><sub>atm</sub> + ρ <i>g</i> Δ<i>h</i></span><span class="fx-note">open U-tube form of the same idea</span></div><div class="fx-row"><span class="fx-title">Pascal</span><span class="fx-formula" data-fx="Fᵢₙ/Aᵢₙ = Fₒᵤₜ/Aₒᵤₜ"><i>F</i>ᵢₙ/<i>A</i>ᵢₙ <span class="fx-op">=</span> <i>F</i>ₒᵤₜ/<i>A</i>ₒᵤₜ</span><span class="fx-note">equal pressures → forces scale with area</span></div><div class="fx-row"><span class="fx-formula" data-fx="F_{B} = ρ_{fluid} V_{displaced} g"><i>F</i><sub><i>B</i></sub> <span class="fx-op">=</span> ρ<sub>fluid</sub> V<sub>displaced</sub> <i>g</i></span><span class="fx-note">weight of displaced fluid</span></div><div class="fx-row"><span class="fx-formula" data-fx="Apparent weight = W − F_{B}">Apparent weight <span class="fx-op">=</span> W − <i>F</i><sub><i>B</i></sub></span><span class="fx-note">true weight minus buoyancy</span></div><div class="fx-row fx-text"><span class="fx-plain">Water barometer height ≈ 10.33 m; Hg ≈ 0.76 m</span></div></div>
 
 ### Key Points to Remember
 - Pressure increases with depth.  

@@ -1700,7 +1700,24 @@ function stepFigureHTML(q, review){
     return '<div class="step-gallery n'+q.images.length+(review?' in-review':'')+'">'+q.images.map((im,k)=>'<figure class="step-figure gal"><img class="step-img step-zoomable" src="'+escapeHtml(im.src)+'" alt="'+escapeHtml(im.alt||q.alt||'')+'" draggable="false" tabindex="0" role="button" aria-label="Picture '+(k+1)+' of '+q.images.length+', open full size"></figure>').join('')+'</div>';
   }
   const cr=q.credit?('<figcaption class="label-credit step-credit">'+(q.creditUrl?'<a href="'+escapeHtml(q.creditUrl)+'" target="_blank" rel="noopener">'+escapeHtml(q.credit)+'</a>':escapeHtml(q.credit))+'</figcaption>'):'';
-  return '<figure class="step-figure'+(review?' in-review':'')+(q.imageSize==='large'?' large':'')+'"><img class="step-img" src="'+escapeHtml(q.image)+'" alt="'+escapeHtml(q.alt||'')+'" draggable="false">'+cr+'</figure>';
+  const tag=review?'':stepTagText(q);
+  const img='<img class="step-img" src="'+escapeHtml(q.image)+'" alt="'+escapeHtml(q.alt||'')+'" draggable="false">';
+  // a question with "imageLabel" (OSPE device name): the name sits top left inside the picture once step 1 is solved
+  const pic=(!review && q.__bone && q.__bone.imageLabel)?'<span class="step-frame">'+img+(tag?'<span class="step-img-tag">'+escapeHtml(tag)+'</span>':'')+'</span>':img;
+  return '<figure class="step-figure'+(review?' in-review':'')+(q.imageSize==='large'?' large':'')+'">'+pic+cr+'</figure>';
+}
+/* the label a stepped question shows inside its picture: set by "imageLabel" on the question, revealed when its first step is solved */
+function stepTagText(q){
+  const b=q && q.__bone;
+  if(!b || !b.imageLabel || !isStep(q)) return '';
+  const i=questions.indexOf(q); if(i<0) return '';
+  const first=i-q.__stepIdx;
+  return (first>=0 && isAnswered(answers[first], questions[first])) ? String(b.imageLabel) : '';
+}
+function revealStepTag(){
+  const q=questions[current], t=stepTagText(q); if(!t) return;
+  const fr=document.querySelector('#qText .step-frame');
+  if(fr && !fr.querySelector('.step-img-tag')){ const s=document.createElement('span'); s.className='step-img-tag'; s.textContent=t; fr.appendChild(s); }
 }
 /* a solved answer that the engine completed: the added word is highlighted */
 function saqDoneHTML(ans){
@@ -4043,6 +4060,7 @@ function selectAnswer(idx){
     return;
   }
   locked=true; answers[current]=idx; onQuestionSolved(q);
+  revealStepTag();
   document.querySelectorAll('#options .opt').forEach((o,i)=>{ o.disabled=true; if(i===idx) o.classList.add('correct'); });
   fb.className='feedback good'; fb.textContent=correctFeedbackText(q); renderMathIn(fb);
   renderStepRecap();

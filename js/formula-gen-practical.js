@@ -95,13 +95,6 @@
     const V = pick([2, 4, 6, 8]), I = V / (R1 + R2);
     return done('prSeriesParallel', 2, 'Across a series pair the voltmeter reads ' + V + ' V and the ammeter ' + fmtSci(I * 1000, 3) + ' mA. What is the experimental Rₛ?', 'Rₛ = V / I', [mapLine(V + ' V', 'V'), mapLine(fmtSci(I, 3) + ' A', 'I')], V + ' / ' + fmtSci(I, 3), V / R(I, 6), 'Ω', 3, [V * I, V / (I * 1000)]);
   });
-  /* P10B Boyle's law: P V = constant (P ∝ 1/V) */
-  reg('prBoyle', "Boyle's law", 'P₁ V₁ = P₂ V₂ (P ∝ 1/V)', ['V₂', 'P₂'], () => {
-    const P1 = pick([1, 1.2, 1.5, 2]), V1 = pick([30, 36, 40, 45, 48]), P2 = pick([1.5, 2, 2.4, 3]), V2 = P1 * V1 / P2;
-    if (randInt(0, 1) === 0) return done('prBoyle', 0, 'Trapped air occupies ' + V1 + ' cm³ at ' + P1 + ' atm. At constant temperature, what is its volume at ' + P2 + ' atm?', 'V₂ = P₁ V₁ / P₂', [mapLine(P1 + ' atm', 'P₁'), mapLine(V1 + ' cm³', 'V₁'), mapLine(P2 + ' atm', 'P₂')], P1 + ' × ' + V1 + ' / ' + P2, V2, 'cm³', 3, [P2 * V1 / P1, V1 * P1 * P2, V1 - P2]);
-    const v2 = R(V2, 2);
-    return done('prBoyle', 1, 'Air at ' + P1 + ' atm and ' + V1 + ' cm³ is compressed to ' + fmtSci(v2) + ' cm³ at constant temperature. What is the new pressure?', 'P₂ = P₁ V₁ / V₂', [mapLine(P1 + ' atm', 'P₁'), mapLine(V1 + ' cm³', 'V₁'), mapLine(fmtSci(v2) + ' cm³', 'V₂')], P1 + ' × ' + V1 + ' / ' + fmtSci(v2), P1 * V1 / v2, 'atm', 3, [P1 * v2 / V1, P1 + (V1 - v2) / 10]);
-  });
   /* P11 convex lens: 1/F = 1/U + 1/V; P = 100 / F(cm) */
   reg('prLens', 'Focal length and power of a convex lens', '1/F = 1/U + 1/V · P = 100 / F (F in cm)', ['F', 'P'], () => {
     const f = pick([10, 12, 15, 20, 25]), u = f * pick([1.5, 2, 2.5, 3, 4, 5]), v = 1 / (1 / f - 1 / u);

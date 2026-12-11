@@ -478,50 +478,6 @@
     "explain": "The theoretical values are Rₛ = R₁ + R₂ + R₃ + … in series and 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + … in parallel. The experimental values come from Rₛ = V/I and Rₚ = V/I. Series resistances add, they do not multiply."
    },
    {
-    "id": "FN-MPP-011",
-    "type": "matching",
-    "cat": "Practical 10B: Boyle's Law",
-    "q": "In Boyle's law, link each symbol to what it represents.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "P"
-     },
-     {
-      "id": "2",
-      "text": "V"
-     },
-     {
-      "id": "3",
-      "text": "1/V"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Pressure of the gas"
-     },
-     {
-      "id": "B",
-      "text": "Volume of the gas"
-     },
-     {
-      "id": "C",
-      "text": "Reciprocal of the volume"
-     },
-     {
-      "id": "D",
-      "text": "Temperature of the gas"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C"
-    },
-    "explain": "Boyle's law states P ∝ 1/V at constant temperature. P is the pressure, V the volume and 1/V the reciprocal of the volume. Temperature is kept constant, not represented by these symbols."
-   },
-   {
     "id": "FN-MPP-012",
     "type": "matching",
     "cat": "Practical 11: Focal Length of Convex Lens",
@@ -1043,48 +999,6 @@
     "explain": "The supply voltage is in volt, the current in ampere and the equivalent resistance in ohm."
    },
    {
-    "id": "FN-MPP-024",
-    "type": "stepped",
-    "cat": "Practical 10B: Boyle's Law",
-    "q": "Units used in the Boyle's law experiment.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which unit is used for the pressure?",
-      "options": [
-       "atms",
-       "cm³",
-       "cm⁻³",
-       "cm"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Pressure is in atms. Which unit is used for the volume?",
-      "options": [
-       "cm³",
-       "atms",
-       "cm⁻³",
-       "cm"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "3",
-      "prompt": "Volume is in cm³. Which unit is used for 1/V?",
-      "options": [
-       "cm⁻³",
-       "cm³",
-       "atms",
-       "cm"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "The pressure is in atms, the volume in cm³ and the reciprocal 1/V in cm⁻³."
-   },
-   {
     "id": "FN-MPP-025",
     "type": "stepped",
     "cat": "Practical 11: Focal Length of Convex Lens",
@@ -1300,41 +1214,32 @@
     "leftItems": [
      {
       "id": "1",
-      "text": "Boyle's law"
-     },
-     {
-      "id": "2",
       "text": "U-V method"
      },
      {
-      "id": "3",
+      "id": "2",
       "text": "Force table"
      }
     ],
     "rightItems": [
      {
       "id": "A",
-      "text": "Verify the pressure–volume relation and determine atmospheric pressure."
-     },
-     {
-      "id": "B",
       "text": "Determine the focal length of a convex lens and calculate its power."
      },
      {
-      "id": "C",
+      "id": "B",
       "text": "Understand the basis for addition of vectors."
      },
      {
-      "id": "D",
+      "id": "C",
       "text": "Measure a sphere's diameter and density."
      }
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "B",
-     "3": "C"
+     "2": "B"
     },
-    "explain": "Boyle's law verifies the pressure–volume relation and finds atmospheric pressure, the U-V method finds a convex lens's focal length and power, and the force table shows how vectors add."
+    "explain": "The U-V method finds a convex lens's focal length and power, and the force table shows how vectors add."
    },
    {
     "id": "FN-MPP-030",
@@ -1431,10 +1336,6 @@
      },
      {
       "id": "5",
-      "text": "Boyle's law"
-     },
-     {
-      "id": "6",
       "text": "Force table"
      }
     ],
@@ -1457,14 +1358,10 @@
      },
      {
       "id": "E",
-      "text": "Understanding breathing, ventilators and anesthesia machines."
-     },
-     {
-      "id": "F",
       "text": "Analyzing balance in joints and muscles, and posture in physiotherapy."
      },
      {
-      "id": "G",
+      "id": "F",
       "text": "Measuring bone thickness in research."
      }
     ],
@@ -1473,10 +1370,9 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F"
+     "5": "E"
     },
-    "explain": "Mapping equipotential lines helps in designing medical electrodes and in understanding defibrillation and electrotherapy, capillary rise relates to alveoli and surfactant, Ohm's law to bioimpedance and safety, series–parallel resistors to pacemakers and monitors, Boyle's law to breathing and ventilators, and the force table to joint and muscle balance."
+    "explain": "Mapping equipotential lines helps in designing medical electrodes and in understanding defibrillation and electrotherapy, capillary rise relates to alveoli and surfactant, Ohm's law to bioimpedance and safety, series–parallel resistors to pacemakers and monitors, and the force table to joint and muscle balance."
    },
    {
     "id": "FN-MPP-032",
@@ -1650,10 +1546,6 @@
      {
       "id": "D",
       "text": "Equipotential lines"
-     },
-     {
-      "id": "E",
-      "text": "Boyle's law"
      }
     ],
     "correct_pairs": {
@@ -1664,7 +1556,7 @@
      "5": "C",
      "6": "D"
     },
-    "explain": "The pendulum models limb periodic motion; viscosity covers IV flow and circulation; the oscilloscope monitors body signals and diagnoses cardiac and neurological conditions; mapping equipotential lines explains electric fields in body tissues. Boyle's law is an unpaired distractor."
+    "explain": "The pendulum models limb periodic motion; viscosity covers IV flow and circulation; the oscilloscope monitors body signals and diagnoses cardiac and neurological conditions; mapping equipotential lines explains electric fields in body tissues."
    },
    {
     "id": "FN-MPP-035",
@@ -1690,18 +1582,14 @@
      },
      {
       "id": "5",
-      "text": "Important in respiratory physiology"
-     },
-     {
-      "id": "6",
       "text": "Correction of presbyopia with contact and spectacle vision aids"
      },
      {
-      "id": "7",
+      "id": "6",
       "text": "Balance among joints and muscles"
      },
      {
-      "id": "8",
+      "id": "7",
       "text": "Helps analyse posture and movement"
      }
     ],
@@ -1720,18 +1608,14 @@
      },
      {
       "id": "D",
-      "text": "Boyle's law"
-     },
-     {
-      "id": "E",
       "text": "Focal length of convex lens"
      },
      {
-      "id": "F",
+      "id": "E",
       "text": "Force table"
      },
      {
-      "id": "G",
+      "id": "F",
       "text": "Micrometer"
      }
     ],
@@ -1742,10 +1626,9 @@
      "4": "C",
      "5": "D",
      "6": "E",
-     "7": "F",
-     "8": "F"
+     "7": "E"
     },
-    "explain": "Surface tension bears on respiratory disorders, Ohm's law on tissue resistance, the resistor experiment on circuit design and current control, Boyle's law on respiratory physiology, the lens on presbyopia optics, and the force table on joint balance and posture. The micrometer is an unpaired distractor."
+    "explain": "Surface tension bears on respiratory disorders, Ohm's law on tissue resistance, the resistor experiment on circuit design and current control, the lens on presbyopia optics, and the force table on joint balance and posture. The micrometer is an unpaired distractor."
    },
    {
     "id": "FN-MPP-036",
@@ -2115,59 +1998,6 @@
     "explain": "A straight V–I line verifies Ohm's law, the resistance is the reciprocal of the slope R = 1/S, and the result lists theoretical, experimental and graphical values."
    },
    {
-    "id": "FN-MPP-043",
-    "type": "stepped",
-    "cat": "Practical 10B: Boyle's Law",
-    "q": "Procedure in the Boyle's law experiment.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "The air pump is connected to the inlet of which part?",
-      "options": [
-       "the oil reservoir",
-       "the spring pan",
-       "the capillary tube",
-       "the glycerin cylinder"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "After connecting the pump to the oil reservoir and closing the valve, the air is left for a minute to reach what?",
-      "options": [
-       "room temperature",
-       "maximum pressure",
-       "zero volume",
-       "boiling point"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "3",
-      "prompt": "Once the air is at room temperature, reading volume and pressure is repeated to obtain at least how many pairs?",
-      "options": [
-       "five",
-       "two",
-       "three",
-       "ten"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "4",
-      "prompt": "After obtaining at least five pairs, the final graph plots pressure against which quantity?",
-      "options": [
-       "the inverse of volume (1/V)",
-       "volume",
-       "temperature",
-       "1/temperature"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "The pump feeds the oil reservoir, the trapped air is allowed to return to room temperature so temperature stays constant, at least five P–V pairs are taken, and P is plotted against 1/V."
-   },
-   {
     "id": "FN-MPP-044",
     "type": "stepped",
     "cat": "Practical 11: Focal Length of Convex Lens",
@@ -2364,11 +2194,11 @@
     "options": [
      "ΔP = 2γ / r",
      "γ = hrρg / (2 cos θ)",
-     "P ∝ 1/V",
+     "T = 2π√(L / g)",
      "1/F = 1/U + 1/V"
     ],
     "correct": 0,
-    "explain": "For a spherical alveolus the inner pressure is ΔP = 2γ/r. The other relations are the capillary‑rise formula, Boyle's law and the lens formula."
+    "explain": "For a spherical alveolus the inner pressure is ΔP = 2γ/r. The other relations are the capillary‑rise formula, the pendulum and the lens formula."
    },
    {
     "id": "FN-MPP-058",
@@ -2449,10 +2279,10 @@
      "r² versus v",
      "load versus extension",
      "L versus T²",
-     "P versus 1/V"
+     "V versus I"
     ],
     "correct": 0,
-    "explain": "The viscosity slope s is read from the r² versus v graph. Load–extension is Hooke's law, L–T² is the pendulum, and P–1/V is Boyle's law."
+    "explain": "The viscosity slope s is read from the r² versus v graph. Load–extension is Hooke's law, L–T² is the pendulum, and V–I is Ohm's law."
    },
    {
     "id": "FN-MPP-064",
@@ -2765,25 +2595,6 @@
     ]
    },
    {
-    "id": "FN-MPP-081",
-    "type": "saq",
-    "cat": "Practical 10B: Boyle's Law",
-    "q": "In the Boyle's law experiment, which relation expresses how the pressure of a gas depends on its volume?",
-    "answer": "P ∝ 1/V",
-    "accept": [
-     "P α 1/V"
-    ],
-    "explain": "Boyle's law states that at constant temperature pressure varies inversely with volume, P ∝ 1/V. Plotting P against 1/V gives a straight line.",
-    "symbols": [
-     "∝",
-     "≈"
-    ],
-    "ignoreSpaces": true,
-    "tags": [
-     "formula"
-    ]
-   },
-   {
     "id": "FN-MPP-082",
     "type": "saq",
     "cat": "Practical 11: Focal Length of Convex Lens",
@@ -3010,21 +2821,70 @@
     "image": "banks/medphys/img/ospe/device-01.webp",
     "alt": "An instrument with a main scale, a sliding scale and two jaws, beside a tray of numbered blocks and a digital balance.",
     "imageSize": "large",
+    "imageLabel": "Vernier caliper",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Identify the instrument at this OSPE station and what it is used for.",
+      "id": "1",
+      "prompt": "What is the name of the instrument shown at this OSPE station?",
       "options": [
-       "Micrometer screw gauge, to measure the diameter of a small sphere",
-       "Spherometer, to measure the radius of curvature of a curved surface",
-       "Vernier caliper, to measure the dimensions of a block",
-       "Metre rule with a sliding jaw, to measure the length of a thin wire"
+       "Vernier caliper",
+       "Metre rule with a sliding jaw",
+       "Micrometer screw gauge",
+       "Spherometer with three legs"
+      ],
+      "correct": 0,
+      "explain": "The main scale, the sliding vernier scale and the two jaws that grip the block belong to a vernier caliper. A micrometer has a thimble and spindle instead of a sliding jaw, and a metre rule has no vernier scale."
+     },
+     {
+      "id": "2",
+      "prompt": "What is measured with this instrument in the experiment?",
+      "options": [
+       "The height of a liquid column that rises inside a capillary tube",
+       "The extension of a spring for each load added to its pan",
+       "The diameter of a small sphere from the thimble scale, then its volume",
+       "The length, breadth and height of a rectangular block"
+      ],
+      "correct": 3,
+      "explain": "The lab manual uses the vernier caliper to measure the length, breadth and height of a rectangular object and from them its volume and density. Sphere diameters are measured with the micrometer, spring extensions with the Hooke’s law scale, and liquid rise with the capillary setup."
+     },
+     {
+      "id": "3",
+      "prompt": "What is the least count (L.C) of this instrument in the lab manual?",
+      "options": [
+       "0.001 cm, one tenth of a vernier division",
+       "0.1 cm, one whole division of the main scale",
+       "0.01 mm, the value for the micrometer screw gauge",
+       "0.01 cm"
+      ],
+      "correct": 3,
+      "explain": "The observation table for the vernier caliper gives L.C = 0.01 cm. The 0.01 mm value belongs to the micrometer. The least count is determined before any measurement, and the zero error is found next by closing the jaws."
+     },
+     {
+      "id": "4",
+      "prompt": "Which relation gives the total reading of each dimension before the zero correction is applied?",
+      "options": [
+       "TR = MSR + (VSR ÷ L.C), with the vernier reading divided",
+       "TR = MSR + (VSR × L.C)",
+       "TR = PSR + (HSR × L.C), the relation of the micrometer",
+       "TR = MSR × VSR × L.C, with the three readings multiplied"
+      ],
+      "correct": 1,
+      "explain": "The total reading adds the main scale reading to the vernier scale reading multiplied by the least count. The relation with PSR and HSR is for the micrometer. Multiplying or dividing the two scale readings would not give a length, and the zero correction is applied to the result."
+     },
+     {
+      "id": "5",
+      "prompt": "Which formulas then give the volume and the density of the block?",
+      "options": [
+       "V = l × b × h and density = V/m, with the ratio inverted",
+       "V = l + b + h and density = m/V, with the sides added",
+       "V = l × b × h and density = m/V",
+       "V = (4/3)π(d/2)³ and density = m/V, the relations for a sphere"
       ],
       "correct": 2,
-      "explain": "The picture shows a vernier caliper: a main scale in cm, a sliding vernier scale and jaws that grip the block. Its readings give l, b and h, so V = l × b × h and the density is m/V. A micrometer screw gauge has a thimble and spindle instead of a sliding jaw."
+      "explain": "The volume of the rectangular block is the product of its length, breadth and height, and the density is its mass divided by that volume. The sphere formula belongs to the micrometer experiment, and adding the sides or inverting the ratio gives wrong quantities."
      }
     ],
-    "explain": "The picture shows a vernier caliper: a main scale in cm, a sliding vernier scale and jaws that grip the block. Its readings give l, b and h, so V = l × b × h and the density is m/V. A micrometer screw gauge has a thimble and spindle instead of a sliding jaw."
+    "explain": "A vernier caliper measures the length, breadth and height of the block with L.C = 0.01 cm. Each total reading is TR = MSR + (VSR × L.C) after the zero correction, then V = l × b × h and the density is m/V."
    },
    {
     "id": "FN-MPP-093",
@@ -3037,21 +2897,70 @@
     "image": "banks/medphys/img/ospe/device-02.webp",
     "alt": "A C-shaped frame with a spindle, a sleeve scale and a rotating thimble, beside four numbered spheres and a digital balance.",
     "imageSize": "large",
+    "imageLabel": "Micrometer screw gauge",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Identify the instrument at this OSPE station.",
+      "id": "1",
+      "prompt": "What is the name of the instrument shown at this OSPE station?",
       "options": [
-       "Micrometer screw gauge",
        "Vernier caliper with a depth rod",
-       "Spherometer",
-       "Screw-type pressure gauge with a dial"
+       "Screw-type pressure gauge with a dial",
+       "Micrometer screw gauge",
+       "Spherometer with a dial and three legs"
+      ],
+      "correct": 2,
+      "explain": "The C-shaped frame with a spindle, a sleeve scale and a rotating thimble marks a micrometer screw gauge. A vernier caliper has a sliding jaw instead of a thimble, and a spherometer stands on three legs."
+     },
+     {
+      "id": "2",
+      "prompt": "What is measured with this instrument in the experiment?",
+      "options": [
+       "The thickness of a convex lens from its focal length and power",
+       "The length, breadth and height of a rectangular block, then its volume",
+       "The diameter of a small sphere",
+       "The radius of the bore of a capillary tube from the rise of a liquid"
+      ],
+      "correct": 2,
+      "explain": "The micrometer is used to measure the diameter of a given sphere, and the volume and density follow from it. The block dimensions are taken with the vernier caliper, and the capillary and lens experiments do not use the micrometer for their readings."
+     },
+     {
+      "id": "3",
+      "prompt": "What is the least count (L.C) of this instrument in the lab manual?",
+      "options": [
+       "0.01 mm",
+       "0.001 mm, one tenth of a head scale division",
+       "0.01 cm, the value for the vernier caliper",
+       "0.1 mm, one whole division of the pitch scale"
       ],
       "correct": 0,
-      "explain": "The C-shaped frame, spindle, sleeve with a main scale and rotating thimble with a circular scale mark a micrometer screw gauge. It measures small lengths, such as the diameter of a sphere, to a least count of 0.01 mm. A vernier caliper has a sliding jaw instead of a thimble."
+      "explain": "The observation table for the micrometer gives L.C = 0.01 mm. The 0.01 cm value belongs to the vernier caliper. The zero error is found by bringing the screw tip to the stud, and \"zero error nil\" is recorded when there is none."
+     },
+     {
+      "id": "4",
+      "prompt": "Which relation gives the total reading, which is the diameter, before the zero correction is applied?",
+      "options": [
+       "TR = PSR × HSR × L.C, with the three readings multiplied",
+       "TR = MSR + (VSR × L.C), the relation of the vernier caliper",
+       "TR = PSR + (HSR × L.C)",
+       "TR = PSR + (HSR ÷ L.C), with the head scale reading divided"
+      ],
+      "correct": 2,
+      "explain": "The pitch scale reading is added to the head scale reading multiplied by the least count. The relation with MSR and VSR belongs to the vernier caliper, and multiplying or dividing the scale readings would not give a diameter. At least five readings at different positions are averaged to get d."
+     },
+     {
+      "id": "5",
+      "prompt": "Which formulas then give the volume and the density of the sphere?",
+      "options": [
+       "V = l × b × h and density = m/V, the relations for a block",
+       "V = (4/3)π(d/2)³ and density = m/V",
+       "V = (4/3)πd³ and density = m/V, with the diameter used as the radius",
+       "V = (4/3)π(d/2)³ and density = V/m, with the ratio inverted"
+      ],
+      "correct": 1,
+      "explain": "The sphere volume uses the radius d/2, and the density is the mass from the balance divided by the volume. The block formula belongs to the vernier caliper experiment, and using d in place of d/2 would make the volume eight times too large."
      }
     ],
-    "explain": "The C-shaped frame, spindle, sleeve with a main scale and rotating thimble with a circular scale mark a micrometer screw gauge. It measures small lengths, such as the diameter of a sphere, to a least count of 0.01 mm. A vernier caliper has a sliding jaw instead of a thimble."
+    "explain": "A micrometer screw gauge measures the diameter of a small sphere with L.C = 0.01 mm. Each reading is TR = PSR + (HSR × L.C) after the zero correction, then V = (4/3)π(d/2)³ and the density is m/V."
    },
    {
     "id": "FN-MPP-094",
@@ -3064,21 +2973,70 @@
     "image": "banks/medphys/img/ospe/device-03.webp",
     "alt": "A stand holding a coiled spring with a pan and pointer in front of a vertical scale, beside a rack of slotted masses.",
     "imageSize": "large",
+    "imageLabel": "Hooke's law apparatus",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "The acceleration due to gravity from a swinging bob",
-       "The surface tension of water from the rise in a fine tube",
-       "The coefficient of viscosity from the fall of steel spheres",
-       "The spring constant K of the spring"
+       "Force table with two pulleys",
+       "Simple pendulum apparatus",
+       "Viscosity apparatus with a tall cylinder",
+       "Hooke's law apparatus"
       ],
       "correct": 3,
-      "explain": "This is the Hooke's law setup: a spring hangs from a stand with a pan and pointer in front of a cm scale, and slotted masses are added one at a time. The extension is read for each load, and the slope of the graph gives the spring constant from K = g × (1/s)."
+      "explain": "A stand holding a coiled spring with a pan and a pointer in front of a vertical scale, beside slotted masses, is the Hooke’s law apparatus. The pendulum has a bob on a thread, and the force table is a circular table with pulleys."
+     },
+     {
+      "id": "2",
+      "prompt": "What does the experiment with this apparatus verify and find?",
+      "options": [
+       "It verifies Ohm’s law and finds an unknown resistance in ohm",
+       "It verifies Coulomb’s law and finds the force between two charges",
+       "It finds the acceleration due to gravity from the swing of a bob",
+       "It verifies Hooke's law and finds the spring constant"
+      ],
+      "correct": 3,
+      "explain": "The aims in the lab manual are to verify Hooke's law for a simple spring and to measure its spring constant. Ohm's law and Coulomb's law belong to the electrical experiments, and gravity is found from the simple pendulum."
+     },
+     {
+      "id": "3",
+      "prompt": "Which masses are loaded on the pan, and what is read for each load?",
+      "options": [
+       "20, 40, 60 and 80 g, with the time taken for the pan to fall taken after each addition",
+       "20, 40, 60 and 80 g, with the volume of the spring in cm³ taken after each addition",
+       "20, 40, 60 and 80 g, with the pointer reading taken after each addition",
+       "5, 10, 15 and 20 kg, with the time of ten oscillations taken after each addition"
+      ],
+      "correct": 2,
+      "explain": "The pan is loaded successively with 20, 40, 60 and 80 g and the pointer reading is noted at each addition, starting from the relaxed position. Timing oscillations is a pendulum procedure, and a spring is not described by its volume."
+     },
+     {
+      "id": "4",
+      "prompt": "Which graph is plotted to obtain the slope s?",
+      "options": [
+       "Extension against the time for the pointer to settle",
+       "Extension against load",
+       "Period squared against the length of the spring",
+       "Load against the time of ten oscillations"
+      ],
+      "correct": 1,
+      "explain": "The extension of the spring is plotted against the applied load. If the relation is a straight line, Hooke’s law is verified, and the slope s is measured from the graph. The period and the settling time are not plotted in this experiment."
+     },
+     {
+      "id": "5",
+      "prompt": "Which formula gives the spring constant from the slope?",
+      "options": [
+       "K = (2/9)g × (1/s), with a factor from Stokes’ method",
+       "K = 4π²/s",
+       "K = g × (1/s)",
+       "K = g × s"
+      ],
+      "correct": 2,
+      "explain": "The spring constant is K = g × (1/s), where g is the acceleration due to gravity and s is the slope, and it is reported in dyne/cm. The relation 4π²/S is for the pendulum, and the factor 2/9 belongs to the viscosity formula."
      }
     ],
-    "explain": "This is the Hooke's law setup: a spring hangs from a stand with a pan and pointer in front of a cm scale, and slotted masses are added one at a time. The extension is read for each load, and the slope of the graph gives the spring constant from K = g × (1/s)."
+    "explain": "The Hooke's law setup loads a spring with 20, 40, 60 and 80 g and reads the pointer for each load. The slope s of the extension–load graph gives the spring constant from K = g × (1/s)."
    },
    {
     "id": "FN-MPP-095",
@@ -3091,21 +3049,70 @@
     "image": "banks/medphys/img/ospe/device-04.webp",
     "alt": "A small bob hanging on a thread from a clamp in front of a tall vertical scale, with angle marks either side of it.",
     "imageSize": "large",
+    "imageLabel": "Simple pendulum",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which experiment is set up at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "Hooke's law, to find the spring constant from the added load",
-       "Simple pendulum, to find the acceleration due to gravity",
-       "Viscosity, to find how fast a sphere falls through glycerin",
-       "Force table, to find the resultant of two concurrent forces"
+       "Oscilloscope with a function generator",
+       "Hooke's law apparatus",
+       "Force table with a spirit level",
+       "Simple pendulum"
+      ],
+      "correct": 3,
+      "explain": "A small bob hanging on a thread from a clamp in front of a vertical scale is a simple pendulum. The Hooke’s law apparatus holds a spring and a pan, and the force table has a circular table with pulleys."
+     },
+     {
+      "id": "2",
+      "prompt": "Which quantity is determined with this apparatus?",
+      "options": [
+       "The coefficient of viscosity of glycerin",
+       "The acceleration due to gravity",
+       "The surface tension of a liquid",
+       "The spring constant of a spring"
       ],
       "correct": 1,
-      "explain": "A bob on a thread swings from a fixed clamp in front of a length scale, with small angle marks at the sides. The period T is timed for different lengths L, and the slope of the graph gives the acceleration due to gravity from g = 4π²/S."
+      "explain": "The aim of the simple pendulum experiment is to determine the acceleration due to gravity. The spring constant comes from Hooke’s law, viscosity from Stokes’ method and surface tension from the capillary rise."
+     },
+     {
+      "id": "3",
+      "prompt": "What is measured for each trial of the pendulum?",
+      "options": [
+       "The length L from the top of the clamp to the bottom of the bob, and the time of one oscillation with the stopwatch",
+       "The length L from the centre of suspension to the centre of the bob, and the time of 10 oscillations",
+       "The angle of the thread on the table, and the time of 20 oscillations in each case",
+       "The mass of the bob, and the time for the bob to travel from X to Y"
+      ],
+      "correct": 1,
+      "explain": "L is measured from the centre of suspension to the centre of the bob, and the time T₁₀ of 10 oscillations is recorded with the stopwatch. The period is T = T₁₀/10. The bob’s mass and the marks X and Y are not part of this experiment."
+     },
+     {
+      "id": "4",
+      "prompt": "Which graph is plotted to obtain the slope S?",
+      "options": [
+       "L versus T²",
+       "T² versus the mass of the bob",
+       "T versus L, drawn as a curved line",
+       "L versus the time for 10 oscillations, T₁₀"
+      ],
+      "correct": 0,
+      "explain": "The best straight line is drawn through the points of L versus T², and its slope S is used in the formula for g. T against L gives a curve, and the mass of the bob does not affect the period."
+     },
+     {
+      "id": "5",
+      "prompt": "Which formula gives the acceleration due to gravity from the slope?",
+      "options": [
+       "g = 2π²/(S × L)",
+       "g = 4π² × S",
+       "g = (2/9)(ρₛ − ρₗ)/S, with the densities of two materials",
+       "g = 4π²/S"
+      ],
+      "correct": 3,
+      "explain": "The acceleration due to gravity is g = 4π²/S, reported in cm/s². Multiplying by S inverts the relation, and the expression with ρₛ and ρₗ is the viscosity formula."
      }
     ],
-    "explain": "A bob on a thread swings from a fixed clamp in front of a length scale, with small angle marks at the sides. The period T is timed for different lengths L, and the slope of the graph gives the acceleration due to gravity from g = 4π²/S."
+    "explain": "The simple pendulum times 10 oscillations for several lengths L and plots L against T². The slope S gives the acceleration due to gravity from g = 4π²/S."
    },
    {
     "id": "FN-MPP-096",
@@ -3118,21 +3125,70 @@
     "image": "banks/medphys/img/ospe/device-05.webp",
     "alt": "A tall cylinder of yellow liquid beside a vertical cm scale, with three small steel spheres and a magnet next to it.",
     "imageSize": "large",
+    "imageLabel": "Viscosity apparatus",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "The surface tension of the liquid in the cylinder",
-       "The density of the liquid",
-       "The coefficient of viscosity of the liquid",
-       "The pressure of the air trapped above the liquid level"
+       "Hooke’s law apparatus with a pointer",
+       "Viscosity apparatus",
+       "Simple pendulum apparatus with a clamp",
+       "Capillary rise apparatus with a magnifier"
+      ],
+      "correct": 1,
+      "explain": "A tall cylinder of yellow glycerin beside a vertical scale, with small steel spheres and a magnet, is the viscosity apparatus (Stokes’ method). The capillary setup uses a fine tube in a beaker, and the other two have a spring or a bob."
+     },
+     {
+      "id": "2",
+      "prompt": "Which quantity is found with this apparatus, and for which liquid?",
+      "options": [
+       "The coefficient of viscosity of water from the swing of a bob in it",
+       "The coefficient of viscosity of glycerin",
+       "The density of glycerin from the volume of its column",
+       "The surface tension of glycerin from its rise in a tube"
+      ],
+      "correct": 1,
+      "explain": "The aim is to determine the coefficient of viscosity of glycerin by Stokes’ method. The surface tension is the capillary experiment, and the density of the liquid is an input to the formula, not the result."
+     },
+     {
+      "id": "3",
+      "prompt": "What is timed in the experiment, and how is the velocity v of a sphere found?",
+      "options": [
+       "The fall of the sphere from X to Y, with v = time ÷ distance XY",
+       "The swing of the sphere on a thread, with v = distance XY × time",
+       "The fall of the sphere from X to Y, with v = distance XY ÷ time",
+       "The rise of the sphere after the magnet is used, with v = time × distance XY"
       ],
       "correct": 2,
-      "explain": "Steel spheres are dropped into a tall cylinder of glycerin and their terminal velocity is timed over a marked distance on the scale. The magnet lifts the spheres back out. The slope of the graph gives the coefficient of viscosity from η = (2/9)(ρₛ − ρₗ)g × (1/s)."
+      "explain": "Two horizontal lines X and Y are marked on the cylinder and the time of each sphere between them is measured. The velocity is the distance between the marks divided by the time. The sphere diameters are measured first with a micrometer."
+     },
+     {
+      "id": "4",
+      "prompt": "Which graph is plotted to obtain the slope s?",
+      "options": [
+       "L versus T², as in the pendulum",
+       "r versus v², with the radius against velocity squared",
+       "r² versus v",
+       "v versus r, drawn as a curved line"
+      ],
+      "correct": 2,
+      "explain": "The radius squared r² of each sphere is plotted against its velocity v, and the best straight line gives the slope s. L versus T² belongs to the pendulum, and the other graphs do not match the formula."
+     },
+     {
+      "id": "5",
+      "prompt": "Which formula gives the coefficient of viscosity from the slope?",
+      "options": [
+       "η = (2/9)(ρₛ − ρₗ) × (1/s), with g left out of the relation",
+       "η = (2/9)(ρₛ − ρₗ)g × (1/s)",
+       "η = (2/9)(ρₛ + ρₗ)g × (1/s)",
+       "η = (9/2)(ρₛ − ρₗ)g × (1/s)"
+      ],
+      "correct": 1,
+      "explain": "The viscosity is η = (2/9)(ρₛ − ρₗ)g × (1/s), where ρₛ and ρₗ are the densities of the sphere and the liquid, and it is reported in poise. The densities are subtracted, the factor is 2/9, and g is part of the relation."
      }
     ],
-    "explain": "Steel spheres are dropped into a tall cylinder of glycerin and their terminal velocity is timed over a marked distance on the scale. The magnet lifts the spheres back out. The slope of the graph gives the coefficient of viscosity from η = (2/9)(ρₛ − ρₗ)g × (1/s)."
+    "explain": "The viscosity apparatus times steel spheres falling from X to Y in glycerin. The slope s of the r² versus v graph gives η = (2/9)(ρₛ − ρₗ)g × (1/s)."
    },
    {
     "id": "FN-MPP-097",
@@ -3145,21 +3201,70 @@
     "image": "banks/medphys/img/ospe/device-06.webp",
     "alt": "A dark display grid with a triangular wave trace and V and t controls under it.",
     "imageSize": "large",
+    "imageLabel": "Cathode ray oscilloscope (CRO)",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Identify the instrument whose screen is shown at this OSPE station.",
+      "id": "1",
+      "prompt": "What is the name of the instrument whose screen is shown at this OSPE station?",
       "options": [
-       "Electrocardiograph",
-       "Cathode ray oscilloscope (CRO)",
+       "Electrocardiograph with a paper trace",
        "Digital multimeter on its AC voltage range",
-       "Function generator output display panel"
+       "Function generator with a frequency display",
+       "Cathode ray oscilloscope (CRO)"
+      ],
+      "correct": 3,
+      "explain": "A grid of divisions with a voltage axis and a time axis, plus volts/div and time/div settings, belongs to a cathode ray oscilloscope. The function generator supplies the wave that the oscilloscope displays."
+     },
+     {
+      "id": "2",
+      "prompt": "What does the experiment measure with this instrument?",
+      "options": [
+       "The resistance, current and potential difference of a resistor",
+       "The focal length, object distance and image distance of a lens",
+       "The amplitude, time period and frequency of a wave",
+       "The extension, load and spring constant of a spring"
+      ],
+      "correct": 2,
+      "explain": "The aim is to measure the amplitude, time period and frequency of a wave using the CRO. The resistor, lens and spring quantities belong to Ohm’s law, the convex lens and Hooke’s law experiments."
+     },
+     {
+      "id": "3",
+      "prompt": "Which front panel controls are changed until the wave is steady and readable on the screen?",
+      "options": [
+       "Intensity and focus, which sharpen the trace on the screen",
+       "Volts/division and time/division",
+       "The power switch and the intensity knob",
+       "Gain and phase controls of the function generator output"
       ],
       "correct": 1,
-      "explain": "The grid of divisions with a voltage axis and a time axis, plus volts/div and time/div settings, belong to a cathode ray oscilloscope. Counting divisions gives Vₚₚ = Y × volts/div and T = X × time/div, so f = 1/T. The function generator feeds the wave into it but does not draw the trace."
+      "explain": "After the power is on and the trace is sharpened with intensity and focus, the volts/division and time/division buttons are changed until the wave is steady. A triangular wave is selected first on the function generator."
+     },
+     {
+      "id": "4",
+      "prompt": "Which relations give the peak-to-peak voltage and the time period from the screen?",
+      "options": [
+       "Vₚₚ = Y deflection ÷ volts/div and T = X deflection ÷ time/div, with the settings divided",
+       "Vₚₚ = Y deflection × time/div and T = X deflection × volts/div, with the settings swapped",
+       "Vₚₚ = Y deflection × volts/div and T = X deflection × time/div",
+       "Vₚₚ = X deflection × volts/div and T = Y deflection × time/div, with the axes swapped"
+      ],
+      "correct": 2,
+      "explain": "The vertical deflection in divisions is multiplied by volts/div to give Vₚₚ, and the horizontal deflection is multiplied by time/div to give T. Swapping the axes or the settings, or dividing instead of multiplying, gives quantities in the wrong units."
+     },
+     {
+      "id": "5",
+      "prompt": "Which relations then give the amplitude and the frequency?",
+      "options": [
+       "A = Vₚₚ/2 and f = 1/T",
+       "A = 2Vₚₚ and f = 1/T, with the amplitude doubled",
+       "A = Vₚₚ/2 and f = T, with the period used as the frequency",
+       "A = Vₚₚ × 2 and f = T × volts/div, with both relations changed"
+      ],
+      "correct": 0,
+      "explain": "The amplitude is half of the peak-to-peak voltage, and the frequency is the reciprocal of the period, measured in hertz. Doubling Vₚₚ or using f = T would give the wrong quantity."
      }
     ],
-    "explain": "The grid of divisions with a voltage axis and a time axis, plus volts/div and time/div settings, belong to a cathode ray oscilloscope. Counting divisions gives Vₚₚ = Y × volts/div and T = X × time/div, so f = 1/T. The function generator feeds the wave into it but does not draw the trace."
+    "explain": "The oscilloscope measures the amplitude, period and frequency of a wave: Vₚₚ = Y deflection × volts/div, A = Vₚₚ/2, T = X deflection × time/div and f = 1/T."
    },
    {
     "id": "FN-MPP-098",
@@ -3172,21 +3277,70 @@
     "image": "banks/medphys/img/ospe/device-07.webp",
     "alt": "A tray with a negative plate on the left, a positive plate on the right, a cm grid between them and a probe lead.",
     "imageSize": "large",
+    "imageLabel": "Equipotential lines apparatus",
     "steps": [
      {
-      "id": "device",
-      "prompt": "What is the aim of the experiment set up at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "To find the resistance of a resistor from a V–I graph",
-       "To find the equivalent resistance of resistors in parallel",
-       "To find the force between two charges using a spring balance",
-       "To map equipotential lines in an electric field"
+       "Force table with two pulleys",
+       "Equipotential lines apparatus",
+       "Ohm's law circuit with a breadboard",
+       "Resistors in series and parallel circuit"
       ],
-      "correct": 3,
-      "explain": "Two plates of opposite charge sit in a tray over a cm grid, and a voltmeter probe is moved to find points of equal potential. Joining those points maps the equipotential lines, which run at right angles to the electric field lines between the plates."
+      "correct": 1,
+      "explain": "Two charged plates in a tray over a cm grid, with a probe lead, are the equipotential lines apparatus. The Ohm’s law and resistor circuits use a breadboard with meters, and the force table is a circular table."
+     },
+     {
+      "id": "2",
+      "prompt": "What is the aim of the experiment set up with this apparatus?",
+      "options": [
+       "To map equipotential lines in an electric field",
+       "To measure the force between two charges with a spring balance",
+       "To find the equivalent resistance of two resistors in parallel",
+       "To find the resistance of a resistor from a V–I graph"
+      ],
+      "correct": 0,
+      "explain": "The aim is to map equipotential lines in an electric field. The force between charges follows Coulomb’s law but is not measured here, and the resistance experiments use ammeters and voltmeters in circuits."
+     },
+     {
+      "id": "3",
+      "prompt": "How are points of the same potential found?",
+      "options": [
+       "One probe stays on a charged plate while the other finds points of equal potential",
+       "A compass is moved over the grid and its needle direction is recorded at every point",
+       "Both probes stay on the plates while the voltage is read from the grid squares",
+       "The current in each grid square is read on an ammeter and the equal values are joined"
+      ],
+      "correct": 0,
+      "explain": "One of the voltmeter’s probes is connected to a charge plate and the other probe is used to find the points that give the same potential difference. A compass and an ammeter are not used in this setup."
+     },
+     {
+      "id": "4",
+      "prompt": "What is recorded for each chosen potential difference V?",
+      "options": [
+       "The load and the extension of the spring at each point of the grid",
+       "The x and y positions of the points that show that voltage",
+       "The time and the frequency of the signal measured at each point of the grid",
+       "The current and the resistance measured at each point of the grid"
+      ],
+      "correct": 1,
+      "explain": "For each chosen potential difference, the x-axis and y-axis values of the points with that voltage are tracked and tabulated, then each equipotential line is drawn on graph paper. The measured quantity is the voltage, not current, load or time."
+     },
+     {
+      "id": "5",
+      "prompt": "Which relation, given with this experiment, expresses Coulomb’s law for the force between two charges?",
+      "options": [
+       "F ∝ (q₁ + q₂)/r, with the charges added and the distance not squared",
+       "F ∝ q₁q₂/r²",
+       "F ∝ q₁q₂ × r², with the distance squared as a multiplier",
+       "F ∝ r²/(q₁q₂), with the distance in the numerator"
+      ],
+      "correct": 1,
+      "explain": "Coulomb’s law gives a force proportional to the product of the two charges and inversely proportional to the square of the distance between them, and the unit of charge is the coulomb (C)."
      }
     ],
-    "explain": "Two plates of opposite charge sit in a tray over a cm grid, and a voltmeter probe is moved to find points of equal potential. Joining those points maps the equipotential lines, which run at right angles to the electric field lines between the plates."
+    "explain": "In the equipotential lines setup one voltmeter probe stays on a charged plate while the other finds points of equal potential, whose (x, y) positions are plotted. Coulomb’s law is F ∝ q₁q₂/r²."
    },
    {
     "id": "FN-MPP-099",
@@ -3199,21 +3353,70 @@
     "image": "banks/medphys/img/ospe/device-08.webp",
     "alt": "A fine glass tube clamped upright in a beaker of water with a small scale, and a magnifier showing the water level.",
     "imageSize": "large",
+    "imageLabel": "Capillary rise apparatus",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "The surface tension of water by capillary rise",
-       "The density of water from its mass and volume",
-       "The coefficient of viscosity of water in the beaker",
-       "The atmospheric pressure from the water column height"
+       "Viscosity apparatus with a tall cylinder",
+       "Hooke’s law apparatus with a pointer",
+       "Convex lens on an optical bench with a screen",
+       "Capillary rise apparatus"
+      ],
+      "correct": 3,
+      "explain": "A fine glass tube clamped upright in a beaker of liquid with a scale and a magnifier is the capillary rise apparatus. The viscosity setup has a tall cylinder with spheres, and the others hold a spring or a lens."
+     },
+     {
+      "id": "2",
+      "prompt": "Which quantity is found with this apparatus?",
+      "options": [
+       "The coefficient of viscosity of the liquid from falling spheres",
+       "The surface tension of the liquid",
+       "The atmospheric pressure from the height of the liquid column",
+       "The density of the liquid from its mass and volume in the beaker"
+      ],
+      "correct": 1,
+      "explain": "The aim is to determine the surface tension of a liquid by the capillary rise method. Viscosity is found with falling spheres, and density is an input to the formula."
+     },
+     {
+      "id": "3",
+      "prompt": "What is read on the scale in this experiment?",
+      "options": [
+       "The pressure at the bottom of the beaker, in atmospheres",
+       "The extension of the liquid column for each load added to its pan",
+       "The distance travelled by a sphere between the marks X and Y",
+       "The height h of the liquid column in the capillary tube"
+      ],
+      "correct": 3,
+      "explain": "The capillary is dipped into the liquid and the height h of the liquid column inside it is measured, three times, and the average h is used in the calculation."
+     },
+     {
+      "id": "4",
+      "prompt": "Which other quantities are needed in the formula for the surface tension?",
+      "options": [
+       "The radius r of the tube, the density ρ of the liquid, g and the angle of contact θ",
+       "The length of the tube, the mass of the liquid, g and the period of oscillation",
+       "The radius r of the tube, the density ρ of the liquid, g and the focal length of a lens",
+       "The radius of a sphere, the density of the sphere, g and the viscosity of the liquid"
       ],
       "correct": 0,
-      "explain": "A capillary tube of known bore radius stands in water, and the height h of the rise is read on the scale through the magnifier. The surface tension follows from γ = hrρg/(2cos θ), the capillary rise method."
+      "explain": "The calculation uses the average height h, the radius r of the capillary, the density ρ of the liquid, the acceleration due to gravity g and the angle of contact θ in degrees. A sphere radius belongs to the viscosity formula, and a focal length is part of the lens formula."
+     },
+     {
+      "id": "5",
+      "prompt": "Which formula gives the surface tension?",
+      "options": [
+       "γ = 2cos θ/(hrρg), with the fraction inverted",
+       "γ = hrρg/(2sin θ), with the sine of the contact angle",
+       "γ = hrρg/(2cos θ)",
+       "γ = hrρg × 2cos θ, with the cosine in the numerator"
+      ],
+      "correct": 2,
+      "explain": "The surface tension is γ = hrρg/(2cos θ), with the cosine of the angle of contact in the denominator, and it is reported in dyne/cm. Inverting the fraction or using the sine changes the relation."
      }
     ],
-    "explain": "A capillary tube of known bore radius stands in water, and the height h of the rise is read on the scale through the magnifier. The surface tension follows from γ = hrρg/(2cos θ), the capillary rise method."
+    "explain": "In the capillary rise method the height h of the liquid in a fine tube is read, and the surface tension is γ = hrρg/(2cos θ), reported in dyne/cm."
    },
    {
     "id": "FN-MPP-100",
@@ -3226,21 +3429,70 @@
     "image": "banks/medphys/img/ospe/device-09.webp",
     "alt": "A DC power supply, an ammeter, a voltmeter and one resistor on a breadboard.",
     "imageSize": "large",
+    "imageLabel": "Ohm's law circuit",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which experiment is set up at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "Resistors in series, adding two resistances together",
-       "Ohm's law, finding R from the V–I readings",
-       "Equipotential lines, using a voltmeter probe on a tray",
-       "Boyle's law, reading the pressure on a gauge dial"
+       "Resistors in series and parallel circuit with two resistors",
+       "Equipotential lines apparatus with a probe",
+       "Ohm's law circuit",
+       "Force table with two pulleys and masses"
       ],
-      "correct": 1,
-      "explain": "One resistor on a breadboard is connected to a variable DC supply, with an ammeter in series and a voltmeter across it. The current is read for each voltage, and the resistance is found from R = V/I or from the graph as R = 1/S."
+      "correct": 2,
+      "explain": "A DC power supply, an ammeter, a voltmeter and one resistor on a breadboard form the Ohm’s law circuit. The series and parallel circuit has two resistors, and the other setups have a tray or a table."
+     },
+     {
+      "id": "2",
+      "prompt": "What does the experiment with this circuit verify and find?",
+      "options": [
+       "It finds the equivalent resistance of two resistors in series and parallel",
+       "It verifies Hooke's law and finds the spring constant of a spring",
+       "It verifies Ohm's law and finds an unknown resistance",
+       "It verifies Coulomb’s law and finds the force between two charges"
+      ],
+      "correct": 2,
+      "explain": "The aim is to verify Ohm's law and determine the unknown resistance. The equivalent resistance of two resistors is the next experiment, and Hooke's law and Coulomb's law are not tested here."
+     },
+     {
+      "id": "3",
+      "prompt": "What does each meter read in this circuit?",
+      "options": [
+       "Both meters read the current, one placed before and one placed after the resistor",
+       "The voltmeter reads the current, and the ammeter, across the resistor, reads the voltage",
+       "The ammeter reads the current, and the voltmeter, in series with the resistor, reads the voltage",
+       "The ammeter reads the current, and the voltmeter, across the resistor, reads the voltage"
+      ],
+      "correct": 3,
+      "explain": "The ammeter is in series and reads the current I, and the voltmeter is across the resistor and measures the potential difference V. A voltmeter in series or an ammeter across the resistor would not read the right quantities."
+     },
+     {
+      "id": "4",
+      "prompt": "Which graph is plotted, and what does it show?",
+      "options": [
+       "Potential difference against current, a straight line that verifies Ohm’s law",
+       "Potential difference against time, a horizontal line that verifies Ohm’s law from the supply",
+       "Current against time, a curved line that verifies Ohm’s law from the supply voltage",
+       "Resistance against current, a rising curve that verifies Ohm’s law from the meters"
+      ],
+      "correct": 0,
+      "explain": "The potential difference V is plotted against the current I for several supply voltages. If the relation is a straight line, Ohm’s law is verified, and the slope S is measured from the graph."
+     },
+     {
+      "id": "5",
+      "prompt": "Which relations give the resistance from the graph and from the meter readings?",
+      "options": [
+       "R = 1/S from the graph and R = V/I from the readings",
+       "R = S/V from the graph and R = V/I from the readings, with the slope in ohm",
+       "R = 1/S from the graph and R = I/V from the readings, with the ratio inverted",
+       "R = S from the graph and R = V × I from the readings"
+      ],
+      "correct": 0,
+      "explain": "The manual gives R = 1/S from the slope of the graph and R = V/I from each pair of meter readings, in ohm. Multiplying V and I gives power, and inverting V/I gives conductance."
      }
     ],
-    "explain": "One resistor on a breadboard is connected to a variable DC supply, with an ammeter in series and a voltmeter across it. The current is read for each voltage, and the resistance is found from R = V/I or from the graph as R = 1/S."
+    "explain": "The Ohm's law circuit reads V and I for one resistor. A straight V–I graph verifies the law, and R = 1/S from the graph or R = V/I from the readings."
    },
    {
     "id": "FN-MPP-101",
@@ -3253,48 +3505,70 @@
     "image": "banks/medphys/img/ospe/device-10.webp",
     "alt": "A DC power supply, an ammeter, a voltmeter and two labelled resistors R₁ and R₂ on a breadboard.",
     "imageSize": "large",
+    "imageLabel": "Resistors in series and parallel circuit",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which experiment is set up at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "Ohm's law for a single resistor",
-       "Capillary rise of water in a tube",
-       "Resistors in series and parallel",
-       "Mapping equipotential lines on a tray"
-      ],
-      "correct": 2,
-      "explain": "Two resistors, R₁ and R₂, sit on the breadboard with a DC supply, an ammeter and a voltmeter. Their combined resistance is measured and compared with Rₛ = R₁ + R₂ in series and with 1/Rₚ = 1/R₁ + 1/R₂ once they are rewired in parallel. The Ohm's law circuit uses one resistor."
-     }
-    ],
-    "explain": "Two resistors, R₁ and R₂, sit on the breadboard with a DC supply, an ammeter and a voltmeter. Their combined resistance is measured and compared with Rₛ = R₁ + R₂ in series and with 1/Rₚ = 1/R₁ + 1/R₂ once they are rewired in parallel. The Ohm's law circuit uses one resistor."
-   },
-   {
-    "id": "FN-MPP-102",
-    "type": "stepped",
-    "cat": "Practical: OSPE Device Identification",
-    "tags": [
-     "ospe"
-    ],
-    "q": "Look at the picture.",
-    "image": "banks/medphys/img/ospe/device-11.webp",
-    "alt": "A glass tube of trapped air above oil beside a volume scale, connected to an oil reservoir, a pressure gauge in atm, a valve and an air pump.",
-    "imageSize": "large",
-    "steps": [
-     {
-      "id": "device",
-      "prompt": "Which law is verified with the apparatus at this OSPE station?",
-      "options": [
-       "Charles's law, V ∝ T",
-       "Ohm's law, V ∝ I for a resistor",
-       "Coulomb's law, F ∝ q₁q₂/r²",
-       "Boyle's law, P ∝ 1/V"
+       "Equipotential lines apparatus with a voltmeter probe",
+       "Force table with pulleys and hanging masses",
+       "Ohm's law circuit with a single resistor and two meters",
+       "Resistors in series and parallel circuit"
       ],
       "correct": 3,
-      "explain": "The pump raises the pressure on the oil, which squeezes the trapped air in the tube. The volume is read on the scale and the pressure on the gauge, and at constant temperature P ∝ 1/V, which is Boyle's law."
+      "explain": "Two resistors R₁ and R₂ on a breadboard with a DC supply, an ammeter and a voltmeter form the circuit for resistors in series and parallel. The Ohm’s law circuit has a single resistor."
+     },
+     {
+      "id": "2",
+      "prompt": "What is determined with this circuit?",
+      "options": [
+       "The equivalent resistance of two resistors in series and in parallel",
+       "The force that balances two forces acting on a ring",
+       "The potential at points between two oppositely charged plates",
+       "The unknown resistance of one resistor from the slope of a straight-line V–I graph"
+      ],
+      "correct": 0,
+      "explain": "The aim is to determine the equivalent resistance of resistors connected in series and in parallel. A single unknown resistance is the Ohm’s law experiment, and the other two are the equipotential and force table experiments."
+     },
+     {
+      "id": "3",
+      "prompt": "How is the experimental value of each combination found?",
+      "options": [
+       "From the colour bands, as the sum of the digits on each resistor",
+       "From the slope of a graph of 1/V against 1/I for the combination",
+       "From the ammeter alone, as the current divided by the supply voltage",
+       "As V/I from the voltmeter and ammeter readings"
+      ],
+      "correct": 3,
+      "explain": "For each combination the voltmeter measures the potential difference across it and the ammeter the current through it, so Rₛ = V/I or Rₚ = V/I. The colour bands are not used, and the supply voltage alone cannot give the combination."
+     },
+     {
+      "id": "4",
+      "prompt": "Which relation gives the equivalent resistance of resistors in series?",
+      "options": [
+       "Rₛ = R₁ + R₂ + R₃ + …",
+       "1/Rₛ = 1/R₁ + 1/R₂ + 1/R₃ + …, the parallel relation",
+       "Rₛ = R₁R₂/(R₁ + R₂), the product over the sum of two",
+       "Rₛ = R₁ × R₂ × R₃ × …, with the resistances multiplied"
+      ],
+      "correct": 0,
+      "explain": "In series the resistances simply add, so the equivalent resistance is larger than each one. The reciprocal sum is for parallel, and the product over the sum is a shortcut for two resistors in parallel."
+     },
+     {
+      "id": "5",
+      "prompt": "Which relation gives the equivalent resistance of resistors in parallel?",
+      "options": [
+       "Rₚ = R₁ + R₂ + R₃ + …, the same sum as in series",
+       "Rₚ = R₁ × R₂ × R₃ × …, with the resistances multiplied",
+       "1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …",
+       "1/Rₚ = R₁ + R₂ + R₃ + …, with the sum of the resistances inverted"
+      ],
+      "correct": 2,
+      "explain": "In parallel the reciprocals of the resistances add, so the equivalent resistance is smaller than each one. Adding the resistances is the series rule, and multiplying or inverting the plain sum does not follow from the circuit."
      }
     ],
-    "explain": "The pump raises the pressure on the oil, which squeezes the trapped air in the tube. The volume is read on the scale and the pressure on the gauge, and at constant temperature P ∝ 1/V, which is Boyle's law."
+    "explain": "The circuit with R₁ and R₂ measures the equivalent resistance in series and in parallel as V/I, and compares it with Rₛ = R₁ + R₂ + R₃ + … and 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …."
    },
    {
     "id": "FN-MPP-103",
@@ -3307,21 +3581,70 @@
     "image": "banks/medphys/img/ospe/device-12.webp",
     "alt": "A lamp, a lens on a holder and a screen standing on an optical bench with a cm scale, with views of the object, a reading loupe and the screen above.",
     "imageSize": "large",
+    "imageLabel": "Convex lens on an optical bench",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which quantity is found with the apparatus at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "The focal length of the lens",
-       "The refractive index of the glass of the lens",
-       "The intensity of the lamp",
-       "The radius of curvature of the screen surface"
+       "Simple pendulum apparatus with a clamp and a bob",
+       "Equipotential lines apparatus with a voltmeter probe",
+       "Convex lens on an optical bench",
+       "Spectrometer with a diffraction grating and a telescope"
+      ],
+      "correct": 2,
+      "explain": "A lamp, a lens on a holder and a screen on a bench with a cm scale make the optical bench setup for a convex lens. A spectrometer has a collimator and telescope, and the others do not use a lens."
+     },
+     {
+      "id": "2",
+      "prompt": "Which quantity is found with this apparatus?",
+      "options": [
+       "The focal length of the lens, and then its power",
+       "The refractive index of the glass of the lens, and then its thickness",
+       "The radius of curvature of the lens, and then its surface tension",
+       "The wavelength of the lamp light, and then the Rydberg constant"
       ],
       "correct": 0,
-      "explain": "The lamp acts as the object, and the screen is moved along the optical bench until a sharp image forms. The object distance U and image distance V are read on the scale, and the focal length follows from the lens formula 1/F = 1/U + 1/V."
+      "explain": "The aim is to determine the focal length of a convex lens by the U–V method and then calculate its power. The refractive index of a liquid and the Rydberg constant are other experiments in the manual."
+     },
+     {
+      "id": "3",
+      "prompt": "What do U and V stand for in the readings taken on the bench?",
+      "options": [
+       "U is the focal length and V is the power of the lens in dioptre",
+       "U is the image distance and V is the object distance",
+       "U is the object distance and V is the image distance",
+       "U is the lens thickness and V is the width of the screen"
+      ],
+      "correct": 2,
+      "explain": "U is the distance from the lens to the object (the lamp) and V is the distance from the lens to the screen where the sharp image forms, both read in cm on the bench scale."
+     },
+     {
+      "id": "4",
+      "prompt": "Which graph is plotted, and what does it give?",
+      "options": [
+       "V against U, whose slope gives the focal length F",
+       "1/V against the width of the screen, whose area gives F",
+       "1/V against 1/U, whose mean intercept gives F",
+       "U against the size of the image, whose slope gives F"
+      ],
+      "correct": 2,
+      "explain": "The best-fit line of 1/V against 1/U is produced to meet both axes, and the mean intercept gives 1/F, from which the focal length is found. Readings are taken for u beyond 2F, at 2F and inside it."
+     },
+     {
+      "id": "5",
+      "prompt": "Which relations give the focal length and the power of the lens?",
+      "options": [
+       "1/F = 1/U + 1/V and power = F × U × V, with the readings multiplied",
+       "1/F = 1/U − 1/V and power = 1/F, with the distances subtracted",
+       "F = U + V and power = F",
+       "1/F = 1/U + 1/V and power = 1/F"
+      ],
+      "correct": 3,
+      "explain": "The lens formula is 1/F = 1/U + 1/V, and the power of the lens in dioptre is the reciprocal of the focal length in metres. Adding the distances or subtracting the reciprocals does not give the lens formula."
      }
     ],
-    "explain": "The lamp acts as the object, and the screen is moved along the optical bench until a sharp image forms. The object distance U and image distance V are read on the scale, and the focal length follows from the lens formula 1/F = 1/U + 1/V."
+    "explain": "On the optical bench the object distance U and the image distance V of a sharp image give 1/F = 1/U + 1/V. The graph of 1/V against 1/U gives the mean intercept and F, and the power is 1/F."
    },
    {
     "id": "FN-MPP-104",
@@ -3334,21 +3657,70 @@
     "image": "banks/medphys/img/ospe/device-13.webp",
     "alt": "A circular table marked in degrees, with strings over pulleys to hanging masses, a central ring and pin, and a spirit level.",
     "imageSize": "large",
+    "imageLabel": "Force table",
     "steps": [
      {
-      "id": "device",
-      "prompt": "Which experiment is set up at this OSPE station?",
+      "id": "1",
+      "prompt": "What is the name of the apparatus shown at this OSPE station?",
       "options": [
-       "Simple pendulum, timing a bob swung through small angles",
-       "Hooke's law, reading the extension of a loaded spring",
-       "Force table, finding the resultant of concurrent forces",
-       "Oscilloscope, reading the period of a wave in divisions"
+       "Hooke’s law apparatus with a spring and a pan",
+       "Force table",
+       "Oscilloscope with a function generator",
+       "Simple pendulum apparatus with a thread"
+      ],
+      "correct": 1,
+      "explain": "A circular table marked in degrees, with strings over pulleys to hanging masses, a central ring and pin and a spirit level, is a force table. The pendulum and the spring setups do not have a circular table."
+     },
+     {
+      "id": "2",
+      "prompt": "What does the experiment with this apparatus demonstrate?",
+      "options": [
+       "The addition of vectors, by finding the resultant of forces",
+       "The rise of a liquid in a tube, by finding its surface tension",
+       "The elasticity of a spring, by finding its spring constant",
+       "The periodic motion of a bob, by finding its period"
+      ],
+      "correct": 0,
+      "explain": "The aim is to understand the basis for addition of vectors using the force table and to compare the experimental, theoretical and graphical values of the resultant force."
+     },
+     {
+      "id": "3",
+      "prompt": "How is the table prepared before the masses are hung?",
+      "options": [
+       "It is zeroed by closing the jaws and reading the zero error",
+       "It is levelled with a spirit level",
+       "Its ring is fixed to the pin with a clamp before the masses are hung",
+       "Its pulleys are weighed on a digital balance to find each force"
+      ],
+      "correct": 1,
+      "explain": "The first step of the method is to level the force table with the spirit level, then two forces are applied with masses over pulleys at set angles. The jaws and zero error belong to the vernier caliper."
+     },
+     {
+      "id": "4",
+      "prompt": "What is the equilibrant in this experiment?",
+      "options": [
+       "The force that acts along the same direction as the resultant of the two",
+       "The angle between the two forces on the table, in degree",
+       "The sum of the masses hung over the two pulleys",
+       "The third force that balances the other two"
+      ],
+      "correct": 3,
+      "explain": "The third force, adjusted over its pulley until the ring is balanced, is the equilibrant, because it establishes equilibrium. It is equal in size to the resultant and opposite to it, and the angle is a separate quantity."
+     },
+     {
+      "id": "5",
+      "prompt": "Which relations give the force from a hanging mass and the resultant of two forces?",
+      "options": [
+       "F = m/g and Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ), with the mass divided by g",
+       "F = mg and Fᵣ = √(F₁² + F₂² − 2F₁F₂ cosθ), with the cosine term subtracted",
+       "F = mg and Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ)",
+       "F = mg and Fᵣ = F₁ + F₂, the simple sum of the two forces"
       ],
       "correct": 2,
-      "explain": "Strings run from a central ring over pulleys on a circular table marked in degrees, each carrying a hanging mass. The table is levelled with a spirit level first, and the forces are balanced when the ring sits centred on the pin. The resultant follows from Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ)."
+      "explain": "Each force is F = mg, with the mass in kg and the force in N, and the resultant of two forces at the angle θ between them is Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ). The plain sum holds when θ is 0°, which is a special case."
      }
     ],
-    "explain": "Strings run from a central ring over pulleys on a circular table marked in degrees, each carrying a hanging mass. The table is levelled with a spirit level first, and the forces are balanced when the ring sits centred on the pin. The resultant follows from Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ)."
+    "explain": "The force table adds vectors with hanging masses. After levelling it with a spirit level, the equilibrant balances the two forces, and Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ) with F = mg."
    }
   ]
  },
@@ -3592,28 +3964,6 @@
     "formula"
    ],
    "group": "p10a"
-  },
-  {
-   "id": "p10b-q",
-   "title": "Questions",
-   "cats": [
-    "Practical 10B: Boyle's Law"
-   ],
-   "excludeTags": [
-    "formula"
-   ],
-   "group": "p10b"
-  },
-  {
-   "id": "p10b-f",
-   "title": "Formula answers (typed)",
-   "cats": [
-    "Practical 10B: Boyle's Law"
-   ],
-   "onlyTags": [
-    "formula"
-   ],
-   "group": "p10b"
   },
   {
    "id": "p11-q",
@@ -3903,28 +4253,6 @@
      "title": "Parallel circuit",
      "src": "practicals/resistors-series-parallel/index.html",
      "view": "par-practical"
-    }
-   ],
-   "badges": [
-    {
-     "text": "OSPE",
-     "tip": "This device is an OSPE station: practise its readings in the virtual device",
-     "tone": "green"
-    }
-   ]
-  },
-  {
-   "id": "p10b",
-   "num": "10B",
-   "title": "Boyle's Law",
-   "formulas": [
-    "prBoyle"
-   ],
-   "devices": [
-    {
-     "title": "Boyle’s law apparatus",
-     "src": "practicals/boyles-law/index.html",
-     "view": "boy-practical"
     }
    ],
    "badges": [

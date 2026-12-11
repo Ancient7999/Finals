@@ -1355,6 +1355,8 @@
         if (again != null) setTimeout(() => tutorial(again), 0);
       }
     }
+    /* guided tasks hook (js/tasks.js, ../guided-tasks.js) */
+    window.GuidedHook = { st, rows, BLOCKS, dimOf, contact, apply, moveTo, setLock, putInJaws, putOnPan, setDim, record, check, resetAll, trueReading, get tableBlock() { return tableBlock; } };
     btnTut.addEventListener('click', () => { if (!tut.on) tutorial(); });
     $('tut-stop').addEventListener('click', () => { tut.restartTo = null; tut.cancel = true; tut.gen++; });
     /* ---------- step navigation: Previous re-runs the tutorial instantly up to the step before, Next finishes the current step ---------- */

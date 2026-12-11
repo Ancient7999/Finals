@@ -14163,10 +14163,6 @@
    "from": "PHYP0010",
    "file": "medphys-practical.json"
   },
-  "FN-MPP-011": {
-   "from": "PHYP0011",
-   "file": "medphys-practical.json"
-  },
   "FN-MPP-012": {
    "from": "PHYP0012",
    "file": "medphys-practical.json"
@@ -14209,10 +14205,6 @@
   },
   "FN-MPP-023": {
    "from": "PHYP0023",
-   "file": "medphys-practical.json"
-  },
-  "FN-MPP-024": {
-   "from": "PHYP0024",
    "file": "medphys-practical.json"
   },
   "FN-MPP-025": {
@@ -14285,10 +14277,6 @@
   },
   "FN-MPP-042": {
    "from": "PHYP0042",
-   "file": "medphys-practical.json"
-  },
-  "FN-MPP-043": {
-   "from": "PHYP0043",
    "file": "medphys-practical.json"
   },
   "FN-MPP-044": {
@@ -14425,10 +14413,6 @@
   },
   "FN-MPP-080": {
    "from": "PHYP0080",
-   "file": "medphys-practical.json"
-  },
-  "FN-MPP-081": {
-   "from": "PHYP0081",
    "file": "medphys-practical.json"
   },
   "FN-MPP-082": {
@@ -19735,10 +19719,6 @@
    "file": "new: Medical Physics Practical OSPE device identification (pictures of the virtual devices)"
   },
   "FN-MPP-101": {
-   "from": null,
-   "file": "new: Medical Physics Practical OSPE device identification (pictures of the virtual devices)"
-  },
-  "FN-MPP-102": {
    "from": null,
    "file": "new: Medical Physics Practical OSPE device identification (pictures of the virtual devices)"
   },

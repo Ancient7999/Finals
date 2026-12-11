@@ -1424,6 +1424,10 @@
 
     document.getElementById('pr-reset').addEventListener('click', () => { if (!tut.on) reset(); });
     reset();
+    /* guided tasks hook (js/tasks.js, ../guided-tasks.js) */
+    window.GuidedHook = { get rows() { return rows; }, get active() { return active; }, rowV, rowPts, record, potential, locateX, reset, DEFAULT_TARGETS, SPREAD_Y, TOL,
+      setActive(r) { active = r; decorate(); updateMeter(); },
+      setV(r, v) { rows[r].v = String(v); active = r; syncInputs(); refresh(); } };
     window.__practical = {
       state: () => ({ rows: JSON.parse(JSON.stringify(rows)), active, probe: probe && probe.slice() }),
       potential, locateX

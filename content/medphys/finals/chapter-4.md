@@ -10,17 +10,7 @@ Chapter 4 has two parts. **Waves and oscillation:** what a wave is, sound waves,
 
 ### Topics map
 
-| Topic | Core idea |
-|-------|-----------|
-| Wave | A disturbance that travels away from where it started |
-| Sound | Longitudinal mechanical wave; needs a medium, so no sound in vacuum |
-| Frequency, wavelength, speed | v = λ × f; period T = 1/f |
-| Speed of sound | v = √(B/ρ); 343 m/s in air at 20 °C |
-| Ultrasound | Above 20 000 Hz; medical imaging uses 2–15 MHz |
-| Doppler effect | Moving source or observer changes the heard frequency |
-| Shock waves | Source faster than sound; Mach number Ma = vₛ / v |
-| Zeroth law | Same temperature → thermal equilibrium, no heat flow |
-| Temperature scales | T_K = T_C + 273; T_F = (9/5)T_C + 32 |
+<div class="md-html"><table><thead><tr><th>Topic</th><th>Core idea</th></tr></thead><tbody><tr><td>Wave</td><td>A disturbance that travels away from where it started</td></tr><tr><td>Sound</td><td>Longitudinal mechanical wave; needs a medium, so no sound in vacuum</td></tr><tr><td>Frequency, wavelength, speed</td><td>v = λ × f; period T = 1/f</td></tr><tr><td>Speed of sound</td><td>v = √(B/ρ); 343 m/s in air at 20 °C</td></tr><tr><td>Ultrasound</td><td>Above 20 000 Hz; medical imaging uses 2–15 MHz</td></tr><tr><td>Doppler effect</td><td>Moving source or observer changes the heard frequency</td></tr><tr><td>Shock waves</td><td>Source faster than sound; Mach number Ma = vₛ / v</td></tr><tr><td>Zeroth law</td><td>Same temperature → thermal equilibrium, no heat flow</td></tr><tr><td>Temperature scales</td><td>T<sub>K</sub> = T<sub>C</sub> + 273; T<sub>F</sub> = (9/5)T<sub>C</sub> + 32</td></tr></tbody></table></div>
 
 **Study tip:** almost every number problem here uses **one** formula: v = λf, a temperature conversion, or the Doppler formula. Write the formula first, then put in the numbers with SI units: Hz, m and m/s.
 
@@ -252,45 +242,26 @@ The **Doppler effect** is the **change in the frequency**, an increase or a decr
 
 If the detector, which is the observer, the source, or both are moving, the **emitted frequency f** and the **detected frequency f′** are related by:
 
-```
-f′ = f × (v ± v_D) / (v ± v_S)
-v = speed of sound in air,  v_S = speed of the source,  v_D = speed of the detector, the observer
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="f′ = f × (v ± v_{D}) / (v ± v_{S})"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> × (<i>v</i> ± <i>v</i><sub><i>D</i></sub>)</span><span class="fx-den"><i>v</i> ± <i>v</i><sub><i>S</i></sub></span></span></span><span class="fx-legend"><span class="fx-chip"><span class="fx-chip-sym"><i>v</i></span> speed of sound in air</span><span class="fx-chip"><span class="fx-chip-sym"><i>v</i><sub><i>S</i></sub></span> speed of the source</span><span class="fx-chip"><span class="fx-chip-sym"><i>v</i><sub><i>D</i></sub></span> speed of the detector, the observer</span></span></div></div>
 
 **How to pick the signs:** moving **towards** each other must make f′ **bigger**; moving **apart** must make f′ **smaller**.
-- Observer moving **towards** the source → **+ v_D** on top; **away** → **− v_D**.
-- Source moving **towards** the observer → **− v_S** on the bottom; **away** → **+ v_S**.
+<div class="md-html"><ul><li>Observer moving <strong>towards</strong> the source → <strong>+ v<sub>D</sub></strong> on top; <strong>away</strong> → <strong>− v<sub>D</sub></strong>.</li><li>Source moving <strong>towards</strong> the observer → <strong>− v<sub>S</sub></strong> on the bottom; <strong>away</strong> → <strong>+ v<sub>S</sub></strong>.</li></ul></div>
 
 **Source and detector moving towards each other**, with both signs chosen to raise f′:
 
-```
-f′ = f × (v + v_D) / (v − v_S)
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="f′ = f × (v + v_{D}) / (v − v_{S})"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> × (<i>v</i> + <i>v</i><sub><i>D</i></sub>)</span><span class="fx-den"><i>v</i> − <i>v</i><sub><i>S</i></sub></span></span></span></div></div>
 
-```example
-Given f = 500 Hz, v = 343 m/s, v_D = 10 m/s, v_S = 20 m/s, moving towards each other
-f′ = 500 × (343 + 10) / (343 − 20) = 500 × 353 / 323
-f′ ≈ 546 Hz
-```
+<div class="fx-example"><span class="fx-example-head">Example</span><span class="fx-ex-line">Given f = 500 Hz, v = 343 m/s, v<sub>D</sub> = 10 m/s, v<sub>S</sub> = 20 m/s, moving towards each other</span><span class="fx-ex-line">f′ = 500 × (343 + 10) / (343 − 20) = 500 × 353 / 323</span><span class="fx-ex-line">f′ ≈ 546 Hz</span></div>
 
 All the cases:
 
-| Situation | Top: detector | Bottom: source | Effect on f′ |
-|---|---|---|---|
-| Detector moves **towards** the source | v **+** v_D | | f′ higher |
-| Detector moves **away** from the source | v **−** v_D | | f′ lower |
-| Source moves **towards** the detector | | v **−** v_S | f′ higher |
-| Source moves **away** from the detector | | v **+** v_S | f′ lower |
-| Detector or source **at rest** | v, since v_D = 0 | v, since v_S = 0 | no change from that body |
+<div class="md-html"><table><thead><tr><th>Situation</th><th>Top: detector</th><th>Bottom: source</th><th>Effect on f′</th></tr></thead><tbody><tr><td>Detector moves <strong>towards</strong> the source</td><td>v <strong>+</strong> v<sub>D</sub></td><td></td><td>f′ higher</td></tr><tr><td>Detector moves <strong>away</strong> from the source</td><td>v <strong>−</strong> v<sub>D</sub></td><td></td><td>f′ lower</td></tr><tr><td>Source moves <strong>towards</strong> the detector</td><td></td><td>v <strong>−</strong> v<sub>S</sub></td><td>f′ higher</td></tr><tr><td>Source moves <strong>away</strong> from the detector</td><td></td><td>v <strong>+</strong> v<sub>S</sub></td><td>f′ lower</td></tr><tr><td>Detector or source <strong>at rest</strong></td><td>v, since v<sub>D</sub> = 0</td><td>v, since v<sub>S</sub> = 0</td><td>no change from that body</td></tr></tbody></table></div>
 
-In this example the **source** is the moving **ambulance**, with speed v_S, and the **detector** is the **person standing** on the street, at rest, so v_D = 0.
+<div class="md-html"><p>In this example the <strong>source</strong> is the moving <strong>ambulance</strong>, with speed v<sub>S</sub>, and the <strong>detector</strong> is the <strong>person standing</strong> on the street, at rest, so v<sub>D</sub> = 0.</p></div>
 
-Observer at rest, so v_D = 0:
+<div class="md-html"><p>Observer at rest, so v<sub>D</sub> = 0:</p></div>
 
-```
-A) Source moving TOWARDS the observer:   f′ = f × v / (v − v_S)    → f′ > f
-B) Source moving AWAY from the observer:  f′ = f × v / (v + v_S)    → f′ < f
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-title">A) Source moving TOWARDS the observer</span><span class="fx-formula" data-fx="f′ = f × v / (v − v_{S})    → f′ &gt; f"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> × <i>v</i></span><span class="fx-den">(<i>v</i> − <i>v</i><sub><i>S</i></sub>)    → <i>f</i>′ &gt; <i>f</i></span></span></span></div><div class="fx-row"><span class="fx-title">B) Source moving AWAY from the observer</span><span class="fx-formula" data-fx="f′ = f × v / (v + v_{S})    → f′ &lt; f"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> × <i>v</i></span><span class="fx-den">(<i>v</i> + <i>v</i><sub><i>S</i></sub>)    → <i>f</i>′ &lt; <i>f</i></span></span></span></div></div>
 
 ### Medical link
 
@@ -298,7 +269,7 @@ B) Source moving AWAY from the observer:  f′ = f × v / (v + v_S)    → f′ 
 
 ### Practice example
 
-An ambulance siren has f = 700 Hz and moves at v_S = 30 m/s. The speed of sound is v = 343 m/s, and the observer is at rest.
+<div class="md-html"><p>An ambulance siren has f = 700 Hz and moves at v<sub>S</sub> = 30 m/s. The speed of sound is v = 343 m/s, and the observer is at rest.</p></div>
 
 ```
 Approaching:  f′ = 700 × 343 / (343 − 30) = 700 × 343 / 313 ≈ 767 Hz
@@ -447,10 +418,7 @@ The **phase diagram of water** shows the three regions: solid **ice**, liquid **
 
 ### Defining the scales
 
-```
-Celsius from Kelvin:      T_C = T_K − 273.15
-Fahrenheit from Celsius:  T_F = (9/5) T_C + 32
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-title">Celsius from Kelvin</span><span class="fx-formula" data-fx="T_{C} = T_{K} − 273.15"><i>T</i><sub><i>C</i></sub> <span class="fx-op">=</span> <i>T</i><sub>K</sub> − 273.15</span></div><div class="fx-row"><span class="fx-title">Fahrenheit from Celsius</span><span class="fx-formula" data-fx="T_{F} = (9/5) T_{C} + 32"><i>T</i><sub><i>F</i></sub> <span class="fx-op">=</span> (9/5) <i>T</i><sub><i>C</i></sub> + 32</span></div></div>
 
 > **Note:** the exact conversion uses **273.15**: 0 °C = 273.15 K, not 273.16 K. **273.16 K** is the **triple point**, 0.01 °C. In problems this is usually rounded to **273**.
 
@@ -475,43 +443,29 @@ Fahrenheit from Celsius:  T_F = (9/5) T_C + 32
 
 ### Conversion formulas used in problems
 
-```
-Celsius to Kelvin:      T_K = T_C + 273
-Kelvin to Celsius:      T_C = T_K − 273
-Celsius to Fahrenheit:  T_F = (9/5) T_C + 32
-Fahrenheit to Celsius:  T_C = (5/9)(T_F − 32)
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-title">Celsius to Kelvin</span><span class="fx-formula" data-fx="T_{K} = T_{C} + 273"><i>T</i><sub>K</sub> <span class="fx-op">=</span> <i>T</i><sub><i>C</i></sub> + 273</span></div><div class="fx-row"><span class="fx-title">Kelvin to Celsius</span><span class="fx-formula" data-fx="T_{C} = T_{K} − 273"><i>T</i><sub><i>C</i></sub> <span class="fx-op">=</span> <i>T</i><sub>K</sub> − 273</span></div><div class="fx-row"><span class="fx-title">Celsius to Fahrenheit</span><span class="fx-formula" data-fx="T_{F} = (9/5) T_{C} + 32"><i>T</i><sub><i>F</i></sub> <span class="fx-op">=</span> (9/5) <i>T</i><sub><i>C</i></sub> + 32</span></div><div class="fx-row"><span class="fx-title">Fahrenheit to Celsius</span><span class="fx-formula" data-fx="T_{C} = (5/9)(T_{F} − 32)"><i>T</i><sub><i>C</i></sub> <span class="fx-op">=</span> (5/9)(<i>T</i><sub><i>F</i></sub> − 32)</span></div></div>
 
-**How T_F = (9/5)T_C + 32 is made:** water freezes at 0 °C = 32 °F and boils at 100 °C = 212 °F. So 100 Celsius degrees cover 180 Fahrenheit degrees: each °C step is **180/100 = 9/5** °F steps, and the Fahrenheit scale **starts 32 higher**. The reverse formula just undoes these two steps.
+<div class="md-html"><p><strong>How T<sub>F</sub> = (9/5)T<sub>C</sub> + 32 is made:</strong> water freezes at 0 °C = 32 °F and boils at 100 °C = 212 °F. So 100 Celsius degrees cover 180 Fahrenheit degrees: each °C step is <strong>180/100 = 9/5</strong> °F steps, and the Fahrenheit scale <strong>starts 32 higher</strong>. The reverse formula just undoes these two steps.</p></div>
 
 ### Worked examples
 
 **Body temperature 35 °C in Fahrenheit**
 
-```
-T_F = (9/5) × T_C + 32
-T_F = (9/5) × 35 + 32 = 63 + 32 = 95 °F
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="T_{F} = (9/5) × T_{C} + 32"><i>T</i><sub><i>F</i></sub> <span class="fx-op">=</span> (9/5) × <i>T</i><sub><i>C</i></sub> + 32</span></div><div class="fx-row"><span class="fx-formula" data-fx="T_{F} = (9/5) × 35 + 32 = 63 + 32 = 95 °F"><i>T</i><sub><i>F</i></sub> <span class="fx-op">=</span> (9/5) × 35 + 32 <span class="fx-op">=</span> 63 + 32 <span class="fx-op">=</span> 95 °<i>F</i></span></div></div>
 
 **Convert 15 °C to Kelvin**
 
-```
-T_K = T_C + 273 = 15 + 273 = 288 K
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="T_{K} = T_{C} + 273 = 15 + 273 = 288 K"><i>T</i><sub>K</sub> <span class="fx-op">=</span> <i>T</i><sub><i>C</i></sub> + 273 <span class="fx-op">=</span> 15 + 273 <span class="fx-op">=</span> 288 K</span></div></div>
 
 ### Practice examples
 
 **Fever of 104 °F in Celsius**
 
-```
-T_C = (5/9)(T_F − 32) = (5/9)(104 − 32) = (5/9) × 72 = 40 °C
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="T_{C} = (5/9)(T_{F} − 32) = (5/9)(104 − 32) = (5/9) × 72 = 40 °C"><i>T</i><sub><i>C</i></sub> <span class="fx-op">=</span> (5/9)(<i>T</i><sub><i>F</i></sub> − 32) <span class="fx-op">=</span> (5/9)(104 − 32) <span class="fx-op">=</span> (5/9) × 72 <span class="fx-op">=</span> 40 °<i>C</i></span></div></div>
 
 **300 K in Celsius**
 
-```
-T_C = T_K − 273 = 300 − 273 = 27 °C
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="T_{C} = T_{K} − 273 = 300 − 273 = 27 °C"><i>T</i><sub><i>C</i></sub> <span class="fx-op">=</span> <i>T</i><sub>K</sub> − 273 <span class="fx-op">=</span> 300 − 273 <span class="fx-op">=</span> 27 °<i>C</i></span></div></div>
 
 ---
 
@@ -532,26 +486,7 @@ T_C = T_K − 273 = 300 − 273 = 27 °C
 
 ## 12. Formula sheet — Chapter 4
 
-```
-Frequency: f = cycles / time              ← unit Hz = 1/s = s⁻¹
-Period: T = 1 / f                         ← time for one cycle [s]
-Intensity: I ∝ A²                         ← amplitude squared
-Wave speed: v = λ × f                     ← f ∝ 1/λ at fixed speed
-Speed of sound: v = √(B / ρ)              ← stiffer → faster; denser → slower
-Air 20 °C: 343 m/s · water: 1482 m/s · steel: 5941 m/s
-Ranges: infrasound < 20 Hz < audible < 20 000 Hz < ultrasound
-Medical ultrasound: 2–15 MHz
-Doppler: f′ = f (v ± v_D) / (v ± v_S)     ← towards → f′ up; away → f′ down
-Towards each other: f′ = f (v + v_D) / (v − v_S)
-Source towards, observer still: f′ = f v / (v − v_S)
-Source away, observer still:    f′ = f v / (v + v_S)
-Mach number: Ma = vₛ / v                  ← > 1 supersonic → shock waves
-Kelvin ↔ Celsius: T_K = T_C + 273, exactly 273.15
-Celsius → Fahrenheit: T_F = (9/5) T_C + 32
-Fahrenheit → Celsius: T_C = (5/9)(T_F − 32)
-Triple point of water: 273.16 K = 0.01 °C
-Absolute zero: 0 K = −273.15 °C = −459.67 °F
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-title">Frequency</span><span class="fx-formula" data-fx="f = cycles / time"><i>f</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">cycles</span><span class="fx-den">time</span></span></span><span class="fx-note">unit Hz = 1/s = s⁻¹</span></div><div class="fx-row"><span class="fx-title">Period</span><span class="fx-formula" data-fx="T = 1 / f"><i>T</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">1</span><span class="fx-den"><i>f</i></span></span></span><span class="fx-note">time for one cycle [s]</span></div><div class="fx-row"><span class="fx-title">Intensity</span><span class="fx-formula" data-fx="I ∝ A²"><i>I</i> ∝ <i>A</i>²</span><span class="fx-note">amplitude squared</span></div><div class="fx-row"><span class="fx-title">Wave speed</span><span class="fx-formula" data-fx="v = λ × f"><i>v</i> <span class="fx-op">=</span> λ × <i>f</i></span><span class="fx-note">f ∝ 1/λ at fixed speed</span></div><div class="fx-row"><span class="fx-title">Speed of sound</span><span class="fx-formula" data-fx="v = √(B / ρ)"><i>v</i> <span class="fx-op">=</span> √(<i>B</i> / ρ)</span><span class="fx-note">stiffer → faster; denser → slower</span></div><div class="fx-row fx-text"><span class="fx-title">Air 20 °C</span><span class="fx-plain">343 m/s · water: 1482 m/s · steel: 5941 m/s</span></div><div class="fx-row fx-text"><span class="fx-title">Ranges</span><span class="fx-plain">infrasound &lt; 20 Hz &lt; audible &lt; 20 000 Hz &lt; ultrasound</span></div><div class="fx-row fx-text"><span class="fx-title">Medical ultrasound</span><span class="fx-plain">2–15 MHz</span></div><div class="fx-row"><span class="fx-title">Doppler</span><span class="fx-formula" data-fx="f′ = f (v ± v_{D}) / (v ± v_{S})"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> (<i>v</i> ± <i>v</i><sub><i>D</i></sub>)</span><span class="fx-den"><i>v</i> ± <i>v</i><sub><i>S</i></sub></span></span></span><span class="fx-note">towards → f′ up; away → f′ down</span></div><div class="fx-row"><span class="fx-title">Towards each other</span><span class="fx-formula" data-fx="f′ = f (v + v_{D}) / (v − v_{S})"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> (<i>v</i> + <i>v</i><sub><i>D</i></sub>)</span><span class="fx-den"><i>v</i> − <i>v</i><sub><i>S</i></sub></span></span></span></div><div class="fx-row"><span class="fx-title">Source towards, observer still</span><span class="fx-formula" data-fx="f′ = f v / (v − v_{S})"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> <i>v</i></span><span class="fx-den"><i>v</i> − <i>v</i><sub><i>S</i></sub></span></span></span></div><div class="fx-row"><span class="fx-title">Source away, observer still</span><span class="fx-formula" data-fx="f′ = f v / (v + v_{S})"><i>f</i>′ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>f</i> <i>v</i></span><span class="fx-den"><i>v</i> + <i>v</i><sub><i>S</i></sub></span></span></span></div><div class="fx-row"><span class="fx-title">Mach number</span><span class="fx-formula" data-fx="Ma = vₛ / v">Ma <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>v</i>ₛ</span><span class="fx-den"><i>v</i></span></span></span><span class="fx-note">&gt; 1 supersonic → shock waves</span></div><div class="fx-row"><span class="fx-title">Kelvin ↔ Celsius</span><span class="fx-formula" data-fx="T_{K} = T_{C} + 273, exactly 273.15"><i>T</i><sub>K</sub> <span class="fx-op">=</span> <i>T</i><sub><i>C</i></sub> + 273, exactly 273.15</span></div><div class="fx-row"><span class="fx-title">Celsius → Fahrenheit</span><span class="fx-formula" data-fx="T_{F} = (9/5) T_{C} + 32"><i>T</i><sub><i>F</i></sub> <span class="fx-op">=</span> (9/5) <i>T</i><sub><i>C</i></sub> + 32</span></div><div class="fx-row"><span class="fx-title">Fahrenheit → Celsius</span><span class="fx-formula" data-fx="T_{C} = (5/9)(T_{F} − 32)"><i>T</i><sub><i>C</i></sub> <span class="fx-op">=</span> (5/9)(<i>T</i><sub><i>F</i></sub> − 32)</span></div><div class="fx-row"><span class="fx-title">Triple point of water</span><span class="fx-formula" data-fx="273.16 K = 0.01 °C">273.16 K <span class="fx-op">=</span> 0.01 °<i>C</i></span></div><div class="fx-row"><span class="fx-title">Absolute zero</span><span class="fx-formula" data-fx="0 K = −273.15 °C = −459.67 °F">0 K <span class="fx-op">=</span> −273.15 °<i>C</i> <span class="fx-op">=</span> −459.67 °<i>F</i></span></div></div>
 
 ### Key numbers at a glance
 

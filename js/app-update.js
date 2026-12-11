@@ -13,14 +13,15 @@
 
   /* —— What's New pop-up: once per version and date —— */
   var WKEY = 'finals_welcome_v' + V + '_r' + D.replace(/\//g, '-');
+  var SEEN_KEY = 'finals_seen_version';
   function returningVisitor() {
-    // a first visit has none of Finals's saved settings or progress yet, so there is nothing "new" to tell
+    // only treat someone as returning if they visited an earlier version or have saved study progress
     try {
       for (var i = 0; i < g.localStorage.length; i++) {
         var k = g.localStorage.key(i) || '';
-        // keys the pages write by themselves on a first load are not a sign of a returning visitor
-        if (/^finals_welcome_v|^finals_solve_count_v1$|^finals_solved_ever_v1|^finals_color_owner$/.test(k)) continue;
-        if (/^finals_/.test(k) || /^sp_bank_v1:.*\/finals\//.test(k) || /^sp_bank_v1:anatomy\//.test(k) || k === 'sp_study_images_v1') return true;
+        if (k === SEEN_KEY) return true;
+        if (/^finals_welcome_v/.test(k) && k !== WKEY) return true;
+        if (/^sp_bank_v1:/.test(k) || k === 'sp_study_images_v1') return true;
       }
     } catch (e) {}
     return false;
@@ -41,7 +42,7 @@
   }
   function checkWelcomePopup() {
     if (ls(WKEY)) return;
-    if (!returningVisitor()) { ls(WKEY, '1'); return; }
+    if (!returningVisitor()) { ls(WKEY, '1'); ls(SEEN_KEY, V); return; }
     var p = $('welcome-popup');
     if (!p) {
       p = document.createElement('div'); p.id = 'welcome-popup'; p.setAttribute('role', 'dialog'); p.setAttribute('aria-modal', 'true'); p.setAttribute('aria-labelledby', 'welcome-version-title');
@@ -62,7 +63,7 @@
   }
   function dismissWelcomePopup() {
     var p = $('welcome-popup'); if (p) p.style.display = 'none';
-    ls(WKEY, '1');   // always treated as "do not show again for this version"
+    ls(WKEY, '1'); ls(SEEN_KEY, V);   // always treated as "do not show again for this version"
     document.removeEventListener('keydown', onKey, true);
   }
   g.checkWelcomePopup = checkWelcomePopup; g.dismissWelcomePopup = dismissWelcomePopup;

@@ -1528,6 +1528,9 @@
       slowIn.disabled = on; slowLab.classList.toggle('is-off', on);
       if (on) slowLab.title = 'Unavailable during the tutorial'; else slowLab.removeAttribute('title');
     }
+    /* guided tasks hook (js/tasks.js, ../guided-tasks.js) */
+    window.GuidedHook = { st, sw, setL, grabBob, releaseBob, setAuto, clearAll, check, refSlope, currentPair, get rows() { return rows; },
+      pick(a, b) { sMode = 'pick'; sModeSeg.set(sModeSeg.btns[0]); sel = [a, b]; renderGraph(); } };
     btnTut.addEventListener('click', () => { if (!tut.on) tutorial(); });
     $('tut-stop').addEventListener('click', () => { tut.restartTo = null; tut.cancel = true; tut.gen++; });
     /* ---------- step navigation: Previous re-runs the tutorial instantly up to the step before, Next finishes the current step ---------- */

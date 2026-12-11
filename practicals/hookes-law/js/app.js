@@ -1517,6 +1517,9 @@
         if (again != null) setTimeout(() => tutorial(again), 0);
       }
     }
+    /* guided tasks hook (js/tasks.js, ../guided-tasks.js) */
+    window.GuidedHook = { st, masses, moveMassToHanger, record, check, clearAll, zeroReading, refSlope, currentPair, get rows() { return rows; },
+      pick(a, b) { sMode = 'pick'; sModeSeg.set(sModeSeg.btns[0]); sel = [a, b]; renderGraph(); } };
     btnTut.addEventListener('click', () => { if (!tut.on) tutorial(); });
     $('tut-stop').addEventListener('click', () => { tut.restartTo = null; tut.cancel = true; tut.gen++; });
     /* ---------- step navigation: Previous re-runs the tutorial instantly up to the step before, Next finishes the current step ---------- */

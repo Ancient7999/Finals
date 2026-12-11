@@ -989,7 +989,7 @@
      "Vapour pressure"
     ],
     "correct": 2,
-    "explain": "Gauge pressure P_G = ρgh. It measures the excess over atmospheric pressure Gauge pressure is what a diver's depth gauge reads. It ignores the atmospheric pressure already acting on the surface. Absolute pressure, by contrast, adds atmospheric pressure to gauge pressure: P_abs = P_atm + P_G."
+    "explain": "Gauge pressure \\(P_{G}\\) = ρgh. It measures the excess over atmospheric pressure Gauge pressure is what a diver's depth gauge reads. It ignores the atmospheric pressure already acting on the surface. Absolute pressure, by contrast, adds atmospheric pressure to gauge pressure: \\(P_{\\mathrm{abs}}\\) = \\(P_{\\mathrm{atm}}\\) + \\(P_{G}\\)."
    },
    {
     "id": "FN-MP2-012",
@@ -1067,13 +1067,13 @@
     "cat": "Chapter 2: Gauge Pressure",
     "q": "Which equation correctly relates absolute pressure, atmospheric pressure, and gauge pressure?",
     "options": [
-     "P_abs = P_atm + P_gauge",
-     "P_gauge = P_abs + P_atm",
-     "P_atm = P_abs + P_gauge",
-     "P_abs = P_atm − P_gauge"
+     "\\(P_{\\mathrm{abs}}\\) = \\(P_{\\mathrm{atm}}\\) + \\(P_{\\mathrm{gauge}}\\)",
+     "\\(P_{\\mathrm{gauge}}\\) = \\(P_{\\mathrm{abs}}\\) + \\(P_{\\mathrm{atm}}\\)",
+     "\\(P_{\\mathrm{atm}}\\) = \\(P_{\\mathrm{abs}}\\) + \\(P_{\\mathrm{gauge}}\\)",
+     "\\(P_{\\mathrm{abs}}\\) = \\(P_{\\mathrm{atm}}\\) − \\(P_{\\mathrm{gauge}}\\)"
     ],
     "correct": 0,
-    "explain": "P_abs = P_atm + P_gauge. Absolute pressure is the sum of atmospheric and gauge pressure. If a tyre gauge reads 30 psi (gauge), the absolute pressure inside the tyre is about 44.7 psi (14.7 psi atmospheric + 30 psi gauge). Gauge pressure answers 'how much above atmosphere?', absolute pressure answers 'how much above vacuum?'."
+    "explain": "\\(P_{\\mathrm{abs}}\\) = \\(P_{\\mathrm{atm}}\\) + \\(P_{\\mathrm{gauge}}\\). Absolute pressure is the sum of atmospheric and gauge pressure. If a tyre gauge reads 30 psi (gauge), the absolute pressure inside the tyre is about 44.7 psi (14.7 psi atmospheric + 30 psi gauge). Gauge pressure answers 'how much above atmosphere?', absolute pressure answers 'how much above vacuum?'."
    },
    {
     "id": "FN-MP2-018",
@@ -1081,10 +1081,10 @@
     "cat": "Chapter 2: Open Tube Manometer",
     "q": "In a manometer, the gauge pressure of a gas in a container is given by:",
     "options": [
-     "P_atm − ρgh",
+     "\\(P_{\\mathrm{atm}}\\) − ρgh",
      "ρg / h",
      "ρgh",
-     "P_atm + ρgh"
+     "\\(P_{\\mathrm{atm}}\\) + ρgh"
     ],
     "correct": 2,
     "explain": "Gauge pressure = ρgΔh, where Δh is the height difference between the two liquid levels in the manometer The height difference Δh is what the manometer physically measures. Multiplying by ρg converts that column height to a pressure. If the liquid level on the container side is lower, the container pressure exceeds atmospheric, the gauge pressure is positive. If it is higher, the container is under vacuum relative to atmosphere, the gauge pressure is negative."
@@ -1101,13 +1101,13 @@
      "30.0 m"
     ],
     "correct": 3,
-    "explain": "h = P_G / (ρg) = 2.94 × 10⁵ / (1000 × 9.8) = 30.0 m. The gauge pressure is about 2.9 atmospheres above the surface. At about 10.3 m, fresh water adds 1 atm of gauge pressure, so 30 m adds roughly 3 atm. Divers must ascend slowly to avoid decompression sickness, a consequence of the physics of pressure at depth."
+    "explain": "h = \\(P_{G}\\) / (ρg) = 2.94 × 10⁵ / (1000 × 9.8) = 30.0 m. The gauge pressure is about 2.9 atmospheres above the surface. At about 10.3 m, fresh water adds 1 atm of gauge pressure, so 30 m adds roughly 3 atm. Divers must ascend slowly to avoid decompression sickness, a consequence of the physics of pressure at depth."
    },
    {
     "id": "FN-MP2-020",
     "type": "mcq",
     "cat": "Chapter 2: Gauge Pressure",
-    "q": "What is the absolute pressure at a depth of 15 m in fresh water, given ρ = 1000 kg/m³, g = 9.8 m/s², and P_atm = 1.013 × 10⁵ Pa?",
+    "q": "What is the absolute pressure at a depth of 15 m in fresh water, given ρ = 1000 kg/m³, g = 9.8 m/s², and \\(P_{\\mathrm{atm}}\\) = 1.013 × 10⁵ Pa?",
     "options": [
      "1.013 × 10⁵ Pa",
      "2.483 × 10⁵ Pa",
@@ -1115,7 +1115,7 @@
      "9.80 × 10⁵ Pa"
     ],
     "correct": 1,
-    "explain": "P_gauge = 1000 × 9.8 × 15 = 1.47 × 10⁵ Pa. P_abs = 1.013 × 10⁵ + 1.47 × 10⁵ = 2.483 × 10⁵ Pa. Every 10 metres of fresh water adds about 1 atm of gauge pressure, so 15 m adds about 1.5 atm and the absolute pressure is about 2.5 atm."
+    "explain": "\\(P_{\\mathrm{gauge}}\\) = 1000 × 9.8 × 15 = 1.47 × 10⁵ Pa. \\(P_{\\mathrm{abs}}\\) = 1.013 × 10⁵ + 1.47 × 10⁵ = 2.483 × 10⁵ Pa. Every 10 metres of fresh water adds about 1 atm of gauge pressure, so 15 m adds about 1.5 atm and the absolute pressure is about 2.5 atm."
    },
    {
     "id": "FN-MP2-021",
@@ -1213,7 +1213,7 @@
      "250 kg"
     ],
     "correct": 3,
-    "explain": "m_f = ρV = 1000 × 0.25 = 250 kg of fluid displaced. The displaced mass generates the buoyant force: F_B = m_f g = 250 × 9.8 = 2450 N. That force does not depend on the object's own mass. A heavier object that is still fully submerged displaces the same 250 kg of water."
+    "explain": "\\(m_{f}\\) = ρV = 1000 × 0.25 = 250 kg of fluid displaced. The displaced mass generates the buoyant force: \\(F_{B}\\) = \\(m_{f}\\) g = 250 × 9.8 = 2450 N. That force does not depend on the object's own mass. A heavier object that is still fully submerged displaces the same 250 kg of water."
    },
    {
     "id": "FN-MP2-028",
@@ -1227,7 +1227,7 @@
      "4000 N"
     ],
     "correct": 0,
-    "explain": "F_B = ρgV = 800 × 9.8 × 0.40 = 3136 N. A fluid less dense than water (800 kg/m³, similar to some oils) gives less buoyancy than fresh water would for the same volume. Buoyancy scales linearly with fluid density, which is why an object that sinks in water can float in mercury."
+    "explain": "\\(F_{B}\\) = ρgV = 800 × 9.8 × 0.40 = 3136 N. A fluid less dense than water (800 kg/m³, similar to some oils) gives less buoyancy than fresh water would for the same volume. Buoyancy scales linearly with fluid density, which is why an object that sinks in water can float in mercury."
    },
    {
     "id": "FN-MP2-029",
@@ -1255,7 +1255,7 @@
      "1.176 × 10⁵ Pa"
     ],
     "correct": 3,
-    "explain": "P_G = ρgh = 1000 × 9.8 × 12 = 1.176 × 10⁵ Pa, about 1.2 atm of gauge pressure. The absolute pressure at that depth is P_atm + P_G = 1.013 × 10⁵ + 1.176 × 10⁵ = 2.189 × 10⁵ Pa. Gauge pressure is what most diving and plumbing gauges measure."
+    "explain": "\\(P_{G}\\) = ρgh = 1000 × 9.8 × 12 = 1.176 × 10⁵ Pa, about 1.2 atm of gauge pressure. The absolute pressure at that depth is \\(P_{\\mathrm{atm}}\\) + \\(P_{G}\\) = 1.013 × 10⁵ + 1.176 × 10⁵ = 2.189 × 10⁵ Pa. Gauge pressure is what most diving and plumbing gauges measure."
    },
    {
     "id": "FN-MP2-031",
@@ -1283,7 +1283,7 @@
      "200 N"
     ],
     "correct": 0,
-    "explain": "Volume submerged = 0.30 × 0.05 = 0.015 m³. F_B = ρgV_sub = 1000 × 9.8 × 0.015 = 147 N. For a floating object the buoyant force equals the weight, so the block's mass is 147/9.8 = 15 kg. The 30% submergence means the wood's density is 30% of water's, 300 kg/m³."
+    "explain": "Volume submerged = 0.30 × 0.05 = 0.015 m³. \\(F_{B}\\) = ρg\\(V_{\\mathrm{sub}}\\) = 1000 × 9.8 × 0.015 = 147 N. For a floating object the buoyant force equals the weight, so the block's mass is 147/9.8 = 15 kg. The 30% submergence means the wood's density is 30% of water's, 300 kg/m³."
    },
    {
     "id": "FN-MP2-033",
@@ -1297,7 +1297,7 @@
      "80 N upward"
     ],
     "correct": 3,
-    "explain": "Net force = F_B − weight = 260 − 180 = 80 N upward. The object rises toward the surface. The buoyant force and the weight act in opposite directions, so they subtract; adding them, or reporting either force alone, is not the net force."
+    "explain": "Net force = \\(F_{B}\\) − weight = 260 − 180 = 80 N upward. The object rises toward the surface. The buoyant force and the weight act in opposite directions, so they subtract; adding them, or reporting either force alone, is not the net force."
    },
    {
     "id": "FN-MP2-034",
@@ -1311,7 +1311,7 @@
      "2.40 × 10⁵ Pa"
     ],
     "correct": 2,
-    "explain": "P_gauge = ρgΔh = 13,600 × 9.8 × 0.18 = 23,990 Pa ≈ 2.40 × 10⁴ Pa. The height difference is 18 cm = 0.18 m. Because mercury is so dense, a modest height difference is a large pressure, about 0.24 atm above atmospheric pressure. The same gauge pressure with water would need a column about 13.6 times taller, roughly 2.4 m."
+    "explain": "\\(P_{\\mathrm{gauge}}\\) = ρgΔh = 13,600 × 9.8 × 0.18 = 23,990 Pa ≈ 2.40 × 10⁴ Pa. The height difference is 18 cm = 0.18 m. Because mercury is so dense, a modest height difference is a large pressure, about 0.24 atm above atmospheric pressure. The same gauge pressure with water would need a column about 13.6 times taller, roughly 2.4 m."
    },
    {
     "id": "FN-MP2-035",
@@ -1381,7 +1381,7 @@
      "8036 N"
     ],
     "correct": 1,
-    "explain": "Volume submerged = 0.80 × 0.50 = 0.40 m³. F_B = ρgV_sub = 1025 × 9.8 × 0.40 = 4018 N. That equals the weight of the displaced seawater, not the weight of a fully submerged block. The 80% figure means the block's density is 0.80 × 1025 = 820 kg/m³."
+    "explain": "Volume submerged = 0.80 × 0.50 = 0.40 m³. \\(F_{B}\\) = ρg\\(V_{\\mathrm{sub}}\\) = 1025 × 9.8 × 0.40 = 4018 N. That equals the weight of the displaced seawater, not the weight of a fully submerged block. The 80% figure means the block's density is 0.80 × 1025 = 820 kg/m³."
    },
    {
     "id": "FN-MP2-040",
@@ -1415,7 +1415,7 @@
     "id": "FN-MP2-042",
     "type": "mcq",
     "cat": "Chapter 2: Gauge Pressure",
-    "q": "A swimmer at 4 m depth in fresh water (ρ = 1000 kg/m³) feels a certain absolute pressure. At what depth would the swimmer feel twice that absolute pressure? (Take P_atm = 1.013 × 10⁵ Pa and g = 9.8 m/s²)",
+    "q": "A swimmer at 4 m depth in fresh water (ρ = 1000 kg/m³) feels a certain absolute pressure. At what depth would the swimmer feel twice that absolute pressure? (Take \\(P_{\\mathrm{atm}}\\) = 1.013 × 10⁵ Pa and g = 9.8 m/s²)",
     "options": [
      "About 8.3 m",
      "About 14.3 m",
@@ -1423,7 +1423,7 @@
      "About 4.3 m"
     ],
     "correct": 2,
-    "explain": "P_abs at 4 m = P_atm + ρgh = 1.013 × 10⁵ + (1000 × 9.8 × 4) = 1.013 × 10⁵ + 3.92 × 10⁴ = 1.405 × 10⁵ Pa. Twice that is 2.810 × 10⁵ Pa. Then 2.810 × 10⁵ = 1.013 × 10⁵ + 9800h, so 9800h = 1.797 × 10⁵ and h ≈ 18.3 m. Gauge pressure doubles when depth doubles, but absolute pressure does not: the surface already contributes 1 atm, so doubling the absolute pressure at 4 m needs about 18.3 m, not 8 m."
+    "explain": "\\(P_{\\mathrm{abs}}\\) at 4 m = \\(P_{\\mathrm{atm}}\\) + ρgh = 1.013 × 10⁵ + (1000 × 9.8 × 4) = 1.013 × 10⁵ + 3.92 × 10⁴ = 1.405 × 10⁵ Pa. Twice that is 2.810 × 10⁵ Pa. Then 2.810 × 10⁵ = 1.013 × 10⁵ + 9800h, so 9800h = 1.797 × 10⁵ and h ≈ 18.3 m. Gauge pressure doubles when depth doubles, but absolute pressure does not: the surface already contributes 1 atm, so doubling the absolute pressure at 4 m needs about 18.3 m, not 8 m."
    },
    {
     "id": "FN-MP2-043",
@@ -1647,7 +1647,7 @@
      "400 N"
     ],
     "correct": 3,
-    "explain": "Pascal's principle keeps F/A the same, so F_small = 2000 × (0.05 / 0.25) = 400 N. 80 N and 200 N use area ratios of 1/25 and 1/10, and 500 N uses a ratio of 0.25."
+    "explain": "Pascal's principle keeps F/A the same, so \\(F_{\\mathrm{small}}\\) = 2000 × (0.05 / 0.25) = 400 N. 80 N and 200 N use area ratios of 1/25 and 1/10, and 500 N uses a ratio of 0.25."
    },
    {
     "id": "FN-MP2-059",
@@ -1717,7 +1717,7 @@
      "2400 N"
     ],
     "correct": 2,
-    "explain": "F_small = 2400 × (0.020 / 0.20) = 240 N. 24 N drops a factor of ten, 24000 N inverts the area ratio, and 2400 N assumes the areas are equal."
+    "explain": "\\(F_{\\mathrm{small}}\\) = 2400 × (0.020 / 0.20) = 240 N. 24 N drops a factor of ten, 24000 N inverts the area ratio, and 2400 N assumes the areas are equal."
    },
    {
     "id": "FN-MP2-064",
@@ -2423,7 +2423,7 @@
      },
      {
       "id": "3",
-      "text": "P_gauge + P_atm"
+      "text": "\\(P_{\\mathrm{gauge}}\\) + \\(P_{\\mathrm{atm}}\\)"
      },
      {
       "id": "4",
@@ -3051,13 +3051,13 @@
      "12"
     ],
     "correct": 2,
-    "explain": "Volume = 3.0 × 4.0 × 5.0 = 60 cm³. Density = 360 / 60 = 6.0 g/cm³. Specific gravity = ρ_substance / ρ_water = 6.0 / 1.0 = 6.0 (dimensionless). 0.167 inverts mass/volume; 3.0 undercounts the volume product; 12 doubles the density."
+    "explain": "Volume = 3.0 × 4.0 × 5.0 = 60 cm³. Density = 360 / 60 = 6.0 g/cm³. Specific gravity = \\(\\rho_{\\mathrm{substance}}\\) / \\(\\rho_{\\mathrm{water}}\\) = 6.0 / 1.0 = 6.0 (dimensionless). 0.167 inverts mass/volume; 3.0 undercounts the volume product; 12 doubles the density."
    },
    {
     "id": "FN-MP2-071",
     "type": "mcq",
     "cat": "Chapter 2: Open Tube Manometer",
-    "q": "An open-tube water manometer connected to a gas container shows a height difference Δh = 40 cm, with the container-side level lower. If ρ_water = 1000 kg/m³, g = 9.8 m/s², and P_atm = 1.013 × 10⁵ Pa, what is the absolute pressure of the gas?",
+    "q": "An open-tube water manometer connected to a gas container shows a height difference Δh = 40 cm, with the container-side level lower. If \\(\\rho_{\\mathrm{water}}\\) = 1000 kg/m³, g = 9.8 m/s², and \\(P_{\\mathrm{atm}}\\) = 1.013 × 10⁵ Pa, what is the absolute pressure of the gas?",
     "options": [
      "3.92 × 10³ Pa",
      "9.74 × 10⁴ Pa",
@@ -3065,7 +3065,7 @@
      "1.405 × 10⁵ Pa"
     ],
     "correct": 2,
-    "explain": "Gauge pressure = ρgΔh = 1000 × 9.8 × 0.40 = 3920 Pa. Absolute pressure = P_atm + P_gauge = 1.013 × 10⁵ + 3920 = 1.0522 × 10⁵ Pa ≈ 1.052 × 10⁵ Pa. 3.92 × 10³ Pa is the gauge pressure alone; 9.74 × 10⁴ Pa subtracts gauge from atm; 1.405 × 10⁵ Pa treats the column as 4 m rather than 0.40 m."
+    "explain": "Gauge pressure = ρgΔh = 1000 × 9.8 × 0.40 = 3920 Pa. Absolute pressure = \\(P_{\\mathrm{atm}}\\) + \\(P_{\\mathrm{gauge}}\\) = 1.013 × 10⁵ + 3920 = 1.0522 × 10⁵ Pa ≈ 1.052 × 10⁵ Pa. 3.92 × 10³ Pa is the gauge pressure alone; 9.74 × 10⁴ Pa subtracts gauge from atm; 1.405 × 10⁵ Pa treats the column as 4 m rather than 0.40 m."
    }
   ]
  }

@@ -1143,6 +1143,8 @@
   }
   if (btnGuide) btnGuide.addEventListener('click', advanceGuide);
   const btnResetLab = document.getElementById('btn-reset-lab');
+  /* guided tasks hook (js/tasks.js, ../guided-tasks.js) */
+  window.GuidedHook = { S, LAB, readY, readX, periodMs, onSettingsChanged, check, vdivSteps, tdivSteps };
   if (btnResetLab) btnResetLab.addEventListener('click', () => {
     resetScope();
     onSettingsChanged();

@@ -12,20 +12,7 @@ Waves in general, with v = f λ, wavelength and frequency, are covered in the Pe
 
 ### Topics map
 
-| Topic | Core idea |
-|-------|-----------|
-| EM spectrum | γ, X, UV, visible, IR, microwave, radio, in order of increasing wavelength |
-| Photon | A quantum of light: E = h f = h c / λ |
-| Photoelectric effect | h f = Kₘₐₓ + φ |
-| de Broglie | Moving particles have a wavelength λ = h / (m v) |
-| Atom & nucleus | Mostly empty space; nucleus of Z protons + N neutrons; A = Z + N |
-| Nuclear radius | r = 1.2 × 10⁻¹⁵ m × A^(1/3) |
-| Radioactive decay | α: Z − 2, A − 4 · β⁻: Z + 1 · β⁺: Z − 1 · γ: no change |
-| Activity & half-life | R = λ N; T½ = 0.693 / λ; 1 Bq = 1 decay/s; 1 Ci = 3.70 × 10¹⁰ Bq |
-| Carbon dating | C-14, half-life 5730 years |
-| Fission & fusion | Heavy nucleus splits · light nuclei join; both release energy |
-| Dosimetry | Gray (J/kg), rad, sievert, rem; dose equivalent = dose × QF |
-| Detection | Geiger–Muller counter: radiation ionizes a gas |
+<div class="md-html"><table><thead><tr><th>Topic</th><th>Core idea</th></tr></thead><tbody><tr><td>EM spectrum</td><td>γ, X, UV, visible, IR, microwave, radio, in order of increasing wavelength</td></tr><tr><td>Photon</td><td>A quantum of light: E = h f = h c / λ</td></tr><tr><td>Photoelectric effect</td><td>h f = Kₘₐₓ + φ</td></tr><tr><td>de Broglie</td><td>Moving particles have a wavelength λ = h / (m v)</td></tr><tr><td>Atom &amp; nucleus</td><td>Mostly empty space; nucleus of Z protons + N neutrons; A = Z + N</td></tr><tr><td>Nuclear radius</td><td>r = 1.2 × 10⁻¹⁵ m × A<sup>1/3</sup></td></tr><tr><td>Radioactive decay</td><td>α: Z − 2, A − 4 · β⁻: Z + 1 · β⁺: Z − 1 · γ: no change</td></tr><tr><td>Activity &amp; half-life</td><td>R = λ N; T½ = 0.693 / λ; 1 Bq = 1 decay/s; 1 Ci = 3.70 × 10¹⁰ Bq</td></tr><tr><td>Carbon dating</td><td>C-14, half-life 5730 years</td></tr><tr><td>Fission &amp; fusion</td><td>Heavy nucleus splits · light nuclei join; both release energy</td></tr><tr><td>Dosimetry</td><td>Gray (J/kg), rad, sievert, rem; dose equivalent = dose × QF</td></tr><tr><td>Detection</td><td>Geiger–Muller counter: radiation ionizes a gas</td></tr></tbody></table></div>
 
 ---
 
@@ -273,30 +260,23 @@ A nuclide is written with A at the top left and Z at the bottom left of the elem
 
 ### Size of the nucleus
 
-```
-r = R₀ A^(1/3),   R₀ = 1.2 × 10⁻¹⁵ m
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="r = R₀ A¹⁄³,   R₀ = 1.2 × 10⁻¹⁵ m"><i>r</i> <span class="fx-op">=</span> <i>R</i>₀ <i>A</i><sup>1/3</sup>,   <i>R</i>₀ <span class="fx-op">=</span> 1.2 × 10⁻¹⁵ <i>m</i></span></div></div>
 
 Most nuclei are treated as spherical. Because of **wave–particle duality**, the nuclear surface is somewhat **fuzzy**; the radius comes from high-energy electron scattering.
 
-```example
-Given A = 27
-r = 1.2 × 10⁻¹⁵ × 27^(1/3) = 1.2 × 10⁻¹⁵ × 3 = 3.6 × 10⁻¹⁵ m
-```
+<div class="fx-example"><span class="fx-example-head">Example</span><span class="fx-ex-line">Given A = 27</span><span class="fx-ex-line">r = 1.2 × 10⁻¹⁵ × 27<sup>1/3</sup> = 1.2 × 10⁻¹⁵ × 3 = 3.6 × 10⁻¹⁵ m</span></div>
 
 ### Worked examples
 
-**Copper-64:** 64^(1/3) = 4, so r = 1.2 × 10⁻¹⁵ × 4 = **4.8 × 10⁻¹⁵ m**.
+<div class="md-html"><p><strong>Copper-64:</strong> 64<sup>1/3</sup> = 4, so r = 1.2 × 10⁻¹⁵ × 4 = <strong>4.8 × 10⁻¹⁵ m</strong>.</p></div>
 
-**Silver-107:** 107^(1/3) ≈ 4.75, so r ≈ **5.7 × 10⁻¹⁵ m**.
+<div class="md-html"><p><strong>Silver-107:</strong> 107<sup>1/3</sup> ≈ 4.75, so r ≈ <strong>5.7 × 10⁻¹⁵ m</strong>.</p></div>
 
-**Carbon-12:** 12^(1/3) ≈ 2.29, so r ≈ **2.75 × 10⁻¹⁵ m**.
+<div class="md-html"><p><strong>Carbon-12:</strong> 12<sup>1/3</sup> ≈ 2.29, so r ≈ <strong>2.75 × 10⁻¹⁵ m</strong>.</p></div>
 
 **Ratio of radii for A = 27 and A = 64:**
 
-```
-r₁ / r₂ = (27 / 64)^(1/3) = 3 / 4   →  r₁ : r₂ = 3 : 4
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="r₁ / r₂ = (27 / 64)¹⁄³ = 3 / 4   →  r₁ : r₂ = 3 : 4"><span class="fx-frac"><span class="fx-num"><i>r</i>₁</span><span class="fx-den"><i>r</i>₂</span></span> <span class="fx-op">=</span> (27 / 64)<sup>1/3</sup> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">3</span><span class="fx-den">4   →  <i>r</i>₁ : <i>r</i>₂</span></span> <span class="fx-op">=</span> 3 : 4</span></div></div>
 
 ---
 
@@ -385,9 +365,7 @@ Daughter: Z = 85, A = 226 → astatine-226
 
 ## 8. Activity and half-life
 
-- The number of nuclei left falls exponentially: **N = N₀ e^(−λt)**, where **λ** is the **decay constant**, also called the disintegration constant. **Each radioactive nuclide has its own decay constant**.
-- In a short interval the change in the number of nuclei is **ΔN = −λ N Δt**.
-- The **activity R** is the number of nuclear transformations per unit time, that is the number of decays per second:
+<div class="md-html"><ul><li>The number of nuclei left falls exponentially: <strong>N = N₀ e<sup>−λt</sup></strong>, where <strong>λ</strong> is the <strong>decay constant</strong>, also called the disintegration constant. <strong>Each radioactive nuclide has its own decay constant</strong>.</li><li>In a short interval the change in the number of nuclei is <strong>ΔN = −λ N Δt</strong>.</li><li>The <strong>activity R</strong> is the number of nuclear transformations per unit time, that is the number of decays per second:</li></ul></div>
 
 ```
 R = λ N = − dN/dt
@@ -407,7 +385,7 @@ T½ = 0.693 / λ   ← 0.693 = ln 2
 
 <div class="optics-diagram" role="img" aria-label="Radioactive decay: the amount halves every half-life">
 <svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;max-width:640px;margin:0.6rem auto">
-<line x1="80" y1="220" x2="570" y2="220" stroke="var(--col-text-main)" stroke-width="1.4"/><line x1="80" y1="220" x2="80" y2="40" stroke="var(--col-text-main)" stroke-width="1.4"/><text x="320" y="260" text-anchor="middle" fill="var(--col-text-muted)" font-family="Outfit,sans-serif" font-size="11">time in half-lives</text><text x="72" y="36" text-anchor="start" fill="var(--col-text-muted)" font-family="Outfit,sans-serif" font-size="11">amount left</text><path d="M80.0,50.0 L84.8,55.8 L89.6,61.4 L94.4,66.8 L99.2,72.0 L104.0,77.0 L108.8,81.9 L113.6,86.6 L118.4,91.2 L123.2,95.6 L128.0,99.8 L132.8,103.9 L137.6,107.8 L142.4,111.7 L147.2,115.4 L152.0,118.9 L156.8,122.4 L161.6,125.7 L166.4,128.9 L171.2,132.0 L176.0,135.0 L180.8,137.9 L185.6,140.7 L190.4,143.4 L195.2,146.0 L200.0,148.5 L204.8,151.0 L209.6,153.3 L214.4,155.6 L219.2,157.8 L224.0,159.9 L228.8,161.9 L233.6,163.9 L238.4,165.8 L243.2,167.7 L248.0,169.5 L252.8,171.2 L257.6,172.8 L262.4,174.4 L267.2,176.0 L272.0,177.5 L276.8,178.9 L281.6,180.3 L286.4,181.7 L291.2,183.0 L296.0,184.3 L300.8,185.5 L305.6,186.7 L310.4,187.8 L315.2,188.9 L320.0,189.9 L324.8,191.0 L329.6,192.0 L334.4,192.9 L339.2,193.8 L344.0,194.7 L348.8,195.6 L353.6,196.4 L358.4,197.2 L363.2,198.0 L368.0,198.8 L372.8,199.5 L377.6,200.2 L382.4,200.8 L387.2,201.5 L392.0,202.1 L396.8,202.7 L401.6,203.3 L406.4,203.9 L411.2,204.4 L416.0,205.0 L420.8,205.5 L425.6,206.0 L430.4,206.5 L435.2,206.9 L440.0,207.4 L444.8,207.8 L449.6,208.2 L454.4,208.6 L459.2,209.0 L464.0,209.4 L468.8,209.7 L473.6,210.1 L478.4,210.4 L483.2,210.8 L488.0,211.1 L492.8,211.4 L497.6,211.7 L502.4,211.9 L507.2,212.2 L512.0,212.5 L516.8,212.7 L521.6,213.0 L526.4,213.2 L531.2,213.5 L536.0,213.7 L540.8,213.9 L545.6,214.1 L550.4,214.3 L555.2,214.5 L560.0,214.7" fill="none" stroke="var(--accent-0)" stroke-width="3"/><line x1="80" y1="50" x2="80" y2="50" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="80" y1="50" x2="80" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="80" cy="50" r="4" fill="var(--accent-0)"/><text x="72" y="54" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">1</text><text x="80" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">0</text><line x1="80" y1="135" x2="176" y2="135" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="176" y1="135" x2="176" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="176" cy="135" r="4" fill="var(--accent-0)"/><text x="72" y="139" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">½</text><text x="176" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">1</text><line x1="80" y1="177.5" x2="272" y2="177.5" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="272" y1="177.5" x2="272" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="272" cy="177.5" r="4" fill="var(--accent-0)"/><text x="72" y="181.5" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">¼</text><text x="272" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">2</text><line x1="80" y1="198.8" x2="368" y2="198.8" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="368" y1="198.8" x2="368" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="368" cy="198.8" r="4" fill="var(--accent-0)"/><text x="72" y="202.8" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">⅛</text><text x="368" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">3</text><line x1="80" y1="209.4" x2="464" y2="209.4" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="464" y1="209.4" x2="464" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="464" cy="209.4" r="4" fill="var(--accent-0)"/><text x="472" y="201.4" text-anchor="start" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">1/16</text><text x="464" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">4</text><text x="377.6" y="114.6" text-anchor="start" fill="var(--accent-0)" font-family="Outfit,sans-serif" font-size="12">N = N₀ e^(−λt)</text><text x="377.6" y="132.6" text-anchor="start" fill="var(--accent-0)" font-family="Outfit,sans-serif" font-size="12">T½ = 0.693 / λ</text>
+<line x1="80" y1="220" x2="570" y2="220" stroke="var(--col-text-main)" stroke-width="1.4"/><line x1="80" y1="220" x2="80" y2="40" stroke="var(--col-text-main)" stroke-width="1.4"/><text x="320" y="260" text-anchor="middle" fill="var(--col-text-muted)" font-family="Outfit,sans-serif" font-size="11">time in half-lives</text><text x="72" y="36" text-anchor="start" fill="var(--col-text-muted)" font-family="Outfit,sans-serif" font-size="11">amount left</text><path d="M80.0,50.0 L84.8,55.8 L89.6,61.4 L94.4,66.8 L99.2,72.0 L104.0,77.0 L108.8,81.9 L113.6,86.6 L118.4,91.2 L123.2,95.6 L128.0,99.8 L132.8,103.9 L137.6,107.8 L142.4,111.7 L147.2,115.4 L152.0,118.9 L156.8,122.4 L161.6,125.7 L166.4,128.9 L171.2,132.0 L176.0,135.0 L180.8,137.9 L185.6,140.7 L190.4,143.4 L195.2,146.0 L200.0,148.5 L204.8,151.0 L209.6,153.3 L214.4,155.6 L219.2,157.8 L224.0,159.9 L228.8,161.9 L233.6,163.9 L238.4,165.8 L243.2,167.7 L248.0,169.5 L252.8,171.2 L257.6,172.8 L262.4,174.4 L267.2,176.0 L272.0,177.5 L276.8,178.9 L281.6,180.3 L286.4,181.7 L291.2,183.0 L296.0,184.3 L300.8,185.5 L305.6,186.7 L310.4,187.8 L315.2,188.9 L320.0,189.9 L324.8,191.0 L329.6,192.0 L334.4,192.9 L339.2,193.8 L344.0,194.7 L348.8,195.6 L353.6,196.4 L358.4,197.2 L363.2,198.0 L368.0,198.8 L372.8,199.5 L377.6,200.2 L382.4,200.8 L387.2,201.5 L392.0,202.1 L396.8,202.7 L401.6,203.3 L406.4,203.9 L411.2,204.4 L416.0,205.0 L420.8,205.5 L425.6,206.0 L430.4,206.5 L435.2,206.9 L440.0,207.4 L444.8,207.8 L449.6,208.2 L454.4,208.6 L459.2,209.0 L464.0,209.4 L468.8,209.7 L473.6,210.1 L478.4,210.4 L483.2,210.8 L488.0,211.1 L492.8,211.4 L497.6,211.7 L502.4,211.9 L507.2,212.2 L512.0,212.5 L516.8,212.7 L521.6,213.0 L526.4,213.2 L531.2,213.5 L536.0,213.7 L540.8,213.9 L545.6,214.1 L550.4,214.3 L555.2,214.5 L560.0,214.7" fill="none" stroke="var(--accent-0)" stroke-width="3"/><line x1="80" y1="50" x2="80" y2="50" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="80" y1="50" x2="80" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="80" cy="50" r="4" fill="var(--accent-0)"/><text x="72" y="54" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">1</text><text x="80" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">0</text><line x1="80" y1="135" x2="176" y2="135" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="176" y1="135" x2="176" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="176" cy="135" r="4" fill="var(--accent-0)"/><text x="72" y="139" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">½</text><text x="176" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">1</text><line x1="80" y1="177.5" x2="272" y2="177.5" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="272" y1="177.5" x2="272" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="272" cy="177.5" r="4" fill="var(--accent-0)"/><text x="72" y="181.5" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">¼</text><text x="272" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">2</text><line x1="80" y1="198.8" x2="368" y2="198.8" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="368" y1="198.8" x2="368" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="368" cy="198.8" r="4" fill="var(--accent-0)"/><text x="72" y="202.8" text-anchor="end" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">⅛</text><text x="368" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">3</text><line x1="80" y1="209.4" x2="464" y2="209.4" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><line x1="464" y1="209.4" x2="464" y2="220" stroke="var(--col-text-muted)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="464" cy="209.4" r="4" fill="var(--accent-0)"/><text x="472" y="201.4" text-anchor="start" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">1/16</text><text x="464" y="238" text-anchor="middle" fill="var(--col-text-main)" font-family="Outfit,sans-serif" font-size="11">4</text><text x="377.6" y="114.6" text-anchor="start" fill="var(--accent-0)" font-family="Outfit,sans-serif" font-size="12">N = N₀ e<tspan dy="-5" font-size="75%">−λt</tspan></text><text x="377.6" y="132.6" text-anchor="start" fill="var(--accent-0)" font-family="Outfit,sans-serif" font-size="12">T½ = 0.693 / λ</text>
 </svg>
 </div>
 
@@ -503,11 +481,9 @@ Gy × QF → sievert (Sv)        rad × QF → rem
 - **Equivalent dose** already accounts for the type of radiation: **H = D × Wᵣ**, where Wᵣ is the radiation weighting factor (the same idea as QF).
 - **Effective dose** also accounts for the **sensitivity of different organs**:
 
-```
-E = Σ W_T H_T
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="E = Σ W_{T} H_{T}"><i>E</i> <span class="fx-op">=</span> Σ W<sub><i>T</i></sub> <i>H</i><sub><i>T</i></sub></span></div></div>
 
-W_T is the **tissue weighting factor** and H_T is the equivalent dose to that tissue, in sieverts. Effective dose is also measured in **sieverts** (old unit: rem).
+<div class="md-html"><p>W<sub>T</sub> is the <strong>tissue weighting factor</strong> and H<sub>T</sub> is the equivalent dose to that tissue, in sieverts. Effective dose is also measured in <strong>sieverts</strong> (old unit: rem).</p></div>
 
 - **Exposure** measures **ionization in air**. Its unit is **coulomb per kilogram (C/kg)**.
 
@@ -600,23 +576,7 @@ H = D × Wᵣ = 0.5 × 20 = 10 Sv
 
 ## 14. Formula sheet — Chapter 7
 
-```
-Wave:            f = c / λ,   c = 3 × 10⁸ m/s
-Photon:          E = h f = h c / λ,   h = 6.63 × 10⁻³⁴ J·s
-Photoelectric:   h f = Kₘₐₓ + φ;   threshold f₀ = φ / h
-de Broglie:      λ = h / (m v) = h / p
-Nucleus:         A = Z + N,   N = A − Z
-Nuclear radius:  r = 1.2 × 10⁻¹⁵ m × A^(1/3)
-Decay:           N = N₀ e^(−λt);   ΔN = −λ N Δt
-Activity:        R = λ N = − dN/dt
-Half-life:       T½ = 0.693 / λ
-After n half-lives: N = N₀ / 2ⁿ
-Dose:            1 Gy = 1 J/kg = 100 rad
-Dose equivalent: H = D × Wᵣ (or QF);   1 Sv = 100 rem
-Effective dose:  E = Σ W_T H_T
-Exposure:        ionization in air, unit C/kg
-Units:           1 Bq = 1 decay/s;   1 Ci = 3.70 × 10¹⁰ Bq
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-title">Wave</span><span class="fx-formula" data-fx="f = c / λ,   c = 3 × 10⁸ m/s"><i>f</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>c</i></span><span class="fx-den">λ,   <i>c</i></span></span> <span class="fx-op">=</span> 3 × 10⁸ <i>m</i>/<i>s</i></span></div><div class="fx-row"><span class="fx-title">Photon</span><span class="fx-formula" data-fx="E = h f = h c / λ,   h = 6.63 × 10⁻³⁴ J·s"><i>E</i> <span class="fx-op">=</span> <i>h</i> <i>f</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>h</i> <i>c</i></span><span class="fx-den">λ,   <i>h</i></span></span> <span class="fx-op">=</span> 6.63 × 10⁻³⁴ J·<i>s</i></span></div><div class="fx-row"><span class="fx-title">Photoelectric</span><span class="fx-formula" data-fx="h f = Kₘₐₓ + φ;   threshold f₀ = φ / h"><i>h</i> <i>f</i> <span class="fx-op">=</span> Kₘₐₓ + φ;   threshold <i>f</i>₀ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">φ</span><span class="fx-den"><i>h</i></span></span></span></div><div class="fx-row"><span class="fx-title">de Broglie</span><span class="fx-formula" data-fx="λ = h / (m v) = h / p">λ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>h</i></span><span class="fx-den"><i>m</i> <i>v</i></span></span> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>h</i></span><span class="fx-den"><i>p</i></span></span></span></div><div class="fx-row"><span class="fx-title">Nucleus</span><span class="fx-formula" data-fx="A = Z + N,   N = A − Z"><i>A</i> <span class="fx-op">=</span> <i>Z</i> + N,   N <span class="fx-op">=</span> <i>A</i> − <i>Z</i></span></div><div class="fx-row"><span class="fx-title">Nuclear radius</span><span class="fx-formula" data-fx="r = 1.2 × 10⁻¹⁵ m × A¹⁄³"><i>r</i> <span class="fx-op">=</span> 1.2 × 10⁻¹⁵ <i>m</i> × <i>A</i><sup>1/3</sup></span></div><div class="fx-row"><span class="fx-title">Decay</span><span class="fx-formula" data-fx="N = N₀ exp(−λt);   ΔN = −λ N Δt">N <span class="fx-op">=</span> N₀ <i>e</i><sup>−λ<i>t</i></sup>;   ΔN <span class="fx-op">=</span> −λ N Δ<i>t</i></span></div><div class="fx-row"><span class="fx-title">Activity</span><span class="fx-formula" data-fx="R = λ N = − dN/dt"><i>R</i> <span class="fx-op">=</span> λ N <span class="fx-op">=</span> − <i>dN</i>/<i>dt</i></span></div><div class="fx-row"><span class="fx-title">Half-life</span><span class="fx-formula" data-fx="T½ = 0.693 / λ"><i>T</i>½ <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">0.693</span><span class="fx-den">λ</span></span></span></div><div class="fx-row"><span class="fx-title">After n half-lives</span><span class="fx-formula" data-fx="N = N₀ / 2ⁿ">N <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num">N₀</span><span class="fx-den">2ⁿ</span></span></span></div><div class="fx-row"><span class="fx-title">Dose</span><span class="fx-formula" data-fx="1 Gy = 1 J/kg = 100 rad">1 Gy <span class="fx-op">=</span> 1 J/kg <span class="fx-op">=</span> 100 rad</span></div><div class="fx-row"><span class="fx-title">Dose equivalent</span><span class="fx-formula" data-fx="H = D × Wᵣ (or QF);   1 Sv = 100 rem"><i>H</i> <span class="fx-op">=</span> <i>D</i> × Wᵣ (or <i>QF</i>);   1 Sv <span class="fx-op">=</span> 100 rem</span></div><div class="fx-row"><span class="fx-title">Effective dose</span><span class="fx-formula" data-fx="E = Σ W_{T} H_{T}"><i>E</i> <span class="fx-op">=</span> Σ W<sub><i>T</i></sub> <i>H</i><sub><i>T</i></sub></span></div><div class="fx-row fx-text"><span class="fx-title">Exposure</span><span class="fx-plain">ionization in air, unit C/kg</span></div><div class="fx-row"><span class="fx-title">Units</span><span class="fx-formula" data-fx="1 Bq = 1 decay/s;   1 Ci = 3.70 × 10¹⁰ Bq">1 Bq <span class="fx-op">=</span> 1 decay/<i>s</i>;   1 Ci <span class="fx-op">=</span> 3.70 × 10¹⁰ Bq</span></div></div>
 
 ### Key numbers at a glance
 

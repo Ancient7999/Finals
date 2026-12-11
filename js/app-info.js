@@ -6,6 +6,19 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.74',
+      date: '11/12/2026',
+      changes: [
+        'Added Upcoming Exam, Exam Live and Done banners to subject cards and sorted exams by date.',
+        'Changed Medical Physics Practical to show both exam dates and added the OSPE badge to General.',
+        'Changed OSPE Device Identification into stepped MCQs.',
+        "Removed Boyle's Law from Medical Physics Practical.",
+        'Replaced virtual device tutorials with interactive guided tasks, including Viscosity and Oscilloscope.',
+        'Fixed the missing mouse cursor on virtual device pages.',
+        'Combined Medical Physics Chapter 3 study notes and fixed subscripts and exponents across Medical Physics study notes and question banks.'
+      ]
+    },
+    {
       version: '0.73',
       date: '11/12/2026',
       changes: [

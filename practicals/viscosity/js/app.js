@@ -1374,6 +1374,8 @@
 
     drawMicro(4); $('micro-d-o').textContent = '4.00 mm'; resetSpheres();
     renderMarks(); renderGraph();
+    /* guided tasks hook (js/tasks.js, ../guided-tasks.js) */
+    window.GuidedHook = { st, getXY, vModel, renderMarks, renderGraph, spheres, record, land, rhoDiff: RHO_S - RHO_L, g: G_CGS, TX0, TX1 };
     window.__prac = { st, getXY, vModel, renderMarks, PX, yOf, TX0, TX1, SURFACE, YB, spheres, mag, DISH, MX, PARK };
   })();
 

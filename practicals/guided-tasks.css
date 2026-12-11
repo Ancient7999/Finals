@@ -1,0 +1,37 @@
+/* Guided tasks bar (practicals/guided-tasks.js): flat, high contrast, no blur or motion */
+.gt-panel { position: fixed; right: 16px; bottom: 16px; z-index: 9000; width: min(380px, calc(100vw - 24px)); max-height: calc(100vh - 32px); overflow: auto;
+  background: #fff; color: #14181d; border: 2px solid #14181d; border-radius: 12px; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+.gt-panel[hidden], .gt-panel [hidden] { display: none !important; }
+.gt-head { display: flex; align-items: center; gap: 8px; padding: 8px 8px 6px 12px; }
+.gt-label { font-weight: 700; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: #4a5561; }
+.gt-count { font-weight: 800; font-size: 15px; margin-right: auto; }
+.gt-icon { width: 28px; height: 28px; border: 1.5px solid #9aa4ae; border-radius: 7px; background: #fff; color: #14181d; font: 700 16px/1 system-ui, sans-serif; cursor: pointer; }
+.gt-icon:hover { background: #eef1f4; }
+.gt-prog { height: 6px; margin: 0 12px; background: #e3e7eb; border-radius: 3px; overflow: hidden; }
+.gt-prog i { display: block; height: 100%; width: 0; background: #1f7a4d; }
+.gt-body { padding: 10px 12px 4px; }
+.gt-title { font-weight: 800; font-size: 16px; margin-bottom: 4px; }
+.gt-text { color: #232a31; }
+.gt-tip { margin-top: 8px; padding: 8px 10px; border-left: 4px solid #b26b00; background: #fff6e5; color: #3d2a00; border-radius: 4px; }
+.gt-done { margin-top: 8px; padding: 8px 10px; display: flex; align-items: center; gap: 8px; background: #e6f4ec; border: 1.5px solid #1f7a4d; color: #11452b; border-radius: 6px; font-weight: 700; }
+.gt-check { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #1f7a4d; color: #fff; font-size: 13px; }
+.gt-note { margin-top: 8px; padding: 6px 10px; background: #fdecea; border: 1.5px solid #b3261e; color: #5c0f0a; border-radius: 6px; }
+.gt-actions { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px 12px; }
+.gt-btn { padding: 7px 12px; border: 1.5px solid #14181d; border-radius: 8px; background: #fff; color: #14181d; font: 600 13px/1.2 system-ui, sans-serif; cursor: pointer; }
+.gt-btn:hover:not(:disabled) { background: #eef1f4; }
+.gt-btn:disabled { opacity: .55; cursor: default; }
+.gt-btn[hidden] { display: none; }
+.gt-main { background: #1f7a4d; border-color: #1f7a4d; color: #fff; }
+.gt-main:hover:not(:disabled) { background: #17603c; }
+.gt-quiet { border-color: #9aa4ae; color: #4a5561; margin-left: auto; }
+.gt-btn:focus-visible, .gt-icon:focus-visible { outline: 3px solid #2f6fd6; outline-offset: 2px; }
+.gt-panel.gt-ok { border-color: #1f7a4d; }
+.gt-panel.gt-finished .gt-title { color: #1f7a4d; }
+.gt-panel.min .gt-prog, .gt-panel.min .gt-body, .gt-panel.min .gt-actions { display: none; }
+.gt-panel.min { width: auto; cursor: pointer; }
+.gt-target { outline: 3px dashed #b26b00 !important; outline-offset: 3px; }
+.gt-launch .gt-n { display: inline-block; min-width: 1.6em; margin-left: 6px; padding: 0 5px; border-radius: 9px; background: rgba(0,0,0,.12); font-size: .85em; text-align: center; }
+.gt-launch[aria-pressed="true"] { outline: 2px solid currentColor; outline-offset: 2px; }
+.gt-replaced { display: none !important; }
+.gt-mount { margin: 10px 0; }
+@media (max-width: 560px) { .gt-panel { right: 8px; left: 8px; bottom: 8px; width: auto; } }

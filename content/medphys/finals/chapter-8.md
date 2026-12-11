@@ -320,11 +320,7 @@ In short: the resting potential comes from **ionic gradients plus selective perm
 - A **moving charge** produces **both an electric field and a magnetic field**. A **spinning electron** behaves as a tiny magnet: this is the **origin of the magnetic moment**. In a **permanent magnet**, the spinning electrons give a **net magnetic moment**.
 - A charge **q** moving with velocity **v** through a magnetic field **B** feels a force:
 
-```
-F_B = q v × B
-F = q v B sin θ   ← θ = angle between v and B
-B = F / (q v)   ← when v is perpendicular to B
-```
+<div class="fx-box"><div class="fx-row"><span class="fx-formula" data-fx="F_{B} = q v × B"><i>F</i><sub><i>B</i></sub> <span class="fx-op">=</span> <i>q</i> <i>v</i> × <i>B</i></span></div><div class="fx-row"><span class="fx-formula" data-fx="F = q v B sin θ"><i>F</i> <span class="fx-op">=</span> <i>q</i> <i>v</i> <i>B</i> sin θ</span><span class="fx-note">θ = angle between v and B</span></div><div class="fx-row"><span class="fx-formula" data-fx="B = F / (q v)"><i>B</i> <span class="fx-op">=</span> <span class="fx-frac"><span class="fx-num"><i>F</i></span><span class="fx-den"><i>q</i> <i>v</i></span></span></span><span class="fx-note">when v is perpendicular to B</span></div></div>
 
 ```example
 Given q = 1.6 × 10⁻¹⁹ C, v = 1 × 10⁶ m/s, B = 0.5 T, θ = 90° so sin θ = 1

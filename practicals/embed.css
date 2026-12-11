@@ -8,3 +8,9 @@
 .finals-embed .stage { margin-left: 0 !important; padding-top: 8px !important; }
 /* the Finals page draws its custom cursor over the device: no system cursor underneath it */
 .finals-embed.finals-host-cursor, .finals-embed.finals-host-cursor * { cursor: none !important; }
+/* Basic theme, custom cursor off or touch: the Finals page draws no cursor over the device, so the device's own
+   cursor: none rules (body.has-cursor *, the oscilloscope, the equipotential probe) must not hide the system cursor */
+html.finals-embed:not(.finals-host-cursor) body,
+html.finals-embed:not(.finals-host-cursor) body * { cursor: revert !important; }
+/* the equipotential probe pointer is a device cursor too: hidden inside Finals like the other device cursors */
+.finals-embed #probe-cursor { display: none !important; }

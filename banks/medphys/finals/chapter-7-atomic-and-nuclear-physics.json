@@ -347,12 +347,12 @@
     "q": "The radius r of a nucleus with mass number A is given by which expression?",
     "options": [
      "r = (1.2 × 10⁻¹⁵ m) × A",
-     "r = (1.2 × 10⁻¹⁵ m) × A^(1/3)",
-     "r = (1.2 × 10⁻¹⁵ m) × A^(1/2)",
+     "r = (1.2 × 10⁻¹⁵ m) × \\(A^{1/3}\\)",
+     "r = (1.2 × 10⁻¹⁵ m) × \\(A^{1/2}\\)",
      "r = (1.2 × 10⁻¹⁵ m) × A²"
     ],
     "correct": 1,
-    "explain": "Measurements from high-energy electron scattering show that the nuclear radius varies with the cube root of the mass number: r = (1.2 × 10⁻¹⁵ m) × A^(1/3). The constant 1.2 × 10⁻¹⁵ m is an empirical value. The line r = (1.2 × 10⁻¹⁵ m) × A makes the radius proportional to A directly, the line r = (1.2 × 10⁻¹⁵ m) × A^(1/2) uses a square root, and the line r = (1.2 × 10⁻¹⁵ m) × A² uses a square."
+    "explain": "Measurements from high-energy electron scattering show that the nuclear radius varies with the cube root of the mass number: r = (1.2 × 10⁻¹⁵ m) × \\(A^{1/3}\\). The constant 1.2 × 10⁻¹⁵ m is an empirical value. The line r = (1.2 × 10⁻¹⁵ m) × A makes the radius proportional to A directly, the line r = (1.2 × 10⁻¹⁵ m) × \\(A^{1/2}\\) uses a square root, and the line r = (1.2 × 10⁻¹⁵ m) × A² uses a square."
    },
    {
     "id": "FN-MP7-024",
@@ -366,7 +366,7 @@
      "1.2 × 10⁻¹⁵ m"
     ],
     "correct": 0,
-    "explain": "Using r = R₀ × A^(1/3) with A = 64, the cube root of 64 is 4. Substituting gives r = 1.2 × 10⁻¹⁵ × 4 = 4.8 × 10⁻¹⁵ m. The option 3.0 × 10⁻¹⁵ m uses A = 16, 7.7 × 10⁻¹⁵ m uses A = 256, and 1.2 × 10⁻¹⁵ m uses A = 1."
+    "explain": "Using r = R₀ × \\(A^{1/3}\\) with A = 64, the cube root of 64 is 4. Substituting gives r = 1.2 × 10⁻¹⁵ × 4 = 4.8 × 10⁻¹⁵ m. The option 3.0 × 10⁻¹⁵ m uses A = 16, 7.7 × 10⁻¹⁵ m uses A = 256, and 1.2 × 10⁻¹⁵ m uses A = 1."
    },
    {
     "id": "FN-MP7-025",
@@ -1050,7 +1050,7 @@
      },
      {
       "id": "5",
-      "text": "r = R₀ A^(1/3)"
+      "text": "r = R₀ \\(A^{1/3}\\)"
      },
      {
       "id": "6",
@@ -1091,7 +1091,7 @@
      "5": "E",
      "6": "F"
     },
-    "explain": "The relation E = h × f gives the energy of a single photon from its frequency. The relation f = c / λ connects the frequency of an electromagnetic wave to its wavelength and to the speed of light. The relation λ = h / (m v) gives the de Broglie wavelength of a particle of mass m moving with velocity v. The photoelectric equation h f = Kₘₐₓ + φ relates the incident photon energy to the work function of the metal and the maximum kinetic energy of the emitted electron. The relation r = R₀ A^(1/3) gives the radius of a nucleus from its mass number. The relation T₁/₂ = 0.693 / λ links the half-life of a radionuclide to its decay constant."
+    "explain": "The relation E = h × f gives the energy of a single photon from its frequency. The relation f = c / λ connects the frequency of an electromagnetic wave to its wavelength and to the speed of light. The relation λ = h / (m v) gives the de Broglie wavelength of a particle of mass m moving with velocity v. The photoelectric equation h f = Kₘₐₓ + φ relates the incident photon energy to the work function of the metal and the maximum kinetic energy of the emitted electron. The relation r = R₀ \\(A^{1/3}\\) gives the radius of a nucleus from its mass number. The relation T₁/₂ = 0.693 / λ links the half-life of a radionuclide to its decay constant."
    },
    {
     "id": "FN-MP7-065",
@@ -1185,7 +1185,7 @@
      "1:2"
     ],
     "correct": 0,
-    "explain": "The nuclear radius is r = R0 × A^(1/3). The ratio R1/R2 = (A1/A2)^(1/3) = (27/64)^(1/3) = 3/4, so R1:R2 = 3:4. The line 2:3 uses an incorrect cube root. The line 4:3 reverses the ratio. The line 1:2 uses a different mass ratio."
+    "explain": "The nuclear radius is r = R0 × \\(A^{1/3}\\). The ratio R1/R2 = \\((A1/A2)^{1/3}\\) = \\((27/64)^{1/3}\\) = 3/4, so R1:R2 = 3:4. The line 2:3 uses an incorrect cube root. The line 4:3 reverses the ratio. The line 1:2 uses a different mass ratio."
    },
    {
     "id": "FN-MP7-072",

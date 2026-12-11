@@ -716,6 +716,13 @@ html:not(.finals-phone) #quizView .label-wrap>.label-stage[style*="--ar"]{width:
 @media (max-width:480px){.step-img{max-height:220px}}
 .step-figure.large:not(.in-review) .step-img{max-height:min(460px,52vh)}
 @media (max-width:480px){.step-figure.large:not(.in-review) .step-img{max-height:300px}}
+/* device name revealed inside the picture (stepped question with "imageLabel"): flat dark tag, top left */
+.step-frame{position:relative;display:inline-block;max-width:100%;line-height:0}
+.step-frame .step-img{display:block;margin:0 auto}
+.step-img-tag{position:absolute;top:10px;left:10px;max-width:calc(100% - 20px);box-sizing:border-box;padding:5px 11px;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:rgba(15,23,42,.9);color:#fff;font:600 .85rem/1.25 var(--body,system-ui,sans-serif);letter-spacing:0;text-align:left;box-shadow:none;text-shadow:none;backdrop-filter:none;pointer-events:none;animation:stepTagIn .25s ease both}
+@keyframes stepTagIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.step-img-tag{animation:none}}
+@media (max-width:480px){.step-img-tag{top:8px;left:8px;padding:4px 9px;font-size:.78rem}}
 html[data-pointer-input="touch"] .kbd-hint{display:none}
 .label-zoom{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin:0 0 6px}
 .label-zoom button{font-family:var(--mono);font-size:.78rem;line-height:1;min-width:34px;height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--border);background:rgba(var(--accent-0-rgb),.08);color:var(--accent-0);cursor:pointer}

@@ -14,6 +14,5 @@ Finals opens a device as `practicals/<folder>/index.html?embed=<view-id>`, which
 | equipotential-lines | Ancient7999/equipotential-lines-lesson | 4be833b | practical |
 | surface-tension-ohms-law | Ancient7999/surface-tension-ohms-law-lesson | 107369d | st-practical, ohm-practical |
 | resistors-series-parallel | Ancient7999/resistors-series-parallel-lesson | 323adf0 | ser-practical, par-practical |
-| boyles-law | Ancient7999/boyles-law-lesson | 1adc9a9 | boy-practical |
 | convex-lens | Ancient7999/convex-lens-lesson | 451e4ac | lens-practical |
 | force-table | Ancient7999/force-table-lesson | aca7e7e | ft-practical |
