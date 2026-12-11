@@ -182,6 +182,17 @@ Velocity rises **4×** in the narrowed section.
 
 **Clinical framing:** vascular narrowing, called stenosis, raises blood speed in the throat of the stenosis, by continuity.
 
+### Worked Example: Stenosis, another set of values
+
+A₁ = 0.08 m², v₁ = 0.4 m/s; A₂ = 0.02 m².
+
+```
+A₁ v₁ = A₂ v₂
+v₂ = (0.08 × 0.4) / 0.02 = 1.6 m/s
+```
+
+Velocity rises **4×** in the narrowed section.
+
 ### Why speed rises at a stenosis
 
 Velocity increases at a carotid stenosis because **area decreases**, so **speed increases** to keep A v constant, by continuity.

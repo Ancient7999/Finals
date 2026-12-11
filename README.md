@@ -10,7 +10,7 @@ Study Skills is live (Lectures 1-14 plus Mixed 5-10). Medical Physics is live fo
 
 - `index.html` — main menu (Quiz / Info)
 - `quiz.html` — question banks
-- `content/medphys/finals/chapter-1.md` … `chapter-8.md` (+ `chapter-3-pt1.md`) — Medical Physics study notes (Study Interface), fetched fresh per chapter
+- `content/medphys/finals/chapter-1.md` … `chapter-8.md` — Medical Physics study notes (Study Interface), fetched fresh per chapter
 - `data/catalog.json` — the list of materials and the bank file of each set
 - `banks/…/*.json` — one file per question bank, fetched only when its material is opened (always fresh, `cache: 'no-store'`), so an edited bank shows on a normal refresh
 

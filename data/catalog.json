@@ -8,6 +8,79 @@
       "locked": false,
       "materials": [
         {
+          "id": "speaking-test-finals",
+          "title": "Speaking Test",
+          "subtitle": "Medical Definitions practice · Part B Picture Description study",
+          "locked": false,
+          "draft": false,
+          "week": "Week 16-18",
+          "comingSoon": false,
+          "bank": "banks/speaking/medical-definitions.json",
+          "study": {
+            "title": "Picture Description",
+            "chapters": [
+              {
+                "id": "p09",
+                "src": "content/speaking/finals/page-09.md",
+                "title": "Page 9 · Hospital care and procedures",
+                "meta": "Delivery · admitted · history · theatre · cast · dressing · lens · joint · valves"
+              },
+              {
+                "id": "p10",
+                "src": "content/speaking/finals/page-10.md",
+                "title": "Page 10 · Medical sciences",
+                "meta": "Pharmacology · anatomy · radiology (CT and MRI) · histology"
+              },
+              {
+                "id": "p12",
+                "src": "content/speaking/finals/page-12.md",
+                "title": "Page 12 · Treatment, prevention and conditions",
+                "meta": "Laser surgery · scalpel · antiseptic · vaccination · stagnant water · thyroid · Alzheimer's"
+              },
+              {
+                "id": "p29",
+                "src": "content/speaking/finals/page-29.md",
+                "title": "Page 29 · Organs and tissues",
+                "meta": "Digestive system · bone marrow · white blood cell · heart"
+              },
+              {
+                "id": "p30",
+                "src": "content/speaking/finals/page-30.md",
+                "title": "Page 30 · Body systems",
+                "meta": "Skeletal · cardiovascular · digestive · respiratory"
+              },
+              {
+                "id": "p49",
+                "src": "content/speaking/finals/page-49.md",
+                "title": "Page 49 · Lifestyle and public health",
+                "meta": "Fast food · memory activity · smoking · mosquito · HIV test"
+              },
+              {
+                "id": "p50",
+                "src": "content/speaking/finals/page-50.md",
+                "title": "Page 50 · Vaccination at school",
+                "meta": "School immunisation programme"
+              }
+            ]
+          }
+        },
+        {
+          "id": "medphys-practical-finals",
+          "title": "Medical Physics Practical",
+          "subtitle": "Practicals 1–12 · questions, formulas, a virtual device for each and OSPE device identification",
+          "locked": false,
+          "draft": false,
+          "comingSoon": false,
+          "week": "Week 16-18",
+          "bank": "banks/medphys/practical.json",
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "medphys/practical",
+            "title": "Practical calculations",
+            "lessonsOnly": true
+          }
+        },
+        {
           "id": "english-finals",
           "title": "English",
           "subtitle": "English for Medicine Units 3, 5 and 6 · Grammar Units 3-5 and Writing Skills.",
@@ -131,61 +204,334 @@
           ]
         },
         {
-          "id": "speaking-test-finals",
-          "title": "Speaking Test",
-          "subtitle": "Medical Definitions practice · Part B Picture Description study",
+          "id": "iths-finals",
+          "title": "ITHS",
+          "subtitle": "Lectures 1-14",
           "locked": false,
-          "draft": false,
+          "draft": true,
           "week": "Week 16-18",
           "comingSoon": false,
-          "bank": "banks/speaking/medical-definitions.json",
+          "lectures": [
+            {
+              "id": "lec1-4",
+              "title": "Lectures 1–4",
+              "bank": "banks/iths/finals/lectures-1-4.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT & ESE"
+            },
+            {
+              "id": "lec5",
+              "title": "Lecture 5 – Advanced Features of MS Word",
+              "bank": "banks/iths/finals/lecture-05-advanced-features-of-ms-word.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec6",
+              "title": "Lecture 6 – Working with Objects in MS-Word",
+              "bank": "banks/iths/finals/lecture-06-working-with-objects-in-ms-word.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec7",
+              "title": "Lecture 7 – Introduction to MS-PowerPoint",
+              "bank": "banks/iths/finals/lecture-07-introduction-to-ms-powerpoint.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec8",
+              "title": "Lecture 8 – Advanced Features of PowerPoint",
+              "bank": "banks/iths/finals/lecture-08-advanced-features-of-powerpoint.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec9",
+              "title": "Lecture 9 – Introduction to MS-Excel",
+              "bank": "banks/iths/finals/lecture-09-introduction-to-ms-excel.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec10",
+              "title": "Lecture 10 – Advanced Features of MS Excel",
+              "bank": "banks/iths/finals/lecture-10-advanced-features-of-ms-excel.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec11",
+              "title": "Lecture 11 – Advance Features of MS-Excel",
+              "bank": "banks/iths/finals/lecture-11-advance-features-of-ms-excel.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec12",
+              "title": "Lecture 12 – Introduction to SDL (Saudi Digital Library)",
+              "bank": "banks/iths/finals/lecture-12-introduction-to-sdl.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec13",
+              "title": "Lecture 13 – Internet Search",
+              "bank": "banks/iths/finals/lecture-13-internet-search.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec13a",
+              "title": "Lecture 13 – Medical Student Assessment",
+              "bank": "banks/iths/finals/lecture-13-medical-student-assessment.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            },
+            {
+              "id": "lec14",
+              "title": "Lecture 14 – Introduction to Integrated Scientific Drawing Software (ChemDraw)",
+              "bank": "banks/iths/finals/lecture-14-chemdraw.json",
+              "status": "ready",
+              "draft": true,
+              "group": "ESE"
+            }
+          ]
+        },
+        {
+          "id": "studyskills-finals",
+          "title": "Study Skills",
+          "subtitle": "Lectures 1-14",
+          "locked": false,
+          "draft": false,
+          "comingSoon": false,
+          "lectures": [
+            {
+              "id": "lec1",
+              "title": "Lecture 1 – Learning Styles",
+              "bank": "banks/studyskills/lecture-1-learning-styles.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT1 & ESE"
+            },
+            {
+              "id": "lec2",
+              "title": "Lecture 2 – Goals",
+              "bank": "banks/studyskills/lecture-2-goals-remake.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT1 & ESE"
+            },
+            {
+              "id": "lec3",
+              "title": "Lecture 3 – Time Management",
+              "bank": "banks/studyskills/lecture-3-time-management.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT1 & ESE"
+            },
+            {
+              "id": "lec4",
+              "title": "Lecture 4 – Writing and Presentation",
+              "bank": "banks/studyskills/lecture-4-writing-presentation-remake.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT1 & ESE"
+            },
+            {
+              "id": "lec5",
+              "title": "Lecture 5 – Teamwork and Small Group Learning",
+              "bank": "banks/studyskills/lecture-5-teamwork-and-small-group-learning.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec6",
+              "title": "Lecture 6 – Adult and Independent Learning",
+              "bank": "banks/studyskills/lecture-6-adult-independent-learning.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec7",
+              "title": "Lecture 7 – Tips for Good Study Habits",
+              "bank": "banks/studyskills/lecture-7-tips-for-studying.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec8",
+              "title": "Lecture 8 – Effective Note-Taking Strategies",
+              "bank": "banks/studyskills/lecture-8-note-taking-strategies.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec9",
+              "title": "Lecture 9 – Boosting Memory and Increasing Concentration",
+              "bank": "banks/studyskills/lecture-9-memory-concentration.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec10",
+              "title": "Lecture 10 – Strengthening Comprehension",
+              "bank": "banks/studyskills/lecture-10-comprehension.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "mixed-studyskills-lec5-10",
+              "title": "Mixed Study Skills – Lectures 5 to 10",
+              "bank": "banks/studyskills/mixed-5-10.json",
+              "status": "ready",
+              "draft": false,
+              "group": "PT2 & ESE"
+            },
+            {
+              "id": "lec11",
+              "title": "Lecture 11 – Test Preparation and Taking Skills",
+              "bank": "banks/studyskills/lecture-11-test-prep.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "lec12",
+              "title": "Lecture 12 – Using Technology in Health Professions Education",
+              "bank": "banks/studyskills/lecture-12-tech-health.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "lec13",
+              "title": "Lecture 13 – Medical Student Assessment",
+              "bank": "banks/studyskills/lecture-13-medical-student-assessment.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            },
+            {
+              "id": "lec14",
+              "title": "Lecture 14 – Critical Thinking",
+              "bank": "banks/studyskills/lecture-14-critical-thinking.json",
+              "status": "ready",
+              "draft": false,
+              "group": "ESE"
+            }
+          ],
+          "week": "Week 16-18"
+        },
+        {
+          "id": "medphys-finals",
+          "title": "Medical Physics",
+          "subtitle": "Chapters 1–8",
+          "locked": false,
+          "draft": true,
+          "comingSoon": false,
+          "week": "Week 16-18",
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "medphys/finals",
+            "title": "Formulas · Finals",
+            "scope": "Chapters 1–8 · Chapters 7–8 draft",
+            "draft": false
+          },
           "study": {
-            "title": "Picture Description",
+            "title": "Study Interface",
+            "symbols": "data/symbols-medphys.json",
             "chapters": [
               {
-                "id": "p09",
-                "src": "content/speaking/finals/page-09.md",
-                "title": "Page 9 · Hospital care and procedures",
-                "meta": "Delivery · admitted · history · theatre · cast · dressing · lens · joint · valves"
+                "id": "ch1",
+                "src": "content/medphys/finals/chapter-1.md",
+                "title": "Chapter 1 · Matter & mechanical properties",
+                "meta": "Physical quantities · units · states of matter · stress · strain · elastic moduli"
               },
               {
-                "id": "p10",
-                "src": "content/speaking/finals/page-10.md",
-                "title": "Page 10 · Medical sciences",
-                "meta": "Pharmacology · anatomy · radiology (CT and MRI) · histology"
+                "id": "ch2",
+                "src": "content/medphys/finals/chapter-2.md",
+                "title": "Chapter 2 · Fluids at rest",
+                "meta": "Density · pressure · gauge & atmospheric pressure · Pascal · barometer · manometer · buoyancy"
               },
               {
-                "id": "p12",
-                "src": "content/speaking/finals/page-12.md",
-                "title": "Page 12 · Treatment, prevention and conditions",
-                "meta": "Laser surgery · scalpel · antiseptic · vaccination · stagnant water · thyroid · Alzheimer's"
+                "id": "ch3",
+                "src": "content/medphys/finals/chapter-3.md",
+                "title": "Chapter 3 · Fluid flow & surface tension",
+                "meta": "Continuity · Bernoulli · viscosity · Poiseuille · Reynolds · Laplace · surface tension"
               },
               {
-                "id": "p29",
-                "src": "content/speaking/finals/page-29.md",
-                "title": "Page 29 · Organs and tissues",
-                "meta": "Digestive system · bone marrow · white blood cell · heart"
+                "id": "ch4",
+                "src": "content/medphys/finals/chapter-4.md",
+                "title": "Chapter 4 · Waves, sound & temperature",
+                "meta": "Waves · ultrasound · Doppler · Mach · temperature scales"
               },
               {
-                "id": "p30",
-                "src": "content/speaking/finals/page-30.md",
-                "title": "Page 30 · Body systems",
-                "meta": "Skeletal · cardiovascular · digestive · respiratory"
+                "id": "ch5",
+                "src": "content/medphys/finals/chapter-5.md",
+                "title": "Chapter 5 · Ray optics",
+                "meta": "Mirrors · refraction · TIR · fibres · thin lenses · lens combinations"
               },
               {
-                "id": "p49",
-                "src": "content/speaking/finals/page-49.md",
-                "title": "Page 49 · Lifestyle and public health",
-                "meta": "Fast food · memory activity · smoking · mosquito · HIV test"
+                "id": "ch6",
+                "src": "content/medphys/finals/chapter-6.md",
+                "title": "Chapter 6 · Optical instruments",
+                "meta": "Lens combinations · magnifier · microscope · eye · vision defects · lasers"
               },
               {
-                "id": "p50",
-                "src": "content/speaking/finals/page-50.md",
-                "title": "Page 50 · Vaccination at school",
-                "meta": "School immunisation programme"
+                "id": "ch7",
+                "src": "content/medphys/finals/chapter-7.md",
+                "title": "Chapter 7 · Atomic & nuclear physics",
+                "meta": "EM spectrum · photons · photoelectric effect · de Broglie · nucleus · radioactivity · half-life · dosimetry"
+              },
+              {
+                "id": "ch8",
+                "src": "content/medphys/finals/chapter-8.md",
+                "title": "Chapter 8 · Electricity & magnetism",
+                "meta": "Static charge · Coulomb's law · field · potential · current · Ohm's law · resistivity · nerve conduction · magnetism · MRI"
               }
             ]
-          }
+          },
+          "bank": "banks/medphys/finals/chapters-3-6.json",
+          "extraBanks": [
+            "banks/medphys/finals/chapters-1-2.json",
+            "banks/medphys/finals/diagrams.json",
+            "banks/medphys/finals/chapter-7-atomic-and-nuclear-physics.json",
+            "banks/medphys/finals/chapter-8-electricity-and-magnetism.json",
+            "banks/medphys/finals/mixed-chapters.json"
+          ],
+          "cardOrder": [
+            "ch1-matter",
+            "ch1-stress",
+            "ch2",
+            "ch3",
+            "ch4",
+            "ch5",
+            "ch6",
+            "mixed",
+            "diagrams",
+            "ch7",
+            "ch8",
+            "mixed-ch7"
+          ]
         },
         {
           "id": "medterm-finals",
@@ -411,358 +757,6 @@
               "href": "https://creativecommons.org/licenses/by/4.0/"
             },
             "."
-          ]
-        },
-        {
-          "id": "medphys-finals",
-          "title": "Medical Physics",
-          "subtitle": "Chapters 1–8",
-          "locked": false,
-          "draft": true,
-          "comingSoon": false,
-          "week": "Week 16-18",
-          "formulas": {
-            "gen": "FinalsFormulaGen",
-            "key": "medphys/finals",
-            "title": "Formulas · Finals",
-            "scope": "Chapters 1–8 · Chapters 7–8 draft",
-            "draft": false
-          },
-          "study": {
-            "title": "Study Interface",
-            "symbols": "data/symbols-medphys.json",
-            "chapters": [
-              {
-                "id": "ch1",
-                "src": "content/medphys/finals/chapter-1.md",
-                "title": "Chapter 1 · Matter & mechanical properties",
-                "meta": "Physical quantities · units · states of matter · stress · strain · elastic moduli"
-              },
-              {
-                "id": "ch2",
-                "src": "content/medphys/finals/chapter-2.md",
-                "title": "Chapter 2 · Fluids at rest",
-                "meta": "Density · pressure · gauge & atmospheric pressure · Pascal · barometer · manometer · buoyancy"
-              },
-              {
-                "id": "ch3",
-                "src": "content/medphys/finals/chapter-3.md",
-                "title": "Chapter 3 · Fluid flow & surface tension (full)",
-                "meta": "Continuity · Bernoulli · viscosity · Poiseuille · Reynolds · Laplace · surface tension"
-              },
-              {
-                "id": "ch3-pt1",
-                "src": "content/medphys/finals/chapter-3-pt1.md",
-                "title": "Chapter 3 (PT1 short version) · Mass flow & continuity",
-                "meta": "Periodic Test 1 note · laminar & turbulent flow · mass & volume flow rate · continuity · the full Chapter 3 above covers all of this and more"
-              },
-              {
-                "id": "ch4",
-                "src": "content/medphys/finals/chapter-4.md",
-                "title": "Chapter 4 · Waves, sound & temperature",
-                "meta": "Waves · ultrasound · Doppler · Mach · temperature scales"
-              },
-              {
-                "id": "ch5",
-                "src": "content/medphys/finals/chapter-5.md",
-                "title": "Chapter 5 · Ray optics",
-                "meta": "Mirrors · refraction · TIR · fibres · thin lenses · lens combinations"
-              },
-              {
-                "id": "ch6",
-                "src": "content/medphys/finals/chapter-6.md",
-                "title": "Chapter 6 · Optical instruments",
-                "meta": "Lens combinations · magnifier · microscope · eye · vision defects · lasers"
-              },
-              {
-                "id": "ch7",
-                "src": "content/medphys/finals/chapter-7.md",
-                "title": "Chapter 7 · Atomic & nuclear physics",
-                "meta": "EM spectrum · photons · photoelectric effect · de Broglie · nucleus · radioactivity · half-life · dosimetry"
-              },
-              {
-                "id": "ch8",
-                "src": "content/medphys/finals/chapter-8.md",
-                "title": "Chapter 8 · Electricity & magnetism",
-                "meta": "Static charge · Coulomb's law · field · potential · current · Ohm's law · resistivity · nerve conduction · magnetism · MRI"
-              }
-            ]
-          },
-          "bank": "banks/medphys/finals/chapters-3-6.json",
-          "extraBanks": [
-            "banks/medphys/finals/chapters-1-2.json",
-            "banks/medphys/finals/diagrams.json",
-            "banks/medphys/finals/chapter-7-atomic-and-nuclear-physics.json",
-            "banks/medphys/finals/chapter-8-electricity-and-magnetism.json",
-            "banks/medphys/finals/mixed-chapters.json"
-          ],
-          "cardOrder": [
-            "ch1-matter",
-            "ch1-stress",
-            "ch2",
-            "ch3",
-            "ch4",
-            "ch5",
-            "ch6",
-            "mixed",
-            "diagrams",
-            "ch7",
-            "ch8",
-            "mixed-ch7"
-          ]
-        },
-        {
-          "id": "medphys-practical-finals",
-          "title": "Medical Physics Practical",
-          "subtitle": "Practicals 1–12 · questions, formulas, a virtual device for each and OSPE device identification",
-          "locked": false,
-          "draft": false,
-          "comingSoon": false,
-          "week": "Week 16-18",
-          "bank": "banks/medphys/practical.json",
-          "formulas": {
-            "gen": "FinalsFormulaGen",
-            "key": "medphys/practical",
-            "title": "Practical calculations",
-            "lessonsOnly": true
-          }
-        },
-        {
-          "id": "studyskills-finals",
-          "title": "Study Skills",
-          "subtitle": "Lectures 1-14",
-          "locked": false,
-          "draft": false,
-          "comingSoon": false,
-          "lectures": [
-            {
-              "id": "lec1",
-              "title": "Lecture 1 – Learning Styles",
-              "bank": "banks/studyskills/lecture-1-learning-styles.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT1 & ESE"
-            },
-            {
-              "id": "lec2",
-              "title": "Lecture 2 – Goals",
-              "bank": "banks/studyskills/lecture-2-goals-remake.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT1 & ESE"
-            },
-            {
-              "id": "lec3",
-              "title": "Lecture 3 – Time Management",
-              "bank": "banks/studyskills/lecture-3-time-management.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT1 & ESE"
-            },
-            {
-              "id": "lec4",
-              "title": "Lecture 4 – Writing and Presentation",
-              "bank": "banks/studyskills/lecture-4-writing-presentation-remake.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT1 & ESE"
-            },
-            {
-              "id": "lec5",
-              "title": "Lecture 5 – Teamwork and Small Group Learning",
-              "bank": "banks/studyskills/lecture-5-teamwork-and-small-group-learning.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "lec6",
-              "title": "Lecture 6 – Adult and Independent Learning",
-              "bank": "banks/studyskills/lecture-6-adult-independent-learning.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "lec7",
-              "title": "Lecture 7 – Tips for Good Study Habits",
-              "bank": "banks/studyskills/lecture-7-tips-for-studying.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "lec8",
-              "title": "Lecture 8 – Effective Note-Taking Strategies",
-              "bank": "banks/studyskills/lecture-8-note-taking-strategies.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "lec9",
-              "title": "Lecture 9 – Boosting Memory and Increasing Concentration",
-              "bank": "banks/studyskills/lecture-9-memory-concentration.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "lec10",
-              "title": "Lecture 10 – Strengthening Comprehension",
-              "bank": "banks/studyskills/lecture-10-comprehension.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "mixed-studyskills-lec5-10",
-              "title": "Mixed Study Skills – Lectures 5 to 10",
-              "bank": "banks/studyskills/mixed-5-10.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT2 & ESE"
-            },
-            {
-              "id": "lec11",
-              "title": "Lecture 11 – Test Preparation and Taking Skills",
-              "bank": "banks/studyskills/lecture-11-test-prep.json",
-              "status": "ready",
-              "draft": false,
-              "group": "ESE"
-            },
-            {
-              "id": "lec12",
-              "title": "Lecture 12 – Using Technology in Health Professions Education",
-              "bank": "banks/studyskills/lecture-12-tech-health.json",
-              "status": "ready",
-              "draft": false,
-              "group": "ESE"
-            },
-            {
-              "id": "lec13",
-              "title": "Lecture 13 – Medical Student Assessment",
-              "bank": "banks/studyskills/lecture-13-medical-student-assessment.json",
-              "status": "ready",
-              "draft": false,
-              "group": "ESE"
-            },
-            {
-              "id": "lec14",
-              "title": "Lecture 14 – Critical Thinking",
-              "bank": "banks/studyskills/lecture-14-critical-thinking.json",
-              "status": "ready",
-              "draft": false,
-              "group": "ESE"
-            }
-          ],
-          "week": "Week 16-18"
-        },
-        {
-          "id": "iths-finals",
-          "title": "ITHS",
-          "subtitle": "Lectures 1-14",
-          "locked": false,
-          "draft": true,
-          "week": "Week 16-18",
-          "comingSoon": false,
-          "lectures": [
-            {
-              "id": "lec1-4",
-              "title": "Lectures 1–4",
-              "bank": "banks/iths/finals/lectures-1-4.json",
-              "status": "ready",
-              "draft": false,
-              "group": "PT & ESE"
-            },
-            {
-              "id": "lec5",
-              "title": "Lecture 5 – Advanced Features of MS Word",
-              "bank": "banks/iths/finals/lecture-05-advanced-features-of-ms-word.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec6",
-              "title": "Lecture 6 – Working with Objects in MS-Word",
-              "bank": "banks/iths/finals/lecture-06-working-with-objects-in-ms-word.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec7",
-              "title": "Lecture 7 – Introduction to MS-PowerPoint",
-              "bank": "banks/iths/finals/lecture-07-introduction-to-ms-powerpoint.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec8",
-              "title": "Lecture 8 – Advanced Features of PowerPoint",
-              "bank": "banks/iths/finals/lecture-08-advanced-features-of-powerpoint.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec9",
-              "title": "Lecture 9 – Introduction to MS-Excel",
-              "bank": "banks/iths/finals/lecture-09-introduction-to-ms-excel.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec10",
-              "title": "Lecture 10 – Advanced Features of MS Excel",
-              "bank": "banks/iths/finals/lecture-10-advanced-features-of-ms-excel.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec11",
-              "title": "Lecture 11 – Advance Features of MS-Excel",
-              "bank": "banks/iths/finals/lecture-11-advance-features-of-ms-excel.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec12",
-              "title": "Lecture 12 – Introduction to SDL (Saudi Digital Library)",
-              "bank": "banks/iths/finals/lecture-12-introduction-to-sdl.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec13",
-              "title": "Lecture 13 – Internet Search",
-              "bank": "banks/iths/finals/lecture-13-internet-search.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec13a",
-              "title": "Lecture 13 – Medical Student Assessment",
-              "bank": "banks/iths/finals/lecture-13-medical-student-assessment.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            },
-            {
-              "id": "lec14",
-              "title": "Lecture 14 – Introduction to Integrated Scientific Drawing Software (ChemDraw)",
-              "bank": "banks/iths/finals/lecture-14-chemdraw.json",
-              "status": "ready",
-              "draft": true,
-              "group": "ESE"
-            }
           ]
         }
       ]

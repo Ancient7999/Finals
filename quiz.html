@@ -3131,15 +3131,6 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
           el.style.setProperty('--po', String(k < 2 ? k + 1 : 5));
         }
       }
-      if(m.week){
-        cardsEl.classList.add('finals-weeks');
-        let sec=[...cardsEl.querySelectorAll(':scope > .finals-week')].find(x=>x.dataset.week===m.week);
-        if(!sec){ sec=document.createElement('section'); sec.className='finals-week'; sec.dataset.week=m.week;
-          const hh=document.createElement('h2'); hh.className='finals-week-h'; hh.textContent=m.week; hh.id='finalsWeek-'+m.week.replace(/\W+/g,'');
-          const g=document.createElement('div'); g.className='finals-week-cards'; sec.setAttribute('aria-labelledby',hh.id); sec.append(hh,g); cardsEl.appendChild(sec); }
-        if(m.lesser){ el.classList.add('finals-lesser'); sec.querySelector('.finals-week-cards').classList.add('finals-has-lesser'); }
-        sec.querySelector('.finals-week-cards').appendChild(el); return;
-      }
       cardsEl.appendChild(el);
     };
     materials.forEach(m=>{

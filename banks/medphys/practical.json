@@ -3983,6 +3983,13 @@
    "id": "general",
    "num": "",
    "title": "Aims, Key Terms & Medical Uses",
+   "badges": [
+    {
+     "text": "OSPE",
+     "tip": "Aims, key terms and medical uses for the OSPE stations",
+     "tone": "green"
+    }
+   ],
    "formulas": [],
    "devices": []
   }
