@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.78',
+      date: '11/12/2026',
+      changes: [
+        'Fixed Medical Physics Practical exam dates.'
+      ]
+    },
+    {
       version: '0.77',
       date: '11/12/2026',
       changes: [

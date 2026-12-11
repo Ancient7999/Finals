@@ -65,11 +65,11 @@
           }
         },
         {
-          "id": "medphys-practical-cb-finals",
-          "title": "Medical Physics Practical (Computer-Based)",
-          "subtitle": "Practicals 1–12 · questions, formulas and a virtual device for each",
-          "setsTitle": "Medical Physics · Computer-Based Practical",
-          "practicalExam": "cb",
+          "id": "medphys-ospe-finals",
+          "title": "Medical Physics Practical (OSPE)",
+          "subtitle": "Device identification · plus Practicals 1–12 questions, formulas and virtual devices",
+          "setsTitle": "Medical Physics · OSPE",
+          "practicalExam": "ospe",
           "locked": false,
           "draft": false,
           "comingSoon": false,
@@ -94,11 +94,11 @@
           "week": "Week 16-18"
         },
         {
-          "id": "medphys-ospe-finals",
-          "title": "Medical Physics Practical (OSPE)",
-          "subtitle": "Device identification · plus Practicals 1–12 questions, formulas and virtual devices",
-          "setsTitle": "Medical Physics · OSPE",
-          "practicalExam": "ospe",
+          "id": "medphys-practical-cb-finals",
+          "title": "Medical Physics Practical (Computer-Based)",
+          "subtitle": "Practicals 1–12 · questions, formulas and a virtual device for each",
+          "setsTitle": "Medical Physics · Computer-Based Practical",
+          "practicalExam": "cb",
           "locked": false,
           "draft": false,
           "comingSoon": false,

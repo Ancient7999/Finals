@@ -6,12 +6,12 @@
 (function () {
   const EXAMS = [
     { mat: 'speaking-test-finals', title: 'English Speaking Test', start: '2026-12-06T13:00:00+03:00', end: '2026-12-06T16:00:00+03:00' },
-    { mat: 'medphys-practical-cb-finals', title: 'Medical Physics Computer-Based Practical', start: '2026-12-13T09:00:00+03:00', end: '2026-12-13T10:00:00+03:00', place: 'Lab No. 619',
-      notes: ['Practicals 1–12: questions, formulas and virtual devices'] },
+    { mat: 'medphys-ospe-finals', title: 'Medical Physics OSPE', start: '2026-12-13T09:00:00+03:00', end: '2026-12-13T10:00:00+03:00', place: 'Lab No. 619',
+      notes: ['Device Identification, plus Practicals 1–12 questions, formulas and virtual devices'] },
     /* ITHS Practical: no time given yet, so it is a whole-day exam (date only) and the card is a locked placeholder */
     { mat: 'iths-practical-finals', title: 'ITHS Practical', start: '2026-12-14T00:00:00+03:00', end: '2026-12-14T23:59:59+03:00', dateOnly: true },
-    { mat: 'medphys-ospe-finals', title: 'Medical Physics OSPE', start: '2026-12-15T12:15:00+03:00', end: '2026-12-15T13:00:00+03:00',
-      notes: ['Device Identification, plus Practicals 1–12 questions, formulas and virtual devices'] },
+    { mat: 'medphys-practical-cb-finals', title: 'Medical Physics Computer-Based Practical', start: '2026-12-15T12:15:00+03:00', end: '2026-12-15T13:00:00+03:00',
+      notes: ['Practicals 1–12: questions, formulas and virtual devices'] },
     { mat: 'english-finals', title: 'English 101', start: '2026-12-20T13:15:00+03:00', end: '2026-12-20T15:30:00+03:00', short: '4 blocks',
       notes: ['Blocks 1 and 2: Vocabulary and Grammar, 22 and 23 MCQs', 'Block 3: Reading, 16 CQs', 'Block 4: Writing Sentences, 5 SAQs'] },
     { mat: 'iths-finals', title: 'ITHS', start: '2026-12-22T13:15:00+03:00', end: '2026-12-22T14:30:00+03:00' },
