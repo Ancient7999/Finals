@@ -6,6 +6,14 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.79',
+      date: '11/12/2026',
+      changes: [
+        'Fixed exam dates and scripts refreshing without a hard reload.',
+        'Renamed Medical Physics Practical card.'
+      ]
+    },
+    {
       version: '0.78',
       date: '11/12/2026',
       changes: [

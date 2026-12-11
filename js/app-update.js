@@ -105,8 +105,20 @@
       this.disabled = true; this.textContent = 'Updating…';
       var here = g.location.href.split('#')[0];
       var go = function () { try { var u = new URL(g.location.href); u.searchParams.set('u', Date.now()); g.location.replace(u.toString()); } catch (e) { g.location.reload(); } };
-      // refresh the cached page and version file first, then load the page past the cache
-      Promise.all([g.fetch(here, { cache: 'reload' }), g.fetch(SRC, { cache: 'reload' })]).then(go, go);
+      // refresh the cached page, version file and every same-origin script and stylesheet on this page first, then load the page past the cache
+      var jobs = [g.fetch(here, { cache: 'reload' }), g.fetch(SRC, { cache: 'reload' })], seen = {};
+      seen[new URL(here, g.location.href).href] = seen[new URL(SRC, g.location.href).href] = true;
+      var els = document.querySelectorAll('script[src], link[rel~="stylesheet"][href]');
+      for (var i = 0; i < els.length; i++) {
+        var raw = els[i].getAttribute(els[i].tagName === 'SCRIPT' ? 'src' : 'href'); if (!raw) continue;
+        try {
+          var u = new URL(raw, g.location.href);
+          if (u.origin !== g.location.origin || !/^https?:$/.test(u.protocol) || seen[u.href]) continue;
+          seen[u.href] = true;
+          jobs.push(g.fetch(u.href, { cache: 'reload' }).catch(function () {}));
+        } catch (e) {}
+      }
+      Promise.all(jobs.map(function (j) { return Promise.resolve(j).catch(function () {}); })).then(go, go);
     });
   }
   g.FinalsUpdate = { check: function () { last = 0; check(); }, show: showNotice, version: V };

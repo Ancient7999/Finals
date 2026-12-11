@@ -2,24 +2,15 @@
  * a coloured frame on the running exam, on exams that start within a day and on the next exam,
  * a top-centre banner on the next exam ("Upcoming Exam"), on the running exam ("Exam Live") and on finished exams ("Done"),
  * and finished subjects greyed out. Times are Asia/Riyadh (+03:00); the cards update on their own.
+ * The exam list is read fresh from data/finals-exams.json (edit the dates there).
  * Testing: quiz.html?examNow=2026-12-13T09:30:00%2B03:00 pretends it is that moment. */
 (function () {
-  const EXAMS = [
-    { mat: 'speaking-test-finals', title: 'English Speaking Test', start: '2026-12-06T13:00:00+03:00', end: '2026-12-06T16:00:00+03:00' },
-    { mat: 'medphys-ospe-finals', title: 'Medical Physics OSPE', start: '2026-12-13T09:00:00+03:00', end: '2026-12-13T10:00:00+03:00', place: 'Lab No. 619',
-      notes: ['Device Identification, plus Practicals 1–12 questions, formulas and virtual devices'] },
-    /* ITHS Practical: no time given yet, so it is a whole-day exam (date only) and the card is a locked placeholder */
-    { mat: 'iths-practical-finals', title: 'ITHS Practical', start: '2026-12-14T00:00:00+03:00', end: '2026-12-14T23:59:59+03:00', dateOnly: true },
-    { mat: 'medphys-practical-cb-finals', title: 'Medical Physics Computer-Based Practical', start: '2026-12-15T12:15:00+03:00', end: '2026-12-15T13:00:00+03:00',
-      notes: ['Practicals 1–12: questions, formulas and virtual devices'] },
-    { mat: 'english-finals', title: 'English 101', start: '2026-12-20T13:15:00+03:00', end: '2026-12-20T15:30:00+03:00', short: '4 blocks',
-      notes: ['Blocks 1 and 2: Vocabulary and Grammar, 22 and 23 MCQs', 'Block 3: Reading, 16 CQs', 'Block 4: Writing Sentences, 5 SAQs'] },
-    { mat: 'iths-finals', title: 'ITHS', start: '2026-12-22T13:15:00+03:00', end: '2026-12-22T14:30:00+03:00' },
-    { mat: 'studyskills-finals', title: 'Study Skills', start: '2026-12-24T13:15:00+03:00', end: '2026-12-24T15:30:00+03:00' },
-    { mat: 'medphys-finals', title: 'Medical Physics', start: '2026-12-27T13:15:00+03:00', end: '2026-12-27T15:00:00+03:00' },
-    { mat: 'medterm-finals', title: 'Medical Terminology', start: '2026-12-30T13:15:00+03:00', end: '2026-12-30T15:30:00+03:00', short: 'SAQs: Lectures 18–28',
-      notes: ['3 blocks: Blocks 1 and 2 are MCQs, with 16 picture-based MCQs in each', 'SAQs cover Lectures 18–28; MCQs cover all lectures'] }
-  ].map(e => Object.assign({}, e, { t0: Date.parse(e.start), t1: Date.parse(e.end) })).sort((a, b) => a.t0 - b.t0);
+  /* The exam list lives in data/finals-exams.json and is read fresh (no-store) on every load, so date changes show on a normal refresh. */
+  const EXAMS = [];
+  const prep = list => (Array.isArray(list) ? list : (list && Array.isArray(list.exams) ? list.exams : []))
+    .filter(e => e && e.mat && !isNaN(Date.parse(e.start)) && !isNaN(Date.parse(e.end)))
+    .map(e => Object.assign({}, e, { t0: Date.parse(e.start), t1: Date.parse(e.end) })).sort((a, b) => a.t0 - b.t0);
+  let ready;
   const SOON_MS = 24 * 3600 * 1000, TZ = 'Asia/Riyadh';
   let fixedNow = null;
   try { const p = new URLSearchParams(location.search).get('examNow'); if (p && !isNaN(Date.parse(p))) fixedNow = Date.parse(p); } catch (e) {}
@@ -99,6 +90,10 @@
   const api = { EXAMS, statusOf, decorate, setsNote, tick, now: null };
   window.FinalsExams = api;
   setInterval(tick, 30000);
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tick); else tick();
+  ready = fetch('data/finals-exams.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('finals-exams ' + r.status); return r.json(); })
+    .then(list => { EXAMS.splice(0, EXAMS.length, ...prep(list)); tick(); return EXAMS; })
+    .catch(err => { console.warn('[finals-exams]', err); return EXAMS; });
+  api.ready = ready;
   document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
 })();

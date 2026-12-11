@@ -66,9 +66,9 @@
         },
         {
           "id": "medphys-ospe-finals",
-          "title": "Medical Physics Practical (OSPE)",
+          "title": "Medical Physics Practical",
           "subtitle": "Device identification · plus Practicals 1–12 questions, formulas and virtual devices",
-          "setsTitle": "Medical Physics · OSPE",
+          "setsTitle": "Medical Physics Practical",
           "practicalExam": "ospe",
           "locked": false,
           "draft": false,
