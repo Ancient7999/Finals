@@ -22,11 +22,11 @@
     pressureFA:       { name: 'Pressure',              description: 'P = F / A', variants: ['P', 'F', 'A'] },
     depthPressure:    { name: 'Pressure at depth',     description: 'P_G = ρ g h · P_abs = P_atm + ρ g h', variants: ['P_G', 'P_abs', 'h'] },
     pressureUnits:    { name: 'Pressure units',        description: '1 mmHg ≈ 133.3 Pa · 1 atm = 1.013 × 10⁵ Pa', variants: ['mmHg → Pa', 'Pa → mmHg', 'atm → Pa'] },
-    hydraulic:        { name: "Pascal's principle",    description: 'F_in / A_in = F_out / A_out', variants: ['F_out', 'F_in', 'A_out'] },
+    hydraulic:        { name: "Pascal's principle",    description: 'Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ', variants: ['Fₒᵤₜ', 'Fᵢₙ', 'Aₒᵤₜ'] },
     buoyancy:         { name: 'Buoyant force',         description: 'F_B = ρ_fluid V g', variants: ['F_B', 'V', 'apparent weight'] },
     surfaceTensionUnits: { name: 'Surface tension units', description: '1 dyne/cm = 10⁻³ N/m', variants: ['dyne/cm → N/m', 'N/m → dyne/cm'] },
     reflectionLaw:    { name: 'Law of reflection',     description: 'θᵢ = θᵣ (from the normal)', variants: ['θᵣ', 'angle to the surface'] },
-    mirrorEquation:   { name: 'Mirror equation',       description: '1/d_o + 1/d_i = 1/f', variants: ['d_i', 'f', 'd_o'] },
+    mirrorEquation:   { name: 'Mirror equation',       description: '1/dₒ + 1/dᵢ = 1/f', variants: ['dᵢ', 'f', 'dₒ'] },
     waveFreq:         { name: 'EM wave equation',      description: 'c = f λ', variants: ['f', 'λ'] },
     photonWavelength: { name: 'Photon energy from λ',  description: 'E = h c / λ', variants: ['E', 'λ'] },
     photoelectric:    { name: 'Photoelectric effect',  description: 'h f = Kₘₐₓ + φ', variants: ['Kₘₐₓ', 'f₀', 'φ'] },
@@ -65,8 +65,8 @@
     snell:            { name: "Snell's law",           description: 'n₁ sin θ₁ = n₂ sin θ₂', variants: ['θ₂', 'n₂', 'θ₁'] },
     criticalAngle:    { name: 'Critical angle',        description: 'sin θc = n₂ / n₁', variants: ['θc', 'n₁'] },
     mirrorFocal:      { name: 'Mirror focal length',   description: 'f = r / 2', variants: ['f', 'r'] },
-    thinLens:         { name: 'Thin lens equation',    description: '1/d_o + 1/d_i = 1/f', variants: ['d_i', 'f', 'd_o'] },
-    magnification:    { name: 'Magnification',         description: 'm = h_i / h_o = −d_i / d_o', variants: ['m', 'h_i', 'd_i'] },
+    thinLens:         { name: 'Thin lens equation',    description: '1/dₒ + 1/dᵢ = 1/f', variants: ['dᵢ', 'f', 'dₒ'] },
+    magnification:    { name: 'Magnification',         description: 'm = hᵢ / hₒ = −dᵢ / dₒ', variants: ['m', 'hᵢ', 'dᵢ'] },
     lensPower:        { name: 'Lens power',            description: 'P = 1 / f', variants: ['P', 'f'] },
     powerSum:         { name: 'Lenses in contact',     description: 'P = P₁ + P₂', variants: ['P', 'P₂'] },
     separatedLenses:  { name: 'Lenses apart',          description: '1/f = 1/f₁ + 1/f₂ − r / (f₁ f₂)', variants: ['f', 'r = 0 check'] },
@@ -160,7 +160,7 @@
     // worked help for "Show formula": the generator's own givens, formula, rearranged form and numbers
     const base = FORMULA_METADATA[key].description, lhs = String(hint).split('=')[0].trim();
     const branch = WORKED_CASE[key] && WORKED_CASE[key][variant];
-    // a reciprocal form (1/d_i = …): the numbers give 1/d_i in unit⁻¹ first, then its inverse is the distance asked for
+    // a reciprocal form (1/dᵢ = …): the numbers give 1/dᵢ in unit⁻¹ first, then its inverse is the distance asked for
     const recip = /^1\s*\/\s*(.+)$/.exec(lhs), inner = recip && /^1 \/ \((.*)\)$/.exec(String(plug));
     const target = recip ? recip[1].trim() : lhs;
     const sub = inner ? lhs + ' = ' + inner[1] + ' = ' + fmtWithUnit(1 / ans, unit ? unit + '⁻¹' : '', digits) + ', so ' + target + ' = ' + plug : lhs + ' = ' + plug;
@@ -404,7 +404,7 @@ function genBernoulli() {
     return done('mirrorFocal', v, 'A concave mirror has a focal length of ' + r / 2 + ' cm. What is its radius of curvature?', 'r = 2f', [mapLine(r / 2 + ' cm', 'f')], '2 × ' + r / 2, r, 'cm', 3, [r / 4, r / 2]);
   }
 
-  /** d_o is never equal to f (no image there); a negative d_i is a virtual image on the object side. */
+  /** dₒ is never equal to f (no image there); a negative dᵢ is a virtual image on the object side. */
   function lensPair() {
     for (;;) {
       const f = pick([5, 8, 10, 12, 15, 20, 25]) * (Math.random() < 0.8 ? 1 : -1);
@@ -414,20 +414,20 @@ function genBernoulli() {
       return { f: f, dO: dO, dI: dI };
     }
   }
-  function imageWord(dI) { return dI > 0 ? 'd_i is positive: a real image on the other side of the lens.' : 'd_i is negative: a virtual image on the same side as the object.'; }
+  function imageWord(dI) { return dI > 0 ? 'dᵢ is positive: a real image on the other side of the lens.' : 'dᵢ is negative: a virtual image on the same side as the object.'; }
   function genThinLens() {
     const v = randInt(0, 2), p = lensPair(); const kind = p.f > 0 ? 'convex' : 'concave';
-    if (v === 0) return done('thinLens', v, 'An object is ' + p.dO + ' cm from a ' + kind + ' lens of focal length ' + fmtSci(p.f) + ' cm. What is the image distance d_i?', '1/d_i = 1/f − 1/d_o', [mapLine(p.dO + ' cm', 'd_o'), mapLine(fmtSci(p.f) + ' cm', 'f')], '1 / (1/' + fmtSci(p.f) + ' − 1/' + p.dO + ')', p.dI, 'cm', 3, [-p.dI, 1 / (1 / p.f + 1 / p.dO), p.dO - p.f], imageWord(p.dI));
-    if (v === 1) return done('thinLens', v, 'An object ' + p.dO + ' cm from a lens gives an image at d_i = ' + fmtSci(p.dI) + ' cm. What is the focal length?', '1/f = 1/d_o + 1/d_i', [mapLine(p.dO + ' cm', 'd_o'), mapLine(fmtSci(p.dI) + ' cm', 'd_i')], '1 / (1/' + p.dO + ' + 1/' + fmtSci(p.dI) + ')', p.f, 'cm', 3, [-p.f, p.dO + p.dI, 1 / (1 / p.dO - 1 / p.dI)]);
-    return done('thinLens', v, 'A lens of focal length ' + fmtSci(p.f) + ' cm forms an image at d_i = ' + fmtSci(p.dI) + ' cm. Where is the object (d_o)?', '1/d_o = 1/f − 1/d_i', [mapLine(fmtSci(p.f) + ' cm', 'f'), mapLine(fmtSci(p.dI) + ' cm', 'd_i')], '1 / (1/' + fmtSci(p.f) + ' − 1/' + fmtSci(p.dI) + ')', p.dO, 'cm', 3, [-p.dO, 1 / (1 / p.f + 1 / p.dI)]);
+    if (v === 0) return done('thinLens', v, 'An object is ' + p.dO + ' cm from a ' + kind + ' lens of focal length ' + fmtSci(p.f) + ' cm. What is the image distance dᵢ?', '1/dᵢ = 1/f − 1/dₒ', [mapLine(p.dO + ' cm', 'dₒ'), mapLine(fmtSci(p.f) + ' cm', 'f')], '1 / (1/' + fmtSci(p.f) + ' − 1/' + p.dO + ')', p.dI, 'cm', 3, [-p.dI, 1 / (1 / p.f + 1 / p.dO), p.dO - p.f], imageWord(p.dI));
+    if (v === 1) return done('thinLens', v, 'An object ' + p.dO + ' cm from a lens gives an image at dᵢ = ' + fmtSci(p.dI) + ' cm. What is the focal length?', '1/f = 1/dₒ + 1/dᵢ', [mapLine(p.dO + ' cm', 'dₒ'), mapLine(fmtSci(p.dI) + ' cm', 'dᵢ')], '1 / (1/' + p.dO + ' + 1/' + fmtSci(p.dI) + ')', p.f, 'cm', 3, [-p.f, p.dO + p.dI, 1 / (1 / p.dO - 1 / p.dI)]);
+    return done('thinLens', v, 'A lens of focal length ' + fmtSci(p.f) + ' cm forms an image at dᵢ = ' + fmtSci(p.dI) + ' cm. Where is the object (dₒ)?', '1/dₒ = 1/f − 1/dᵢ', [mapLine(fmtSci(p.f) + ' cm', 'f'), mapLine(fmtSci(p.dI) + ' cm', 'dᵢ')], '1 / (1/' + fmtSci(p.f) + ' − 1/' + fmtSci(p.dI) + ')', p.dO, 'cm', 3, [-p.dO, 1 / (1 / p.f + 1 / p.dI)]);
   }
 
   function genMagnification() {
     const v = randInt(0, 2), p = lensPair(); const m = -p.dI / p.dO; const ho = pick([1, 2, 3, 4, 5]); const hi = m * ho;
     const look = (m < 0 ? 'inverted' : 'upright') + ', ' + (Math.abs(m) > 1 ? 'larger' : 'smaller') + ' than the object.';
-    if (v === 0) return done('magnification', v, 'An object is ' + p.dO + ' cm from a lens and the image is at d_i = ' + fmtSci(p.dI) + ' cm. What is the magnification? (no unit)', 'm = −d_i / d_o', [mapLine(fmtSci(p.dI) + ' cm', 'd_i'), mapLine(p.dO + ' cm', 'd_o')], '−(' + fmtSci(p.dI) + ') / ' + p.dO, m, '', 3, [-m, p.dO / p.dI, 1 / m], 'The image is ' + look);
-    if (v === 1) return done('magnification', v, 'An object ' + ho + ' cm tall is ' + p.dO + ' cm from a lens; the image is at d_i = ' + fmtSci(p.dI) + ' cm. What is the image height h_i?', 'h_i = −(d_i / d_o) h_o', [mapLine(ho + ' cm', 'h_o'), mapLine(fmtSci(p.dI) + ' cm', 'd_i'), mapLine(p.dO + ' cm', 'd_o')], '−(' + fmtSci(p.dI) + ' / ' + p.dO + ') × ' + ho, hi, 'cm', 3, [-hi, ho * p.dO / p.dI], hi < 0 ? 'The negative height means the image is inverted.' : 'The positive height means the image is upright.');
-    return done('magnification', v, 'A lens gives a magnification of ' + fmtSci(m) + ' for an object ' + p.dO + ' cm away. What is the image distance d_i?', 'd_i = −m d_o', [mapLine(fmtSci(m), 'm'), mapLine(p.dO + ' cm', 'd_o')], '−(' + fmtSci(m) + ') × ' + p.dO, p.dI, 'cm', 3, [-p.dI, p.dO / m]);
+    if (v === 0) return done('magnification', v, 'An object is ' + p.dO + ' cm from a lens and the image is at dᵢ = ' + fmtSci(p.dI) + ' cm. What is the magnification? (no unit)', 'm = −dᵢ / dₒ', [mapLine(fmtSci(p.dI) + ' cm', 'dᵢ'), mapLine(p.dO + ' cm', 'dₒ')], '−(' + fmtSci(p.dI) + ') / ' + p.dO, m, '', 3, [-m, p.dO / p.dI, 1 / m], 'The image is ' + look);
+    if (v === 1) return done('magnification', v, 'An object ' + ho + ' cm tall is ' + p.dO + ' cm from a lens; the image is at dᵢ = ' + fmtSci(p.dI) + ' cm. What is the image height hᵢ?', 'hᵢ = −(dᵢ / dₒ) hₒ', [mapLine(ho + ' cm', 'hₒ'), mapLine(fmtSci(p.dI) + ' cm', 'dᵢ'), mapLine(p.dO + ' cm', 'dₒ')], '−(' + fmtSci(p.dI) + ' / ' + p.dO + ') × ' + ho, hi, 'cm', 3, [-hi, ho * p.dO / p.dI], hi < 0 ? 'The negative height means the image is inverted.' : 'The positive height means the image is upright.');
+    return done('magnification', v, 'A lens gives a magnification of ' + fmtSci(m) + ' for an object ' + p.dO + ' cm away. What is the image distance dᵢ?', 'dᵢ = −m dₒ', [mapLine(fmtSci(m), 'm'), mapLine(p.dO + ' cm', 'dₒ')], '−(' + fmtSci(m) + ') × ' + p.dO, p.dI, 'cm', 3, [-p.dI, p.dO / m]);
   }
 
   function genLensPower() {
@@ -689,11 +689,11 @@ function genBernoulli() {
   function genHydraulic() {
     const v = randInt(0, 2), Ain = pick([0.01, 0.02, 0.05, 0.015]), r = pick([5, 8, 10, 20, 40]), Aout = Ain * r, Fin = pick([100, 150, 200, 250, 300]), Fout = Fin * r;
     if (v === 0) return done('hydraulic', v, 'A hydraulic press has a small piston of area ' + Ain + ' m² and a large piston of area ' + fmtSci(Aout) + ' m². A force of ' + Fin + ' N is applied to the small piston. What is the output force?',
-      'F_out = F_in × A_out / A_in', [mapLine(Fin + ' N', 'F_in'), mapLine(Ain + ' m²', 'A_in'), mapLine(fmtSci(Aout) + ' m²', 'A_out')], Fin + ' × ' + fmtSci(Aout) + ' / ' + Ain, Fout, 'N', 3, [Fin / r, Fin * Aout]);
+      'Fₒᵤₜ = Fᵢₙ × Aₒᵤₜ / Aᵢₙ', [mapLine(Fin + ' N', 'Fᵢₙ'), mapLine(Ain + ' m²', 'Aᵢₙ'), mapLine(fmtSci(Aout) + ' m²', 'Aₒᵤₜ')], Fin + ' × ' + fmtSci(Aout) + ' / ' + Ain, Fout, 'N', 3, [Fin / r, Fin * Aout]);
     if (v === 1) return done('hydraulic', v, 'A hydraulic lift must raise a load of ' + Fout + ' N on a piston of area ' + fmtSci(Aout) + ' m². The small piston has area ' + Ain + ' m². What input force is needed?',
-      'F_in = F_out × A_in / A_out', [mapLine(Fout + ' N', 'F_out'), mapLine(Ain + ' m²', 'A_in'), mapLine(fmtSci(Aout) + ' m²', 'A_out')], Fout + ' × ' + Ain + ' / ' + fmtSci(Aout), Fin, 'N', 3, [Fout * r]);
+      'Fᵢₙ = Fₒᵤₜ × Aᵢₙ / Aₒᵤₜ', [mapLine(Fout + ' N', 'Fₒᵤₜ'), mapLine(Ain + ' m²', 'Aᵢₙ'), mapLine(fmtSci(Aout) + ' m²', 'Aₒᵤₜ')], Fout + ' × ' + Ain + ' / ' + fmtSci(Aout), Fin, 'N', 3, [Fout * r]);
     return done('hydraulic', v, 'In a hydraulic system ' + Fin + ' N on a ' + Ain + ' m² piston lifts ' + Fout + ' N. What is the area of the large piston?',
-      'A_out = A_in × F_out / F_in', [mapLine(Ain + ' m²', 'A_in'), mapLine(Fout + ' N', 'F_out'), mapLine(Fin + ' N', 'F_in')], Ain + ' × ' + Fout + ' / ' + Fin, Aout, 'm²', 3);
+      'Aₒᵤₜ = Aᵢₙ × Fₒᵤₜ / Fᵢₙ', [mapLine(Ain + ' m²', 'Aᵢₙ'), mapLine(Fout + ' N', 'Fₒᵤₜ'), mapLine(Fin + ' N', 'Fᵢₙ')], Ain + ' × ' + Fout + ' / ' + Fin, Aout, 'm²', 3);
   }
   function genBuoyancy() {
     const v = randInt(0, 2), rho = pick([1000, 1025, 850]), V = pick([0.02, 0.05, 0.1, 0.24, 0.3, 0.4, 0.6]), Fb = rho * V * G;
@@ -727,11 +727,11 @@ function genBernoulli() {
     const ok = x => Math.abs(x * 100 - Math.round(x * 100)) < 1e-6;
     if (!ok(dI)) return genMirrorEquation();
     if (v === 0) return done('mirrorEquation', v, 'An object is ' + dO + ' cm in front of a concave mirror with f = ' + f + ' cm. Find the image distance.',
-      '1/d_i = 1/f − 1/d_o', [mapLine(f + ' cm', 'f'), mapLine(dO + ' cm', 'd_o')], '1 / (1/' + f + ' − 1/' + dO + ')', dI, 'cm', 3, [dO - f, f + dO, 1 / (1 / f + 1 / dO)]);
+      '1/dᵢ = 1/f − 1/dₒ', [mapLine(f + ' cm', 'f'), mapLine(dO + ' cm', 'dₒ')], '1 / (1/' + f + ' − 1/' + dO + ')', dI, 'cm', 3, [dO - f, f + dO, 1 / (1 / f + 1 / dO)]);
     if (v === 1) return done('mirrorEquation', v, 'A concave mirror forms a real image ' + fmtSci(dI) + ' cm from the mirror when the object is ' + dO + ' cm away. What is the focal length?',
-      '1/f = 1/d_o + 1/d_i', [mapLine(dO + ' cm', 'd_o'), mapLine(fmtSci(dI) + ' cm', 'd_i')], '1 / (1/' + dO + ' + 1/' + fmtSci(dI) + ')', f, 'cm', 3, [dO + dI, Math.abs(dO - dI) || 4 * f]);
+      '1/f = 1/dₒ + 1/dᵢ', [mapLine(dO + ' cm', 'dₒ'), mapLine(fmtSci(dI) + ' cm', 'dᵢ')], '1 / (1/' + dO + ' + 1/' + fmtSci(dI) + ')', f, 'cm', 3, [dO + dI, Math.abs(dO - dI) || 4 * f]);
     return done('mirrorEquation', v, 'A concave mirror of focal length ' + f + ' cm forms a real image ' + fmtSci(dI) + ' cm away. Where is the object?',
-      '1/d_o = 1/f − 1/d_i', [mapLine(f + ' cm', 'f'), mapLine(fmtSci(dI) + ' cm', 'd_i')], '1 / (1/' + f + ' − 1/' + fmtSci(dI) + ')', dO, 'cm', 3, [dI - f, f + dI]);
+      '1/dₒ = 1/f − 1/dᵢ', [mapLine(f + ' cm', 'f'), mapLine(fmtSci(dI) + ' cm', 'dᵢ')], '1 / (1/' + f + ' − 1/' + fmtSci(dI) + ')', dO, 'cm', 3, [dI - f, f + dI]);
   }
 
   /* —— Chapter 7 extras —— */

@@ -250,17 +250,17 @@ If an external pressure is applied to a **confined** fluid, the pressure at **ev
 
 ```
 P_in = P_out
-F_in / A_in = F_out / A_out
+Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ
 ```
 
 ```example
-Given F_in = 100 N, A_in = 0.01 m², A_out = 0.5 m²
-F_out = F_in × A_out / A_in = 100 × 0.5 / 0.01 = 5000 N
+Given Fᵢₙ = 100 N, Aᵢₙ = 0.01 m², Aₒᵤₜ = 0.5 m²
+Fₒᵤₜ = Fᵢₙ × Aₒᵤₜ / Aᵢₙ = 100 × 0.5 / 0.01 = 5000 N
 ```
 
 **How each Pascal form is made:**
 - **P_in = P_out:** a confined fluid transmits an applied pressure change equally, so pressure at the input piston equals pressure at the output piston.
-- **F_in / A_in = F_out / A_out:** write each pressure as force ÷ area. Same P on both sides means the forces scale with their areas. Small force on a small piston → same pressure → large force on a large piston.
+- **Fᵢₙ / Aᵢₙ = Fₒᵤₜ / Aₒᵤₜ:** write each pressure as force ÷ area. Same P on both sides means the forces scale with their areas. Small force on a small piston → same pressure → large force on a large piston.
 
 ### Applications
 
@@ -276,14 +276,14 @@ Press small pedal piston → pressure transmits uniformly through the liquid →
 ### Worked examples
 
 **Hydraulic lift**  
-A_out = 0.20 m²; A_in = 0.02 m²; lift 1800 N.  
-F_in = F_out × (A_in/A_out) = 1800 × (0.02/0.20) = **180 N**.
+Aₒᵤₜ = 0.20 m²; Aᵢₙ = 0.02 m²; lift 1800 N.  
+Fᵢₙ = Fₒᵤₜ × (Aᵢₙ/Aₒᵤₜ) = 1800 × (0.02/0.20) = **180 N**.
 
 **Another lift**  
-A_out = 0.40 m²; A_in = 0.02 m²; load 2400 N → F_in = 120 N, a 20× advantage.
+Aₒᵤₜ = 0.40 m²; Aᵢₙ = 0.02 m²; load 2400 N → Fᵢₙ = 120 N, a 20× advantage.
 
 **Press**  
-A_in = 0.025 m²; A_out = 1.5 m²; F_in = 200 N → F_out = 12,000 N (60×).
+Aᵢₙ = 0.025 m²; Aₒᵤₜ = 1.5 m²; Fᵢₙ = 200 N → Fₒᵤₜ = 12,000 N (60×).
 
 ---
 
@@ -365,7 +365,7 @@ P_G at depth h = ρ g h                ← liquid-column gauge only
 ≈ 1 mmHg ≈ 133.3 Pa
 P_abs = P_atm + P_gauge                ← absolute = atmosphere + gauge
 Manometer: P_abs = P_atm + ρ g Δh      ← open U-tube form of the same idea
-Pascal: F_in/A_in = F_out/A_out        ← equal pressures → forces scale with area
+Pascal: Fᵢₙ/Aᵢₙ = Fₒᵤₜ/Aₒᵤₜ        ← equal pressures → forces scale with area
 F_B = ρ_fluid V_displaced g            ← weight of displaced fluid
 Apparent weight = W − F_B              ← true weight minus buoyancy
 Water barometer height ≈ 10.33 m; Hg ≈ 0.76 m

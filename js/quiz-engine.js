@@ -97,7 +97,12 @@ function isSaqMulti(q){ return isSaq(q) && Array.isArray(q.answers) && q.answers
 const SAQ_BLANK_RE=/_{3,}/g;
 function saqBlankAlts(q,k){ const a=q.answers[k]; return (Array.isArray(a)?a:[a]).filter(x=>x!=null&&String(x).trim()!==''); }
 function saqNorm(s){ return String(s==null?'':s).trim().replace(/\s+/g,' '); }
-function saqKey(s, cs){ const t=saqNorm(s).replace(/[\u2018\u2019\u02BC\u0060\u00B4']/g,'')
+/* subscripts: ρₛ, ρ_s, ρ_{s} and ρs are the same answer (Vₚₚ = V_PP = Vpp, R₁ = R_1 = R1), so the symbol buttons
+   and a plain keyboard both work */
+const SAQ_SUBS={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','ₐ':'a','ₑ':'e','ₕ':'h','ᵢ':'i','ⱼ':'j','ₖ':'k','ₗ':'l','ₘ':'m','ₙ':'n','ₒ':'o','ₚ':'p','ᵣ':'r','ₛ':'s','ₜ':'t','ᵤ':'u','ᵥ':'v','ₓ':'x','ᵦ':'β','ᵧ':'γ','ᵨ':'ρ','ᵩ':'φ','ᵪ':'χ'};
+function saqPlainSubs(s){ return String(s==null?'':s).replace(/[₀-₉ₐ-ₜᵢ-ᵪⱼ]/g,c=>SAQ_SUBS[c]||c)
+  .replace(/([A-Za-zͰ-Ͽ])_\{([^{}]*)\}/g,'$1$2').replace(/([A-Za-zͰ-Ͽ\d])_(?=[A-Za-z0-9])/g,'$1'); }
+function saqKey(s, cs){ const t=saqNorm(saqPlainSubs(s)).replace(/[\u2018\u2019\u02BC\u0060\u00B4']/g,'')
   // word parts: spaces around a slash or a hyphen never matter ("pneum / o" = "Pneum/o", "- algia" = "-algia", "dia -" = "Dia-"); look-alike slashes count as "/"
   .replace(/[\uFF0F\u2215\u2044]/g,'/').replace(/\s*\/\s*/g,'/').replace(/^[-\u2010\u2011\u2013\u2212]\s+/,'-').replace(/\s+[-\u2010\u2011\u2013\u2212]$/,'-')
   .replace(/\s+/g,' ').trim(); return cs?t:t.toLowerCase(); }  /* apostrophes ignored: ' ’ or none all match. Spelling itself is always exact. */
@@ -135,7 +140,9 @@ function saqCompletions(q){
 /* "ignoreSpaces": true (formula answers): spaces never matter, and − / - are the same sign. Spelling still has to be exact. */
 /* multiplication: × * · ⋅ ∙ and a typed x / X are the same sign in formula answers ("l x b x h" = "l × b × h") */
 const SAQ_MULT_RE=/[\u00D7*\u00B7\u22C5\u2219\u2715]/g;
-function saqFormulaKey(s, cs){ let k=saqKey(s,cs).replace(/\s+/g,'').replace(/[\u2212\u2013]/g,'-').replace(SAQ_MULT_RE,'x'); if(cs) k=k.replace(/X/g,'x'); return k; }
+function saqFormulaKey(s, cs){ let k=saqKey(s,cs).replace(/\s+/g,'').replace(/[\u2212\u2013]/g,'-').replace(SAQ_MULT_RE,'x'); if(cs) k=k.replace(/X/g,'x');
+  /* Greek and roots typed as words: rho_s = ρₛ, eta = η, cos theta = cos θ, sqrt(…) = √(…) */
+  return k.replace(/theta/gi,'θ').replace(/rho/gi,'ρ').replace(/eta/gi,'η').replace(/sqrt/gi,'√'); }
 /* number + unit answers ("0.01 cm"): a correct value in another unit of the same quantity is accepted,
    CGS or SI ("0.1 mm", "0.0001 m", "1 × 10⁻⁴ m"). Units: factor to SI and the quantity they measure. */
 const SAQ_UNITS=(()=>{ const u={}, add=(dim,f,...names)=>names.forEach(n=>u[n]={dim,f});

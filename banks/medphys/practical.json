@@ -198,7 +198,7 @@
     "id": "FN-MPP-005",
     "type": "matching",
     "cat": "Practical 5: Viscosity",
-    "q": "In the viscosity relation η = (2/9)(ρ_s − ρ_L)g × (1/s), link each symbol to what it represents.",
+    "q": "In the viscosity relation η = (2/9)(ρₛ − ρₗ)g × (1/s), link each symbol to what it represents.",
     "leftItems": [
      {
       "id": "1",
@@ -206,11 +206,11 @@
      },
      {
       "id": "2",
-      "text": "ρ_s"
+      "text": "ρₛ"
      },
      {
       "id": "3",
-      "text": "ρ_L"
+      "text": "ρₗ"
      },
      {
       "id": "4",
@@ -254,7 +254,7 @@
      "4": "D",
      "5": "E"
     },
-    "explain": "η is the coefficient of viscosity, ρ_s and ρ_L are the densities of the sphere and liquid, s is the slope and v is the sphere's velocity, v = D/t. The distance between X and Y is D."
+    "explain": "η is the coefficient of viscosity, ρₛ and ρₗ are the densities of the sphere and liquid, s is the slope and v is the sphere's velocity, v = D/t. The distance between X and Y is D."
    },
    {
     "id": "FN-MPP-006",
@@ -282,11 +282,11 @@
     "rightItems": [
      {
       "id": "A",
-      "text": "V_PP = Y deflection × volts/div"
+      "text": "Vₚₚ = Y deflection × volts/div"
      },
      {
       "id": "B",
-      "text": "A = V_PP/2"
+      "text": "A = Vₚₚ/2"
      },
      {
       "id": "C",
@@ -307,7 +307,7 @@
      "3": "C",
      "4": "D"
     },
-    "explain": "The peak-to-peak value is V_PP = Y deflection × volts/div, the amplitude is A = V_PP/2, the period is T = X deflection × Time/div and the frequency is f = 1/T. Frequency is the reciprocal of the period, not f = T."
+    "explain": "The peak-to-peak value is Vₚₚ = Y deflection × volts/div, the amplitude is A = Vₚₚ/2, the period is T = X deflection × Time/div and the frequency is f = 1/T. Frequency is the reciprocal of the period, not f = T."
    },
    {
     "id": "FN-MPP-008",
@@ -450,23 +450,23 @@
     "rightItems": [
      {
       "id": "A",
-      "text": "R_s = R₁ + R₂ + R₃ + …"
+      "text": "Rₛ = R₁ + R₂ + R₃ + …"
      },
      {
       "id": "B",
-      "text": "1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …"
+      "text": "1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …"
      },
      {
       "id": "C",
-      "text": "R_s = V/I"
+      "text": "Rₛ = V/I"
      },
      {
       "id": "D",
-      "text": "R_p = V/I"
+      "text": "Rₚ = V/I"
      },
      {
       "id": "E",
-      "text": "R_s = R₁ × R₂ × R₃"
+      "text": "Rₛ = R₁ × R₂ × R₃"
      }
     ],
     "correct_pairs": {
@@ -475,7 +475,7 @@
      "3": "C",
      "4": "D"
     },
-    "explain": "The theoretical values are R_s = R₁ + R₂ + R₃ + … in series and 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + … in parallel. The experimental values come from R_s = V/I and R_p = V/I. Series resistances add, they do not multiply."
+    "explain": "The theoretical values are Rₛ = R₁ + R₂ + R₃ + … in series and 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + … in parallel. The experimental values come from Rₛ = V/I and Rₚ = V/I. Series resistances add, they do not multiply."
    },
    {
     "id": "FN-MPP-011",
@@ -587,7 +587,7 @@
     "rightItems": [
      {
       "id": "A",
-      "text": "F_R = √(F₁² + F₂² + 2F₁F₂cos θ)"
+      "text": "Fᵣ = √(F₁² + F₂² + 2F₁F₂cos θ)"
      },
      {
       "id": "B",
@@ -595,11 +595,11 @@
      },
      {
       "id": "C",
-      "text": "F_E = mg"
+      "text": "Fₑ = mg"
      },
      {
       "id": "D",
-      "text": "F_R = F₁ + F₂"
+      "text": "Fᵣ = F₁ + F₂"
      }
     ],
     "correct_pairs": {
@@ -607,7 +607,7 @@
      "2": "B",
      "3": "C"
     },
-    "explain": "The resultant is F_R = √(F₁² + F₂² + 2F₁F₂cos θ). A hanging mass gives F = mg and the equilibrant is F_E = mg. Forces add as vectors, so the resultant is not the simple sum F₁ + F₂."
+    "explain": "The resultant is Fᵣ = √(F₁² + F₂² + 2F₁F₂cos θ). A hanging mass gives F = mg and the equilibrant is Fₑ = mg. Forces add as vectors, so the resultant is not the simple sum F₁ + F₂."
    },
    {
     "id": "FN-MPP-014",
@@ -2245,8 +2245,8 @@
     "cat": "Practical 12: Force Table",
     "q": "Which methods are used to obtain the resultant or unknown forces in the force table experiment?",
     "options": [
-     "Theoretical formula F_R = √(F₁² + F₂² + 2F₁F₂cosθ)",
-     "Experimental value F_E = mg",
+     "Theoretical formula Fᵣ = √(F₁² + F₂² + 2F₁F₂cosθ)",
+     "Experimental value Fₑ = mg",
      "Graphical value F_G",
      "Analytical method",
      "Capillary rise method"
@@ -2257,7 +2257,7 @@
      2,
      3
     ],
-    "explain": "The force table compares a theoretical resultant, an experimental equilibrant F_E = mg, a graphical resultant F_G and an analytical solution. Capillary rise belongs to the surface tension experiment."
+    "explain": "The force table compares a theoretical resultant, an experimental equilibrant Fₑ = mg, a graphical resultant F_G and an analytical solution. Capillary rise belongs to the surface tension experiment."
    },
    {
     "id": "FN-MPP-047",
@@ -2390,13 +2390,13 @@
     "cat": "Practical 10A: Resistors in Series and Parallel",
     "q": "Which relation gives the equivalent resistance of resistors in parallel?",
     "options": [
-     "1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …",
-     "R_s = R₁ + R₂ + R₃ + …",
-     "R_p = R₁ + R₂ + R₃ + …",
-     "1/R_s = 1/R₁ + 1/R₂ + 1/R₃ + …"
+     "1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …",
+     "Rₛ = R₁ + R₂ + R₃ + …",
+     "Rₚ = R₁ + R₂ + R₃ + …",
+     "1/Rₛ = 1/R₁ + 1/R₂ + 1/R₃ + …"
     ],
     "correct": 0,
-    "explain": "In parallel the reciprocals add, 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …; in series the resistances add directly. The mixed subscripts are wrong."
+    "explain": "In parallel the reciprocals add, 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …; in series the resistances add directly. The mixed subscripts are wrong."
    },
    {
     "id": "FN-MPP-060",
@@ -2434,7 +2434,7 @@
     "options": [
      "γ = hrρg / (2 cos θ)",
      "ΔP = 2γ / r",
-     "η = (2/9)(ρ_s − ρ_L)g·(1/s)",
+     "η = (2/9)(ρₛ − ρₗ)g·(1/s)",
      "R = 1/S"
     ],
     "correct": 0,
@@ -2444,7 +2444,7 @@
     "id": "FN-MPP-063",
     "type": "mcq",
     "cat": "Practical 5: Viscosity",
-    "q": "In the viscosity relation η = (2/9)(ρ_s − ρ_L)g·(1/s), the slope s comes from plotting which pair?",
+    "q": "In the viscosity relation η = (2/9)(ρₛ − ρₗ)g·(1/s), the slope s comes from plotting which pair?",
     "options": [
      "r² versus v",
      "load versus extension",
@@ -2570,16 +2570,16 @@
     "type": "saq",
     "cat": "Practical 5: Viscosity",
     "q": "In the viscosity experiment, which formula gives the coefficient of viscosity?",
-    "answer": "η = (2/9)(ρ_s − ρ_L)g × (1/s)",
+    "answer": "η = (2/9)(ρₛ − ρₗ)g × (1/s)",
     "accept": [
      "η = 2/9(ρ_s−ρ_L)g/s",
      "eta = (2/9)(rho_s - rho_L)g * (1/s)"
     ],
-    "explain": "The coefficient of viscosity is η = (2/9)(ρ_s − ρ_L)g × (1/s), using the density difference of sphere and liquid and the slope of the r² versus v graph. The velocity v is the distance between marks X and Y divided by the travel time.",
+    "explain": "The coefficient of viscosity is η = (2/9)(ρₛ − ρₗ)g × (1/s), using the density difference of sphere and liquid and the slope of the r² versus v graph. The velocity v is the distance between marks X and Y divided by the travel time.",
     "symbols": [
      "η",
-     "ρ_s",
-     "ρ_L",
+     "ρₛ",
+     "ρₗ",
      "−",
      "×",
      "γ"
@@ -2594,15 +2594,15 @@
     "type": "saq",
     "cat": "Practical 6: Oscilloscope",
     "q": "In the oscilloscope experiment, which formula gives the peak-to-peak voltage of the trace?",
-    "answer": "V_PP = Y deflection × volts/div",
+    "answer": "Vₚₚ = Y deflection × volts/div",
     "accept": [
      "V_PP = Y deflection * volts/div"
     ],
-    "explain": "The peak-to-peak voltage is the vertical deflection in divisions multiplied by the volts-per-division setting, V_PP = Y deflection × volts/div. Dividing this value by two gives the amplitude.",
+    "explain": "The peak-to-peak voltage is the vertical deflection in divisions multiplied by the volts-per-division setting, Vₚₚ = Y deflection × volts/div. Dividing this value by two gives the amplitude.",
     "symbols": [
-     "V_PP",
+     "Vₚₚ",
      "×",
-     "V_rms"
+     "Vᵣₘₛ"
     ],
     "ignoreSpaces": true,
     "tags": [
@@ -2614,12 +2614,12 @@
     "type": "saq",
     "cat": "Practical 6: Oscilloscope",
     "q": "In the oscilloscope experiment, which formula gives the amplitude of the wave?",
-    "answer": "A = V_PP/2",
+    "answer": "A = Vₚₚ/2",
     "accept": [],
-    "explain": "The amplitude is half the peak-to-peak value, A = V_PP/2. The peak-to-peak value itself comes from the vertical deflection times the volts-per-division setting.",
+    "explain": "The amplitude is half the peak-to-peak value, A = Vₚₚ/2. The peak-to-peak value itself comes from the vertical deflection times the volts-per-division setting.",
     "symbols": [
-     "V_PP",
-     "V_rms"
+     "Vₚₚ",
+     "Vᵣₘₛ"
     ],
     "ignoreSpaces": true,
     "tags": [
@@ -2723,18 +2723,18 @@
     "type": "saq",
     "cat": "Practical 10A: Resistors in Series and Parallel",
     "q": "In the resistors experiment, which formula gives the equivalent resistance for resistors in series?",
-    "answer": "R_s = R₁ + R₂ + R₃ + …",
+    "answer": "Rₛ = R₁ + R₂ + R₃ + …",
     "accept": [
      "R_s = R_1 + R_2 + R_3 + ..."
     ],
-    "explain": "In series the resistances add, R_s = R₁ + R₂ + R₃ + …. The same current flows through each resistor while the voltages add.",
+    "explain": "In series the resistances add, Rₛ = R₁ + R₂ + R₃ + …. The same current flows through each resistor while the voltages add.",
     "symbols": [
-     "R_s",
+     "Rₛ",
      "R₁",
      "R₂",
      "R₃",
      "…",
-     "R_p"
+     "Rₚ"
     ],
     "ignoreSpaces": true,
     "tags": [
@@ -2746,18 +2746,18 @@
     "type": "saq",
     "cat": "Practical 10A: Resistors in Series and Parallel",
     "q": "In the resistors experiment, which formula gives the equivalent resistance for resistors in parallel?",
-    "answer": "1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …",
+    "answer": "1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …",
     "accept": [
      "1/R_p = 1/R_1 + 1/R_2 + 1/R_3 + ..."
     ],
-    "explain": "In parallel the reciprocals add, 1/R_p = 1/R₁ + 1/R₂ + 1/R₃ + …. Each branch shares the same voltage while the currents add.",
+    "explain": "In parallel the reciprocals add, 1/Rₚ = 1/R₁ + 1/R₂ + 1/R₃ + …. Each branch shares the same voltage while the currents add.",
     "symbols": [
-     "R_p",
+     "Rₚ",
      "R₁",
      "R₂",
      "R₃",
      "…",
-     "R_s"
+     "Rₛ"
     ],
     "ignoreSpaces": true,
     "tags": [
@@ -2805,13 +2805,13 @@
     "type": "saq",
     "cat": "Practical 12: Force Table",
     "q": "In the force table experiment, which formula gives the resultant of two forces?",
-    "answer": "F_R = √(F₁² + F₂² + 2F₁F₂ cosθ)",
+    "answer": "Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ)",
     "accept": [
      "F_R = sqrt(F_1^2 + F_2^2 + 2F_1F_2 cos theta)"
     ],
-    "explain": "The resultant of two forces is F_R = √(F₁² + F₂² + 2F₁F₂ cosθ). Each hanging mass supplies a force F = mg, and the equilibrant balances the two.",
+    "explain": "The resultant of two forces is Fᵣ = √(F₁² + F₂² + 2F₁F₂ cosθ). Each hanging mass supplies a force F = mg, and the equilibrant balances the two.",
     "symbols": [
-     "F_R",
+     "Fᵣ",
      "√",
      "F₁",
      "F₂",

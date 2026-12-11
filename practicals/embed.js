@@ -4,6 +4,8 @@
 (function () {
   // no trailing zeros in worked lines, results and feedback (device displays keep theirs): ../trim-zeros.js
   try { var me = document.currentScript && document.currentScript.src; if (me) document.write('<script src="' + me.replace(/embed\.js(\?.*)?$/, 'trim-zeros.js') + '"><\/script>'); } catch (e) {}
+  // no "_" subscripts on screen (R_G shows as R with a lowered G): ../js/subscripts.js
+  try { var me2 = document.currentScript && document.currentScript.src; if (me2) document.write('<script src="' + me2.replace(/practicals\/embed\.js(\?.*)?$/, 'js/subscripts.js') + '"><\/script>'); } catch (e) {}
   var v = new URLSearchParams(location.search).get('embed');
   if (!v) return;
   var root = document.documentElement;

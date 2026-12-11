@@ -4685,15 +4685,15 @@
     "id": "FN-MP5-041",
     "type": "mcq",
     "cat": "Chapter 5: Thin Lenses",
-    "q": "The thin lens equation relating object distance d_o, image distance d_i, and focal length f is:",
+    "q": "The thin lens equation relating object distance dₒ, image distance dᵢ, and focal length f is:",
     "options": [
-     "1 / d_o + 1 / d_i = 1 / f",
-     "1 / d_o - 1 / d_i = 1 / f",
-     "1 / d_o + 1 / d_i = f",
-     "1 / d_o × 1 / d_i = 1 / f"
+     "1 / dₒ + 1 / dᵢ = 1 / f",
+     "1 / dₒ - 1 / dᵢ = 1 / f",
+     "1 / dₒ + 1 / dᵢ = f",
+     "1 / dₒ × 1 / dᵢ = 1 / f"
     ],
     "correct": 0,
-    "explain": "The thin lens equation is 1 / d_o + 1 / d_i = 1 / f, the same form as the mirror equation. The line '1 / d_o - 1 / d_i = 1 / f' uses subtraction instead of addition. The line '1 / d_o + 1 / d_i = f' places the focal length outside the reciprocal. The line '1 / d_o × 1 / d_i = 1 / f' multiplies the reciprocals instead of adding them."
+    "explain": "The thin lens equation is 1 / dₒ + 1 / dᵢ = 1 / f, the same form as the mirror equation. The line '1 / dₒ - 1 / dᵢ = 1 / f' uses subtraction instead of addition. The line '1 / dₒ + 1 / dᵢ = f' places the focal length outside the reciprocal. The line '1 / dₒ × 1 / dᵢ = 1 / f' multiplies the reciprocals instead of adding them."
    },
    {
     "id": "FN-MP5-042",
@@ -4707,7 +4707,7 @@
      "30 cm"
     ],
     "correct": 2,
-    "explain": "Using the thin lens equation 1 / d_o + 1 / d_i = 1 / f, substitute d_o = 20 cm and f = 10 cm. Then 1 / 20 + 1 / d_i = 1 / 10, so 1 / d_i = 1 / 10 - 1 / 20 = 2 / 20 - 1 / 20 = 1 / 20. Therefore d_i = 20 cm. The image forms at 20 cm on the opposite side of the lens, real and inverted. The line '6.7 cm' comes from adding the reciprocals instead of subtracting, '10 cm' repeats the focal length, and '30 cm' adds the object distance and focal length."
+    "explain": "Using the thin lens equation 1 / dₒ + 1 / dᵢ = 1 / f, substitute dₒ = 20 cm and f = 10 cm. Then 1 / 20 + 1 / dᵢ = 1 / 10, so 1 / dᵢ = 1 / 10 - 1 / 20 = 2 / 20 - 1 / 20 = 1 / 20. Therefore dᵢ = 20 cm. The image forms at 20 cm on the opposite side of the lens, real and inverted. The line '6.7 cm' comes from adding the reciprocals instead of subtracting, '10 cm' repeats the focal length, and '30 cm' adds the object distance and focal length."
    },
    {
     "id": "FN-MP5-043",
@@ -4721,7 +4721,7 @@
      "30 cm"
     ],
     "correct": 0,
-    "explain": "Using the thin lens equation 1 / f = 1 / d_o + 1 / d_i, substitute d_o = 10 cm and d_i = 20 cm. Then 1 / f = 1 / 10 + 1 / 20 = 2 / 20 + 1 / 20 = 3 / 20, so f = 20 / 3 ≈ 6.7 cm. The line '10 cm' uses only the object distance, '15 cm' averages the two distances, and '30 cm' adds them."
+    "explain": "Using the thin lens equation 1 / f = 1 / dₒ + 1 / dᵢ, substitute dₒ = 10 cm and dᵢ = 20 cm. Then 1 / f = 1 / 10 + 1 / 20 = 2 / 20 + 1 / 20 = 3 / 20, so f = 20 / 3 ≈ 6.7 cm. The line '10 cm' uses only the object distance, '15 cm' averages the two distances, and '30 cm' adds them."
    },
    {
     "id": "FN-MP5-044",
@@ -4729,13 +4729,13 @@
     "cat": "Chapter 5: Thin Lenses",
     "q": "The magnification m of a lens is given by:",
     "options": [
-     "m = h_i / h_o = d_i / d_o",
-     "m = h_i / h_o = -d_i / d_o",
-     "m = h_o / h_i = -d_o / d_i",
-     "m = h_i / h_o = d_o / d_i"
+     "m = hᵢ / hₒ = dᵢ / dₒ",
+     "m = hᵢ / hₒ = -dᵢ / dₒ",
+     "m = hₒ / hᵢ = -dₒ / dᵢ",
+     "m = hᵢ / hₒ = dₒ / dᵢ"
     ],
     "correct": 1,
-    "explain": "Magnification is the ratio of image height to object height, and it also equals the negative ratio of image distance to object distance: m = h_i / h_o = -d_i / d_o. The negative sign indicates that a real image is inverted relative to the object. The line 'm = h_i / h_o = d_i / d_o' omits the negative sign. The line 'm = h_o / h_i = -d_o / d_i' inverts the height ratio and the distance ratio. The line 'm = h_i / h_o = d_o / d_i' uses the wrong distance ratio."
+    "explain": "Magnification is the ratio of image height to object height, and it also equals the negative ratio of image distance to object distance: m = hᵢ / hₒ = -dᵢ / dₒ. The negative sign indicates that a real image is inverted relative to the object. The line 'm = hᵢ / hₒ = dᵢ / dₒ' omits the negative sign. The line 'm = hₒ / hᵢ = -dₒ / dᵢ' inverts the height ratio and the distance ratio. The line 'm = hᵢ / hₒ = dₒ / dᵢ' uses the wrong distance ratio."
    },
    {
     "id": "FN-MP5-045",
@@ -4847,11 +4847,11 @@
      },
      {
       "id": "5",
-      "text": "1 / d_o + 1 / d_i = 1 / f"
+      "text": "1 / dₒ + 1 / dᵢ = 1 / f"
      },
      {
       "id": "6",
-      "text": "m = -d_i / d_o"
+      "text": "m = -dᵢ / dₒ"
      }
     ],
     "rightItems": [
@@ -6179,7 +6179,7 @@
      "Equal to the difference of the focal lengths"
     ],
     "correct": 1,
-    "explain": "The two lenses are separated by a distance L that is much greater than either the objective focal length \\(f_o\\) or the eyepiece focal length f_e. This separation allows the real image formed by the objective to fall at or near the focal point of the eyepiece. The other options do not describe the typical arrangement of a compound microscope."
+    "explain": "The two lenses are separated by a distance L that is much greater than either the objective focal length \\(f_o\\) or the eyepiece focal length fₑ. This separation allows the real image formed by the objective to fall at or near the focal point of the eyepiece. The other options do not describe the typical arrangement of a compound microscope."
    },
    {
     "id": "FN-MP6-013",

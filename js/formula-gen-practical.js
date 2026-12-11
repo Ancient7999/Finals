@@ -57,16 +57,16 @@
     return done('prPendulum', 1, 'The T² against L graph has slope S = ' + fmtSci(S, 3) + ' s²/cm. What is g?',
       'g = 4π² / S', [mapLine(fmtSci(S, 3) + ' s²/cm', 'S')], '4π² / ' + fmtSci(S, 3), 4 * Math.PI * Math.PI / S, 'cm/s²', 4, [2 * Math.PI / S, 4 * Math.PI / S, S * 4 * Math.PI * Math.PI * 1e5]);
   });
-  /* P5 viscosity (Stokes): v = D / t; η = (2/9)(ρs − ρL) g / S, S = slope of v against r² */
-  reg('prStokes', 'Viscosity by Stokes\u2019 method', 'v = D / t · η = (2/9)(ρs − ρL) g / S', ['v', 'η'], () => {
+  /* P5 viscosity (Stokes): v = D / t; η = (2/9)(ρₛ − ρₗ) g / S, S = slope of v against r² */
+  reg('prStokes', 'Viscosity by Stokes\u2019 method', 'v = D / t · η = (2/9)(ρₛ − ρₗ) g / S', ['v', 'η'], () => {
     if (randInt(0, 1) === 0) { const D = pick([20, 25, 30]), t = R(randInt(250, 650) / 100, 2);
       return done('prStokes', 0, 'A ball takes ' + fmtSci(t) + ' s to fall between marks ' + D + ' cm apart. What is its terminal velocity?', 'v = D / t', [mapLine(D + ' cm', 'D'), mapLine(fmtSci(t) + ' s', 't')], D + ' / ' + fmtSci(t), D / t, 'cm/s', 3, [D * t, t / D]); }
     const S = pick([100, 110, 120, 125, 130]), rs = 7.86, rl = 1.26, eta = 2 / 9 * (rs - rl) * 980 / S;
-    return done('prStokes', 1, 'For steel balls (ρs = 7.86 g/cm³) in glycerin (ρL = 1.26 g/cm³) the v–r² slope is S = ' + S + ' cm⁻¹ s⁻¹. What is η? (g = 980 cm/s²)',
-      'η = (2/9)(ρs − ρL) g / S', [mapLine('7.86 g/cm³', 'ρs'), mapLine('1.26 g/cm³', 'ρL'), mapLine('980 cm/s²', 'g'), mapLine(S + ' cm⁻¹ s⁻¹', 'S')], '(2/9) × (7.86 − 1.26) × 980 / ' + S, eta, 'P', 4, [2 / 9 * (rs + rl) * 980 / S, (rs - rl) * 980 / S, 2 / 9 * (rs - rl) * S / 980]);
+    return done('prStokes', 1, 'For steel balls (ρₛ = 7.86 g/cm³) in glycerin (ρₗ = 1.26 g/cm³) the v–r² slope is S = ' + S + ' cm⁻¹ s⁻¹. What is η? (g = 980 cm/s²)',
+      'η = (2/9)(ρₛ − ρₗ) g / S', [mapLine('7.86 g/cm³', 'ρₛ'), mapLine('1.26 g/cm³', 'ρₗ'), mapLine('980 cm/s²', 'g'), mapLine(S + ' cm⁻¹ s⁻¹', 'S')], '(2/9) × (7.86 − 1.26) × 980 / ' + S, eta, 'P', 4, [2 / 9 * (rs + rl) * 980 / S, (rs - rl) * 980 / S, 2 / 9 * (rs - rl) * S / 980]);
   });
-  /* P6 CRO: Vpp = Y × V/div; A = Vpp / 2; T = X × time/div; f = 1 / T */
-  reg('prCRO', 'CRO amplitude, period and frequency', 'V_PP = Y × volts/div · A = V_PP / 2 · T = X × time/div · f = 1 / T', ['A', 'T', 'f'], () => {
+  /* P6 CRO: Vₚₚ = Y × V/div; A = Vₚₚ / 2; T = X × time/div; f = 1 / T */
+  reg('prCRO', 'CRO amplitude, period and frequency', 'Vₚₚ = Y × volts/div · A = Vₚₚ / 2 · T = X × time/div · f = 1 / T', ['A', 'T', 'f'], () => {
     const v = randInt(0, 2), Y = pick([2, 3, 4, 5, 6]), vd = pick([0.5, 1, 2, 5]), X = pick([2, 4, 5, 8]), td = pick([0.5, 1, 2, 5]);
     if (v === 0) return done('prCRO', 0, 'A wave spans Y = ' + Y + ' div peak to peak at ' + vd + ' V/div. What is its amplitude?', 'A = (Y × volts/div) / 2', [mapLine(Y + ' div', 'Y'), mapLine(vd + ' V/div', 'volts/div')], '(' + Y + ' × ' + vd + ') / 2', Y * vd / 2, 'V', 3, [Y * vd, Y / vd, Y * vd / 4]);
     if (v === 1) return done('prCRO', 1, 'One cycle spans X = ' + X + ' div at ' + td + ' ms/div. What is the period?', 'T = X × time/div', [mapLine(X + ' div', 'X'), mapLine(td + ' ms/div', 'time/div')], X + ' × ' + td, X * td, 'ms', 3, [X / td, X * td / 2]);
@@ -87,13 +87,13 @@
     const S = 1 / Rv;
     return done('prOhm', 1, 'The I–V graph of a resistor has slope S = ' + fmtSci(S, 3) + ' A/V. What is its resistance?', 'R = 1 / S', [mapLine(fmtSci(S, 3) + ' A/V', 'S')], '1 / ' + fmtSci(S, 3), 1 / R(S, 8), 'Ω', 3, [S, S * 1000, 10 / S]);
   });
-  /* P10A resistors: Rs = R₁ + R₂; 1/Rp = 1/R₁ + 1/R₂ */
-  reg('prSeriesParallel', 'Resistors in series and parallel', 'Rs = R₁ + R₂ · 1/Rp = 1/R₁ + 1/R₂', ['Rs', 'Rp', 'Rs = V/I'], () => {
+  /* P10A resistors: Rₛ = R₁ + R₂; 1/Rₚ = 1/R₁ + 1/R₂ */
+  reg('prSeriesParallel', 'Resistors in series and parallel', 'Rₛ = R₁ + R₂ · 1/Rₚ = 1/R₁ + 1/R₂', ['Rₛ', 'Rₚ', 'Rₛ = V/I'], () => {
     const v = randInt(0, 2), R1 = pick([100, 150, 220, 330, 470]), R2 = pick([100, 220, 330, 470, 680]);
-    if (v === 0) return done('prSeriesParallel', 0, 'Resistors of ' + R1 + ' Ω and ' + R2 + ' Ω are joined in series. What is the theoretical equivalent resistance?', 'Rs = R₁ + R₂', [mapLine(R1 + ' Ω', 'R₁'), mapLine(R2 + ' Ω', 'R₂')], R1 + ' + ' + R2, R1 + R2, 'Ω', 4, [R1 * R2 / (R1 + R2), Math.abs(R1 - R2) || R1 / 2, R1 * R2 / 100]);
-    if (v === 1) return done('prSeriesParallel', 1, 'Resistors of ' + R1 + ' Ω and ' + R2 + ' Ω are joined in parallel. What is the theoretical equivalent resistance?', 'Rp = R₁ R₂ / (R₁ + R₂)', [mapLine(R1 + ' Ω', 'R₁'), mapLine(R2 + ' Ω', 'R₂')], R1 + ' × ' + R2 + ' / (' + R1 + ' + ' + R2 + ')', R1 * R2 / (R1 + R2), 'Ω', 4, [R1 + R2, (R1 + R2) / 2, 1 / R1 + 1 / R2]);
+    if (v === 0) return done('prSeriesParallel', 0, 'Resistors of ' + R1 + ' Ω and ' + R2 + ' Ω are joined in series. What is the theoretical equivalent resistance?', 'Rₛ = R₁ + R₂', [mapLine(R1 + ' Ω', 'R₁'), mapLine(R2 + ' Ω', 'R₂')], R1 + ' + ' + R2, R1 + R2, 'Ω', 4, [R1 * R2 / (R1 + R2), Math.abs(R1 - R2) || R1 / 2, R1 * R2 / 100]);
+    if (v === 1) return done('prSeriesParallel', 1, 'Resistors of ' + R1 + ' Ω and ' + R2 + ' Ω are joined in parallel. What is the theoretical equivalent resistance?', 'Rₚ = R₁ R₂ / (R₁ + R₂)', [mapLine(R1 + ' Ω', 'R₁'), mapLine(R2 + ' Ω', 'R₂')], R1 + ' × ' + R2 + ' / (' + R1 + ' + ' + R2 + ')', R1 * R2 / (R1 + R2), 'Ω', 4, [R1 + R2, (R1 + R2) / 2, 1 / R1 + 1 / R2]);
     const V = pick([2, 4, 6, 8]), I = V / (R1 + R2);
-    return done('prSeriesParallel', 2, 'Across a series pair the voltmeter reads ' + V + ' V and the ammeter ' + fmtSci(I * 1000, 3) + ' mA. What is the experimental Rs?', 'Rs = V / I', [mapLine(V + ' V', 'V'), mapLine(fmtSci(I, 3) + ' A', 'I')], V + ' / ' + fmtSci(I, 3), V / R(I, 6), 'Ω', 3, [V * I, V / (I * 1000)]);
+    return done('prSeriesParallel', 2, 'Across a series pair the voltmeter reads ' + V + ' V and the ammeter ' + fmtSci(I * 1000, 3) + ' mA. What is the experimental Rₛ?', 'Rₛ = V / I', [mapLine(V + ' V', 'V'), mapLine(fmtSci(I, 3) + ' A', 'I')], V + ' / ' + fmtSci(I, 3), V / R(I, 6), 'Ω', 3, [V * I, V / (I * 1000)]);
   });
   /* P10B Boyle's law: P V = constant (P ∝ 1/V) */
   reg('prBoyle', "Boyle's law", 'P₁ V₁ = P₂ V₂ (P ∝ 1/V)', ['V₂', 'P₂'], () => {
@@ -109,11 +109,11 @@
     if (randInt(0, 1) === 0) return done('prLens', 0, 'On the optical bench a sharp image forms with U = ' + u + ' cm and V = ' + fmtSci(v) + ' cm. What is the focal length?', '1/F = 1/U + 1/V', [mapLine(u + ' cm', 'U'), mapLine(fmtSci(v) + ' cm', 'V')], '1 / (1/' + u + ' + 1/' + fmtSci(v) + ')', f, 'cm', 3, [u + v, Math.abs(u - v) || 2 * f, (u + v) / 2]);
     return done('prLens', 1, 'A convex lens has a focal length of ' + f + ' cm. What is its power?', 'P = 100 / F (F in cm)', [mapLine(f + ' cm', 'F')], '100 / ' + f, 100 / f, 'D', 3, [f / 100, 1 / f, 10 / f]);
   });
-  /* P12 force table: F = m g; F_R = √(F₁² + F₂² + 2 F₁ F₂ cos θ) */
-  reg('prForceTable', 'Resultant on the force table', 'F = m g · F_R = √(F₁² + F₂² + 2 F₁ F₂ cos θ)', ['F = mg', 'F_R'], () => {
+  /* P12 force table: F = m g; Fᵣ = √(F₁² + F₂² + 2 F₁ F₂ cos θ) */
+  reg('prForceTable', 'Resultant on the force table', 'F = m g · Fᵣ = √(F₁² + F₂² + 2 F₁ F₂ cos θ)', ['F = mg', 'Fᵣ'], () => {
     const m1 = pick([0.1, 0.15, 0.2, 0.25]), m2 = pick([0.1, 0.2, 0.3]), th = pick([30, 45, 60, 90, 120]);
     const F1 = m1 * 9.8, F2 = m2 * 9.8, FR = Math.sqrt(F1 * F1 + F2 * F2 + 2 * F1 * F2 * Math.cos(th * D2R));
     if (randInt(0, 1) === 0) return done('prForceTable', 0, 'A hanger carries a total mass of ' + m1 + ' kg. What force does its string apply? (g = 9.8 m/s²)', 'F = m g', [mapLine(m1 + ' kg', 'm'), mapLine('9.8 m/s²', 'g')], m1 + ' × 9.8', F1, 'N', 3, [m1 / 9.8, m1 * 1000 * 9.8, m1 * 9.8 * 2]);
-    return done('prForceTable', 1, 'Forces F₁ = ' + fmtSci(F1) + ' N and F₂ = ' + fmtSci(F2) + ' N act at θ = ' + th + '° to each other. What is the resultant?', 'F_R = √(F₁² + F₂² + 2 F₁ F₂ cos θ)', [mapLine(fmtSci(F1) + ' N', 'F₁'), mapLine(fmtSci(F2) + ' N', 'F₂'), mapLine(th + '°', 'θ')], '√(' + fmtSci(F1) + '² + ' + fmtSci(F2) + '² + 2 × ' + fmtSci(F1) + ' × ' + fmtSci(F2) + ' × cos ' + th + '°)', FR, 'N', 3, [F1 + F2, Math.abs(F1 - F2) || F1 / 2, Math.sqrt(F1 * F1 + F2 * F2)]);
+    return done('prForceTable', 1, 'Forces F₁ = ' + fmtSci(F1) + ' N and F₂ = ' + fmtSci(F2) + ' N act at θ = ' + th + '° to each other. What is the resultant?', 'Fᵣ = √(F₁² + F₂² + 2 F₁ F₂ cos θ)', [mapLine(fmtSci(F1) + ' N', 'F₁'), mapLine(fmtSci(F2) + ' N', 'F₂'), mapLine(th + '°', 'θ')], '√(' + fmtSci(F1) + '² + ' + fmtSci(F2) + '² + 2 × ' + fmtSci(F1) + ' × ' + fmtSci(F2) + ' × cos ' + th + '°)', FR, 'N', 3, [F1 + F2, Math.abs(F1 - F2) || F1 / 2, Math.sqrt(F1 * F1 + F2 * F2)]);
   });
 })();

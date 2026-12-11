@@ -1143,7 +1143,7 @@
      "4000 N"
     ],
     "correct": 0,
-    "explain": "F_out = F_in × (A_out / A_in) = 200 × (0.40 / 0.01) = 200 × 40 = 8000 N. The area ratio is 40:1, so the force is amplified 40 times. The small piston must move 40 times farther than the large piston: energy is conserved, but the force is multiplied."
+    "explain": "Fₒᵤₜ = Fᵢₙ × (Aₒᵤₜ / Aᵢₙ) = 200 × (0.40 / 0.01) = 200 × 40 = 8000 N. The area ratio is 40:1, so the force is amplified 40 times. The small piston must move 40 times farther than the large piston: energy is conserved, but the force is multiplied."
    },
    {
     "id": "FN-MP2-023",
@@ -1241,7 +1241,7 @@
      "2500 N"
     ],
     "correct": 1,
-    "explain": "F_out = F_in × (A_out / A_in) = 250 × (1.0 / 0.02) = 250 × 50 = 12,500 N. The area ratio is 50:1, so the force multiplication is 50×. The small piston must travel 50 times farther than the large piston moves."
+    "explain": "Fₒᵤₜ = Fᵢₙ × (Aₒᵤₜ / Aᵢₙ) = 250 × (1.0 / 0.02) = 250 × 50 = 12,500 N. The area ratio is 50:1, so the force multiplication is 50×. The small piston must travel 50 times farther than the large piston moves."
    },
    {
     "id": "FN-MP2-030",
@@ -2431,7 +2431,7 @@
      },
      {
       "id": "5",
-      "text": "F_out × A_in / A_out"
+      "text": "Fₒᵤₜ × Aᵢₙ / Aₒᵤₜ"
      },
      {
       "id": "6",
@@ -2517,7 +2517,7 @@
      },
      {
       "id": "B",
-      "text": "F_out × A_in / A_out"
+      "text": "Fₒᵤₜ × Aᵢₙ / Aₒᵤₜ"
      },
      {
       "id": "C",
@@ -2537,7 +2537,7 @@
      },
      {
       "id": "G",
-      "text": "A_out × F_out / A_out"
+      "text": "Aₒᵤₜ × Fₒᵤₜ / Aₒᵤₜ"
      }
     ],
     "correct_pairs": {

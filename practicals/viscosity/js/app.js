@@ -554,7 +554,7 @@
       },
       function s9() {
         const svg = frame();
-        txt(svg, 230, 110, 'η = ²⁄₉ (ρs − ρL) g × 1/S', { 'font-size': 30, fill: '#26313b', 'text-anchor': 'middle', 'font-family': 'Fraunces, serif' });
+        txt(svg, 230, 110, 'η = ²⁄₉ (ρₛ − ρₗ) g × 1/S', { 'font-size': 30, fill: '#26313b', 'text-anchor': 'middle', 'font-family': 'Fraunces, serif' });
         el('rect', { x: 70, y: 150, width: 320, height: 66, rx: 14, fill: '#fde9bb', stroke: '#d4951f', 'stroke-width': 2 }, svg);
         txt(svg, 230, 194, 'g = 980 cm/s²', { 'font-size': 30, fill: '#7a4405', 'text-anchor': 'middle', 'font-family': 'Fraunces, serif', 'font-weight': 600 });
         txt(svg, 230, 280, '= ²⁄₉ × 6.6 × 980 / 120.0', Object.assign({ 'font-size': 30, fill: '#2f6f8f', 'text-anchor': 'middle' }, HAND));
@@ -654,7 +654,7 @@
       res.classList.toggle('bad', g !== 980);
       $('f-note').textContent = g !== 980
         ? 'g is still in m/s² while everything else is CGS, so this is 100 times too small.'
-        : (a - b <= 0 ? 'With ρs ≤ ρL the sphere would not sink.' : `= ${(eta / 10).toFixed(4)} Pa·s. A steeper slope (faster fall for the same r²) means a less viscous liquid.`);
+        : (a - b <= 0 ? 'With ρₛ ≤ ρₗ the sphere would not sink.' : `= ${(eta / 10).toFixed(4)} Pa·s. A steeper slope (faster fall for the same r²) means a less viscous liquid.`);
     }
     [s, rs, rl].forEach(i => i.addEventListener('input', upd));
     upd();
@@ -692,12 +692,12 @@
     { q: "According to Stokes' law, the viscous drag on a sphere of radius r moving at speed v is…", a: '6πηrv', o: ['4/3 πr³ηv', '6πηr²v', 'ηv / r'],
       hint: 'See the derivation on the Formula page.', ex: "Stokes' drag F = 6πηrv grows with speed, which is why the sphere reaches a terminal velocity." },
     { q: 'Terminal velocity is proportional to…', a: 'r²', o: ['r', '1/r', 'r³'],
-      hint: 'v = (2/9)(ρs − ρL) g r² / η', ex: 'v ∝ r², which is why the graph is v against r², not v against r.' },
+      hint: 'v = (2/9)(ρₛ − ρₗ) g r² / η', ex: 'v ∝ r², which is why the graph is v against r², not v against r.' },
     { q: 'In the graph for this experiment, what goes on the y-axis?', a: 'v (cm/s)', o: ['r² (cm²)', 't (s)', 'D (cm)'],
       hint: 'Method step 8.', ex: 'v on the y-axis, r² on the x-axis, so the slope S = Δv / Δr².' },
     { q: 'What is the correct expression for the slope S?', a: 'Δv / Δr²', o: ['Δr² / Δv', 'Δt / Δr', 'D / t'],
       hint: 'Rise over run: y change over x change.', ex: 'S = (v₂ − v₁)/(r₂² − r₁²). Swapping them (Δx/Δy) is a common slip.' },
-    { q: 'In the formula η = (2/9)(ρs − ρL) g (1/S), what value of g should be used?', a: '980 cm/s²', o: ['9.8 m/s²', '9.8 cm/s²', '98 cm/s²'],
+    { q: 'In the formula η = (2/9)(ρₛ − ρₗ) g (1/S), what value of g should be used?', a: '980 cm/s²', o: ['9.8 m/s²', '9.8 cm/s²', '98 cm/s²'],
       hint: 'All other quantities are in cm, g and s.', ex: 'g = 9.8 m/s² × 100 cm/m = 980 cm/s², so the answer comes out in poise.' },
     { q: 'If g = 9.8 is used instead of 980 in the worked example, η comes out as…', a: '0.12 P, 100 times too small', o: ['1198 P, 100 times too large', '11.98 P, unchanged', '1.198 P, 10 times too small'],
       hint: '9.8 is 980 divided by 100.', ex: 'η is proportional to g, so using 9.8 instead of 980 gives 11.98 / 100 ≈ 0.12 P.' },
@@ -712,7 +712,7 @@
     { q: 'What happens to the viscosity of glycerin as it is warmed?', a: 'It decreases', o: ['It increases', 'It stays exactly the same', 'It first rises then falls'],
       hint: 'Warm honey pours more easily.', ex: 'Liquid viscosity falls sharply with temperature, so note the room temperature.' },
     { q: 'If the slope S of the v–r² graph is larger (everything else the same), the viscosity is…', a: 'smaller', o: ['larger', 'unchanged', 'zero'],
-      hint: 'η = (2/9)(ρs − ρL) g / S.', ex: 'η ∝ 1/S: spheres falling faster mean a less viscous liquid.' },
+      hint: 'η = (2/9)(ρₛ − ρₗ) g / S.', ex: 'η ∝ 1/S: spheres falling faster mean a less viscous liquid.' },
     { q: 'Normal blood is roughly how viscous compared with water?', a: 'About 3–4 times more viscous', o: ['About the same', 'About 100 times more viscous', 'Less viscous than water'],
       hint: 'See the Medical perspectives page.', ex: 'Blood (≈ 0.03–0.04 P) is 3–4 times as viscous as water (≈ 0.01 P), mainly because of red cells.' },
     { q: 'Why can thicker (more viscous) blood contribute to hypertension?', a: 'The heart must push harder to keep the same flow', o: ['Thick blood lowers vessel resistance', 'Viscous blood carries less oxygen to the heart muscle only', 'It makes the vessels wider'],
@@ -761,7 +761,7 @@
      13. PRACTICAL
      ===================================================================== */
   (function practical() {
-    /* ---- terminal velocity (cm/s) from Stokes' law: v = (2/9)(ρs − ρL) g r² / η ---- */
+    /* ---- terminal velocity (cm/s) from Stokes' law: v = (2/9)(ρₛ − ρₗ) g r² / η ---- */
     function vModel(r) { return (2 / 9) * (RHO_S - RHO_L) * G_CGS * r * r / ETA_GLY; }
     const TAU = 0.03;              // s: settling time to terminal velocity
     const SURFACE = 52, TOPCM = 56, PX = 12.8, YB = 742;
@@ -1344,7 +1344,7 @@
       if (!near(g, 980, 0.01)) { say('bad', 'g should be 980 cm/s².'); return; }
       if (near(eta, want, 0.03)) { say('ok', `✓ Correct. From this slope η = ${want.toFixed(3)} poise (= ${(want / 10).toFixed(4)} Pa·s). For comparison, the worked example gives 11.98 poise.`); return; }
       if (near(eta, (2 / 9) * (RHO_S - RHO_L) * G_CGS * S, 0.05)) { say('nudge', 'That value is η × S. The formula has 1/S: divide by the slope, not multiply.'); return; }
-      if (near(eta, (2 / 9) * RHO_S * G_CGS / S, 0.04)) { say('nudge', 'Use the difference of densities: ρs − ρL = 7.86 − 1.26 = 6.6 g/cm³.'); return; }
+      if (near(eta, (2 / 9) * RHO_S * G_CGS / S, 0.04)) { say('nudge', 'Use the difference of densities: ρₛ − ρₗ = 7.86 − 1.26 = 6.6 g/cm³.'); return; }
       say('bad', 'Not yet. Check each step; the guided calculation shows the working.');
     });
     $('btn-guide').addEventListener('click', () => {

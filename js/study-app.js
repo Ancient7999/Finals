@@ -67,8 +67,8 @@
     const fxSplitTop = (str, sep) => { const out = []; let depth = 0, last = 0; for (let k = 0; k < str.length; k++) { const c = str[k]; if (c === '(') depth++; else if (c === ')') depth--; else if (depth === 0 && str.startsWith(sep, k)) { out.push(str.slice(last, k)); last = k + sep.length; k += sep.length - 1; } } out.push(str.slice(last)); return out; };
     const fxUnparen = t => { t = t.trim(); if (/^\(.*\)$/.test(t) && fxSplitTop(t.slice(1, -1), ')').length === 1 && !/[()]/.test(t.slice(1, -1).replace(/\([^()]*\)/g, ''))) return t.slice(1, -1).trim(); return t; };
     const FX_UP = /^(Re|Pa|Hz|kg|cm|mm|km|nm|ms|eV|mA|Gy|Sv|Bq|Ci|dB|SI|or|of|in|to|at|is|by|so|if|N|J|W|K|V|Pa)$/;
-    const fxVars = t => { let out = '', last = 0; const re = /(^|[^A-Za-z])([A-Za-z]{1,2})(?![A-Za-z])/g; let m;
-      while ((m = re.exec(t))) { const v = m[2], at = m.index + m[1].length; const unitAfterNum = /\d\s?$/.test(t.slice(0, at)); if (FX_UP.test(v) || /^[A-Z][a-z]$/.test(v) || unitAfterNum) continue; out += escapeHtml(t.slice(last, at)) + '<i>' + escapeHtml(v) + '</i>'; last = at + v.length; }
+    const fxVars = t => { let out = '', last = 0; const re = /(^|[^A-Za-z_])([A-Za-z]{1,2})(?:_(?:\{([^{}\s]{1,10})\}|([A-Za-z0-9]{1,6})))?(?![A-Za-z])/g; let m;
+      while ((m = re.exec(t))) { const v = m[2], sub = m[3] || m[4], at = m.index + m[1].length; const unitAfterNum = /\d\s?$/.test(t.slice(0, at)); if (!sub && (FX_UP.test(v) || /^[A-Z][a-z]$/.test(v) || unitAfterNum)) continue; /* T_C, v_S: the symbol in italics and a real subscript */ out += escapeHtml(t.slice(last, at)) + '<i>' + escapeHtml(v) + '</i>' + (sub ? '<sub>' + escapeHtml(sub) + '</sub>' : ''); last = at + m[0].length - m[1].length; }
       return out + escapeHtml(t.slice(last)); };
     const fxMath = t => fxSplitTop(t, ' = ').map(part => {
       const halves = fxSplitTop(part, ' / ');

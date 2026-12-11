@@ -45,8 +45,8 @@
     (function aim() {
       const s = $(P + '-aim-fig'); if (!s) return; const g = el('g', null, s);
       schem(g, true, 60, 30, 300, 220, { c1: C.acc, c2: C.acc }); schem(g, false, 450, 30, 300, 220, { c1: C.aqua2, c2: C.aqua2 });
-      T(g, 210, 290, 'Series: R_s = R₁ + R₂', { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 600, fill: C.acc2 });
-      T(g, 600, 290, 'Parallel: 1/R_p = 1/R₁ + 1/R₂', { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 600, fill: C.aqua2 });
+      T(g, 210, 290, 'Series: Rₛ = R₁ + R₂', { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 600, fill: C.acc2 });
+      T(g, 600, 290, 'Parallel: 1/Rₚ = 1/R₁ + 1/R₂', { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 600, fill: C.aqua2 });
     })();
     /* theory explorer: change R2 and the supply, watch the shares */
     (function explorer() {

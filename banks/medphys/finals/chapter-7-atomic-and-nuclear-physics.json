@@ -153,13 +153,13 @@
     "cat": "Chapter 7: Photoelectric Effect",
     "q": "The photoelectric equation relating the incident photon energy, the work function, and the maximum kinetic energy of the emitted electron is:",
     "options": [
-     "h f = K_max - φ",
-     "h f = K_max + φ",
-     "h f = φ - K_max",
-     "h f = K_max × φ"
+     "h f = Kₘₐₓ - φ",
+     "h f = Kₘₐₓ + φ",
+     "h f = φ - Kₘₐₓ",
+     "h f = Kₘₐₓ × φ"
     ],
     "correct": 1,
-    "explain": "The total energy of the incident photon hf is divided between the minimum energy needed to eject the electron from the metal, called the work function φ, and the maximum kinetic energy K_max that the ejected electron can carry away. This gives the photoelectric equation hf = K_max + φ. The line hf = K_max - φ subtracts the work function, the line hf = φ - K_max reverses the subtraction, and the line hf = K_max × φ multiplies the two terms."
+    "explain": "The total energy of the incident photon hf is divided between the minimum energy needed to eject the electron from the metal, called the work function φ, and the maximum kinetic energy Kₘₐₓ that the ejected electron can carry away. This gives the photoelectric equation hf = Kₘₐₓ + φ. The line hf = Kₘₐₓ - φ subtracts the work function, the line hf = φ - Kₘₐₓ reverses the subtraction, and the line hf = Kₘₐₓ × φ multiplies the two terms."
    },
    {
     "id": "FN-MP7-010",
@@ -173,13 +173,13 @@
      "The number of electrons emitted per second"
     ],
     "correct": 1,
-    "explain": "The work function is the minimum amount of energy required to remove an electron from the surface of a particular metal. It is a property of the metal itself. In the photoelectric equation hf = K_max + φ, the work function is the threshold energy that must be overcome. The maximum kinetic energy is K_max, the total photon energy is hf, and the number of emitted electrons per second is the photocurrent."
+    "explain": "The work function is the minimum amount of energy required to remove an electron from the surface of a particular metal. It is a property of the metal itself. In the photoelectric equation hf = Kₘₐₓ + φ, the work function is the threshold energy that must be overcome. The maximum kinetic energy is Kₘₐₓ, the total photon energy is hf, and the number of emitted electrons per second is the photocurrent."
    },
    {
     "id": "FN-MP7-011",
     "type": "mcq",
     "cat": "Chapter 7: Photoelectric Effect",
-    "q": "In the photoelectric equation h f = K_max + φ, the quantity K_max represents:",
+    "q": "In the photoelectric equation h f = Kₘₐₓ + φ, the quantity Kₘₐₓ represents:",
     "options": [
      "The minimum energy needed to eject an electron",
      "The maximum kinetic energy of the emitted electron",
@@ -187,7 +187,7 @@
      "The energy lost as heat during the collision"
     ],
     "correct": 1,
-    "explain": "K_max is the maximum kinetic energy that an emitted electron can have after the photon gives up the work function energy to free it from the metal. Some electrons lose additional energy in collisions before escaping, so they emerge with less than K_max, but none can exceed it. The work function φ is the minimum ejection energy, and hf is the total photon energy."
+    "explain": "Kₘₐₓ is the maximum kinetic energy that an emitted electron can have after the photon gives up the work function energy to free it from the metal. Some electrons lose additional energy in collisions before escaping, so they emerge with less than Kₘₐₓ, but none can exceed it. The work function φ is the minimum ejection energy, and hf is the total photon energy."
    },
    {
     "id": "FN-MP7-012",
@@ -1046,7 +1046,7 @@
      },
      {
       "id": "4",
-      "text": "h f = K_max + φ"
+      "text": "h f = Kₘₐₓ + φ"
      },
      {
       "id": "5",
@@ -1091,7 +1091,7 @@
      "5": "E",
      "6": "F"
     },
-    "explain": "The relation E = h × f gives the energy of a single photon from its frequency. The relation f = c / λ connects the frequency of an electromagnetic wave to its wavelength and to the speed of light. The relation λ = h / (m v) gives the de Broglie wavelength of a particle of mass m moving with velocity v. The photoelectric equation h f = K_max + φ relates the incident photon energy to the work function of the metal and the maximum kinetic energy of the emitted electron. The relation r = R₀ A^(1/3) gives the radius of a nucleus from its mass number. The relation T₁/₂ = 0.693 / λ links the half-life of a radionuclide to its decay constant."
+    "explain": "The relation E = h × f gives the energy of a single photon from its frequency. The relation f = c / λ connects the frequency of an electromagnetic wave to its wavelength and to the speed of light. The relation λ = h / (m v) gives the de Broglie wavelength of a particle of mass m moving with velocity v. The photoelectric equation h f = Kₘₐₓ + φ relates the incident photon energy to the work function of the metal and the maximum kinetic energy of the emitted electron. The relation r = R₀ A^(1/3) gives the radius of a nucleus from its mass number. The relation T₁/₂ = 0.693 / λ links the half-life of a radionuclide to its decay constant."
    },
    {
     "id": "FN-MP7-065",
