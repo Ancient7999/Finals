@@ -1136,7 +1136,9 @@ function ingestBank(data, path){
   window.FORM_BANK=data.bank; window.FORMS=data.forms||Object.keys(data.bank||{}); window.__bankMeta=data;
   const subj=data.subject || (window.__activeMaterial && __activeMaterial.subjectName) || '';
   const title=data.title || (window.__activeMaterial && __activeMaterial.title) || 'Practice';
-  setTitleText('setsTitle', (subj?subj+' · ':'')+title);
+  // a material that shares a bank with another (the two Medical Physics practical exams) names its own screen with "setsTitle"
+  if(window.__activeMaterial && __activeMaterial.setsTitle) setTitleText('setsTitle', __activeMaterial.setsTitle);
+  else setTitleText('setsTitle', (subj?subj+' · ':'')+title);
   const kick=document.getElementById('setsKicker');
   if(kick) kick.textContent='Practice · '+CARDS.length+' set'+(CARDS.length===1?'':'s');
   { const _ss=document.getElementById('setsSub'); _ss.textContent=''; _ss.hidden=true; }

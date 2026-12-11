@@ -65,9 +65,40 @@
           }
         },
         {
-          "id": "medphys-practical-finals",
-          "title": "Medical Physics Practical",
-          "subtitle": "Practicals 1–12 · questions, formulas, a virtual device for each and OSPE device identification",
+          "id": "medphys-practical-cb-finals",
+          "title": "Medical Physics Practical (Computer-Based)",
+          "subtitle": "Practicals 1–12 · questions, formulas and a virtual device for each",
+          "setsTitle": "Medical Physics · Computer-Based Practical",
+          "practicalExam": "cb",
+          "locked": false,
+          "draft": false,
+          "comingSoon": false,
+          "week": "Week 16-18",
+          "bank": "banks/medphys/practical.json",
+          "formulas": {
+            "gen": "FinalsFormulaGen",
+            "key": "medphys/practical",
+            "title": "Practical calculations",
+            "lessonsOnly": true
+          }
+        },
+        {
+          "id": "iths-practical-finals",
+          "title": "ITHS Practical",
+          "subtitle": "Content not available",
+          "lockNote": "No study content will be added for this exam.",
+          "lockTip": "Content not available. No study content will be added for the ITHS Practical.",
+          "locked": true,
+          "draft": false,
+          "comingSoon": false,
+          "week": "Week 16-18"
+        },
+        {
+          "id": "medphys-ospe-finals",
+          "title": "Medical Physics Practical (OSPE)",
+          "subtitle": "Device identification · plus Practicals 1–12 questions, formulas and virtual devices",
+          "setsTitle": "Medical Physics · OSPE",
+          "practicalExam": "ospe",
           "locked": false,
           "draft": false,
           "comingSoon": false,

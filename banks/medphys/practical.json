@@ -4023,6 +4023,7 @@
  "lessons": [
   {
    "id": "ospe",
+   "exams": ["ospe"],
    "num": "",
    "label": "Device Pictures",
    "title": "Device Identification",

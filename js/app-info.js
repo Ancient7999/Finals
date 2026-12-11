@@ -6,6 +6,15 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.75',
+      date: '11/12/2026',
+      changes: [
+        'Added an ITHS Practical placeholder card saying content is not available and will not be added.',
+        'Changed Medical Physics Practical into separate Computer-Based and OSPE cards, with shared content in both.',
+        'Changed the welcome page to keep its effects running when Basic theme is on.'
+      ]
+    },
+    {
       version: '0.74',
       date: '11/12/2026',
       changes: [

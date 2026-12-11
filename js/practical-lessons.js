@@ -9,14 +9,21 @@
   const matId = () => (window.__activeMaterial && window.__activeMaterial.id) || '';
   function heading(host, text) { const h = document.createElement('div'); h.className = 'section-h'; h.textContent = text; host.appendChild(h); }
   function grid(host) { const g = document.createElement('div'); g.className = 'grid'; host.appendChild(g); return g; }
+  // a Medical Physics Practical card is one exam (material.practicalExam: "cb" or "ospe"); a lesson with "exams": [...] shows only in those exams, every other lesson is shared by both
+  const examOf = () => (window.__activeMaterial && window.__activeMaterial.practicalExam) || '';
+  const inExam = L => !Array.isArray(L.exams) || !L.exams.length || !examOf() || L.exams.indexOf(examOf()) >= 0;
   function lessonLabel(L) { return (L.label ? L.label + ' · ' : L.num ? 'Practical ' + L.num + ' · ' : '') + L.title; }
   // lesson "badges": [{text, tip, tone}] (e.g. OSPE) show on its tile and on its virtual device cards
-  function badgesHTML(list) { const B = window.StudyBadges; if (!B || !Array.isArray(list) || !list.length) return ''; const h = list.map(b => B.html(b)).join(''); return h ? '<div class="card-badges">' + h + '</div>' : ''; }
+  function badgesHTML(list) { if (examOf() === 'cb') return ''; const B = window.StudyBadges; if (!B || !Array.isArray(list) || !list.length) return ''; const h = list.map(b => B.html(b)).join(''); return h ? '<div class="card-badges">' + h + '</div>' : ''; }
 
   function render(host, ctx) {
-    const lessons = ctx.lessons || [];
+    const lessons = (ctx.lessons || []).filter(inExam);
     if (openMat !== matId()) { open = null; openMat = matId(); }
-    const cards = ctx.cards || [];
+    const cards = (ctx.cards || []).filter(c => !c.group || lessons.some(l => l.id === c.group)); // the cards of the lessons this exam shows
+    // the counts under the title only cover what this exam shows
+    try { const ids = new Set(); const pool = []; cards.forEach(c => (c.pool || []).forEach(q => { if (!ids.has(q.__id)) { ids.add(q.__id); pool.push(q); } }));
+      const bm = document.getElementById('bankMeta'); if (bm) bm.textContent = pool.length + ' questions · ' + (pool.length - ctx.remainingOf(pool).length) + ' solved';
+      const kk = document.getElementById('setsKicker'); if (kk) kk.textContent = 'Practice · ' + lessons.length + ' practical' + (lessons.length === 1 ? '' : 's'); } catch (e) {}
     const L = open && lessons.find(l => l.id === open);
     if (!L) return renderList(host, lessons, cards, ctx);
     const top = document.createElement('div'); top.className = 'lesson-top';
