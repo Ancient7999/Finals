@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.77',
+      date: '11/12/2026',
+      changes: [
+        'Recolored the main page.'
+      ]
+    },
+    {
       version: '0.76',
       date: '11/12/2026',
       changes: [
