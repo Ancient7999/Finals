@@ -6,6 +6,15 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.76',
+      date: '11/12/2026',
+      changes: [
+        'Changed Medical Physics Practical formulas and calculation steps to stacked fractions.',
+        'Added alternate scale names to the Vernier Caliper and Micrometer explanations.',
+        'Added the 0.1 cm = 1 mm conversion note to the Vernier Caliper and Micrometer least count questions.'
+      ]
+    },
+    {
       version: '0.75',
       date: '11/12/2026',
       changes: [

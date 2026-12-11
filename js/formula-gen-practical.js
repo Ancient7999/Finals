@@ -109,4 +109,190 @@
     if (randInt(0, 1) === 0) return done('prForceTable', 0, 'A hanger carries a total mass of ' + m1 + ' kg. What force does its string apply? (g = 9.8 m/s²)', 'F = m g', [mapLine(m1 + ' kg', 'm'), mapLine('9.8 m/s²', 'g')], m1 + ' × 9.8', F1, 'N', 3, [m1 / 9.8, m1 * 1000 * 9.8, m1 * 9.8 * 2]);
     return done('prForceTable', 1, 'Forces F₁ = ' + fmtSci(F1) + ' N and F₂ = ' + fmtSci(F2) + ' N act at θ = ' + th + '° to each other. What is the resultant?', 'Fᵣ = √(F₁² + F₂² + 2 F₁ F₂ cos θ)', [mapLine(fmtSci(F1) + ' N', 'F₁'), mapLine(fmtSci(F2) + ' N', 'F₂'), mapLine(th + '°', 'θ')], '√(' + fmtSci(F1) + '² + ' + fmtSci(F2) + '² + 2 × ' + fmtSci(F1) + ' × ' + fmtSci(F2) + ' × cos ' + th + '°)', FR, 'N', 3, [F1 + F2, Math.abs(F1 - F2) || F1 / 2, Math.sqrt(F1 * F1 + F2 * F2)]);
   });
+
+  /* stacked fractions (بسط ومقام) instead of flat slashes in the displayed formulas, hints,
+     worked steps and explanations of the practical generators (display only) */
+  const SUP='⁰¹²³⁴⁵⁶⁷⁸⁹⁻';
+  const SUBS='₀₁₂₃₄₅₆₇₈₉ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ';
+  const UNIT=/(g\/cm³|kg\/m³|dyne\/cm|N\/m(?![A-Za-z])|cm\/s²|m\/s²|cm\/s(?!²)|m\/s(?!²)|volts?\/div\w*|time\/div\w*|Time\/div\w*|ms\/div|V\/div|s²\/cm|cm\/g|A\/V|N·m²\/C²)/g;
+  const isSup=c=>SUP.includes(c), isSub=c=>SUBS.includes(c);
+  const isSymStart=c=>/[A-Za-z\u0370-\u03FF]/.test(c);
+  const PH=/\u0001(\d+)\u0001/y;
+
+  // scan a factor ending at e (exclusive). returns start index or -1
+  function factorBack(s,e){
+    let i=e;
+    // trailing superscripts
+    while(i>0 && isSup(s[i-1])) i--;
+    if(i>0 && s[i-1]===')'){
+      let depth=0, j=i-1;
+      for(; j>=0; j--){ if(s[j]===')') depth++; else if(s[j]==='('){ depth--; if(depth===0) break; } }
+      return j>=0 ? j : -1;
+    }
+    if(i>0 && s[i-1]==='\u0001'){ // placeholder \u0001k\u0001
+      let j=i-2; while(j>=0 && /\d/.test(s[j])) j--;
+      return (j>=0 && s[j]==='\u0001') ? j : -1;
+    }
+    let j=i;
+    while(j>0 && isSub(s[j-1])) j--;
+    if(j>0 && isSymStart(s[j-1])){ while(j>0 && (isSymStart(s[j-1])||isSub(s[j-1]))) j--; return j; }
+    if(j>0 && /[\d.]/.test(s[j-1])){ while(j>0 && /[\d.]/.test(s[j-1])) j--; return j; }
+    return -1;
+  }
+  function skipBackSpaces(s,i){ while(i>0 && s[i-1]===' ') i--; return i; }
+  // numerator: product chain of factors to the left of slash at p
+  function numStart(s,p){
+    let i=skipBackSpaces(s,p);
+    let st=factorBack(s,i); if(st<0) return -1;
+    for(;;){
+      let k=skipBackSpaces(s,st);
+      const spaced = k < st;
+      if(k>0 && s[k-1]==='×'){
+        let k2=skipBackSpaces(s,k-1);
+        const st2=factorBack(s,k2);
+        if(st2<0) break;
+        st=st2; continue;
+      }
+      // juxtaposition (4π², k Q₁ Q₂, (2/9)(ρₛ − ρₗ) g): include the factor to the left unless it is a function name
+      if(k>0 && !'=+−-,:;'.includes(s[k-1]) && s[k-1]!=='√' && !(s[k-1]===')' && !spaced)){
+        const st2=factorBack(s,k);
+        if(st2>=0){ const f=s.slice(st2,k); if(!/^(cos|sin|tan)$/.test(f)){ st=st2; continue; } }
+      }
+      break;
+    }
+    return st;
+  }
+  // scan a factor starting at i (forward). returns end or -1
+  function factorFwd(s,i){
+    if(s[i]==='('){ let depth=0,j=i; for(; j<s.length; j++){ if(s[j]==='(') depth++; else if(s[j]===')'){ depth--; if(depth===0){ j++; break; } } } if(depth!==0) return -1; while(j<s.length && isSup(s[j])) j++; return j; }
+    if(s[i]==='\u0001'){ let j=i+1; while(j<s.length && /\d/.test(s[j])) j++; return s[j]==='\u0001'? j+1 : -1; }
+    if(/\d/.test(s[i])){ let j=i; while(j<s.length && /[\d.]/.test(s[j])) j++; while(j<s.length && isSup(s[j])) j++; return j; }
+    if(isSymStart(s[i])){ let j=i; while(j<s.length && (isSymStart(s[j])||isSub(s[j]))) j++; while(j<s.length && isSup(s[j])) j++; return j; }
+    return -1;
+  }
+  function skipFwdSpaces(s,i){ while(i<s.length && s[i]===' ') i++; return i; }
+  function denEnd(s,p){
+    let i=skipFwdSpaces(s,p+1);
+    let e=factorFwd(s,i); if(e<0) return -1;
+    // scientific notation: × 10⁻³ belongs to the number
+    for(;;){
+      let k=skipFwdSpaces(s,e);
+      if(s[k]==='×'){
+        let k2=skipFwdSpaces(s,k+1);
+        if(s.startsWith('10',k2) && isSup(s[k2+2]||'')){ let j=k2+2; while(j<s.length && isSup(s[j])) j++; e=j; continue; }
+      }
+      break;
+    }
+    return e;
+  }
+  function stripParens(x){
+    x=x.trim();
+    if(x.startsWith('(') ){
+      let depth=0;
+      for(let j=0;j<x.length;j++){ if(x[j]==='(') depth++; else if(x[j]===')'){ depth--; if(depth===0){ if(j===x.length-1) return x.slice(1,-1).trim(); break; } } }
+    }
+    return x;
+  }
+  function convertMath(s){
+    const holes=[];
+    s=s.replace(UNIT, m=>{ holes.push(m); return '\u0001'+(holes.length-1)+'\u0001'; });
+    let guard=0;
+    while(s.includes('/') && guard++<50){
+      const p=s.lastIndexOf('/');
+      const ns=numStart(s,p), de=denEnd(s,p);
+      if(ns<0 || de<0){ s=s.slice(0,p)+'\u0002'+s.slice(p+1); continue; }
+      const num=s.slice(ns,p).trim(), den=s.slice(p+1,de).trim();
+      const rep='\\dfrac{'+stripParens(num)+'}{'+stripParens(den)+'}';
+      s=s.slice(0,ns)+rep+s.slice(de);
+    }
+    s=s.split('\u0002').join('/');
+    s=s.replace(/\u0001(\d+)\u0001/g,(m,k)=>holes[+k]);
+    return s;
+  }
+  const SUPMAP={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-'};
+  const SUBMAP={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','ₐ':'a','ₑ':'e','ₕ':'h','ᵢ':'i','ⱼ':'j','ₖ':'k','ₗ':'l','ₘ':'m','ₙ':'n','ₒ':'o','ₚ':'p','ᵣ':'r','ₛ':'s','ₜ':'t','ᵤ':'u','ᵥ':'v','ₓ':'x'};
+  const GREEK={'π':'\\pi','θ':'\\theta','ρ':'\\rho','η':'\\eta','γ':'\\gamma','Δ':'\\Delta'};
+  function toTex(s0){
+    const units=[];
+    const s=s0.replace(UNIT, m=>{ units.push(m); return '\u0001'+(units.length-1)+'\u0001'; });
+    let out='', i=0;
+    while(i<s.length){
+      const c=s[i];
+      if(c==='\\'){ // copy a command and its brace groups verbatim
+        let j=i+1; while(j<s.length && /[A-Za-z]/.test(s[j])) j++;
+        out+=s.slice(i,j); i=j; continue;
+      }
+      if(/\d/.test(c)){ let j=i; while(j<s.length && /[\d.]/.test(s[j])) j++; out+=s.slice(i,j); i=j;
+        if(i<s.length && isSup(s[i])){ let t=''; while(i<s.length && isSup(s[i])) t+=SUPMAP[s[i++]]; out+='^{'+t+'}'; }
+        continue; }
+      if(/[A-Za-z]/.test(c)){
+        let j=i; while(j<s.length && /[A-Za-z]/.test(s[j])) j++;
+        const w=s.slice(i,j); i=j;
+        let sub='',sup='';
+        for(;;){ if(i<s.length && isSub(s[i])){ while(i<s.length && isSub(s[i])) sub+=SUBMAP[s[i++]]; continue; } if(i<s.length && isSup(s[i])){ while(i<s.length && isSup(s[i])) sup+=SUPMAP[s[i++]]; continue; } break; }
+        let b;
+        if(/^(cos|sin|tan)$/.test(w)) b='\\'+w;
+        else if(w.length>1 && w===w.toLowerCase()) b='\\text{'+w+'}';
+        else if(w.length>1) b='\\text{'+w+'}';
+        else b=w;
+        if(sub) b+='_{'+(sub.length>1 && /^[a-z]+$/.test(sub) ? '\\mathrm{'+sub+'}' : sub)+'}';
+        if(sup) b+='^{'+sup+'}';
+        out+=b; continue;
+      }
+      if(c in GREEK){
+        i++; let b=GREEK[c]; let sub='',sup='';
+        for(;;){ if(i<s.length && isSub(s[i])){ while(i<s.length && isSub(s[i])) sub+=SUBMAP[s[i++]]; continue; } if(i<s.length && isSup(s[i])){ while(i<s.length && isSup(s[i])) sup+=SUPMAP[s[i++]]; continue; } break; }
+        if(sub) b+='_{'+sub+'}'; if(sup) b+='^{'+sup+'}';
+        out+=b+' '; continue;
+      }
+      if(isSup(c)){ let t=''; while(i<s.length && isSup(s[i])) t+=SUPMAP[s[i++]]; out+='^{'+t+'}'; continue; }
+      if(c==='×'){ out+=' \\times '; i++; continue; }
+      if(c==='·'){ out+=' \\cdot '; i++; continue; }
+      if(c==='−'){ out+='-'; i++; continue; }
+      if(c==='√'){ out+='\\sqrt'; i++; continue; }
+      if(c==='…'){ out+='\\ldots'; i++; continue; }
+      out+=c; i++;
+    }
+    out=out.replace(/\s+/g,' ').trim();
+  // spaces between words are dropped in math mode: keep prose words together in one \text{}
+  for (let m=0; m<5; m++) out=out.replace(/\\text\{([^}]*)\} (?:\\text\{([^}]*)\}|([A-Za-z]+))/g, (mm,a,t,w)=> t!=null ? '\\text{'+a+' '+t+'}' : (/^(cm|mm|m|kg|g|s|dyne|volts|time)$/.test(w) ? mm : '\\text{'+a+' '+w+'}'));
+    out=out.replace(/\u0001(\d+)\u0001/g,(m,k)=>'\\text{'+units[+k]+'}');
+    // \\sqrt(...) -> \\sqrt{...}
+    let r='', j=0;
+    while(j<out.length){
+      const at=out.indexOf('\\sqrt(', j);
+      if(at<0){ r+=out.slice(j); break; }
+      r+=out.slice(j,at)+'\\sqrt{';
+      let depth=0, k=at+5;
+      for(; k<out.length; k++){ if(out[k]==='(') depth++; else if(out[k]===')'){ depth--; if(depth===0) break; } }
+      r+=out.slice(at+6,k)+'}'; j=k+1;
+    }
+    return r;
+  }
+  function convertGen(s){
+    if(typeof s!=='string' || !s.includes('/')) return s;
+    const parts=s.split(/(\\\([\s\S]*?\\\))/);
+    return parts.map((part,i)=>{
+      if(i%2) return part;
+      if(!part.includes('/')) return part;
+      const c=convertMath(part);
+      if(c===part) return part;
+      return '\\('+toTex(c)+'\\)';
+    }).join('');
+  }
+  (function () {
+    const G = window.FinalsFormulaGen; if (!G) return;
+    const keys = ['prVernierTR','prBlockDensity','prMicrometerTR','prSphereDensity','prHookeK','prPendulum','prStokes','prCRO','prSurfaceTension','prOhm','prSeriesParallel','prLens','prForceTable','coulomb'];
+    const fix = v => Array.isArray(v) ? v.map(fix) : (v && typeof v === 'object') ? Object.keys(v).reduce((o,k) => { o[k] = fix(v[k]); return o; }, {}) : convertGen(v);
+    keys.forEach(k => {
+      const md = G.FORMULA_METADATA[k]; if (md && md.description) md.description = convertGen(md.description);
+      const fn = G.QUESTION_GENERATORS[k]; if (!fn) return;
+      G.QUESTION_GENERATORS[k] = function () {
+        const q = fn.apply(this, arguments);
+        // options are numeric results (with units); the question text never carries a formula fraction
+        ['formulaHint','formulaEq','formulaPlugIn','formulaSteps','formulaWorked','explain'].forEach(f => { if (q[f] != null) q[f] = fix(q[f]); });
+        return q;
+      };
+    });
+  })();
 })();

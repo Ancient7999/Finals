@@ -110,6 +110,8 @@ function saqAccepts(q){
   if(q && Array.isArray(q.answers)) return [q.answers.map((a,k)=>saqBlankAlts(q,k)[0]||'').join(', ')];
   const a=q&&q.answer; return (Array.isArray(a)?a:[a]).concat(Array.isArray(q&&q.accept)?q.accept:[]).filter(x=>x!=null&&String(x).trim()!=='');
 }
+/* display only: a stacked-fraction form of the answer for the results list and step recap (grading uses saqAccepts) */
+function saqShownAnswer(q){ return (q && typeof q.displayAnswer==='string' && q.displayAnswer) ? q.displayAnswer : (saqAccepts(q)[0]||''); }
 const SAQ_GENERIC=new Set(['circulation','system','systems','muscle','muscles','gland','glands','valve','valves','artery','arteries','vein','veins','bone','bones','node','nodes','cell','cells','tissue','tissues','membrane','membranes','layer','layers','nerve','nerves','vessel','vessels','duct','ducts','cavity','cavities','chamber','chambers','sac','organ','organs','circuit','fluid','disease','disorder','condition','procedure']);
 function saqStem(q){ return String((q&&q.q)||'')+' '+String((q&&q.prompt)||''); }
 function saqWordBase(w){ w=String(w).toLowerCase(); return w.replace(/(ies)$/,'y').replace(/(es|s)$/,''); }
@@ -3832,7 +3834,7 @@ function stepRecapHTML(i, inReview){
   const a=boneStart(i), b=boneEnd(i);
   let h='<div class="step-recap'+(inReview?' in-review':'')+'"'+(inReview?'':' id="stepRecap"')+' role="group" aria-label="Series recap"><div class="step-recap-title">Series recap</div><ol class="step-recap-list">';
   for(let j=a;j<=b;j++){
-    const s=questions[j], ans=s.__name?saqAccepts(s.__name)[0]:(isTypedStep(s)?saqAccepts(s)[0]:(s.options||[])[s.correct]);
+    const s=questions[j], ans=s.__name?saqAccepts(s.__name)[0]:(isTypedStep(s)?saqShownAnswer(s):(s.options||[])[s.correct]);
     h+='<li class="step-recap-item'+(j===i?' is-current':'')+'"><div class="step-recap-label"><span class="step-recap-num">Step '+(s.__stepIdx+1)+'</span><span class="step-recap-prompt">'+escapeHtml(s.__name?s.__name.prompt:(s.prompt||''))+'</span></div>'
       +'<div class="step-recap-answer"><span class="step-recap-check" aria-hidden="true">✓</span><span class="step-recap-text">'+escapeHtml(ans==null?'':String(ans))+'</span></div></li>';
     if(j<b) h+='<li class="step-recap-arrow" aria-hidden="true"><svg viewBox="0 0 16 22" width="16" height="22"><path d="M8 1v17M3 13l5 6 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>';
@@ -4159,7 +4161,7 @@ function resultItemHTML(q,i){
     const a=answers[i], ok=!!(a&&a.correct);
     const sh=isTypedStep(q)?'<div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+escapeHtml(q.prompt||'')+'</div>':'';
     const ex=(!isTypedStep(q) || q.__stepIdx===q.__stepCount-1)?'<div class="rex">'+escapeHtml(q.explain||'')+'</div>':'';
-    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>'+sh+(isTypedStep(q)&&q.__stepIdx===0?stepFigureHTML(q,true):'')+'<div class="rline '+(ok?'rok':'rbad')+'">Your answer: '+(ok?(isSaqMulti(q)?a.parts.map(escapeHtml).join(' · '):saqDoneHTML(a)):'—')+'</div><div class="rline rok">Answer: '+escapeHtml(saqAccepts(q)[0]||'')+'</div>'+ex;
+    return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>'+sh+(isTypedStep(q)&&q.__stepIdx===0?stepFigureHTML(q,true):'')+'<div class="rline '+(ok?'rok':'rbad')+'">Your answer: '+(ok?(isSaqMulti(q)?a.parts.map(escapeHtml).join(' · '):saqDoneHTML(a)):'—')+'</div><div class="rline rok">Answer: '+escapeHtml(saqShownAnswer(q))+'</div>'+ex;
   }
   const pick=answers[i], ok=pick===q.correct;
   const opts=q.options||[];
