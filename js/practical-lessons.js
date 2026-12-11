@@ -87,6 +87,7 @@
   }
   addEventListener('resize', fitDock);
   function closeDevice() {
+    document.documentElement.classList.remove('finals-cursor-over-device');
     if (typeof showView === 'function') showView('setsView');
     if (window.StudyQuiz && StudyQuiz.renderSets) StudyQuiz.renderSets();
   }
@@ -94,5 +95,27 @@
     const b = document.getElementById('practicalBackBtn'); if (b) b.addEventListener('click', closeDevice);
     const r = document.getElementById('practicalResetBtn'); if (r) r.addEventListener('click', () => { const fr = document.getElementById('practicalFrame'); const s = fr.getAttribute('src'); fr.setAttribute('src', 'about:blank'); setTimeout(() => fr.setAttribute('src', s), 30); });
   });
+  /* the device frames (practicals/embed.js) pass their pointer up so the custom cursor follows it over the device */
+  window.FinalsEmbedHost = {
+    cursorOn() {
+      const r = document.documentElement;
+      if (r.classList.contains('finals-basic') || r.getAttribute('data-custom-cursor') === 'off') return false;
+      return typeof finalsCursorOn === 'function' ? !!finalsCursorOn() : true;
+    },
+    touch() { if (typeof window.finalsSetPointerInput === 'function') window.finalsSetPointerInput('touch'); },
+    pointer(type, x, y, frame) {
+      const cur = document.querySelectorAll('#cursor');
+      // over the (light) device the cursor drops its screen blend so it stays visible
+      document.documentElement.classList.toggle('finals-cursor-over-device', type !== 'leave');
+      if (type === 'leave') return;
+      if (!frame) return;
+      if (typeof window.finalsSetPointerInput === 'function') window.finalsSetPointerInput('fine');
+      const b = frame.getBoundingClientRect(), X = b.left + frame.clientLeft + x, Y = b.top + frame.clientTop + y;
+      document.dispatchEvent(new MouseEvent('mousemove', { clientX: X, clientY: Y, bubbles: true }));
+      if (type === 'down' && this.cursorOn()) cur.forEach(el => { if (!el.classList.contains('core')) el.classList.add('active'); });
+      if (type === 'up') cur.forEach(el => el.classList.remove('active'));
+    },
+    key(k) { if (k === 'f' && typeof toggleFullscreen === 'function') toggleFullscreen(); }
+  };
   window.PracticalLessons = { render, openDevice, get open() { return open; }, set open(v) { open = v; openMat = matId(); } };
 })();

@@ -3,7 +3,14 @@
  * (fmtSci trims them). Keys start with "pr" so they never mix with the chapter formulas. */
 (function () {
   const F = window.FinalsFormulaGen; if (!F || !F.register) return;
-  const { done, pick, randInt, mapLine, fmtSci, D2R } = F.helpers;
+  const { pick, randInt, mapLine, fmtSci, D2R } = F.helpers;
+  /* the lab book works in CGS; every CGS result also shows its SI value (correct either way) */
+  const SI = { 'cm': [1e-2, 'm'], 'mm': [1e-3, 'm'], 'cm³': [1e-6, 'm³'], 'g/cm³': [1e3, 'kg/m³'], 'dyne/cm': [1e-3, 'N/m'], 'P': [0.1, 'Pa·s'], 'cm/s²': [1e-2, 'm/s²'], 'cm/s': [1e-2, 'm/s'] };
+  const done = (key, variant, q, hint, map, plug, ans, unit, digits, extra, tail) => {
+    const si = SI[unit];
+    if (si && tail == null) tail = 'In SI units: ' + fmtSci(ans * si[0], 3) + ' ' + si[1] + '.';
+    return F.helpers.done(key, variant, q, hint, map, plug, ans, unit, digits, extra, tail);
+  };
   const R = (n, d) => Number(n.toFixed(d));           // a reading as a student would write it
   const reg = (key, name, description, variants, fn) => F.register(key, { name, description, variants }, fn);
 
@@ -65,12 +72,6 @@
     if (v === 1) return done('prCRO', 1, 'One cycle spans X = ' + X + ' div at ' + td + ' ms/div. What is the period?', 'T = X × time/div', [mapLine(X + ' div', 'X'), mapLine(td + ' ms/div', 'time/div')], X + ' × ' + td, X * td, 'ms', 3, [X / td, X * td / 2]);
     const T = X * td / 1000;
     return done('prCRO', 2, 'One cycle spans X = ' + X + ' div at ' + td + ' ms/div. What is the frequency?', 'f = 1 / (X × time/div)', [mapLine(X + ' div', 'X'), mapLine(td + ' ms/div', 'time/div')], '1 / (' + X + ' × ' + td + ' × 10⁻³ s)', 1 / T, 'Hz', 3, [1000 / X, T, 1 / (X * td)]);
-  });
-  /* P7B gamma absorption: I = I_AV − I_BG; ln(I₀ / I) = μ x */
-  reg('prGamma', 'Absorption coefficient of lead', 'I = I_AV − I_BG · ln(I₀ / I) = μ x', ['I', 'μ'], () => {
-    const bg = randInt(15, 40), I0 = randInt(18, 30) * 50, mu = pick([0.5, 0.6, 0.7, 0.8]), x = pick([0.5, 1, 1.5, 2]), I = Math.round(I0 * Math.exp(-mu * x));
-    if (randInt(0, 1) === 0) return done('prGamma', 0, 'Behind ' + x + ' cm of lead the mean count is ' + (I + bg) + ' C/min; the background is ' + bg + ' C/min. What is the corrected count I?', 'I = I_AV − I_BG', [mapLine((I + bg) + ' C/min', 'I_AV'), mapLine(bg + ' C/min', 'I_BG')], (I + bg) + ' − ' + bg, I, 'C/min', 4, [I + 2 * bg, (I + bg) / bg]);
-    return done('prGamma', 1, 'Corrected counts fall from I₀ = ' + I0 + ' C/min to I = ' + I + ' C/min behind ' + x + ' cm of lead. What is μ?', 'μ = ln(I₀ / I) / x', [mapLine(I0 + ' C/min', 'I₀'), mapLine(I + ' C/min', 'I'), mapLine(x + ' cm', 'x')], 'ln(' + I0 + ' / ' + I + ') / ' + x, Math.log(I0 / I) / x, 'cm⁻¹', 3, [Math.log(I0 / I) * x, (I0 / I) / x, Math.log10(I0 / I) / x]);
   });
   /* P8 surface tension: γ = h r ρ g / (2 cos θ) */
   reg('prSurfaceTension', 'Surface tension by capillary rise', 'γ = h r ρ g / (2 cos θ)', ['γ'], () => {

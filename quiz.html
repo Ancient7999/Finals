@@ -3070,6 +3070,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
         snb.classList.toggle('finals-dim', !!(m.comingSoon));
       }
       if(window.FinalsIntro) FinalsIntro(document.getElementById('setsSub'), 'finalsSetsIntro', m.intro);
+      if(window.FinalsExams) FinalsExams.setsNote(m.id);
       showView('setsView');
     }catch(err){
       console.error(err);
@@ -3153,6 +3154,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
       const card = document.createElement('button');
       card.type = 'button';
       card.className = 'portal-card' + (locked ? ' locked' : '') + (!locked && m.comingSoon ? ' finals-dim' : '');
+      card.dataset.mat = m.id || '';
       let finalsGo = null;
       if(locked){
     card.setAttribute('aria-disabled','true');
@@ -3226,6 +3228,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
       }
       place(card, m);
     });
+    if(window.FinalsExams) FinalsExams.decorate(cardsEl);
   }
 
   function renderOnline(){
@@ -3323,6 +3326,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
 <script src="js/formula-gen-finals.js?v=5"></script>
 <script src="js/formula-gen-practical.js?v=1"></script>
 <script src="js/practical-lessons.js?v=2"></script>
+<script src="js/finals-exams.js"></script>
 <script src="js/formula-diagram.js?v=2"></script>
 <script src="js/formula-practice.js?v=14"></script>
 <script src="js/vendor/calculator-core.js?v=3"></script>

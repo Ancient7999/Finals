@@ -6,3 +6,5 @@
 .finals-embed body { cursor: auto !important; }
 .finals-embed .app { grid-template-columns: 1fr !important; }
 .finals-embed .stage { margin-left: 0 !important; padding-top: 8px !important; }
+/* the Finals page draws its custom cursor over the device: no system cursor underneath it */
+.finals-embed.finals-host-cursor, .finals-embed.finals-host-cursor * { cursor: none !important; }

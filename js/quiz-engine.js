@@ -133,12 +133,45 @@ function saqCompletions(q){
 }
 /* → {text, fill?:{text, at}} for an accepted answer, else null */
 /* "ignoreSpaces": true (formula answers): spaces never matter, and − / - are the same sign. Spelling still has to be exact. */
-function saqFormulaKey(s, cs){ return saqKey(s,cs).replace(/\s+/g,'').replace(/[\u2212\u2013]/g,'-'); }
+/* multiplication: × * · ⋅ ∙ and a typed x / X are the same sign in formula answers ("l x b x h" = "l × b × h") */
+const SAQ_MULT_RE=/[\u00D7*\u00B7\u22C5\u2219\u2715]/g;
+function saqFormulaKey(s, cs){ let k=saqKey(s,cs).replace(/\s+/g,'').replace(/[\u2212\u2013]/g,'-').replace(SAQ_MULT_RE,'x'); if(cs) k=k.replace(/X/g,'x'); return k; }
+/* number + unit answers ("0.01 cm"): a correct value in another unit of the same quantity is accepted,
+   CGS or SI ("0.1 mm", "0.0001 m", "1 × 10⁻⁴ m"). Units: factor to SI and the quantity they measure. */
+const SAQ_UNITS=(()=>{ const u={}, add=(dim,f,...names)=>names.forEach(n=>u[n]={dim,f});
+  add('L',1e-6,'µm','μm','um'); add('L',1e-3,'mm'); add('L',1e-2,'cm'); add('L',1,'m','metre','metres','meter','meters'); add('L',1e3,'km');
+  add('M',1e-6,'mg'); add('M',1e-3,'g','gram','grams','gm'); add('M',1,'kg');
+  add('V',1e-9,'mm³'); add('V',1e-6,'cm³','cc','ml'); add('V',1e-3,'l','litre','liter'); add('V',1,'m³');
+  add('D',1e3,'g/cm³','g/cc','g/ml','gcm⁻³'); add('D',1,'kg/m³','kgm⁻³');
+  add('F',1e-5,'dyne','dynes','dyn'); add('F',1,'n','newton','newtons');
+  add('K',1e-3,'dyne/cm','dyn/cm','dynecm⁻¹'); add('K',1,'n/m','nm⁻¹');
+  add('E',0.1,'poise','p'); add('E',1e-3,'cp','centipoise'); add('E',1,'pa·s','pas','pa s','n·s/m²','ns/m²','nsm⁻²');
+  add('A',1e-2,'cm/s²','cms⁻²'); add('A',1,'m/s²','ms⁻²');
+  add('U',1e-2,'cm/s','cms⁻¹'); add('U',1,'m/s','ms⁻¹');
+  add('T',1e-3,'ms'); add('T',1,'s','sec','second','seconds'); add('T',60,'min');
+  return u; })();
+const SUP={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-','⁺':'+'};
+function saqUnitKey(u){ return String(u).trim().toLowerCase().replace(/\s*([\/·*.⋅])\s*/g,(m,c)=>c==='/'?'/':'·').replace(/\^?-?([23])(?![\d])/g,(m,d)=>(m.indexOf('-')>=0?'⁻':'')+(d==='2'?'²':'³')).replace(/\^-?1/g,m=>m.indexOf('-')>=0?'⁻¹':'').replace(/\s+/g,' ').replace(/^pa\s*·?\s*s$/,'pa·s'); }
+function saqQuantity(s){
+  const t=String(s==null?'':s).trim().replace(/[\u2212\u2013]/g,'-').replace(/,/g,'.');
+  const m=/^([-+]?\d*\.?\d+(?:e[-+]?\d+)?)(?:\s*[x×*·]\s*10\s*(?:\^\s*([-+]?\d+)|([⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)))?\s*(.+)$/i.exec(t);
+  if(!m) return null;
+  let n=parseFloat(m[1]); const e=m[2]!=null?m[2]:(m[3]?m[3].split('').map(c=>SUP[c]).join(''):null);
+  if(e!=null) n*=Math.pow(10,parseInt(e,10));
+  const u=SAQ_UNITS[saqUnitKey(m[4])]; if(!u || !Number.isFinite(n)) return null;
+  return {si:n*u.f, dim:u.dim};
+}
+function saqQuantityMatch(q, typed){
+  const a=saqAccepts(q).map(saqQuantity).filter(Boolean); if(!a.length) return false;
+  const t=saqQuantity(typed); if(!t) return false;
+  return a.some(x=>x.dim===t.dim && Math.abs(x.si-t.si)<=1e-9*Math.max(Math.abs(x.si),Math.abs(t.si))+1e-30);
+}
 function saqResult(q, typed){
   const cs=!!(q&&q.caseSensitive), t=saqNorm(typed); if(!t) return null;
   if(q && q.ignoreSpaces){ const fk=saqFormulaKey(t,cs); return saqAccepts(q).some(a=>saqFormulaKey(a,cs)===fk) ? {text:t} : null; }
   const tk=saqKey(t,cs);
   if(saqAccepts(q).some(a=>saqKey(a,cs)===tk)) return {text:t};
+  if(saqQuantityMatch(q, t)) return {text:t};
   const c=saqCompletions(q).find(c=>saqKey(c.part,cs)===tk);
   if(!c) return null;
   // the added word follows the way the answer was typed: "Coronary" → "Coronary Circulation"
@@ -189,6 +222,7 @@ function finalsToast(msg,ms){ if(typeof showToast==='function') showToast(msg, m
     root.setAttribute('data-pointer-input',next);
     try{ root.dispatchEvent(new CustomEvent('finals-pointer-input',{detail:{kind:next}})); }catch(e){}
   }
+  window.finalsSetPointerInput=setPointerInputKind; // the practical device frames report their pointer kind here (js/practical-lessons.js)
   function eventFromTouch(ev){
     if(!ev) return false;
     if(ev.type==='touchstart' || ev.pointerType==='touch') return true;
@@ -2053,7 +2087,7 @@ function labelEchoHTML(l, typed){
   if(!t) return '';
   let best='', bestN=-1;
   // capitals are not graded (unless the item opts in), so only wrong letters are marked
-  const cs=!!(l&&l.caseSensitive), eq=(a,b)=>a!=null&&b!=null&&(cs?a===b:a.toLowerCase()===b.toLowerCase());
+  const cs=!!(l&&l.caseSensitive), eq=(a,b)=>a!=null&&b!=null&&((cs?a===b:a.toLowerCase()===b.toLowerCase())||(/[\u00D7*\u00B7\u22C5\u2219\u2715]/.test(a)&&/[\u00D7*\u00B7\u22C5\u2219\u2715xX]/.test(b)));
   labelCands(l).forEach(c=>{ c=saqNorm(c); let n=0; while(n<c.length && n<t.length && eq(c[n],t[n])) n++; if(n>bestN){ bestN=n; best=c; } });
   let h='';
   for(let k=0;k<t.length;k++){

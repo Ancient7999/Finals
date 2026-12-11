@@ -6,6 +6,19 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.7',
+      date: '11/12/2026',
+      changes: [
+        'Added exam dates and times to the subject cards.',
+        'Added Medical Physics Practical 7A: Equipotential Lines questions.',
+        'Added zero correction questions for the vernier caliper and micrometer.',
+        'Added SI units alongside the lab book CGS units in Medical Physics Practical.',
+        'Added x, * and · as multiplication signs in formula answers.',
+        'Added the custom cursor inside the virtual devices.',
+        'Removed Practical 7B: Absorption Coefficient.'
+      ]
+    },
+    {
       version: '0.6',
       date: '23/11/2026',
       changes: [

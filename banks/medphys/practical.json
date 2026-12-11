@@ -3,7 +3,7 @@
  "subject": "Medical Physics",
  "subjectId": "medphys",
  "title": "Practical",
- "formSize": 83,
+ "formSize": 86,
  "forms": [
   "A"
  ],
@@ -308,50 +308,6 @@
      "4": "D"
     },
     "explain": "The peak-to-peak value is V_PP = Y deflection × volts/div, the amplitude is A = V_PP/2, the period is T = X deflection × Time/div and the frequency is f = 1/T. Frequency is the reciprocal of the period, not f = T."
-   },
-   {
-    "id": "FN-MPP-007",
-    "type": "matching",
-    "cat": "Practical 7B: Absorption Coefficient",
-    "q": "Link each quantity to its relation in the lead absorption experiment.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Absorption relation"
-     },
-     {
-      "id": "2",
-      "text": "Initial source counts"
-     },
-     {
-      "id": "3",
-      "text": "Counts after the absorber"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "ln(I₀/I) = μX"
-     },
-     {
-      "id": "B",
-      "text": "I₀ = I_OAV − I_BG"
-     },
-     {
-      "id": "C",
-      "text": "I = I_AV − I_BG"
-     },
-     {
-      "id": "D",
-      "text": "I = I_OAV + I_BG"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C"
-    },
-    "explain": "The absorption relation is ln(I₀/I) = μX. The initial counts are I₀ = I_OAV − I_BG and the counts after the absorber are I = I_AV − I_BG. Background counts are subtracted, never added."
    },
    {
     "id": "FN-MPP-008",
@@ -704,7 +660,7 @@
       "correct": 0
      }
     ],
-    "explain": "Volume is in cm³, density in g/cm³, the main scale reading in cm and the vernier scale reading in div, a count of divisions. The least count is 0.01 cm."
+    "explain": "Volume is in cm³, density in g/cm³, the main scale reading in cm and the vernier scale reading in div, a count of divisions. The least count is 0.01 cm. In SI the volume is in m³ and the density in kg/m³ (1 g/cm³ = 1000 kg/m³)."
    },
    {
     "id": "FN-MPP-015",
@@ -757,7 +713,7 @@
       "correct": 0
      }
     ],
-    "explain": "The pitch scale reading is in mm, the mass in gram, the volume in cm³ and the density in g/cm³. The least count is 0.01 mm."
+    "explain": "The pitch scale reading is in mm, the mass in gram, the volume in cm³ and the density in g/cm³. The least count is 0.01 mm. In SI the same quantities are in m, kg, m³ and kg/m³."
    },
    {
     "id": "FN-MPP-016",
@@ -799,7 +755,7 @@
       "correct": 0
      }
     ],
-    "explain": "The load is in gram, the extension in cm and the spring constant in dyne/cm."
+    "explain": "The load is in gram, the extension in cm and the spring constant in dyne/cm. In SI the load is in kg and the spring constant in N/m (1 dyne/cm = 10⁻³ N/m)."
    },
    {
     "id": "FN-MPP-017",
@@ -852,7 +808,7 @@
       "correct": 0
      }
     ],
-    "explain": "The length L is in cm, the time in s, T² in s² and the acceleration due to gravity in cm/s²."
+    "explain": "The length L is in cm, the time in s, T² in s² and the acceleration due to gravity in cm/s². In SI g is in m/s² (980 cm/s² = 9.8 m/s²)."
    },
    {
     "id": "FN-MPP-018",
@@ -905,7 +861,7 @@
       "correct": 0
      }
     ],
-    "explain": "The velocity v is in cm/s, r² in cm², the density in g/cm³ and the viscosity in poise."
+    "explain": "The velocity v is in cm/s, r² in cm², the density in g/cm³ and the viscosity in poise. In SI the viscosity is in Pa·s (1 poise = 0.1 Pa·s)."
    },
    {
     "id": "FN-MPP-019",
@@ -948,48 +904,6 @@
      }
     ],
     "explain": "The amplitude is in volt, the time period in second and the frequency in hertz."
-   },
-   {
-    "id": "FN-MPP-020",
-    "type": "stepped",
-    "cat": "Practical 7B: Absorption Coefficient",
-    "q": "Units used in the lead absorption experiment.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which unit is used for the absorber thickness X?",
-      "options": [
-       "cm",
-       "C/min",
-       "V",
-       "mm"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Thickness is in cm. Which unit is used for the counts?",
-      "options": [
-       "C/min",
-       "cm",
-       "V",
-       "min"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "3",
-      "prompt": "Counts are in C/min. Which unit is used for the operating voltage?",
-      "options": [
-       "V",
-       "cm",
-       "C/min",
-       "min"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "The absorber thickness X is in cm, the counts in C/min, counts per minute, and the operating voltage in V, about 500 V."
    },
    {
     "id": "FN-MPP-021",
@@ -1042,7 +956,7 @@
       "correct": 0
      }
     ],
-    "explain": "The height h is in cm, the density in g/cm³, the angle of contact in degree and the surface tension in dyne/cm."
+    "explain": "The height h is in cm, the density in g/cm³, the angle of contact in degree and the surface tension in dyne/cm. In SI the surface tension is in N/m (1 dyne/cm = 10⁻³ N/m)."
    },
    {
     "id": "FN-MPP-022",
@@ -1328,7 +1242,7 @@
      },
      {
       "id": "2",
-      "text": "G.M. counter experiment"
+      "text": "Equipotential lines experiment"
      },
      {
       "id": "3",
@@ -1350,7 +1264,7 @@
      },
      {
       "id": "B",
-      "text": "Determine the absorption coefficient in lead for gamma radiation."
+      "text": "Map equipotential lines in an electric field."
      },
      {
       "id": "C",
@@ -1376,7 +1290,7 @@
      "4": "D",
      "5": "E"
     },
-    "explain": "The oscilloscope measures a wave's amplitude, period and frequency; the G.M. counter experiment finds lead's absorption coefficient; capillary rise finds surface tension; Ohm's law verifies the current–voltage relation; and series–parallel resistors find the combined resistance."
+    "explain": "The oscilloscope measures a wave's amplitude, period and frequency; the equipotential lines experiment maps equipotential lines in an electric field; capillary rise finds surface tension; Ohm's law verifies the current–voltage relation; and series–parallel resistors find the combined resistance."
    },
    {
     "id": "FN-MPP-029",
@@ -1501,7 +1415,7 @@
     "leftItems": [
      {
       "id": "1",
-      "text": "G.M. counter experiment"
+      "text": "Mapping of equipotential lines"
      },
      {
       "id": "2",
@@ -1527,7 +1441,7 @@
     "rightItems": [
      {
       "id": "A",
-      "text": "Planning radiation therapy and understanding X-ray and CT imaging."
+      "text": "Designing medical electrodes and understanding defibrillation and electrotherapy."
      },
      {
       "id": "B",
@@ -1562,7 +1476,7 @@
      "5": "E",
      "6": "F"
     },
-    "explain": "The G.M. counter experiment underlies radiation therapy and X-ray/CT imaging, capillary rise relates to alveoli and surfactant, Ohm's law to bioimpedance and safety, series–parallel resistors to pacemakers and monitors, Boyle's law to breathing and ventilators, and the force table to joint and muscle balance."
+    "explain": "Mapping equipotential lines helps in designing medical electrodes and in understanding defibrillation and electrotherapy, capillary rise relates to alveoli and surfactant, Ohm's law to bioimpedance and safety, series–parallel resistors to pacemakers and monitors, Boyle's law to breathing and ventilators, and the force table to joint and muscle balance."
    },
    {
     "id": "FN-MPP-032",
@@ -1584,7 +1498,7 @@
      },
      {
       "id": "4",
-      "text": "Background counts"
+      "text": "Equipotential line"
      },
      {
       "id": "5",
@@ -1606,7 +1520,7 @@
      },
      {
       "id": "D",
-      "text": "The reading recorded with no radiation source present."
+      "text": "A line joining points that have the same potential difference."
      },
      {
       "id": "E",
@@ -1624,7 +1538,7 @@
      "4": "D",
      "5": "E"
     },
-    "explain": "The equilibrant is the third force that balances the other two. A spirometer records the gas volume the lungs inhale and exhale over time. Zero error is the reading when the jaws touch, background counts are taken with no source, and density is mass divided by volume."
+    "explain": "The equilibrant is the third force that balances the other two. A spirometer records the gas volume the lungs inhale and exhale over time. Zero error is the reading when the jaws touch, an equipotential line joins points of the same potential difference, and density is mass divided by volume."
    },
    {
     "id": "FN-MPP-033",
@@ -1717,7 +1631,7 @@
      },
      {
       "id": "6",
-      "text": "Distinguishing various tissues by radiation absorption"
+      "text": "Understanding electric fields in body tissues"
      }
     ],
     "rightItems": [
@@ -1735,7 +1649,7 @@
      },
      {
       "id": "D",
-      "text": "G.M. counter"
+      "text": "Equipotential lines"
      },
      {
       "id": "E",
@@ -1750,7 +1664,7 @@
      "5": "C",
      "6": "D"
     },
-    "explain": "The pendulum models limb periodic motion; viscosity covers IV flow and circulation; the oscilloscope monitors body signals and diagnoses cardiac and neurological conditions; the G.M. counter distinguishes tissues by absorption. Boyle's law is an unpaired distractor."
+    "explain": "The pendulum models limb periodic motion; viscosity covers IV flow and circulation; the oscilloscope monitors body signals and diagnoses cardiac and neurological conditions; mapping equipotential lines explains electric fields in body tissues. Boyle's law is an unpaired distractor."
    },
    {
     "id": "FN-MPP-035",
@@ -2128,7 +2042,7 @@
       "options": [
        "given liquid",
        "glycerin cylinder",
-       "lead absorber",
+       "spring pan",
        "pendulum bob"
       ],
       "correct": 0
@@ -2211,7 +2125,7 @@
       "prompt": "The air pump is connected to the inlet of which part?",
       "options": [
        "the oil reservoir",
-       "the lead absorber",
+       "the spring pan",
        "the capillary tube",
        "the glycerin cylinder"
       ],
@@ -2384,20 +2298,6 @@
     "explain": "The micrometer least count is 0.01 mm, used in TR = PSR + (HSR × L.C)."
    },
    {
-    "id": "FN-MPP-050",
-    "type": "saq",
-    "cat": "Practical 7B: Absorption Coefficient",
-    "q": "To approximately what voltage is the G.M. counter raised in the absorption experiment?",
-    "answer": "500 V",
-    "accept": [
-     "500",
-     "500V",
-     "500 Volt",
-     "500 Volts"
-    ],
-    "explain": "The voltage is raised gradually to the operating voltage of about 500 V before counts are recorded."
-   },
-   {
     "id": "FN-MPP-051",
     "type": "saq",
     "cat": "Practical 5: Viscosity",
@@ -2455,20 +2355,6 @@
     ],
     "correct": 0,
     "explain": "The method selects the triangular wave first, then repeats the measurements for the square and sinusoidal waves. The sawtooth waveform is not traced."
-   },
-   {
-    "id": "FN-MPP-056",
-    "type": "mcq",
-    "cat": "Practical 7B: Absorption Coefficient",
-    "q": "In the lead absorption experiment, which graph gives the absorption coefficient as its slope?",
-    "options": [
-     "X versus ln(I₀/I)",
-     "r² versus v",
-     "L versus T²",
-     "1/v versus 1/u"
-    ],
-    "correct": 0,
-    "explain": "Thickness X is plotted against ln(I₀/I), and the slope equals the absorption coefficient μ. The other graphs belong to viscosity, the pendulum and the lens."
    },
    {
     "id": "FN-MPP-057",
@@ -2563,10 +2449,10 @@
      "r² versus v",
      "load versus extension",
      "L versus T²",
-     "X versus ln(I₀/I)"
+     "P versus 1/V"
     ],
     "correct": 0,
-    "explain": "The viscosity slope s is read from the r² versus v graph. Load–extension is Hooke's law, L–T² is the pendulum, and X–ln(I₀/I) is the absorption experiment."
+    "explain": "The viscosity slope s is read from the r² versus v graph. Load–extension is Hooke's law, L–T² is the pendulum, and P–1/V is Boyle's law."
    },
    {
     "id": "FN-MPP-064",
@@ -2777,27 +2663,6 @@
     ]
    },
    {
-    "id": "FN-MPP-075",
-    "type": "saq",
-    "cat": "Practical 7B: Absorption Coefficient",
-    "q": "In the lead absorption experiment, which is the absorption relation?",
-    "answer": "ln(I₀/I) = μX",
-    "accept": [
-     "ln(I_0/I) = muX"
-    ],
-    "explain": "The absorption relation is ln(I₀/I) = μX, so a plot of thickness X against the log count ratio has a slope equal to the absorption coefficient μ. Both I₀ and I are background-corrected counts.",
-    "symbols": [
-     "ln",
-     "I₀",
-     "μ",
-     "λ"
-    ],
-    "ignoreSpaces": true,
-    "tags": [
-     "formula"
-    ]
-   },
-   {
     "id": "FN-MPP-076",
     "type": "saq",
     "cat": "Practical 8: Surface Tension",
@@ -2959,6 +2824,180 @@
     "tags": [
      "formula"
     ]
+   },
+   {
+    "id": "FN-MPP-084",
+    "type": "mcq",
+    "cat": "Practical 7A: Equipotential Lines",
+    "q": "What is the aim of the equipotential lines experiment?",
+    "options": [
+     "To map equipotential lines in an electric field",
+     "To measure the charge stored on each plate with the voltmeter",
+     "To find the resistance of the tray from its current readings",
+     "To determine the strength of the shock a defibrillator delivers"
+    ],
+    "correct": 0,
+    "explain": "The aim of Practical 7A is to map equipotential lines in an electric field by finding points that share the same potential difference."
+   },
+   {
+    "id": "FN-MPP-085",
+    "type": "stepped",
+    "cat": "Practical 7A: Equipotential Lines",
+    "q": "Procedure in the equipotential lines experiment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "After the circuit is connected, one of the voltmeter's probes is connected to which part?",
+      "options": [
+       "One of the charge plates",
+       "The negative terminal of the ammeter",
+       "The middle of the water tray",
+       "The tip of the second probe"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "With one probe on a charge plate, the other probe is used to measure what?",
+      "options": [
+       "The potential inside the plates",
+       "The current flowing in the connecting wires",
+       "The charge stored on each of the two plates",
+       "The distance between the plates"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "The x-axis and y-axis values are tracked for points having the same what?",
+      "options": [
+       "Potential difference",
+       "Distance from either plate",
+       "Current through the voltmeter",
+       "Charge"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "After the first set of points, how many other values of the potential difference are chosen?",
+      "options": [
+       "Three",
+       "Twelve",
+       "Two",
+       "Seven"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "Each equipotential line is finally represented how in the workbook?",
+      "options": [
+       "Graphically",
+       "As one averaged reading",
+       "As a table of current readings",
+       "As a bar chart"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "One voltmeter probe goes on a charge plate and the other measures the potential inside the plates; points with the same potential difference are tracked by their x and y values, three more potential differences are chosen, and each equipotential line is plotted graphically."
+   },
+   {
+    "id": "FN-MPP-086",
+    "type": "multi",
+    "cat": "Practical 7A: Equipotential Lines",
+    "q": "Which are medical perspectives of mapping equipotential lines?",
+    "options": [
+     "Electric fields in body tissues",
+     "Electric field lines in defibrillation and electrotherapy",
+     "Designing medical electrodes",
+     "Planning radiation therapy doses for tumours",
+     "Measuring the thickness of surgical needles and thin membranes"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "The lab book lists electric fields in body tissues, the importance of electric field lines in defibrillation and electrotherapy, and the design of medical electrodes. Needle thickness belongs to the micrometer, and radiation therapy is not part of this practical."
+   },
+   {
+    "id": "FN-MPP-087",
+    "type": "mcq",
+    "cat": "Practical 7A: Equipotential Lines",
+    "q": "Which medical device, shown beside the equipotential lines setup, delivers a high-energy electric shock to the heart?",
+    "options": [
+     "A defibrillator",
+     "An electrocardiograph machine",
+     "A pulse oximeter on the finger",
+     "A spirometer with its recorder"
+    ],
+    "correct": 0,
+    "explain": "The defibrillator delivers a high-energy electric shock to the heart, which is why the shape of electric field lines between electrodes matters medically."
+   },
+   {
+    "id": "FN-MPP-088",
+    "type": "saq",
+    "cat": "Practical 7A: Equipotential Lines",
+    "q": "Name the unit of charge used in Coulomb's law.",
+    "answer": "Coulomb",
+    "accept": [
+     "C",
+     "Coulombs"
+    ],
+    "explain": "Charge is measured in coulombs, symbol C, the unit used for q₁ and q₂ in Coulomb's law."
+   },
+   {
+    "id": "FN-MPP-089",
+    "type": "saq",
+    "cat": "Practical 7A: Equipotential Lines",
+    "q": "In the equipotential lines experiment, which formula expresses Coulomb's law for the force between two charges?",
+    "answer": "F ∝ q₁q₂/r²",
+    "accept": [
+     "F α q₁q₂/r²",
+     "F ∝ q1q2/r^2",
+     "F α q1q2/r^2",
+     "F = kq₁q₂/r²",
+     "F = kq1q2/r^2"
+    ],
+    "explain": "Coulomb's law states that the force between two charges is proportional to the product of the charges and inversely proportional to the square of their separation, F ∝ q₁q₂/r², with charge in coulombs.",
+    "symbols": [
+     "∝",
+     "q₁",
+     "q₂",
+     "²",
+     "×"
+    ],
+    "ignoreSpaces": true,
+    "tags": [
+     "formula"
+    ]
+   },
+   {
+    "id": "FN-MPP-090",
+    "type": "saq",
+    "cat": "Practical 1: Vernier Caliper",
+    "q": "In the vernier caliper method, after the total reading TR = MSR + (VSR × L.C) is found, which correction is applied to it?",
+    "answer": "zero correction",
+    "accept": [
+     "the zero correction",
+     "zero error correction",
+     "zero error"
+    ],
+    "explain": "The zero error is found first by closing the jaws, and the zero correction is applied to every total reading before the volume and density are calculated."
+   },
+   {
+    "id": "FN-MPP-091",
+    "type": "saq",
+    "cat": "Practical 2: Micrometer",
+    "q": "In the micrometer method, what is recorded when the screw tip touches the stud and there is no zero error?",
+    "answer": "zero error nil",
+    "accept": [
+     "nil",
+     "zero error is nil"
+    ],
+    "explain": "When the screw tip meets the stud with no offset, the lab book records 'zero error nil'; otherwise the zero correction is applied to each total reading."
    }
   ]
  },
@@ -3101,26 +3140,26 @@
    "group": "p6"
   },
   {
-   "id": "p7b-q",
+   "id": "p7a-q",
    "title": "Questions",
    "cats": [
-    "Practical 7B: Absorption Coefficient"
+    "Practical 7A: Equipotential Lines"
    ],
    "excludeTags": [
     "formula"
    ],
-   "group": "p7b"
+   "group": "p7a"
   },
   {
-   "id": "p7b-f",
+   "id": "p7a-f",
    "title": "Formula answers (typed)",
    "cats": [
-    "Practical 7B: Absorption Coefficient"
+    "Practical 7A: Equipotential Lines"
    ],
    "onlyTags": [
     "formula"
    ],
-   "group": "p7b"
+   "group": "p7a"
   },
   {
    "id": "p8-q",
@@ -3369,21 +3408,6 @@
     {
      "title": "Tray, plates and voltmeter probe",
      "src": "practicals/equipotential-lines/index.html",
-     "view": "practical"
-    }
-   ]
-  },
-  {
-   "id": "p7b",
-   "num": "7B",
-   "title": "Absorption Coefficient",
-   "formulas": [
-    "prGamma"
-   ],
-   "devices": [
-    {
-     "title": "G.M. counter and lead absorbers",
-     "src": "practicals/gamma-absorption/index.html",
      "view": "practical"
     }
    ]

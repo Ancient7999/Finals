@@ -12,7 +12,6 @@ Finals opens a device as `practicals/<folder>/index.html?embed=<view-id>`, which
 | viscosity | Ancient7999/viscosity-lesson | 6b0cdd5 | practical |
 | oscilloscope | Ancient7999/oscilloscope-lesson | 1017e13 | practical |
 | equipotential-lines | Ancient7999/equipotential-lines-lesson | 4be833b | practical |
-| gamma-absorption | Ancient7999/gamma-absorption-lesson | e67dc5d | practical |
 | surface-tension-ohms-law | Ancient7999/surface-tension-ohms-law-lesson | 107369d | st-practical, ohm-practical |
 | resistors-series-parallel | Ancient7999/resistors-series-parallel-lesson | 323adf0 | ser-practical, par-practical |
 | boyles-law | Ancient7999/boyles-law-lesson | 1adc9a9 | boy-practical |

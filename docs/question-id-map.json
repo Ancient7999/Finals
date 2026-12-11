@@ -14423,10 +14423,6 @@
    "from": "PHYP0006",
    "file": "medphys-practical.json"
   },
-  "FN-MPP-007": {
-   "from": "PHYP0007",
-   "file": "medphys-practical.json"
-  },
   "FN-MPP-008": {
    "from": "PHYP0008",
    "file": "medphys-practical.json"
@@ -14473,10 +14469,6 @@
   },
   "FN-MPP-019": {
    "from": "PHYP0019",
-   "file": "medphys-practical.json"
-  },
-  "FN-MPP-020": {
-   "from": "PHYP0020",
    "file": "medphys-practical.json"
   },
   "FN-MPP-021": {
@@ -14595,10 +14587,6 @@
    "from": "PHYP0049",
    "file": "medphys-practical.json"
   },
-  "FN-MPP-050": {
-   "from": "PHYP0050",
-   "file": "medphys-practical.json"
-  },
   "FN-MPP-051": {
    "from": "PHYP0051",
    "file": "medphys-practical.json"
@@ -14617,10 +14605,6 @@
   },
   "FN-MPP-055": {
    "from": "PHYP0055",
-   "file": "medphys-practical.json"
-  },
-  "FN-MPP-056": {
-   "from": "PHYP0056",
    "file": "medphys-practical.json"
   },
   "FN-MPP-057": {
@@ -14693,10 +14677,6 @@
   },
   "FN-MPP-074": {
    "from": "PHYP0074",
-   "file": "medphys-practical.json"
-  },
-  "FN-MPP-075": {
-   "from": "PHYP0075",
    "file": "medphys-practical.json"
   },
   "FN-MPP-076": {
@@ -20237,6 +20217,38 @@
   "FN-IT13A-035": {
    "from": "MSA13035",
    "file": "ITHS Lecture 13 – Medical Student Assessment upload (MSA13xxx)"
+  },
+  "FN-MPP-084": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-085": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-086": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-087": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-088": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-089": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-090": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
+  },
+  "FN-MPP-091": {
+   "from": null,
+   "file": "new: Medical Physics Practical written from the lab workbook (7A Equipotential Lines and zero correction)"
   }
  },
  "merged": {
