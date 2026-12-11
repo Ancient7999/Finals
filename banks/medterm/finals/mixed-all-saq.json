@@ -2,7 +2,7 @@
  "id": "mixed-all-saq",
  "subject": "Medical Terminology",
  "subjectId": "medterm",
- "title": "Mixed Medical Terminology - All Lectures: Short Answers",
+ "title": "Mixed Medical Terminology - All Lectures: SAQs & MCQs",
  "formSize": 280,
  "forms": [
   "A"
@@ -10,36 +10,51 @@
  "bank": {
   "A": [
    {
-    "id": "FN-MTX917-005",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-001",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means death?",
-    "answer": "Necr/o",
-    "accept": [],
-    "explain": "Necr/o means death, as in necrosis."
+    "options": [
+     "Morph/o",
+     "Phob/o",
+     "Necr/o",
+     "Derm/o"
+    ],
+    "correct": 2,
+    "explain": "Necr/o means death, as in necrosis. Of the other choices, Phob/o means exaggerated fear or sensitivity, Morph/o means form and Derm/o means skin."
    },
    {
-    "id": "FN-MTX917-006",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-002",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means form?",
-    "answer": "Morph/o",
-    "accept": [],
-    "explain": "Morph/o means form, as in morphometry."
+    "options": [
+     "Angi/o",
+     "Morph/o",
+     "Crin/o",
+     "Dermat/o"
+    ],
+    "correct": 1,
+    "explain": "Morph/o means form, as in morphometry. Of the other choices, Angi/o means vessel, Dermat/o means skin and Crin/o means to secrete."
    },
    {
-    "id": "FN-MTX917-007",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-003",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means disease?",
-    "answer": "Path/o",
-    "accept": [],
-    "explain": "Path/o means disease, as in pathobiologist."
+    "options": [
+     "Path/o",
+     "Cyt/o",
+     "Phas/o",
+     "Morph/o"
+    ],
+    "correct": 0,
+    "explain": "Path/o means disease, as in pathobiologist. Of the other choices, Morph/o means form, Cyt/o means cell and Phas/o means speech."
    },
    {
     "id": "FN-MTX917-008",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means speech?",
     "answer": "Phas/o",
     "accept": [],
@@ -48,7 +63,7 @@
    {
     "id": "FN-MTX917-009",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means vessel.",
     "answers": [
      [
@@ -66,112 +81,138 @@
     "explain": "Angi/o, Vas/o, and Vascul/o all mean vessel, as in angiogram, vasospasm and vasculopathy."
    },
    {
-    "id": "FN-MTX917-010",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which combining form means lung only?",
-    "answer": "Pulmon/o",
-    "accept": [],
-    "explain": "Pulmon/o means lung. Pneum/o, like Pneumon/o, means air or lung, not lung only."
+    "id": "FN-MTXM-004",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which combining form means lung, without the extra sense of air?",
+    "options": [
+     "Spondyl/o",
+     "Pulmon/o",
+     "Scler/o",
+     "Angi/o"
+    ],
+    "correct": 1,
+    "explain": "Pulmon/o means lung, as in pulmonary, whereas Pneum/o and Pneumon/o mean air or lung. Of the other choices, Scler/o means hard, Angi/o means vessel and Spondyl/o means vertebra."
    },
    {
-    "id": "FN-MTX917-016",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-005",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means cell?",
-    "answer": "Cyt/o",
-    "accept": [],
-    "explain": "Cyt/o means cell, as in cytotoxic."
+    "options": [
+     "Dermat/o",
+     "Cyt/o",
+     "Necr/o",
+     "Cutane/o"
+    ],
+    "correct": 1,
+    "explain": "Cyt/o means cell, as in cytotoxic. Of the other choices, Dermat/o means skin, Necr/o means death and Cutane/o means skin."
    },
    {
-    "id": "FN-MTX917-017",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-006",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means to secrete?",
-    "answer": "Crin/o",
-    "accept": [],
-    "explain": "Crin/o means to secrete, as in endocrinology."
+    "options": [
+     "Cutane/o",
+     "Dermat/o",
+     "Cyt/o",
+     "Crin/o"
+    ],
+    "correct": 3,
+    "explain": "Crin/o means to secrete, as in endocrinology. Of the other choices, Dermat/o means skin, Cutane/o means skin and Cyt/o means cell."
    },
    {
     "id": "FN-MTX917-018",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which combining form means exaggerated fear or sensitivity?",
-    "answer": "Phob/o",
-    "accept": [],
-    "explain": "Phob/o means exaggerated fear or sensitivity, as in hydrophobia."
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Type every word part that means exaggerated fear or sensitivity.",
+    "explain": "The combining form Phob/o and the suffix -phobia both mean exaggerated fear or sensitivity, as in hydrophobia and emetophobia.",
+    "answers": [
+     [
+      "Phob/o"
+     ],
+     [
+      "-phobia"
+     ]
+    ],
+    "anyOrder": true,
+    "fieldLabel": "word part"
    },
    {
-    "id": "FN-MTX917-019",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-007",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means hard?",
-    "answer": "Scler/o",
-    "accept": [],
-    "explain": "Scler/o means hard, as in scleroderma."
-   },
-   {
-    "id": "FN-MTX917-020",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means skin.",
-    "answers": [
-     [
-      "Derm/o"
-     ],
-     [
-      "Dermat/o"
-     ],
-     [
-      "Cutane/o"
-     ]
+    "options": [
+     "Scler/o",
+     "Cutane/o",
+     "My/o",
+     "Angi/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Derm/o, Dermat/o, and Cutane/o all mean skin, as in dermatitis and subcutaneous."
+    "correct": 0,
+    "explain": "Scler/o means hard, as in scleroderma. Of the other choices, My/o means muscle, Angi/o means vessel and Cutane/o means skin."
    },
    {
-    "id": "FN-MTX917-021",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-008",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means skin?",
+    "options": [
+     "Derm/o, Dermat/o and Cutane/o",
+     "Spondyl/o and Vertebr/o",
+     "Hepat/o and Hepatic/o",
+     "My/o, Myos/o, Muscul/o and Ventricul/o"
+    ],
+    "correct": 0,
+    "explain": "Derm/o, Dermat/o, and Cutane/o all mean skin, as in dermatitis and subcutaneous. Of the other sets, Spondyl/o and Vertebr/o mean vertebra; Hepat/o and Hepatic/o mean liver; My/o, Myos/o, Muscul/o and Ventricul/o have different meanings (My/o: muscle, Myos/o: muscle, Muscul/o: muscle, Ventricul/o: ventricle)."
+   },
+   {
+    "id": "FN-MTXM-009",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means crushing?",
-    "answer": "-tripsy",
-    "accept": [],
-    "explain": "-tripsy means crushing, as in lithotripsy."
-   },
-   {
-    "id": "FN-MTX917-022",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which suffix means softening?",
-    "answer": "-malacia",
-    "accept": [],
-    "explain": "-malacia means softening, as in chondromalacia."
-   },
-   {
-    "id": "FN-MTX917-023",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "The three combining forms that mean muscle are __________, __________, and __________.",
-    "explain": "My/o, Myos/o, and Muscul/o all mean muscle, as in myoma, myositis and muscular.",
-    "answers": [
-     [
-      "My/o"
-     ],
-     [
-      "Myos/o"
-     ],
-     [
-      "Muscul/o"
-     ]
+    "options": [
+     "-emia",
+     "-malacia",
+     "-gen",
+     "-tripsy"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form"
+    "correct": 3,
+    "explain": "-tripsy means crushing, as in lithotripsy. Of the other choices, -emia means blood condition, -gen means origin or production and -malacia means softening."
+   },
+   {
+    "id": "FN-MTXM-010",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which suffix means softening?",
+    "options": [
+     "-centesis",
+     "-ptosis",
+     "-malacia",
+     "-cele"
+    ],
+    "correct": 2,
+    "explain": "-malacia means softening, as in chondromalacia. Of the other choices, -cele means pouching or hernia, -ptosis means downward displacement and -centesis means surgical puncture."
+   },
+   {
+    "id": "FN-MTXM-011",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means muscle?",
+    "options": [
+     "Tox/o and Toxic/o",
+     "My/o, Myos/o and Muscul/o",
+     "Nas/o and Rhin/o",
+     "Angi/o, Vas/o and Vascul/o"
+    ],
+    "correct": 1,
+    "explain": "My/o, Myos/o, and Muscul/o all mean muscle, as in myoma, myositis and muscular. Of the other sets, Nas/o and Rhin/o mean nose; Tox/o and Toxic/o mean poison; Angi/o, Vas/o and Vascul/o mean vessel."
    },
    {
     "id": "FN-MTX917-024",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means vertebra.",
     "answers": [
      [
@@ -188,158 +229,202 @@
    {
     "id": "FN-MTX917-025",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means neck?",
     "answer": "Cervic/o",
     "accept": [],
     "explain": "Cervic/o means neck, as in cervicobrachial."
    },
    {
-    "id": "FN-MTX917-026",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-012",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means kneecap?",
-    "answer": "Patell/o",
-    "accept": [],
-    "explain": "Patell/o means kneecap, the sesamoid bone in the quadriceps tendon."
+    "options": [
+     "Patell/o",
+     "Articul/o",
+     "Sphygm/o",
+     "My/o"
+    ],
+    "correct": 0,
+    "explain": "Patell/o means kneecap, the sesamoid bone in the quadriceps tendon. Of the other choices, My/o means muscle, Sphygm/o means pulse and Articul/o means joint."
    },
    {
-    "id": "FN-MTX917-027",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means joint.",
-    "answers": [
-     [
-      "Arthr/o"
-     ],
-     [
-      "Articul/o"
-     ]
+    "id": "FN-MTXM-013",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means joint?",
+    "options": [
+     "Angi/o, Vas/o and Vascul/o",
+     "Hepat/o and Hepatic/o",
+     "Arthr/o and Articul/o",
+     "My/o, Myos/o and Muscul/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Arthr/o and Articul/o both mean joint, as in arthrodynia and articular."
+    "correct": 2,
+    "explain": "Arthr/o and Articul/o both mean joint, as in arthrodynia and articular. Of the other sets, My/o, Myos/o and Muscul/o mean muscle; Angi/o, Vas/o and Vascul/o mean vessel; Hepat/o and Hepatic/o mean liver."
    },
    {
     "id": "FN-MTX917-028",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means surgical puncture?",
     "answer": "-centesis",
     "accept": [],
     "explain": "-centesis means surgical puncture, as in thoracocentesis."
    },
    {
-    "id": "FN-MTX917-029",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-014",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means downward displacement?",
-    "answer": "-ptosis",
-    "accept": [],
-    "explain": "-ptosis means downward displacement, as in gastroptosis."
+    "options": [
+     "-genesis",
+     "-ptosis",
+     "-cele",
+     "-itis"
+    ],
+    "correct": 1,
+    "explain": "-ptosis means downward displacement, as in gastroptosis. Of the other choices, -genesis means origin or production, -itis means inflammation and -cele means pouching or hernia."
    },
    {
-    "id": "FN-MTX917-030",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-015",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means artery?",
-    "answer": "Arteri/o",
-    "accept": [],
-    "explain": "Arteri/o means artery, as in arteriostenosis."
+    "options": [
+     "Atri/o",
+     "Arteri/o",
+     "Splen/o",
+     "Vertebr/o"
+    ],
+    "correct": 1,
+    "explain": "Arteri/o means artery, as in arteriostenosis. Of the other choices, Vertebr/o means vertebra, Splen/o means spleen and Atri/o means upper heart chamber."
    },
    {
-    "id": "FN-MTX917-031",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-016",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means upper heart chamber?",
-    "answer": "Atri/o",
-    "accept": [],
-    "explain": "Atri/o means atrium, the upper heart chamber, as in atrioventricular."
+    "options": [
+     "Splen/o",
+     "Immun/o",
+     "Patell/o",
+     "Atri/o"
+    ],
+    "correct": 3,
+    "explain": "Atri/o means atrium, the upper heart chamber, as in atrioventricular. Of the other choices, Splen/o means spleen, Immun/o means safe and Patell/o means kneecap."
    },
    {
-    "id": "FN-MTX917-032",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-017",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means pulse?",
-    "answer": "Sphygm/o",
-    "accept": [],
-    "explain": "Sphygm/o means pulse, as in sphygmomanometer."
+    "options": [
+     "Arteri/o",
+     "Pleur/o",
+     "Sphygm/o",
+     "Articul/o"
+    ],
+    "correct": 2,
+    "explain": "Sphygm/o means pulse, as in sphygmomanometer. Of the other choices, Pleur/o means pleura, Arteri/o means artery and Articul/o means joint."
    },
    {
-    "id": "FN-MTX917-033",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-018",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means spleen?",
-    "answer": "Splen/o",
-    "accept": [],
-    "explain": "Splen/o means spleen, as in splenomegaly."
+    "options": [
+     "Pleur/o",
+     "Splen/o",
+     "Nas/o",
+     "Sphygm/o"
+    ],
+    "correct": 1,
+    "explain": "Splen/o means spleen, as in splenomegaly. Of the other choices, Nas/o means nose, Pleur/o means pleura and Sphygm/o means pulse."
    },
    {
-    "id": "FN-MTX917-034",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-019",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means clear fluid?",
-    "answer": "Lymph/o",
-    "accept": [],
-    "explain": "Lymph/o means lymph, the clear fluid collected from tissues."
+    "options": [
+     "Arthr/o",
+     "Odont/o",
+     "Lymph/o",
+     "Arteri/o"
+    ],
+    "correct": 2,
+    "explain": "Lymph/o means lymph, the clear fluid collected from tissues. Of the other choices, Arthr/o means joint, Odont/o means tooth and Arteri/o means artery."
    },
    {
-    "id": "FN-MTX917-035",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-020",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means safe?",
-    "answer": "Immun/o",
-    "accept": [],
-    "explain": "Immun/o means safe, as in immunopharmacology."
+    "options": [
+     "Immun/o",
+     "Atri/o",
+     "Trache/o",
+     "Odont/o"
+    ],
+    "correct": 0,
+    "explain": "Immun/o means safe, as in immunopharmacology. Of the other choices, Atri/o means upper heart chamber, Trache/o means windpipe and Odont/o means tooth."
    },
    {
     "id": "FN-MTX917-036",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means diaphragm?",
     "answer": "Phren/o",
     "accept": [],
     "explain": "Phren/o means diaphragm, as in phrenoptosis."
    },
    {
-    "id": "FN-MTX917-037",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-021",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means pleura?",
-    "answer": "Pleur/o",
-    "accept": [],
-    "explain": "Pleur/o means pleura, the membrane around the lung, as in pleuritis."
-   },
-   {
-    "id": "FN-MTX917-038",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means nose.",
-    "answers": [
-     [
-      "Nas/o"
-     ],
-     [
-      "Rhin/o"
-     ]
+    "options": [
+     "Trache/o",
+     "Lymph/o",
+     "Pleur/o",
+     "Splen/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Nas/o and Rhin/o both mean nose, as in nasal and rhinodynia."
+    "correct": 2,
+    "explain": "Pleur/o means pleura, the membrane around the lung, as in pleuritis. Of the other choices, Splen/o means spleen, Lymph/o means clear fluid and Trache/o means windpipe."
    },
    {
-    "id": "FN-MTX917-039",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-022",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means nose?",
+    "options": [
+     "Arthr/o and Articul/o",
+     "My/o, Myos/o and Muscul/o",
+     "Nas/o and Rhin/o",
+     "Angi/o, Vas/o and Vascul/o"
+    ],
+    "correct": 2,
+    "explain": "Nas/o and Rhin/o both mean nose, as in nasal and rhinodynia. Of the other sets, Angi/o, Vas/o and Vascul/o mean vessel; Arthr/o and Articul/o mean joint; My/o, Myos/o and Muscul/o mean muscle."
+   },
+   {
+    "id": "FN-MTXM-023",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means windpipe?",
-    "answer": "Trache/o",
-    "accept": [],
-    "explain": "Trache/o means trachea, the windpipe from the larynx to the carina."
+    "options": [
+     "Rhin/o",
+     "Hepatic/o",
+     "Trache/o",
+     "Odont/o"
+    ],
+    "correct": 2,
+    "explain": "Trache/o means trachea, the windpipe from the larynx to the carina. Of the other choices, Odont/o means tooth, Rhin/o means nose and Hepatic/o means liver."
    },
    {
     "id": "FN-MTX917-040",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means tooth.",
     "answers": [
      [
@@ -359,25 +444,30 @@
    {
     "id": "FN-MTX917-049",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means small intestine?",
     "answer": "Enter/o",
     "accept": [],
     "explain": "Enter/o means small intestine, as in enterocele."
    },
    {
-    "id": "FN-MTX917-050",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-024",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means esophagus?",
-    "answer": "Esophag/o",
-    "accept": [],
-    "explain": "Esophag/o means esophagus, as in esophagoscopy."
+    "options": [
+     "Esophag/o",
+     "Thoracic/o",
+     "Carcin/o",
+     "Trache/o"
+    ],
+    "correct": 0,
+    "explain": "Esophag/o means esophagus, as in esophagoscopy. Of the other choices, Carcin/o means cancer, Trache/o means windpipe and Thoracic/o means chest."
    },
    {
     "id": "FN-MTX917-051",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means stomach?",
     "answer": "Gastr/o",
     "accept": [],
@@ -386,7 +476,7 @@
    {
     "id": "FN-MTX917-052",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means liver.",
     "answers": [
      [
@@ -403,7 +493,7 @@
    {
     "id": "FN-MTX917-053",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means cancer?",
     "answer": "Carcin/o",
     "accept": [],
@@ -412,34 +502,44 @@
    {
     "id": "FN-MTX917-054",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means sensation?",
     "answer": "Esthesi/o",
     "accept": [],
     "explain": "Esthesi/o means sensation, as in anesthesia."
    },
    {
-    "id": "FN-MTX917-055",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-025",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means fiber?",
-    "answer": "Fibr/o",
-    "accept": [],
-    "explain": "Fibr/o means fiber, as in fibroadenoma."
+    "options": [
+     "Orth/o",
+     "Carcin/o",
+     "Hepat/o",
+     "Fibr/o"
+    ],
+    "correct": 3,
+    "explain": "Fibr/o means fiber, as in fibroadenoma. Of the other choices, Carcin/o means cancer, Hepat/o means liver and Orth/o means straight, normal, or correct."
    },
    {
-    "id": "FN-MTX917-056",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-026",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means origin or production?",
-    "answer": "Gen/o",
-    "accept": [],
-    "explain": "Gen/o means origin or production, as in genogram."
+    "options": [
+     "Orth/o",
+     "Gen/o",
+     "Hepat/o",
+     "Hepatic/o"
+    ],
+    "correct": 1,
+    "explain": "Gen/o means origin or production, as in genogram. Of the other choices, Hepat/o means liver, Hepatic/o means liver and Orth/o means straight, normal, or correct."
    },
    {
     "id": "FN-MTX917-057",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means woman?",
     "answer": "Gynec/o",
     "accept": [],
@@ -448,344 +548,435 @@
    {
     "id": "FN-MTX917-058",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means stone?",
     "answer": "Lith/o",
     "accept": [],
     "explain": "Lith/o means stone, as in lithotripsy."
    },
    {
-    "id": "FN-MTX917-059",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-027",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means tumor or mass?",
-    "answer": "Onc/o",
-    "accept": [],
-    "explain": "Onc/o means tumor or mass, as in oncology."
+    "options": [
+     "Toxic/o",
+     "Lith/o",
+     "Son/o",
+     "Onc/o"
+    ],
+    "correct": 3,
+    "explain": "Onc/o means tumor or mass, as in oncology. Of the other choices, Toxic/o means poison, Lith/o means stone and Son/o means sound."
    },
    {
-    "id": "FN-MTX917-060",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-028",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means straight, normal, or correct?",
-    "answer": "Orth/o",
-    "accept": [],
-    "explain": "Orth/o means straight, normal, or correct, as in orthopedist."
+    "options": [
+     "Phag/o",
+     "Lith/o",
+     "Orth/o",
+     "Gynec/o"
+    ],
+    "correct": 2,
+    "explain": "Orth/o means straight, normal, or correct, as in orthopedist. Of the other choices, Phag/o means eat or swallow, Lith/o means stone and Gynec/o means woman."
    },
    {
-    "id": "FN-MTX917-061",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-029",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means child or foot?",
-    "answer": "Ped/o",
-    "accept": [],
-    "explain": "Ped/o means child or foot, as in bipedal."
+    "options": [
+     "Son/o",
+     "Ped/o",
+     "Cost/o",
+     "Fibr/o"
+    ],
+    "correct": 1,
+    "explain": "Ped/o means child or foot, as in bipedal. Of the other choices, Fibr/o means fiber, Cost/o means rib and Son/o means sound."
    },
    {
     "id": "FN-MTX917-062",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means eat or swallow?",
     "answer": "Phag/o",
     "accept": [],
     "explain": "Phag/o means eat or swallow, as in phagophobia."
    },
    {
-    "id": "FN-MTX917-063",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means poison.",
-    "answers": [
-     [
-      "Tox/o"
-     ],
-     [
-      "Toxic/o"
-     ]
+    "id": "FN-MTXM-030",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means poison?",
+    "options": [
+     "Pelv/i and Pelv/o",
+     "Hepat/o and Hepatic/o",
+     "Tox/o and Toxic/o",
+     "Thorac/o, Thoracic/o, Pector/o and Steth/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Tox/o and Toxic/o both mean poison, as in toxicoderma."
+    "correct": 2,
+    "explain": "Tox/o and Toxic/o both mean poison, as in toxicoderma. Of the other sets, Hepat/o and Hepatic/o mean liver; Pelv/i and Pelv/o mean hip bone or pelvic cavity; Thorac/o, Thoracic/o, Pector/o and Steth/o mean chest."
    },
    {
-    "id": "FN-MTX917-065",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-031",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means narrow?",
-    "answer": "Sten/o",
-    "accept": [],
-    "explain": "Sten/o means narrow, as in stenosis."
+    "options": [
+     "Toxic/o",
+     "Lith/o",
+     "Orth/o",
+     "Sten/o"
+    ],
+    "correct": 3,
+    "explain": "Sten/o means narrow, as in stenosis. Of the other choices, Orth/o means straight, normal, or correct, Lith/o means stone and Toxic/o means poison."
    },
    {
-    "id": "FN-MTX917-066",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-032",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means sound?",
-    "answer": "Son/o",
-    "accept": [],
-    "explain": "Son/o means sound, as in sonographer."
+    "options": [
+     "Femor/o",
+     "Toxic/o",
+     "Onc/o",
+     "Son/o"
+    ],
+    "correct": 3,
+    "explain": "Son/o means sound, as in sonographer. Of the other choices, Onc/o means tumor or mass, Femor/o means femur and Toxic/o means poison."
    },
    {
-    "id": "FN-MTX917-068",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-033",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means arm?",
-    "answer": "Brachi/o",
-    "accept": [],
-    "explain": "Brachi/o means arm, as in brachioplasty."
+    "options": [
+     "Brachi/o",
+     "Esthesi/o",
+     "Dactyl/o",
+     "Crani/o"
+    ],
+    "correct": 0,
+    "explain": "Brachi/o means arm, as in brachioplasty. Of the other choices, Dactyl/o means digit, Crani/o means skull and Esthesi/o means sensation."
    },
    {
-    "id": "FN-MTX917-069",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-034",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means cartilage?",
-    "answer": "Chondr/o",
-    "accept": [],
-    "explain": "Chondr/o means cartilage, as in chondromalacia."
+    "options": [
+     "Toxic/o",
+     "Dactyl/o",
+     "Chondr/o",
+     "Esthesi/o"
+    ],
+    "correct": 2,
+    "explain": "Chondr/o means cartilage, as in chondromalacia. Of the other choices, Dactyl/o means digit, Toxic/o means poison and Esthesi/o means sensation."
    },
    {
-    "id": "FN-MTX917-070",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-035",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means rib?",
-    "answer": "Cost/o",
-    "accept": [],
-    "explain": "Cost/o means rib, as in intercostal."
+    "options": [
+     "Fasci/o",
+     "Crani/o",
+     "Chondr/o",
+     "Cost/o"
+    ],
+    "correct": 3,
+    "explain": "Cost/o means rib, as in intercostal. Of the other choices, Fasci/o means fascia, Chondr/o means cartilage and Crani/o means skull."
    },
    {
     "id": "FN-MTX917-071",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means skull?",
     "answer": "Crani/o",
     "accept": [],
     "explain": "Crani/o means skull, as in craniotomy."
    },
    {
-    "id": "FN-MTX917-072",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-036",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means digit?",
-    "answer": "Dactyl/o",
-    "accept": [],
-    "explain": "Dactyl/o means digit, as in dactylitis."
+    "options": [
+     "Dactyl/o",
+     "Chondr/o",
+     "Thoracic/o",
+     "Pelv/i"
+    ],
+    "correct": 0,
+    "explain": "Dactyl/o means digit, as in dactylitis. Of the other choices, Chondr/o means cartilage, Pelv/i means hip bone or pelvic cavity and Thoracic/o means chest."
    },
    {
-    "id": "FN-MTX917-073",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-037",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means fascia?",
-    "answer": "Fasci/o",
-    "accept": [],
-    "explain": "Fasci/o means fascia, a band of connective tissue."
+    "options": [
+     "Chondr/o",
+     "Sarc/o",
+     "Femor/o",
+     "Fasci/o"
+    ],
+    "correct": 3,
+    "explain": "Fasci/o means fascia, a band of connective tissue. Of the other choices, Femor/o means femur, Sarc/o means flesh and Chondr/o means cartilage."
    },
    {
-    "id": "FN-MTX917-074",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-038",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means femur?",
-    "answer": "Femor/o",
-    "accept": [],
-    "explain": "Femor/o means femur, as in femoral."
+    "options": [
+     "Pelv/o",
+     "Brachi/o",
+     "Femor/o",
+     "Oste/o"
+    ],
+    "correct": 2,
+    "explain": "Femor/o means femur, as in femoral. Of the other choices, Brachi/o means arm, Oste/o means bone and Pelv/o means hip bone or pelvic cavity."
    },
    {
-    "id": "FN-MTX917-075",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-039",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means loin?",
-    "answer": "Lumb/o",
-    "accept": [],
-    "explain": "Lumb/o means loin or lower back, as in lumbar."
+    "options": [
+     "Dactyl/o",
+     "Brachi/o",
+     "Lumb/o",
+     "Oste/o"
+    ],
+    "correct": 2,
+    "explain": "Lumb/o means loin or lower back, as in lumbar. Of the other choices, Oste/o means bone, Brachi/o means arm and Dactyl/o means digit."
    },
    {
-    "id": "FN-MTX917-076",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-040",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means bone?",
-    "answer": "Oste/o",
-    "accept": [],
-    "explain": "Oste/o means bone, as in osteoarthrotomy."
+    "options": [
+     "Oste/o",
+     "Lumb/o",
+     "Crani/o",
+     "Chondr/o"
+    ],
+    "correct": 0,
+    "explain": "Oste/o means bone, as in osteoarthrotomy. Of the other choices, Lumb/o means loin, Crani/o means skull and Chondr/o means cartilage."
    },
    {
     "id": "FN-MTX917-077",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means bone marrow or spinal cord?",
     "answer": "Myel/o",
     "accept": [],
     "explain": "Myel/o means bone marrow or spinal cord, as in myeloma."
    },
    {
-    "id": "FN-MTX917-080",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-041",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means flesh?",
-    "answer": "Sarc/o",
-    "accept": [],
-    "explain": "Sarc/o means flesh, as in sarcoma."
-   },
-   {
-    "id": "FN-MTX917-081",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means hip bone or pelvic cavity.",
-    "answers": [
-     [
-      "Pelv/i"
-     ],
-     [
-      "Pelv/o"
-     ]
+    "options": [
+     "Oste/o",
+     "Radi/o",
+     "Dactyl/o",
+     "Sarc/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Pelv/i and Pelv/o both mean hip bone or pelvic cavity."
+    "correct": 3,
+    "explain": "Sarc/o means flesh, as in sarcoma. Of the other choices, Radi/o means radius, Dactyl/o means digit and Oste/o means bone."
    },
    {
-    "id": "FN-MTX917-083",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-042",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means hip bone or pelvic cavity?",
+    "options": [
+     "Pelv/i and Pelv/o",
+     "Thorac/o, Thoracic/o, Pector/o and Steth/o",
+     "Chrom/o and Chromat/o",
+     "Ten/o, Tend/o and Tendin/o"
+    ],
+    "correct": 0,
+    "explain": "Pelv/i and Pelv/o both mean hip bone or pelvic cavity. Of the other sets, Chrom/o and Chromat/o mean color; Thorac/o, Thoracic/o, Pector/o and Steth/o mean chest; Ten/o, Tend/o and Tendin/o mean tendon."
+   },
+   {
+    "id": "FN-MTXM-043",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means radius?",
-    "answer": "Radi/o",
-    "accept": [],
-    "explain": "Radi/o means radius, the forearm bone on the thumb side."
+    "options": [
+     "Thorac/o",
+     "Pector/o",
+     "Radi/o",
+     "Sarc/o"
+    ],
+    "correct": 2,
+    "explain": "Radi/o means radius, the forearm bone on the thumb side. Of the other choices, Thorac/o means chest, Sarc/o means flesh and Pector/o means chest."
    },
    {
-    "id": "FN-MTX917-084",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-044",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means ulna?",
-    "answer": "Uln/o",
-    "accept": [],
-    "explain": "Uln/o means ulna, the inner forearm bone."
+    "options": [
+     "Uln/o",
+     "Radi/o",
+     "Thoracic/o",
+     "Sarc/o"
+    ],
+    "correct": 0,
+    "explain": "Uln/o means ulna, the inner forearm bone. Of the other choices, Thoracic/o means chest, Sarc/o means flesh and Radi/o means radius."
    },
    {
-    "id": "FN-MTX917-086",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-045",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means sternum?",
-    "answer": "Stern/o",
-    "accept": [],
-    "explain": "Stern/o means sternum, as in sternocostal."
-   },
-   {
-    "id": "FN-MTX917-087",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means tendon.",
-    "answers": [
-     [
-      "Ten/o"
-     ],
-     [
-      "Tend/o"
-     ],
-     [
-      "Tendin/o"
-     ]
+    "options": [
+     "Stern/o",
+     "Pelv/i",
+     "Tendin/o",
+     "Ten/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Ten/o, Tend/o, and Tendin/o all mean tendon, as in tenotomy and tendinitis."
+    "correct": 0,
+    "explain": "Stern/o means sternum, as in sternocostal. Of the other choices, Pelv/i means hip bone or pelvic cavity, Ten/o means tendon and Tendin/o means tendon."
    },
    {
-    "id": "FN-MTX917-090",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means chest.",
-    "answers": [
-     [
-      "Thorac/o"
-     ],
-     [
-      "Thoracic/o"
-     ],
-     [
-      "Pector/o"
-     ],
-     [
-      "Steth/o"
-     ]
+    "id": "FN-MTXM-046",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means tendon?",
+    "options": [
+     "Thorac/o, Thoracic/o, Pector/o and Steth/o",
+     "Ten/o, Tend/o and Tendin/o",
+     "Chrom/o and Chromat/o",
+     "Bronch/o and Bronchi/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Thorac/o, Thoracic/o, Pector/o, and Steth/o all mean chest, as in thoracotomy, pectoral and stethoscope."
+    "correct": 1,
+    "explain": "Ten/o, Tend/o, and Tendin/o all mean tendon, as in tenotomy and tendinitis. Of the other sets, Bronch/o and Bronchi/o mean bronchus; Thorac/o, Thoracic/o, Pector/o and Steth/o mean chest; Chrom/o and Chromat/o mean color."
    },
    {
-    "id": "FN-MTX917-096",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-047",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means chest?",
+    "options": [
+     "Hem/o and Hemat/o",
+     "Bronch/o, Bronchi/o, Ventricul/o and Bronchiol/o",
+     "Thorac/o, Thoracic/o, Pector/o and Steth/o",
+     "Capn/o and Carb/o"
+    ],
+    "correct": 2,
+    "explain": "Thorac/o, Thoracic/o, Pector/o, and Steth/o all mean chest, as in thoracotomy, pectoral and stethoscope. Of the other sets, Bronch/o, Bronchi/o, Ventricul/o and Bronchiol/o have different meanings (Bronch/o: bronchus, Bronchi/o: bronchus, Ventricul/o: ventricle, Bronchiol/o: bronchiole); Hem/o and Hemat/o mean blood; Capn/o and Carb/o mean carbon dioxide."
+   },
+   {
+    "id": "FN-MTXM-048",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means aorta?",
-    "answer": "Aort/o",
-    "accept": [],
-    "explain": "Aort/o means aorta, as in aortalgia."
-   },
-   {
-    "id": "FN-MTX917-097",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which combining form means fatty or lipid paste?",
-    "answer": "Ather/o",
-    "accept": [],
-    "explain": "Ather/o means fatty or lipid paste, the plaque in atherosclerosis and atherectomy, while Lip/o and Lipid/o mean fat in general."
-   },
-   {
-    "id": "FN-MTX917-098",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which combining form means heart?",
-    "answer": "Cardi/o",
-    "accept": [],
-    "explain": "Cardi/o means heart, as in cardioangiology."
-   },
-   {
-    "id": "FN-MTX917-099",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which combining form means circle or crown?",
-    "answer": "Coron/o",
-    "accept": [],
-    "explain": "Coron/o means circle or crown, as in coronary artery."
-   },
-   {
-    "id": "FN-MTX917-100",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which combining form means clot?",
-    "answer": "Thromb/o",
-    "accept": [],
-    "explain": "Thromb/o means clot, as in thrombosis."
-   },
-   {
-    "id": "FN-MTX917-101",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means vein.",
-    "answers": [
-     [
-      "Ven/o"
-     ],
-     [
-      "Phleb/o"
-     ]
+    "options": [
+     "Aort/o",
+     "Ten/o",
+     "Steth/o",
+     "Coron/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Ven/o and Phleb/o both mean vein, as in venosclerosis and phlebitis."
+    "correct": 0,
+    "explain": "Aort/o means aorta, as in aortalgia. Of the other choices, Coron/o means circle or crown, Steth/o means chest and Ten/o means tendon."
    },
    {
-    "id": "FN-MTX917-103",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-049",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which combining form means fatty or lipid paste?",
+    "options": [
+     "Pector/o",
+     "Tendin/o",
+     "Thoracic/o",
+     "Ather/o"
+    ],
+    "correct": 3,
+    "explain": "Ather/o means fatty or lipid paste, the plaque in atherosclerosis and atherectomy, while Lip/o and Lipid/o mean fat in general. Of the other choices, Pector/o means chest, Tendin/o means tendon and Thoracic/o means chest."
+   },
+   {
+    "id": "FN-MTXM-050",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which combining form means heart?",
+    "options": [
+     "Aort/o",
+     "Pector/o",
+     "Ather/o",
+     "Cardi/o"
+    ],
+    "correct": 3,
+    "explain": "Cardi/o means heart, as in cardioangiology. Of the other choices, Aort/o means aorta, Ather/o means fatty or lipid paste and Pector/o means chest."
+   },
+   {
+    "id": "FN-MTXM-051",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which combining form means circle or crown?",
+    "options": [
+     "Coron/o",
+     "Pector/o",
+     "Ten/o",
+     "Thromb/o"
+    ],
+    "correct": 0,
+    "explain": "Coron/o means circle or crown, as in coronary artery. Of the other choices, Ten/o means tendon, Thromb/o means clot and Pector/o means chest."
+   },
+   {
+    "id": "FN-MTXM-052",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which combining form means clot?",
+    "options": [
+     "Thromb/o",
+     "Chrom/o",
+     "Hem/o",
+     "Ventricul/o"
+    ],
+    "correct": 0,
+    "explain": "Thromb/o means clot, as in thrombosis. Of the other choices, Hem/o means blood, Chrom/o means color and Ventricul/o means ventricle."
+   },
+   {
+    "id": "FN-MTXM-053",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means vein?",
+    "options": [
+     "Bronch/o and Bronchi/o",
+     "Thym/o and Thym/i",
+     "Pelv/i and Pelv/o",
+     "Ven/o and Phleb/o"
+    ],
+    "correct": 3,
+    "explain": "Ven/o and Phleb/o both mean vein, as in venosclerosis and phlebitis. Of the other sets, Bronch/o and Bronchi/o mean bronchus; Thym/o and Thym/i mean thymus; Pelv/i and Pelv/o mean hip bone or pelvic cavity."
+   },
+   {
+    "id": "FN-MTXM-054",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means swollen or twisted vein?",
-    "answer": "Varic/o",
-    "accept": [],
-    "explain": "Varic/o means swollen or twisted vein, as in varicose veins."
+    "options": [
+     "Thym/o",
+     "Varic/o",
+     "Bronchi/o",
+     "Bronch/o"
+    ],
+    "correct": 1,
+    "explain": "Varic/o means swollen or twisted vein, as in varicose veins. Of the other choices, Bronchi/o means bronchus, Bronch/o means bronchus and Thym/o means mind or thymus."
    },
    {
     "id": "FN-MTX917-104",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means ventricle?",
     "answer": "Ventricul/o",
     "accept": [],
@@ -794,7 +985,7 @@
    {
     "id": "FN-MTX917-105",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means color.",
     "answers": [
      [
@@ -809,26 +1000,23 @@
     "explain": "Chrom/o and Chromat/o both mean color, as in hemochromatosis."
    },
    {
-    "id": "FN-MTX917-107",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means blood.",
-    "answers": [
-     [
-      "Hem/o"
-     ],
-     [
-      "Hemat/o"
-     ]
+    "id": "FN-MTXM-055",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means blood?",
+    "options": [
+     "Ven/o and Phleb/o",
+     "Ox/o and Ox/i",
+     "Hem/o and Hemat/o",
+     "Chrom/o and Chromat/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Hem/o and Hemat/o both mean blood, as in hemorrhage and hematoma."
+    "correct": 2,
+    "explain": "Hem/o and Hemat/o both mean blood, as in hemorrhage and hematoma. Of the other sets, Ven/o and Phleb/o mean vein; Chrom/o and Chromat/o mean color; Ox/o and Ox/i mean oxygen."
    },
    {
     "id": "FN-MTX917-109",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means thymus.",
     "answers": [
      [
@@ -843,70 +1031,79 @@
     "explain": "Thym/o and Thym/i both mean thymus."
    },
    {
-    "id": "FN-MTX917-111",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-056",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means alveolus?",
-    "answer": "Alveol/o",
-    "accept": [],
-    "explain": "Alveol/o means alveolus, an air sac, as in alveolar."
-   },
-   {
-    "id": "FN-MTX917-112",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means bronchus.",
-    "answers": [
-     [
-      "Bronch/o"
-     ],
-     [
-      "Bronchi/o"
-     ]
+    "options": [
+     "Bronch/o",
+     "Capn/o",
+     "Chromat/o",
+     "Alveol/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Bronch/o and Bronchi/o both mean bronchus."
+    "correct": 3,
+    "explain": "Alveol/o means alveolus, an air sac, as in alveolar. Of the other choices, Chromat/o means color, Capn/o means carbon dioxide and Bronch/o means bronchus."
    },
    {
-    "id": "FN-MTX917-114",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-057",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means bronchus?",
+    "options": [
+     "Bronch/o and Bronchi/o",
+     "Hem/o and Hemat/o",
+     "Ven/o and Phleb/o",
+     "Chrom/o, Chromat/o and Ventricul/o"
+    ],
+    "correct": 0,
+    "explain": "Bronch/o and Bronchi/o both mean bronchus. Of the other sets, Chrom/o, Chromat/o and Ventricul/o have different meanings (Chrom/o: color, Chromat/o: color, Ventricul/o: ventricle); Ven/o and Phleb/o mean vein; Hem/o and Hemat/o mean blood."
+   },
+   {
+    "id": "FN-MTXM-058",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means bronchiole?",
-    "answer": "Bronchiol/o",
-    "accept": [],
-    "explain": "Bronchiol/o means bronchiole, as in bronchiolectasis."
-   },
-   {
-    "id": "FN-MTX917-115",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means carbon dioxide.",
-    "answers": [
-     [
-      "Capn/o"
-     ],
-     [
-      "Carb/o"
-     ]
+    "options": [
+     "Bronch/o or Bronchi/o",
+     "Bronchiol/o",
+     "Alveol/o",
+     "Trache/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Capn/o and Carb/o both mean carbon dioxide."
+    "correct": 1,
+    "explain": "Bronchiol/o means bronchiole, the small airway that branches from a bronchus, as in bronchiolitis. Of the other choices, Bronch/o and Bronchi/o mean bronchus, Alveol/o means alveolus and Trache/o means windpipe."
    },
    {
-    "id": "FN-MTX917-117",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-059",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means carbon dioxide?",
+    "options": [
+     "Capn/o and Carb/o",
+     "Hem/o and Hemat/o",
+     "Ven/o, Phleb/o and Ventricul/o",
+     "Ox/o and Ox/i"
+    ],
+    "correct": 0,
+    "explain": "Capn/o and Carb/o both mean carbon dioxide. Of the other sets, Hem/o and Hemat/o mean blood; Ox/o and Ox/i mean oxygen; Ven/o, Phleb/o and Ventricul/o have different meanings (Ven/o: vein, Phleb/o: vein, Ventricul/o: ventricle)."
+   },
+   {
+    "id": "FN-MTXM-060",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means larynx?",
-    "answer": "Laryng/o",
-    "accept": [],
-    "explain": "Laryng/o means larynx, or voice box, as in laryngomalacia."
+    "options": [
+     "Bronch/o",
+     "Ox/i",
+     "Laryng/o",
+     "Bronchiol/o"
+    ],
+    "correct": 2,
+    "explain": "Laryng/o means larynx, or voice box, as in laryngomalacia. Of the other choices, Bronchiol/o means bronchiole, Ox/i means oxygen and Bronch/o means bronchus."
    },
    {
     "id": "FN-MTX917-119",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means mouth.",
     "answers": [
      [
@@ -921,197 +1118,251 @@
     "explain": "Or/o and Stomat/o both mean mouth, as in oral and stomatorrhagia."
    },
    {
-    "id": "FN-MTX917-120",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-061",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means lobe?",
-    "answer": "Lob/o",
-    "accept": [],
-    "explain": "Lob/o means lobe, a portion, as in lobectomy."
-   },
-   {
-    "id": "FN-MTX917-121",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every combining form that means oxygen.",
-    "answers": [
-     [
-      "Ox/o"
-     ],
-     [
-      "Ox/i"
-     ]
+    "options": [
+     "Pneumon/o",
+     "Capn/o",
+     "Bronchi/o",
+     "Lob/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Ox/o and Ox/i both mean oxygen."
+    "correct": 3,
+    "explain": "Lob/o means lobe, a portion, as in lobectomy. Of the other choices, Bronchi/o means bronchus, Pneumon/o means air or lung and Capn/o means carbon dioxide."
    },
    {
-    "id": "FN-MTX917-123",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "The two combining forms that mean air or lung are __________ and __________.",
-    "explain": "Pneum/o and Pneumon/o both mean air or lung, as in pneumothorax and pneumonectomy; Pulmon/o means lung only.",
-    "answers": [
-     [
-      "Pneum/o"
-     ],
-     [
-      "Pneumon/o"
-     ]
+    "id": "FN-MTXM-062",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means oxygen?",
+    "options": [
+     "Ven/o and Phleb/o",
+     "Ox/o and Ox/i",
+     "Thym/o and Thym/i",
+     "Pneum/o and Pneumon/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form"
+    "correct": 1,
+    "explain": "Ox/o and Ox/i both mean oxygen. Of the other sets, Ven/o and Phleb/o mean vein; Thym/o and Thym/i mean thymus; Pneum/o and Pneumon/o mean air or lung."
    },
    {
-    "id": "FN-MTX917-125",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-063",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every combining form that means air or lung?",
+    "options": [
+     "Thym/o and Thym/i",
+     "Pneum/o and Pneumon/o",
+     "Or/o and Stomat/o",
+     "Capn/o, Carb/o and Ventricul/o"
+    ],
+    "correct": 1,
+    "explain": "Pneum/o and Pneumon/o both mean air or lung, as in pneumothorax and pneumonectomy, whereas Pulmon/o means lung. Of the other sets, Thym/o and Thym/i mean thymus; Capn/o, Carb/o and Ventricul/o have different meanings (Capn/o: carbon dioxide, Carb/o: carbon dioxide, Ventricul/o: ventricle); Or/o and Stomat/o mean mouth."
+   },
+   {
+    "id": "FN-MTXM-064",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means tonsil?",
-    "answer": "Tonsill/o",
-    "accept": [],
-    "explain": "Tonsill/o means tonsil, as in tonsillopathy."
+    "options": [
+     "Capn/o",
+     "Bronchiol/o",
+     "Laryng/o",
+     "Tonsill/o"
+    ],
+    "correct": 3,
+    "explain": "Tonsill/o means tonsil, as in tonsillopathy. Of the other choices, Capn/o means carbon dioxide, Laryng/o means larynx and Bronchiol/o means bronchiole."
    },
    {
-    "id": "FN-MTX917-126",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-065",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means breathing?",
-    "answer": "Spir/o",
-    "accept": [],
-    "explain": "Spir/o means breathing, as in spirometry."
+    "options": [
+     "Sinus/o",
+     "Spir/o",
+     "Ox/o",
+     "Ox/i"
+    ],
+    "correct": 1,
+    "explain": "Spir/o means breathing, as in spirometry. Of the other choices, Ox/o means oxygen, Ox/i means oxygen and Sinus/o means sinus."
    },
    {
-    "id": "FN-MTX917-127",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-066",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means sinus?",
-    "answer": "Sinus/o",
-    "accept": [],
-    "explain": "Sinus/o means sinus, a cavity, as in aerosinusitis."
+    "options": [
+     "Pharyng/o",
+     "Sinus/o",
+     "Pneum/o",
+     "Lob/o"
+    ],
+    "correct": 1,
+    "explain": "Sinus/o means sinus, a cavity, as in aerosinusitis. Of the other choices, Pneum/o means air or lung, Lob/o means lobe and Pharyng/o means pharynx."
    },
    {
     "id": "FN-MTX917-128",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means pharynx?",
     "answer": "Pharyng/o",
     "accept": [],
     "explain": "Pharyng/o means pharynx, or throat, as in pharyngorhinoscopy."
    },
    {
-    "id": "FN-MTX917-129",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-067",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means palate?",
-    "answer": "Palat/o",
-    "accept": [],
-    "explain": "Palat/o means palate, as in palatal."
+    "options": [
+     "Ton/o",
+     "Palat/o",
+     "Pharyng/o",
+     "Ox/i"
+    ],
+    "correct": 1,
+    "explain": "Palat/o means palate, as in palatal. Of the other choices, Ton/o means tone or tension, Ox/i means oxygen and Pharyng/o means pharynx."
    },
    {
-    "id": "FN-MTX917-130",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-068",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means uvula?",
-    "answer": "Uvul/o",
-    "accept": [],
-    "explain": "Uvul/o means uvula, as in uvulectomy."
+    "options": [
+     "Sinus/o",
+     "Spir/o",
+     "Uvul/o",
+     "Or/o"
+    ],
+    "correct": 2,
+    "explain": "Uvul/o means uvula, as in uvulectomy. Of the other choices, Spir/o means breathing, Sinus/o means sinus and Or/o means mouth."
    },
    {
     "id": "FN-MTX917-131",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means tone or tension?",
     "answer": "Ton/o",
     "accept": [],
     "explain": "Ton/o means tone or tension, as in dystonia."
    },
    {
-    "id": "FN-MTXA-001",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-069",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the circulation of blood between the heart and its muscle tissue called?",
-    "answer": "Coronary circulation",
-    "explain": "Coronary circulation is blood flow between the heart and its own muscular wall, through the right and left coronary arteries. Systemic circulation serves the body tissues, and pulmonary circulation serves the lungs."
-   },
-   {
-    "id": "FN-MTXA-002",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "The term phlebotomist comes from the combining form __________________ meaning _________________.",
-    "answers": [
-     [
-      "Phleb/o"
-     ],
-     [
-      "Vein",
-      "Veins"
-     ]
+    "options": [
+     "Portal venous circulation",
+     "Pulmonary circulation",
+     "Systemic circulation",
+     "Coronary circulation"
     ],
-    "explain": "Phlebotomist is built from phleb/o, which means vein, plus tom/o (to cut) and -ist (one who specializes). Ven/o is the other combining form for vein. Artery is arteri/o, and clot is thromb/o."
+    "correct": 3,
+    "explain": "Coronary circulation is blood flow between the heart and its own muscular wall, through the right and left coronary arteries. Systemic circulation serves the body tissues, pulmonary circulation serves the lungs, and portal venous circulation carries blood from the gut to the liver."
    },
    {
-    "id": "FN-MTXA-003",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Formed from angi/o, an ______________ is an x-ray record of a blood vessel.",
-    "answer": "Angiogram",
-    "explain": "Angiogram is built from angi/o (vessel) and -gram (record), so it is an x-ray record of a blood vessel. A cardiograph records the heart, angioplasty is surgical repair of a vessel, and angiogenesis is the formation of new vessels."
+    "id": "FN-MTXM-070",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "The term phlebotomist comes from which combining form, and what does that form mean?",
+    "options": [
+     "Hem/o, meaning blood cell",
+     "Phleb/o, meaning vein",
+     "Thromb/o, meaning clot",
+     "Arteri/o, meaning artery"
+    ],
+    "correct": 1,
+    "explain": "Phlebotomist is built from Phleb/o, which means vein, plus tom/o (to cut) and -ist (one who specializes in). Ven/o is the other combining form for vein, Arteri/o means artery, Thromb/o means clot, and Hem/o means blood rather than blood cell."
    },
    {
-    "id": "FN-MTXA-004",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "The _________________ arteries are so named because they seem to encircle the heart like a crown.",
-    "answer": "Coronary",
-    "explain": "Coronary is built from coron/o, which means circle or crown, and -ary, pertaining to. The right and left coronary arteries encircle the heart and supply its muscle."
+    "id": "FN-MTXM-071",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Formed from Angi/o, which term names an x-ray record of a blood vessel?",
+    "options": [
+     "Angioplasty",
+     "Angiograph",
+     "Angiogram",
+     "Angiogenesis"
+    ],
+    "correct": 2,
+    "explain": "Angiogram is built from Angi/o (vessel) and -gram (record), so it is an x-ray record of a blood vessel. An angiograph is the instrument that records, angioplasty is surgical repair of a vessel, and angiogenesis is the formation of new vessels."
    },
    {
-    "id": "FN-MTXA-005",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-072",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which arteries are so named because they seem to encircle the heart like a crown?",
+    "options": [
+     "Carotid",
+     "Coronary",
+     "Pulmonary",
+     "Subclavian"
+    ],
+    "correct": 1,
+    "explain": "Coronary is built from Coron/o, which means circle or crown, and -ary, pertaining to. The right and left coronary arteries encircle the heart and supply its muscle, while the carotid, pulmonary and subclavian arteries are named for other features."
+   },
+   {
+    "id": "FN-MTXM-073",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the term for necrosis of an artery, built from Arteri/o?",
-    "answer": "Arterionecrosis",
-    "accept": [],
-    "explain": "Arterionecrosis is Arteri/o (artery) + necrosis (death of tissue). Narrowing of an artery is arteriostenosis; a clot is thrombosis."
+    "options": [
+     "Phlebonecrosis",
+     "Arteriostenosis",
+     "Arterionecrosis",
+     "Arteriosclerosis"
+    ],
+    "correct": 2,
+    "explain": "Arterionecrosis is Arteri/o (artery) plus necrosis (death of tissue). Arteriostenosis is narrowing of an artery, arteriosclerosis is hardening of an artery, and phlebonecrosis would be death of a vein wall."
    },
    {
-    "id": "FN-MTXA-006",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-074",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the correct spelling of the structure that covers the larynx during swallowing?",
-    "answer": "Epiglottis",
-    "accept": [
+    "options": [
+     "Epiglotis",
+     "Epyglottis",
+     "Epiglottise",
      "Epiglottis"
     ],
-    "explain": "The correct spelling is epiglottis, the lid-like structure that covers the larynx during swallowing."
+    "correct": 3,
+    "explain": "The correct spelling is epiglottis, with epi- (upon) and a double t, for the lid-like structure that covers the larynx during swallowing."
    },
    {
-    "id": "FN-MTXA-007",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-075",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the correct spelling of the opening between the vocal cords?",
-    "answer": "Glottis",
-    "accept": [
-     "Glottis"
+    "options": [
+     "Glottis",
+     "Glotties",
+     "Glottus",
+     "Glotis"
     ],
-    "explain": "The correct spelling is glottis, the opening between the vocal cords in the larynx."
+    "correct": 0,
+    "explain": "The correct spelling is glottis, with a double t and the ending -is, for the opening between the vocal cords in the larynx."
    },
    {
-    "id": "FN-MTXA-008",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-076",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the correct spelling of the internal point where the trachea divides into the right and left bronchi?",
-    "answer": "Carina",
-    "accept": [
-     "Carina"
+    "options": [
+     "Karina",
+     "Carrina",
+     "Carina",
+     "Carena"
     ],
-    "explain": "The correct spelling is carina, the point where the trachea splits into the right and left bronchi."
+    "correct": 2,
+    "explain": "The correct spelling is carina, with a C and a single r, for the point where the trachea splits into the right and left bronchi."
    },
    {
     "id": "FN-MTXA-009",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the correct spelling of the small grape-like projection hanging from the soft palate?",
     "answer": "Uvula",
     "accept": [
@@ -1120,20 +1371,23 @@
     "explain": "The correct spelling is uvula, the small grape-like projection from the back middle edge of the soft palate."
    },
    {
-    "id": "FN-MTXA-010",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-077",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the correct spelling of the muscular partition that separates the thoracic and abdominal cavities?",
-    "answer": "Diaphragm",
-    "accept": [
-     "Diaphragm"
+    "options": [
+     "Diaphragme",
+     "Diafragm",
+     "Diaphragm",
+     "Diaphram"
     ],
-    "explain": "The correct spelling is diaphragm, the muscular partition between the thoracic and abdominal cavities that aids respiration."
+    "correct": 2,
+    "explain": "The correct spelling is diaphragm, with ph and a silent g before the final m, for the muscular partition between the thoracic and abdominal cavities that aids respiration."
    },
    {
     "id": "FN-MTXA-011",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means without.",
     "answers": [
      [
@@ -1150,7 +1404,7 @@
    {
     "id": "FN-MTXA-012",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means against or opposed to.",
     "answers": [
      [
@@ -1165,53 +1419,60 @@
     "explain": "Anti- and Contra- both mean against or opposed to, as in antitoxic and contraindication."
    },
    {
-    "id": "FN-MTXA-013",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-078",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means away from?",
-    "answer": "Ab-",
-    "accept": [],
-    "explain": "Ab- means away from, as in abnormal."
+    "options": [
+     "Peri-",
+     "Anti-",
+     "Ab-",
+     "A-"
+    ],
+    "correct": 2,
+    "explain": "Ab- means away from, as in abnormal. Of the other choices, A- means without, Peri- means around and Anti- means against or opposed to."
    },
    {
     "id": "FN-MTXA-014",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means to, toward, or near?",
     "answer": "Ad-",
     "accept": [],
     "explain": "Ad- means to, toward, or near."
    },
    {
-    "id": "FN-MTXA-015",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-079",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means from, down, or not?",
-    "answer": "De-",
-    "accept": [],
-    "explain": "De- means from, down, or not, as in dementia."
+    "options": [
+     "Dia-",
+     "Trans-",
+     "De-",
+     "Extra-"
+    ],
+    "correct": 2,
+    "explain": "De- means from, down, or not, as in dementia. Of the other choices, Dia- means across or through, Trans- means across or through and Extra- means outside."
    },
    {
-    "id": "FN-MTXA-016",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every prefix that means across or through.",
-    "answers": [
-     [
-      "Dia-"
-     ],
-     [
-      "Trans-"
-     ]
+    "id": "FN-MTXM-080",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every prefix that means across or through?",
+    "options": [
+     "Dia- and Trans-",
+     "E-, Ec- and Ex-",
+     "A- and An-",
+     "En-, Endo- and Intra-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Dia- and Trans- both mean across or through."
+    "correct": 0,
+    "explain": "Dia- and Trans- both mean across or through. Of the other sets, En-, Endo- and Intra- mean within; E-, Ec- and Ex- mean out or away; A- and An- mean without."
    },
    {
     "id": "FN-MTXA-017",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means around.",
     "answers": [
      [
@@ -1226,46 +1487,37 @@
     "explain": "Circum- and Peri- both mean around, as in circumoral and pericardial."
    },
    {
-    "id": "FN-MTXA-018",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every prefix that means below or under.",
-    "answers": [
-     [
-      "Sub-"
-     ],
-     [
-      "Infra-"
-     ]
+    "id": "FN-MTXM-081",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every prefix that means below or under?",
+    "options": [
+     "Sub- and Infra-",
+     "Ante-, Pre- and Pro-",
+     "A- and An-",
+     "Ecto-, Exo- and Extra-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Sub- and Infra- both mean below or under, as in sublingual and infraumbilical."
+    "correct": 0,
+    "explain": "Sub- and Infra- both mean below or under, as in sublingual and infraumbilical. Of the other sets, Ecto-, Exo- and Extra- mean outside; A- and An- mean without; Ante-, Pre- and Pro- mean before."
    },
    {
-    "id": "FN-MTXA-019",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every prefix that means outside.",
-    "answers": [
-     [
-      "Ecto-"
-     ],
-     [
-      "Exo-"
-     ],
-     [
-      "Extra-"
-     ]
+    "id": "FN-MTXM-082",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every prefix that means outside?",
+    "options": [
+     "Ecto-, Exo- and Extra-",
+     "En-, Endo-, Intra- and Contra-",
+     "Dia- and Trans-",
+     "Anti- and Contra-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Ecto-, Exo-, and Extra- all mean outside."
+    "correct": 0,
+    "explain": "Ecto-, Exo-, and Extra- all mean outside. Of the other sets, Anti- and Contra- mean against or opposed to; En-, Endo-, Intra- and Contra- have different meanings (En-: within, Endo-: within, Intra-: within, Contra-: against or opposed to); Dia- and Trans- mean across or through."
    },
    {
     "id": "FN-MTXA-020",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means out or away.",
     "answers": [
      [
@@ -1283,83 +1535,97 @@
     "explain": "E-, Ec-, and Ex- all mean out or away, as in eccentric and ex-vivo."
    },
    {
-    "id": "FN-MTXA-021",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every prefix that means within.",
-    "answers": [
-     [
-      "En-"
-     ],
-     [
-      "Endo-"
-     ],
-     [
-      "Intra-"
-     ]
+    "id": "FN-MTXM-083",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every prefix that means within?",
+    "options": [
+     "En-, Endo- and Intra-",
+     "A- and An-",
+     "Circum-, Peri- and Contra-",
+     "E-, Ec- and Ex-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "En-, Endo-, and Intra- all mean within, as in encephalitis."
+    "correct": 0,
+    "explain": "En-, Endo-, and Intra- all mean within, as in encephalitis. Of the other sets, E-, Ec- and Ex- mean out or away; Circum-, Peri- and Contra- have different meanings (Circum-: around, Peri-: around, Contra-: against or opposed to); A- and An- mean without."
    },
    {
     "id": "FN-MTXA-022",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means upon?",
     "answer": "Epi-",
     "accept": [],
     "explain": "Epi- means upon, as in epidermal."
    },
    {
-    "id": "FN-MTXA-023",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-084",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means between?",
-    "answer": "Inter-",
-    "accept": [],
-    "explain": "Inter- means between."
+    "options": [
+     "Circum-",
+     "Exo-",
+     "Inter-",
+     "Retro-"
+    ],
+    "correct": 2,
+    "explain": "Inter- means between. Of the other choices, Exo- means outside, Retro- means backward or behind and Circum- means around."
    },
    {
-    "id": "FN-MTXA-024",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-085",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means middle?",
-    "answer": "Meso-",
-    "accept": [],
-    "explain": "Meso- means middle."
+    "options": [
+     "Meso-",
+     "Endo-",
+     "En-",
+     "Retro-"
+    ],
+    "correct": 0,
+    "explain": "Meso- means middle. Of the other choices, En- means within, Retro- means backward or behind and Endo- means within."
    },
    {
-    "id": "FN-MTXA-025",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-086",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means beyond, after, or change?",
-    "answer": "Meta-",
-    "accept": [],
-    "explain": "Meta- means beyond, after, or change, as in metamorphosis."
+    "options": [
+     "En-",
+     "Retro-",
+     "Inter-",
+     "Meta-"
+    ],
+    "correct": 3,
+    "explain": "Meta- means beyond, after, or change, as in metamorphosis. Of the other choices, En- means within, Retro- means backward or behind and Inter- means between."
    },
    {
     "id": "FN-MTXA-026",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means alongside of or abnormal?",
     "answer": "Para-",
     "accept": [],
     "explain": "Para- means alongside of or abnormal."
    },
    {
-    "id": "FN-MTXA-027",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-087",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means backward or behind?",
-    "answer": "Retro-",
-    "accept": [],
-    "explain": "Retro- means backward or behind, as in retrobuccal."
+    "options": [
+     "Endo-",
+     "Ante-",
+     "Quadri-",
+     "Retro-"
+    ],
+    "correct": 3,
+    "explain": "Retro- means backward or behind, as in retrobuccal. Of the other choices, Endo- means within, Ante- means before and Quadri- means four."
    },
    {
     "id": "FN-MTXA-028",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means before.",
     "answers": [
      [
@@ -1377,74 +1643,93 @@
     "explain": "Ante-, Pre-, and Pro- all mean before."
    },
    {
-    "id": "FN-MTXA-029",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-088",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means two or both?",
-    "answer": "Bi-",
-    "accept": [],
-    "explain": "Bi- means two or both."
-   },
-   {
-    "id": "FN-MTXA-030",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which prefix means three?",
-    "answer": "Tri-",
-    "accept": [],
-    "explain": "Tri- means three."
-   },
-   {
-    "id": "FN-MTXA-031",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which prefix means four?",
-    "answer": "Quadri-",
-    "accept": [],
-    "explain": "Quadri- means four."
-   },
-   {
-    "id": "FN-MTXA-032",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which prefix means slow?",
-    "answer": "Brady-",
-    "accept": [],
-    "explain": "Brady- means slow, as in bradypnea."
-   },
-   {
-    "id": "FN-MTXA-033",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which prefix means fast?",
-    "answer": "Tachy-",
-    "accept": [],
-    "explain": "Tachy- means fast, as in tachypnea."
-   },
-   {
-    "id": "FN-MTXA-034",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every prefix that means together or with.",
-    "answers": [
-     [
-      "Con-"
-     ],
-     [
-      "Syn-"
-     ],
-     [
-      "Sym-"
-     ]
+    "options": [
+     "Pro-",
+     "Bi-",
+     "Para-",
+     "Quadri-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Con-, Syn-, and Sym- all mean together or with."
+    "correct": 1,
+    "explain": "Bi- means two or both. Of the other choices, Quadri- means four, Para- means alongside of or abnormal and Pro- means before."
+   },
+   {
+    "id": "FN-MTXM-089",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which prefix means three?",
+    "options": [
+     "Retro-",
+     "Ante-",
+     "Tri-",
+     "Syn-"
+    ],
+    "correct": 2,
+    "explain": "Tri- means three. Of the other choices, Retro- means backward or behind, Ante- means before and Syn- means together or with."
+   },
+   {
+    "id": "FN-MTXM-090",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which prefix means four?",
+    "options": [
+     "Syn-",
+     "Retro-",
+     "Quadri-",
+     "A- or An-"
+    ],
+    "correct": 2,
+    "explain": "Quadri- means four. Of the other choices, A- and An- mean without, Retro- means backward or behind, and Syn- means together or with."
+   },
+   {
+    "id": "FN-MTXM-091",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which prefix means slow?",
+    "options": [
+     "Quadri-",
+     "Eu-",
+     "Bi-",
+     "Brady-"
+    ],
+    "correct": 3,
+    "explain": "Brady- means slow, as in bradypnea. Of the other choices, Eu- means good, normal, or true, Bi- means two or both and Quadri- means four."
+   },
+   {
+    "id": "FN-MTXM-092",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which prefix means fast?",
+    "options": [
+     "Hyper-",
+     "Sym-",
+     "Quadri-",
+     "Tachy-"
+    ],
+    "correct": 3,
+    "explain": "Tachy- means fast, as in tachypnea. Of the other choices, Sym- means together or with, Hyper- means above or excessive and Quadri- means four."
+   },
+   {
+    "id": "FN-MTXM-093",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every prefix that means together or with?",
+    "options": [
+     "Ecto-, Exo- and Extra-",
+     "Ante-, Pre- and Pro-",
+     "Hemi- and Semi-",
+     "Con-, Syn- and Sym-"
+    ],
+    "correct": 3,
+    "explain": "Con-, Syn-, and Sym- all mean together or with. Of the other sets, Ante-, Pre- and Pro- mean before; Hemi- and Semi- mean half; Ecto-, Exo- and Extra- mean outside."
    },
    {
     "id": "FN-MTXA-035",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means painful, difficult, or faulty?",
     "answer": "Dys-",
     "accept": [],
@@ -1453,7 +1738,7 @@
    {
     "id": "FN-MTXA-036",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means good, normal, or true?",
     "answer": "Eu-",
     "accept": [],
@@ -1462,7 +1747,7 @@
    {
     "id": "FN-MTXA-037",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means half.",
     "answers": [
      [
@@ -1479,7 +1764,7 @@
    {
     "id": "FN-MTXA-038",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means above or excessive.",
     "answers": [
      [
@@ -1497,36 +1782,51 @@
     "explain": "Hyper-, Super-, and Supra- all mean above or excessive, as in hyperproteinemia and supernumerary."
    },
    {
-    "id": "FN-MTXA-039",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-094",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means below or deficient?",
-    "answer": "Hypo-",
-    "accept": [],
-    "explain": "Hypo- means below or deficient, as in hypoxia."
+    "options": [
+     "Poly-",
+     "Hypo-",
+     "Macro-",
+     "Mono-"
+    ],
+    "correct": 1,
+    "explain": "Hypo- means below or deficient, as in hypoxia. Of the other choices, Macro- means large or long, Mono- means one and Poly- means many."
    },
    {
-    "id": "FN-MTXA-040",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-095",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means large or long?",
-    "answer": "Macro-",
-    "accept": [],
-    "explain": "Macro- means large or long."
+    "options": [
+     "Neo-",
+     "Quadri-",
+     "Macro-",
+     "Hypo-"
+    ],
+    "correct": 2,
+    "explain": "Macro- means large or long. Of the other choices, Hypo- means below or deficient, Neo- means new and Quadri- means four."
    },
    {
-    "id": "FN-MTXA-041",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-096",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means small?",
-    "answer": "Micro-",
-    "accept": [],
-    "explain": "Micro- means small."
+    "options": [
+     "Macro-",
+     "Eu-",
+     "Micro-",
+     "Quadri-"
+    ],
+    "correct": 2,
+    "explain": "Micro- means small. Of the other choices, Macro- means large or long, Eu- means good, normal, or true and Quadri- means four."
    },
    {
     "id": "FN-MTXA-042",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means many.",
     "answers": [
      [
@@ -1543,11 +1843,12 @@
    {
     "id": "FN-MTXA-043",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every prefix that means one.",
     "answers": [
      [
-      "Mono-"
+      "Mono-",
+      "Mon-"
      ],
      [
       "Uni-"
@@ -1555,66 +1856,94 @@
     ],
     "anyOrder": true,
     "fieldLabel": "prefix",
-    "explain": "Mono- and Uni- both mean one."
+    "explain": "Mono- and Uni- both mean one, and Mono- is shortened to Mon- before a vowel, as in monorchism."
    },
    {
-    "id": "FN-MTXA-044",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-097",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means new?",
-    "answer": "Neo-",
-    "accept": [],
-    "explain": "Neo- means new."
+    "options": [
+     "Hypo-",
+     "Macro-",
+     "Neo-",
+     "Oligo-"
+    ],
+    "correct": 2,
+    "explain": "Neo- means new. Of the other choices, Hypo- means below or deficient, Oligo- means few or deficient and Macro- means large or long."
    },
    {
     "id": "FN-MTXA-045",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which prefix means few or deficient?",
-    "answer": "Oligo-",
-    "accept": [],
-    "explain": "Oligo- means few or deficient."
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Type every word part that means few or deficient.",
+    "explain": "The prefix Oligo- and the combining form Olig/o both mean few or deficient, as in oligospermia and oliguria.",
+    "answers": [
+     [
+      "Oligo-"
+     ],
+     [
+      "Olig/o"
+     ]
+    ],
+    "anyOrder": true,
+    "fieldLabel": "word part"
    },
    {
-    "id": "FN-MTXA-046",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-098",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means all?",
-    "answer": "Pan-",
-    "accept": [],
-    "explain": "Pan- means all."
+    "options": [
+     "Re-",
+     "Macro-",
+     "Pan-",
+     "Oligo-"
+    ],
+    "correct": 2,
+    "explain": "Pan- means all. Of the other choices, Macro- means large or long, Oligo- means few or deficient and Re- means again or back."
    },
    {
     "id": "FN-MTXA-047",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means after or behind?",
     "answer": "Post-",
     "accept": [],
     "explain": "Post- means after or behind."
    },
    {
-    "id": "FN-MTXA-048",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-099",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means again or back?",
-    "answer": "Re-",
-    "accept": [],
-    "explain": "Re- means again or back, as in recurrent."
+    "options": [
+     "Macro-",
+     "Super-",
+     "Multi-",
+     "Re-"
+    ],
+    "correct": 3,
+    "explain": "Re- means again or back, as in recurrent. Of the other choices, Macro- means large or long, Super- means above or excessive and Multi- means many."
    },
    {
-    "id": "FN-MTXA-049",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-100",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means beyond or excessive?",
-    "answer": "Ultra-",
-    "accept": [],
-    "explain": "Ultra- means beyond or excessive, as in ultrasonography."
+    "options": [
+     "Quadri-",
+     "Ultra-",
+     "Multi-",
+     "Post-"
+    ],
+    "correct": 1,
+    "explain": "Ultra- means beyond or excessive, as in ultrasonography. Of the other choices, Post- means after or behind, Multi- means many and Quadri- means four."
    },
    {
     "id": "FN-MTXA-050",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means paralysis?",
     "answer": "-plegia",
     "accept": [],
@@ -1623,7 +1952,7 @@
    {
     "id": "FN-MTXA-051",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means formation or development?",
     "answer": "-plasia",
     "accept": [],
@@ -1632,7 +1961,7 @@
    {
     "id": "FN-MTXA-052",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every suffix that means pain.",
     "answers": [
      [
@@ -1649,34 +1978,44 @@
    {
     "id": "FN-MTXA-053",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means pouching or hernia?",
     "answer": "-cele",
     "accept": [],
     "explain": "-cele means pouching or hernia."
    },
    {
-    "id": "FN-MTXA-054",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-101",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means expansion or dilation?",
-    "answer": "-ectasis",
-    "accept": [],
-    "explain": "-ectasis means expansion or dilation."
+    "options": [
+     "-dynia",
+     "-sclerosis",
+     "-ectasis",
+     "-algia"
+    ],
+    "correct": 2,
+    "explain": "-ectasis means expansion or dilation. Of the other choices, -algia means pain, -dynia means pain and -sclerosis means hardening."
    },
    {
-    "id": "FN-MTXA-055",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-102",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means blood condition?",
-    "answer": "-emia",
-    "accept": [],
-    "explain": "-emia means blood condition."
+    "options": [
+     "-emia",
+     "-genesis",
+     "-dynia",
+     "-oma"
+    ],
+    "correct": 0,
+    "explain": "-emia means blood condition. Of the other choices, -dynia means pain, -genesis means origin or production and -oma means tumor."
    },
    {
     "id": "FN-MTXA-056",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every suffix that means origin or production.",
     "answers": [
      [
@@ -1693,7 +2032,7 @@
    {
     "id": "FN-MTXA-057",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means formation or presence of?",
     "answer": "-iasis",
     "accept": [],
@@ -1702,43 +2041,58 @@
    {
     "id": "FN-MTXA-058",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means inflammation?",
     "answer": "-itis",
     "accept": [],
     "explain": "-itis means inflammation."
    },
    {
-    "id": "FN-MTXA-059",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-103",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means breaking down or dissolution?",
-    "answer": "-lysis",
-    "accept": [],
-    "explain": "-lysis means breaking down or dissolution."
+    "options": [
+     "-ectasis",
+     "-lysis",
+     "-philia",
+     "-emia"
+    ],
+    "correct": 1,
+    "explain": "-lysis means breaking down or dissolution. Of the other choices, -philia means attraction for or affinity for, -emia means blood condition and -ectasis means expansion or dilation."
    },
    {
-    "id": "FN-MTXA-060",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-104",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means enlargement?",
-    "answer": "-megaly",
-    "accept": [],
-    "explain": "-megaly means enlargement."
+    "options": [
+     "-ectasis",
+     "-megaly",
+     "-genesis",
+     "-oid"
+    ],
+    "correct": 1,
+    "explain": "-megaly means enlargement. Of the other choices, -ectasis means expansion or dilation, -genesis means origin or production and -oid means resembling."
    },
    {
-    "id": "FN-MTXA-061",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-105",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means resembling?",
-    "answer": "-oid",
-    "accept": [],
-    "explain": "-oid means resembling."
+    "options": [
+     "-lysis",
+     "-oid",
+     "-rrhage",
+     "-gen"
+    ],
+    "correct": 1,
+    "explain": "-oid means resembling. Of the other choices, -rrhage means to burst forth, -lysis means breaking down or dissolution and -gen means origin or production."
    },
    {
     "id": "FN-MTXA-062",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means tumor?",
     "answer": "-oma",
     "accept": [],
@@ -1747,42 +2101,44 @@
    {
     "id": "FN-MTXA-063",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means condition or increase?",
     "answer": "-osis",
     "accept": [],
     "explain": "-osis means condition or increase."
    },
    {
-    "id": "FN-MTXA-064",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-106",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means abnormal reduction?",
-    "answer": "-penia",
-    "accept": [],
-    "explain": "-penia means abnormal reduction, as in pancytopenia."
+    "options": [
+     "-rrhage",
+     "-penia",
+     "-philia",
+     "-oma"
+    ],
+    "correct": 1,
+    "explain": "-penia means abnormal reduction, as in pancytopenia. Of the other choices, -rrhage means to burst forth, -oma means tumor and -philia means attraction for or affinity for."
    },
    {
-    "id": "FN-MTXA-065",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every suffix that means attraction for or affinity for.",
-    "answers": [
-     [
-      "-phil"
-     ],
-     [
-      "-philia"
-     ]
+    "id": "FN-MTXM-107",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every suffix that means attraction for or affinity for?",
+    "options": [
+     "-phil and -philia",
+     "-iatrics, -iatry and -therapy",
+     "-ac, -al, -ar, -ary, -eal, -ic, -ous and -tic",
+     "-algia and -dynia"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-phil and -philia both mean attraction for or affinity for, as in chromatophil and pneumophilia."
+    "correct": 0,
+    "explain": "-phil and -philia both mean attraction for or affinity for, as in chromatophil and pneumophilia. Of the other sets, -ac, -al, -ar, -ary, -eal, -ic, -ous and -tic mean pertaining to or related to; -algia and -dynia mean pain; -iatrics, -iatry and -therapy mean treatment."
    },
    {
     "id": "FN-MTXA-066",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every suffix that means to burst forth.",
     "answers": [
      [
@@ -1797,36 +2153,51 @@
     "explain": "-rrhage and -rrhagia both mean to burst forth, as in hemorrhage."
    },
    {
-    "id": "FN-MTXA-067",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-108",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means discharge?",
-    "answer": "-rrhea",
-    "accept": [],
-    "explain": "-rrhea means discharge."
+    "options": [
+     "-graph",
+     "-ectomy",
+     "-rrhea",
+     "-desis"
+    ],
+    "correct": 2,
+    "explain": "-rrhea means discharge. Of the other choices, -graph means instrument for recording, -desis means binding and -ectomy means excision or removal."
    },
    {
-    "id": "FN-MTXA-068",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-109",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means rupture?",
-    "answer": "-rrhexis",
-    "accept": [],
-    "explain": "-rrhexis means rupture."
+    "options": [
+     "-graph",
+     "-rrhexis",
+     "-rrhage",
+     "-sclerosis"
+    ],
+    "correct": 1,
+    "explain": "-rrhexis means rupture. Of the other choices, -rrhage means to burst forth, -graph means instrument for recording and -sclerosis means hardening."
    },
    {
-    "id": "FN-MTXA-069",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-110",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means involuntary contraction?",
-    "answer": "-spasm",
-    "accept": [],
-    "explain": "-spasm means involuntary contraction."
+    "options": [
+     "-rrhea",
+     "-desis",
+     "-iatrics",
+     "-spasm"
+    ],
+    "correct": 3,
+    "explain": "-spasm means involuntary contraction. Of the other choices, -desis means binding, -iatrics means treatment and -rrhea means discharge."
    },
    {
     "id": "FN-MTXA-070",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means binding?",
     "answer": "-desis",
     "accept": [],
@@ -1835,7 +2206,7 @@
    {
     "id": "FN-MTXA-071",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means excision or removal?",
     "answer": "-ectomy",
     "accept": [],
@@ -1844,54 +2215,53 @@
    {
     "id": "FN-MTXA-072",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means record?",
     "answer": "-gram",
     "accept": [],
     "explain": "-gram means record."
    },
    {
-    "id": "FN-MTXA-073",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-111",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means instrument for recording?",
-    "answer": "-graph",
-    "accept": [],
-    "explain": "-graph means instrument for recording."
+    "options": [
+     "-iatrics",
+     "-therapy",
+     "-ism",
+     "-graph"
+    ],
+    "correct": 3,
+    "explain": "-graph means instrument for recording. Of the other choices, -therapy means treatment, -ism means condition of and -iatrics means treatment."
    },
    {
     "id": "FN-MTXA-074",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means process of recording?",
     "answer": "-graphy",
     "accept": [],
     "explain": "-graphy means process of recording."
    },
    {
-    "id": "FN-MTXA-075",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Type every suffix that means treatment.",
-    "answers": [
-     [
-      "-iatrics"
-     ],
-     [
-      "-iatry"
-     ],
-     [
-      "-therapy"
-     ]
+    "id": "FN-MTXM-112",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Which set lists every suffix that means treatment?",
+    "options": [
+     "-phil and -philia",
+     "-genesis and -gen",
+     "-iatrics, -iatry and -therapy",
+     "-ist, -logist, -ologist and -sclerosis"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-iatrics, -iatry, and -therapy all mean treatment, as in pediatrics, psychiatry and monotherapy."
+    "correct": 2,
+    "explain": "-iatrics, -iatry, and -therapy all mean treatment, as in pediatrics, psychiatry and monotherapy. Of the other sets, -ist, -logist, -ologist and -sclerosis have different meanings (-ist: one who specializes in, -logist: one who specializes in, -ologist: one who specializes in, -sclerosis: hardening); -phil and -philia mean attraction for or affinity for; -genesis and -gen mean origin or production."
    },
    {
     "id": "FN-MTXA-076",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every suffix that means condition of.",
     "answers": [
      [
@@ -1906,36 +2276,51 @@
     "explain": "-ia and -ism both mean condition of, as in hyperphonia and hyperthyroidism."
    },
    {
-    "id": "FN-MTXA-077",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-113",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means study of?",
-    "answer": "-logy",
-    "accept": [],
-    "explain": "-logy means study of."
+    "options": [
+     "-plasty",
+     "-ectomy",
+     "-logy",
+     "-metry"
+    ],
+    "correct": 2,
+    "explain": "-logy means study of. Of the other choices, -metry means process of measuring, -plasty means surgical repair or reconstruction and -ectomy means excision or removal."
    },
    {
-    "id": "FN-MTXA-078",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-114",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means instrument for measuring?",
-    "answer": "-meter",
-    "accept": [],
-    "explain": "-meter means instrument for measuring."
+    "options": [
+     "-plasty",
+     "-scope",
+     "-scopy",
+     "-meter"
+    ],
+    "correct": 3,
+    "explain": "-meter means instrument for measuring. Of the other choices, -scope means instrument for examination, -plasty means surgical repair or reconstruction and -scopy means process of examination."
    },
    {
-    "id": "FN-MTXA-079",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-115",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means process of measuring?",
-    "answer": "-metry",
-    "accept": [],
-    "explain": "-metry means process of measuring."
+    "options": [
+     "-metry",
+     "-logy",
+     "-therapy",
+     "-scopy"
+    ],
+    "correct": 0,
+    "explain": "-metry means process of measuring. Of the other choices, -therapy means treatment, -logy means study of and -scopy means process of examination."
    },
    {
     "id": "FN-MTXA-080",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means suspension or fixation?",
     "answer": "-pexy",
     "accept": [],
@@ -1944,7 +2329,7 @@
    {
     "id": "FN-MTXA-081",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means surgical repair or reconstruction?",
     "answer": "-plasty",
     "accept": [],
@@ -1953,7 +2338,7 @@
    {
     "id": "FN-MTXA-082",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means suture?",
     "answer": "-rrhaphy",
     "accept": [],
@@ -1962,7 +2347,7 @@
    {
     "id": "FN-MTXA-083",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means instrument for examination?",
     "answer": "-scope",
     "accept": [],
@@ -1971,7 +2356,7 @@
    {
     "id": "FN-MTXA-084",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means process of examination?",
     "answer": "-scopy",
     "accept": [],
@@ -1980,16 +2365,24 @@
    {
     "id": "FN-MTXA-085",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
-    "q": "Which suffix means stop or stand?",
-    "answer": "-stasis",
-    "accept": [],
-    "explain": "-stasis means stop or stand, as in hemostasis."
+    "cat": "Mixed All Lectures: SAQs & MCQs",
+    "q": "Type every suffix that means stop or stand.",
+    "explain": "-stasis and -stat both mean stop or stand, as in hemostasis and prostate.",
+    "answers": [
+     [
+      "-stasis"
+     ],
+     [
+      "-stat"
+     ]
+    ],
+    "anyOrder": true,
+    "fieldLabel": "suffix"
    },
    {
     "id": "FN-MTXA-086",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means creation of an opening?",
     "answer": "-stomy",
     "accept": [],
@@ -1998,115 +2391,160 @@
    {
     "id": "FN-MTXA-087",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means incision?",
     "answer": "-tomy",
     "accept": [],
     "explain": "-tomy means incision, as in laparotomy."
    },
    {
-    "id": "FN-MTXA-088",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-116",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means extremity or topmost?",
-    "answer": "Acr/o",
-    "accept": [],
-    "explain": "Acr/o means extremity or topmost."
+    "options": [
+     "Acr/o",
+     "Cephal/o",
+     "Neur/o",
+     "Melan/o"
+    ],
+    "correct": 0,
+    "explain": "Acr/o means extremity or topmost. Of the other choices, Melan/o means black, Cephal/o means head and Neur/o means nerve."
    },
    {
-    "id": "FN-MTXA-089",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-117",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means gland?",
-    "answer": "Aden/o",
-    "accept": [],
-    "explain": "Aden/o means gland."
+    "options": [
+     "Py/o",
+     "Aden/o",
+     "Erythr/o",
+     "Lip/o"
+    ],
+    "correct": 1,
+    "explain": "Aden/o means gland. Of the other choices, Erythr/o means red, Lip/o means fat and Py/o means pus."
    },
    {
-    "id": "FN-MTXA-090",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-118",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means air or gas?",
-    "answer": "Aer/o",
-    "accept": [],
-    "explain": "Aer/o means air or gas."
+    "options": [
+     "Hydr/o",
+     "Hist/o",
+     "Aer/o",
+     "Erythr/o"
+    ],
+    "correct": 2,
+    "explain": "Aer/o means air or gas. Of the other choices, Hist/o means tissue, Erythr/o means red and Hydr/o means water."
    },
    {
-    "id": "FN-MTXA-091",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-119",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means head?",
-    "answer": "Cephal/o",
-    "accept": [],
-    "explain": "Cephal/o means head."
+    "options": [
+     "Lipid/o",
+     "Cyan/o",
+     "Cephal/o",
+     "Abdomin/o"
+    ],
+    "correct": 2,
+    "explain": "Cephal/o means head. Of the other choices, Cyan/o means blue, Lipid/o means fat and Abdomin/o means abdomen."
    },
    {
-    "id": "FN-MTXA-092",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-120",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means green?",
-    "answer": "Chlor/o",
-    "accept": [],
-    "explain": "Chlor/o means green."
+    "options": [
+     "Chlor/o",
+     "Melan/o",
+     "Cephal/o",
+     "Lipid/o"
+    ],
+    "correct": 0,
+    "explain": "Chlor/o means green. Of the other choices, Lipid/o means fat, Melan/o means black and Cephal/o means head."
    },
    {
     "id": "FN-MTXA-093",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means blue?",
     "answer": "Cyan/o",
     "accept": [],
     "explain": "Cyan/o means blue."
    },
    {
-    "id": "FN-MTXA-094",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-121",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means red?",
-    "answer": "Erythr/o",
-    "accept": [],
-    "explain": "Erythr/o means red."
+    "options": [
+     "Abdomin/o",
+     "Cephal/o",
+     "Erythr/o",
+     "Cyan/o"
+    ],
+    "correct": 2,
+    "explain": "Erythr/o means red. Of the other choices, Cyan/o means blue, Cephal/o means head and Abdomin/o means abdomen."
    },
    {
-    "id": "FN-MTXA-095",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-122",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means white?",
-    "answer": "Leuk/o",
-    "accept": [],
-    "explain": "Leuk/o means white."
+    "options": [
+     "Leuk/o",
+     "Cyan/o",
+     "Erythr/o",
+     "Hydr/o"
+    ],
+    "correct": 0,
+    "explain": "Leuk/o means white. Of the other choices, Hydr/o means water, Cyan/o means blue and Erythr/o means red."
    },
    {
-    "id": "FN-MTXA-096",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-123",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means black?",
-    "answer": "Melan/o",
-    "accept": [],
-    "explain": "Melan/o means black."
+    "options": [
+     "Melan/o",
+     "Hist/o",
+     "Py/o",
+     "Cephal/o"
+    ],
+    "correct": 0,
+    "explain": "Melan/o means black. Of the other choices, Py/o means pus, Hist/o means tissue and Cephal/o means head."
    },
    {
-    "id": "FN-MTXA-097",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-124",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means tissue?",
-    "answer": "Hist/o",
-    "accept": [],
-    "explain": "Hist/o means tissue."
+    "options": [
+     "Lapar/o",
+     "Hist/o",
+     "Hydr/o",
+     "Steat/o"
+    ],
+    "correct": 1,
+    "explain": "Hist/o means tissue. Of the other choices, Hydr/o means water, Lapar/o means abdomen and Steat/o means fat."
    },
    {
     "id": "FN-MTXA-098",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means water?",
     "answer": "Hydr/o",
     "accept": [],
-    "explain": "Hydr/o means water."
+    "explain": "Hydr/o means water, as in hydrosalpinx, a fallopian tube filled with watery fluid."
    },
    {
     "id": "FN-MTXA-099",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means nerve?",
     "answer": "Neur/o",
     "accept": [],
@@ -2115,7 +2553,7 @@
    {
     "id": "FN-MTXA-100",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means pus?",
     "answer": "Py/o",
     "accept": [],
@@ -2124,7 +2562,7 @@
    {
     "id": "FN-MTXA-101",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means fat.",
     "answers": [
      [
@@ -2144,7 +2582,7 @@
    {
     "id": "FN-MTXA-102",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means abdomen.",
     "answers": [
      [
@@ -2164,7 +2602,7 @@
    {
     "id": "FN-MTXA-103",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means kidney.",
     "answers": [
      [
@@ -2181,7 +2619,7 @@
    {
     "id": "FN-MTXA-104",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means colon.",
     "answers": [
      [
@@ -2198,7 +2636,7 @@
    {
     "id": "FN-MTXA-105",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means urine.",
     "answers": [
      [
@@ -2215,7 +2653,7 @@
    {
     "id": "FN-MTXD-001",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means bile.",
     "answers": [
      [
@@ -2232,7 +2670,7 @@
    {
     "id": "FN-MTXD-002",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means lips.",
     "answers": [
      [
@@ -2249,7 +2687,7 @@
    {
     "id": "FN-MTXD-003",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means tongue.",
     "answers": [
      [
@@ -2266,7 +2704,7 @@
    {
     "id": "FN-MTXD-004",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means anus?",
     "answer": "An/o",
     "accept": [],
@@ -2275,7 +2713,7 @@
    {
     "id": "FN-MTXD-005",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means appendix?",
     "answer": "Appendic/o",
     "accept": [],
@@ -2284,7 +2722,7 @@
    {
     "id": "FN-MTXD-006",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means duodenum?",
     "answer": "Duoden/o",
     "accept": [],
@@ -2293,7 +2731,7 @@
    {
     "id": "FN-MTXD-007",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means vomiting?",
     "answer": "Emet/o",
     "accept": [],
@@ -2302,7 +2740,7 @@
    {
     "id": "FN-MTXD-008",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means hernia?",
     "answer": "Herni/o",
     "accept": [],
@@ -2311,7 +2749,7 @@
    {
     "id": "FN-MTXD-009",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means ileum?",
     "answer": "Ile/o",
     "accept": [],
@@ -2320,7 +2758,7 @@
    {
     "id": "FN-MTXD-010",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means jejunum?",
     "answer": "Jejun/o",
     "accept": [],
@@ -2329,7 +2767,7 @@
    {
     "id": "FN-MTXD-011",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means pancreas?",
     "answer": "Pancreat/o",
     "accept": [],
@@ -2338,7 +2776,7 @@
    {
     "id": "FN-MTXD-012",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means peritoneum?",
     "answer": "Peritone/o",
     "accept": [],
@@ -2347,7 +2785,7 @@
    {
     "id": "FN-MTXD-013",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means pylorus?",
     "answer": "Pylor/o",
     "accept": [],
@@ -2356,7 +2794,7 @@
    {
     "id": "FN-MTXD-014",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means rectum?",
     "answer": "Rect/o",
     "accept": [],
@@ -2365,7 +2803,7 @@
    {
     "id": "FN-MTXD-015",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means saliva or salivary gland?",
     "answer": "Sial/o",
     "accept": [],
@@ -2374,7 +2812,7 @@
    {
     "id": "FN-MTXD-016",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means bladder or sac.",
     "answers": [
      [
@@ -2391,7 +2829,7 @@
    {
     "id": "FN-MTXD-017",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means sugar or glucose.",
     "answers": [
      [
@@ -2408,7 +2846,7 @@
    {
     "id": "FN-MTXD-018",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means ketone bodies.",
     "answers": [
      [
@@ -2425,7 +2863,7 @@
    {
     "id": "FN-MTXD-019",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means thirst?",
     "answer": "Dips/o",
     "accept": [],
@@ -2434,7 +2872,7 @@
    {
     "id": "FN-MTXD-020",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means glomerulus?",
     "answer": "Glomerul/o",
     "accept": [],
@@ -2443,7 +2881,7 @@
    {
     "id": "FN-MTXD-021",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means renal pelvis?",
     "answer": "Pyel/o",
     "accept": [],
@@ -2452,7 +2890,7 @@
    {
     "id": "FN-MTXD-022",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means ureter?",
     "answer": "Ureter/o",
     "accept": [],
@@ -2461,7 +2899,7 @@
    {
     "id": "FN-MTXD-023",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means urethra?",
     "answer": "Urethr/o",
     "accept": [],
@@ -2470,7 +2908,7 @@
    {
     "id": "FN-MTXD-024",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means bacteria?",
     "answer": "Bacteri/o",
     "accept": [],
@@ -2479,7 +2917,7 @@
    {
     "id": "FN-MTXD-025",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means testis.",
     "answers": [
      [
@@ -2489,7 +2927,8 @@
       "Testicul/o"
      ],
      [
-      "Orchi/o"
+      "Orchi/o",
+      "Orch/o"
      ],
      [
       "Orchid/o"
@@ -2497,12 +2936,12 @@
     ],
     "anyOrder": true,
     "fieldLabel": "combining form",
-    "explain": "Test/o, Testicul/o, Orchi/o, and Orchid/o all mean testis, as in orchidopexy."
+    "explain": "Test/o, Testicul/o, Orchi/o and Orchid/o all mean testis, and Orchi/o also appears as Orch/o, as in orchidopexy and monorchism."
    },
    {
     "id": "FN-MTXD-026",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means sperm.",
     "answers": [
      [
@@ -2522,7 +2961,7 @@
    {
     "id": "FN-MTXD-027",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means glans penis?",
     "answer": "Balan/o",
     "accept": [],
@@ -2531,7 +2970,7 @@
    {
     "id": "FN-MTXD-028",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means epididymis?",
     "answer": "Epididym/o",
     "accept": [],
@@ -2540,7 +2979,7 @@
    {
     "id": "FN-MTXD-029",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means perineum?",
     "answer": "Perine/o",
     "accept": [],
@@ -2549,7 +2988,7 @@
    {
     "id": "FN-MTXD-030",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means prostate gland?",
     "answer": "Prostat/o",
     "accept": [],
@@ -2558,7 +2997,7 @@
    {
     "id": "FN-MTXD-031",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means breast.",
     "answers": [
      [
@@ -2575,7 +3014,7 @@
    {
     "id": "FN-MTXD-032",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means uterus.",
     "answers": [
      [
@@ -2595,7 +3034,7 @@
    {
     "id": "FN-MTXD-033",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means vagina.",
     "answers": [
      [
@@ -2612,7 +3051,7 @@
    {
     "id": "FN-MTXD-034",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means ovary.",
     "answers": [
      [
@@ -2629,7 +3068,7 @@
    {
     "id": "FN-MTXD-035",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means fallopian tube?",
     "answer": "Salping/o",
     "accept": [],
@@ -2638,7 +3077,7 @@
    {
     "id": "FN-MTXD-036",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means milk?",
     "answer": "Lact/o",
     "accept": [],
@@ -2647,7 +3086,7 @@
    {
     "id": "FN-MTXD-037",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means menstruation?",
     "answer": "Men/o",
     "accept": [],
@@ -2656,7 +3095,7 @@
    {
     "id": "FN-MTXD-038",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means childbirth?",
     "answer": "Toc/o",
     "accept": [],
@@ -2665,7 +3104,7 @@
    {
     "id": "FN-MTXD-039",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means vulva?",
     "answer": "Vulv/o",
     "accept": [],
@@ -2674,7 +3113,7 @@
    {
     "id": "FN-MTXA-106",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every suffix that means pertaining to or related to.",
     "answers": [
      [
@@ -2709,7 +3148,7 @@
    {
     "id": "FN-MTXA-107",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every suffix that means one who specializes in.",
     "answers": [
      [
@@ -2729,70 +3168,95 @@
    {
     "id": "FN-MTXA-108",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means urine condition?",
     "answer": "-uria",
     "accept": [],
     "explain": "-uria means urine condition, as in biliuria."
    },
    {
-    "id": "FN-MTXA-109",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-125",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means process?",
-    "answer": "-ation",
-    "accept": [],
-    "explain": "-ation means process."
+    "options": [
+     "-ation",
+     "-ologist",
+     "-tic",
+     "-logist"
+    ],
+    "correct": 0,
+    "explain": "-ation means process. Of the other choices, -ologist means one who specializes in, -tic means pertaining to or related to and -logist means one who specializes in."
    },
    {
-    "id": "FN-MTXA-110",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-126",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means structure or tissue?",
-    "answer": "-ium",
-    "accept": [],
-    "explain": "-ium means structure or tissue."
+    "options": [
+     "-ium",
+     "-ologist",
+     "-ist",
+     "-al"
+    ],
+    "correct": 0,
+    "explain": "-ium means structure or tissue. Of the other choices, -ologist means one who specializes in, -al means pertaining to or related to and -ist means one who specializes in."
    },
    {
-    "id": "FN-MTXA-111",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-127",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means condition or process of?",
-    "answer": "-y",
-    "accept": [],
-    "explain": "-y means condition or process of."
+    "options": [
+     "-ic",
+     "-cyte",
+     "-eal",
+     "-y"
+    ],
+    "correct": 3,
+    "explain": "-y means condition or process of. Of the other choices, -eal means pertaining to or related to, -ic means pertaining to or related to and -cyte means cell."
    },
    {
     "id": "FN-MTXA-112",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix is a noun marker?",
     "answer": "-e",
     "accept": [],
     "explain": "-e is a noun marker."
    },
    {
-    "id": "FN-MTXA-113",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-128",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means formation?",
-    "answer": "-poiesis",
-    "accept": [],
-    "explain": "-poiesis means formation, as in hemopoiesis."
+    "options": [
+     "-sclerosis",
+     "-pathy",
+     "-poiesis",
+     "-ar"
+    ],
+    "correct": 2,
+    "explain": "-poiesis means formation, as in hemopoiesis. Of the other choices, -pathy means disease, -ar means pertaining to or related to and -sclerosis means hardening."
    },
    {
-    "id": "FN-MTXA-114",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-129",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means cell?",
-    "answer": "-cyte",
-    "accept": [],
-    "explain": "-cyte means cell, as in erythrocyte."
+    "options": [
+     "-ar",
+     "-cyte",
+     "-scopist",
+     "-ium"
+    ],
+    "correct": 1,
+    "explain": "-cyte means cell, as in erythrocyte. Of the other choices, -ium means structure or tissue, -scopist means one who examines and -ar means pertaining to or related to."
    },
    {
     "id": "FN-MTXA-115",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means disease?",
     "answer": "-pathy",
     "accept": [],
@@ -2801,115 +3265,160 @@
    {
     "id": "FN-MTXA-116",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means one who examines?",
     "answer": "-scopist",
     "accept": [],
     "explain": "-scopist means one who examines, as in urinoscopist."
    },
    {
-    "id": "FN-MTXA-117",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-130",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means one who records or images?",
-    "answer": "-grapher",
-    "accept": [],
-    "explain": "-grapher means one who records or images, as in sonographer."
+    "options": [
+     "-stenosis",
+     "-uria",
+     "-grapher",
+     "-scopist"
+    ],
+    "correct": 2,
+    "explain": "-grapher means one who records or images, as in sonographer. Of the other choices, -uria means urine condition, -scopist means one who examines and -stenosis means narrowing."
    },
    {
-    "id": "FN-MTXA-118",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-131",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means straight?",
-    "answer": "Ortho-",
-    "accept": [],
-    "explain": "Ortho- means straight, as in orthodontist."
+    "options": [
+     "Uni-",
+     "Prosth-",
+     "Ortho-",
+     "Mono-"
+    ],
+    "correct": 2,
+    "explain": "Ortho- means straight, as in orthodontist. Of the other choices, Uni- means one, Mono- means one and Prosth- means replacement."
    },
    {
-    "id": "FN-MTXA-119",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-132",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means child?",
-    "answer": "Pedo-",
-    "accept": [],
-    "explain": "Pedo- means child, as in pedodontist."
+    "options": [
+     "Pedo-",
+     "Micro-",
+     "Uni-",
+     "Mono-"
+    ],
+    "correct": 0,
+    "explain": "Pedo- means child, as in pedodontist. Of the other choices, Mono- means one, Uni- means one and Micro- means small."
    },
    {
-    "id": "FN-MTXA-120",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-133",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means replacement?",
-    "answer": "Prosth-",
-    "accept": [],
-    "explain": "Prosth- means replacement, as in prosthodontist."
+    "options": [
+     "Neo-",
+     "Prosth-",
+     "Mono-",
+     "A- or An-"
+    ],
+    "correct": 1,
+    "explain": "Prosth- means replacement, as in prosthodontist. Of the other choices, A- and An- mean without, Neo- means new, and Mono- means one."
    },
    {
     "id": "FN-MTXA-121",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means the gums?",
     "answer": "Gingiv/o",
     "accept": [],
     "explain": "Gingiv/o means the gums."
    },
    {
-    "id": "FN-MTXA-122",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-134",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means wrist?",
-    "answer": "Carp/o",
-    "accept": [],
-    "explain": "Carp/o means wrist."
+    "options": [
+     "Carp/o",
+     "Gingiv/o",
+     "Somn/i",
+     "Lex/o"
+    ],
+    "correct": 0,
+    "explain": "Carp/o means wrist. Of the other choices, Somn/i means sleep, Lex/o means word or phrase and Gingiv/o means the gums."
    },
    {
-    "id": "FN-MTXA-123",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-135",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means ankle?",
-    "answer": "Tars/o",
-    "accept": [],
-    "explain": "Tars/o means ankle."
+    "options": [
+     "Tars/o",
+     "Gli/o",
+     "Cerebell/o",
+     "Psych/o"
+    ],
+    "correct": 0,
+    "explain": "Tars/o means ankle. Of the other choices, Gli/o means glue, Psych/o means mind and Cerebell/o means cerebellum."
    },
    {
-    "id": "FN-MTXA-124",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-136",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means tibia?",
-    "answer": "Tibi/o",
-    "accept": [],
-    "explain": "Tibi/o means tibia."
+    "options": [
+     "Lex/o",
+     "Tibi/o",
+     "Cerebell/o",
+     "Psych/o"
+    ],
+    "correct": 1,
+    "explain": "Tibi/o means tibia. Of the other choices, Lex/o means word or phrase, Psych/o means mind and Cerebell/o means cerebellum."
    },
    {
-    "id": "FN-MTXA-125",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-137",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means hardening?",
-    "answer": "-sclerosis",
-    "accept": [],
-    "explain": "-sclerosis means hardening, as in venosclerosis."
+    "options": [
+     "-sclerosis",
+     "-algia or -dynia",
+     "-ation",
+     "-pathy"
+    ],
+    "correct": 0,
+    "explain": "-sclerosis means hardening, as in venosclerosis. Of the other choices, -algia and -dynia mean pain, -pathy means disease, and -ation means process."
    },
    {
     "id": "FN-MTXA-126",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means narrowing?",
     "answer": "-stenosis",
     "accept": [],
     "explain": "-stenosis means narrowing, as in arteriostenosis."
    },
    {
-    "id": "FN-MTXA-127",
-    "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "id": "FN-MTXM-138",
+    "type": "mcq",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means breathing?",
-    "answer": "-pnea",
-    "accept": [],
-    "explain": "-pnea means breathing, as in bradypnea."
+    "options": [
+     "-scopist",
+     "-ation",
+     "-pnea",
+     "-poiesis"
+    ],
+    "correct": 2,
+    "explain": "-pnea means breathing, as in bradypnea. Of the other choices, -ation means process, -scopist means one who examines and -poiesis means formation."
    },
    {
     "id": "FN-MTXA-128",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means sleep.",
     "answers": [
      [
@@ -2929,7 +3438,7 @@
    {
     "id": "FN-MTXA-129",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every combining form that means mind.",
     "answers": [
      [
@@ -2949,7 +3458,7 @@
    {
     "id": "FN-MTXA-130",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means brain?",
     "answer": "Encephal/o",
     "accept": [],
@@ -2958,7 +3467,7 @@
    {
     "id": "FN-MTXA-131",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means cerebrum?",
     "answer": "Cerebr/o",
     "accept": [],
@@ -2967,7 +3476,7 @@
    {
     "id": "FN-MTXA-132",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means cerebellum?",
     "answer": "Cerebell/o",
     "accept": [],
@@ -2976,7 +3485,7 @@
    {
     "id": "FN-MTXA-133",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means glue?",
     "answer": "Gli/o",
     "accept": [],
@@ -2985,7 +3494,7 @@
    {
     "id": "FN-MTXA-134",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means word or phrase?",
     "answer": "Lex/o",
     "accept": [],
@@ -2994,7 +3503,7 @@
    {
     "id": "FN-MTXA-135",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means meninges?",
     "answer": "Mening/o",
     "accept": [],
@@ -3003,7 +3512,7 @@
    {
     "id": "FN-MTXA-136",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means stupor or torpor?",
     "answer": "Narc/o",
     "accept": [],
@@ -3012,7 +3521,7 @@
    {
     "id": "FN-MTXA-137",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means spine?",
     "answer": "Spin/o",
     "accept": [],
@@ -3021,7 +3530,7 @@
    {
     "id": "FN-MTXA-138",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means thalamus?",
     "answer": "Thalam/o",
     "accept": [],
@@ -3030,7 +3539,7 @@
    {
     "id": "FN-MTXA-139",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means split?",
     "answer": "Schiz/o",
     "accept": [],
@@ -3039,7 +3548,7 @@
    {
     "id": "FN-MTXA-140",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means order or coordination?",
     "answer": "Tax/o",
     "accept": [],
@@ -3048,7 +3557,7 @@
    {
     "id": "FN-MTXA-141",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means body?",
     "answer": "Somat/o",
     "accept": [],
@@ -3057,7 +3566,7 @@
    {
     "id": "FN-MTXA-142",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means weakness?",
     "answer": "-asthenia",
     "accept": [],
@@ -3066,7 +3575,7 @@
    {
     "id": "FN-MTXA-143",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means seizure?",
     "answer": "-lepsy",
     "accept": [],
@@ -3075,7 +3584,7 @@
    {
     "id": "FN-MTXA-144",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means abnormal impulse or attraction?",
     "answer": "-mania",
     "accept": [],
@@ -3084,7 +3593,7 @@
    {
     "id": "FN-MTXA-145",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means slight paralysis?",
     "answer": "-paresis",
     "accept": [],
@@ -3093,7 +3602,7 @@
    {
     "id": "FN-MTXA-146",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means albumin?",
     "answer": "Albumin/o",
     "accept": [],
@@ -3102,7 +3611,7 @@
    {
     "id": "FN-MTXA-147",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means meatus?",
     "answer": "Meat/o",
     "accept": [],
@@ -3111,7 +3620,7 @@
    {
     "id": "FN-MTXA-148",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means killing?",
     "answer": "-cide",
     "accept": [],
@@ -3120,7 +3629,7 @@
    {
     "id": "FN-MTXA-149",
     "type": "saq",
-    "cat": "Mixed All Lectures: Short Answers",
+    "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Type every word part that means egg.",
     "answers": [
      [

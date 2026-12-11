@@ -6,6 +6,17 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.73',
+      date: '11/12/2026',
+      changes: [
+        'Changed the Medical Terminology short answers card to mixed SAQs and MCQs.',
+        'Added every combining form of a term to the same question.',
+        'Added Lectures 18-28 pictures to Medical Terminology Picture Study.',
+        'Added the synovial joint, urinary system and inside of the kidney pictures.',
+        'Changed the ITHS card to show the theoretical exam date.'
+      ]
+    },
+    {
       version: '0.72',
       date: '11/12/2026',
       changes: [

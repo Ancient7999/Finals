@@ -362,7 +362,7 @@
             },
             {
               "id": "mixed-medterm-saq",
-              "title": "Short Answers: Terms & Spelling",
+              "title": "Mixed SAQs & MCQs: Word Parts & Spelling",
               "bank": "banks/medterm/finals/mixed-all-saq.json",
               "status": "ready",
               "draft": false,

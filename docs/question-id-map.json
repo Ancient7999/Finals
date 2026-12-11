@@ -11919,28 +11919,12 @@
    "from": "MT09004",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-005": {
-   "from": "MT09005",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-006": {
-   "from": "MT09006",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-007": {
-   "from": "MT09007",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-008": {
    "from": "MT09008",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-009": {
    "from": "MT09009",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-010": {
-   "from": "MT09010",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-011": {
@@ -11963,36 +11947,8 @@
    "from": "MT09015",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-016": {
-   "from": "MT09016",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-017": {
-   "from": "MT09017",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-018": {
    "from": "MT09018",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-019": {
-   "from": "MT09019",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-020": {
-   "from": "MT09020",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-021": {
-   "from": "MT09021",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-022": {
-   "from": "MT09022",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-023": {
-   "from": "MT09023",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-024": {
@@ -12003,60 +11959,12 @@
    "from": "MT09025",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-026": {
-   "from": "MT09026",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-027": {
-   "from": "MT09027",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-028": {
    "from": "MT09028",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-029": {
-   "from": "MT09029",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-030": {
-   "from": "MT09030",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-031": {
-   "from": "MT09031",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-032": {
-   "from": "MT09032",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-033": {
-   "from": "MT09033",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-034": {
-   "from": "MT09034",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-035": {
-   "from": "MT09035",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-036": {
    "from": "MT09036",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-037": {
-   "from": "MT09037",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-038": {
-   "from": "MT09038",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-039": {
-   "from": "MT09039",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-040": {
@@ -12101,10 +12009,6 @@
    "from": "MT09049",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-050": {
-   "from": "MT09050",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-051": {
    "from": "MT09051",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
@@ -12121,14 +12025,6 @@
    "from": "MT09054",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-055": {
-   "from": "MT09055",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-056": {
-   "from": "MT09056",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-057": {
    "from": "MT09057",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
@@ -12137,24 +12033,8 @@
    "from": "MT09058",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-059": {
-   "from": "MT09059",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-060": {
-   "from": "MT09060",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-061": {
-   "from": "MT09061",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-062": {
    "from": "MT09062",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-063": {
-   "from": "MT09063",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-064": {
@@ -12162,53 +12042,13 @@
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-063"
   },
-  "FN-MTX917-065": {
-   "from": "MT09065",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-066": {
-   "from": "MT09066",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-067": {
    "from": "MT09067",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-027"
   },
-  "FN-MTX917-068": {
-   "from": "MT09068",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-069": {
-   "from": "MT09069",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-070": {
-   "from": "MT09070",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-071": {
    "from": "MT09071",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-072": {
-   "from": "MT09072",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-073": {
-   "from": "MT09073",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-074": {
-   "from": "MT09074",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-075": {
-   "from": "MT09075",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-076": {
-   "from": "MT09076",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-077": {
@@ -12225,39 +12065,15 @@
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-023"
   },
-  "FN-MTX917-080": {
-   "from": "MT09080",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-081": {
-   "from": "MT09081",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-082": {
    "from": "MT09082",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-081"
   },
-  "FN-MTX917-083": {
-   "from": "MT09083",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-084": {
-   "from": "MT09084",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-085": {
    "from": "MT09085",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-024"
-  },
-  "FN-MTX917-086": {
-   "from": "MT09086",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-087": {
-   "from": "MT09087",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-088": {
    "from": "MT09088",
@@ -12268,10 +12084,6 @@
    "from": "MT09089",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-087"
-  },
-  "FN-MTX917-090": {
-   "from": "MT09090",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-091": {
    "from": "MT09091",
@@ -12298,38 +12110,10 @@
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-009"
   },
-  "FN-MTX917-096": {
-   "from": "MT09096",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-097": {
-   "from": "MT09097",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-098": {
-   "from": "MT09098",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-099": {
-   "from": "MT09099",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-100": {
-   "from": "MT09100",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-101": {
-   "from": "MT09101",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-102": {
    "from": "MT09102",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-101"
-  },
-  "FN-MTX917-103": {
-   "from": "MT09103",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-104": {
    "from": "MT09104",
@@ -12343,10 +12127,6 @@
    "from": "MT09106",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-105"
-  },
-  "FN-MTX917-107": {
-   "from": "MT09107",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-108": {
    "from": "MT09108",
@@ -12362,35 +12142,15 @@
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-109"
   },
-  "FN-MTX917-111": {
-   "from": "MT09111",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-112": {
-   "from": "MT09112",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-113": {
    "from": "MT09113",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-112"
   },
-  "FN-MTX917-114": {
-   "from": "MT09114",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-115": {
-   "from": "MT09115",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-116": {
    "from": "MT09116",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-115"
-  },
-  "FN-MTX917-117": {
-   "from": "MT09117",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-118": {
    "from": "MT09118",
@@ -12401,50 +12161,18 @@
    "from": "MT09119",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
-  "FN-MTX917-120": {
-   "from": "MT09120",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-121": {
-   "from": "MT09121",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-122": {
    "from": "MT09122",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-121"
-  },
-  "FN-MTX917-123": {
-   "from": "MT09123",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-124": {
    "from": "MT09124",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
    "removedInFinals": "merged into FN-MTX917-123"
   },
-  "FN-MTX917-125": {
-   "from": "MT09125",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-126": {
-   "from": "MT09126",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-127": {
-   "from": "MT09127",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
   "FN-MTX917-128": {
    "from": "MT09128",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-129": {
-   "from": "MT09129",
-   "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
-  },
-  "FN-MTX917-130": {
-   "from": "MT09130",
    "file": "PT2 banks/medterm/pt2/mixed-9-17.json"
   },
   "FN-MTX917-131": {
@@ -18459,19 +18187,7 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
   },
-  "FN-MTXA-013": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
   "FN-MTXA-014": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
-  "FN-MTXA-015": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
-  "FN-MTXA-016": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
   },
@@ -18479,19 +18195,7 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
   },
-  "FN-MTXA-018": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
-  "FN-MTXA-019": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
   "FN-MTXA-020": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
-  "FN-MTXA-021": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
   },
@@ -18499,51 +18203,11 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
   },
-  "FN-MTXA-023": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
-  "FN-MTXA-024": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
-  "FN-MTXA-025": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
   "FN-MTXA-026": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
   },
-  "FN-MTXA-027": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)"
-  },
   "FN-MTXA-028": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-029": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-030": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-031": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-032": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-033": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-034": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
   },
@@ -18563,18 +18227,6 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
   },
-  "FN-MTXA-039": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-040": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-041": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
   "FN-MTXA-042": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
@@ -18583,27 +18235,11 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
   },
-  "FN-MTXA-044": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
   "FN-MTXA-045": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
   },
-  "FN-MTXA-046": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
   "FN-MTXA-047": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-048": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
-  },
-  "FN-MTXA-049": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
   },
@@ -18623,14 +18259,6 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
   },
-  "FN-MTXA-054": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-055": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
   "FN-MTXA-056": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
@@ -18643,18 +18271,6 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
   },
-  "FN-MTXA-059": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-060": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-061": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
   "FN-MTXA-062": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
@@ -18663,27 +18279,7 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
   },
-  "FN-MTXA-064": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-065": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
   "FN-MTXA-066": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-067": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-068": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
-  },
-  "FN-MTXA-069": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)"
   },
@@ -18699,31 +18295,11 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
   },
-  "FN-MTXA-073": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
   "FN-MTXA-074": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
   },
-  "FN-MTXA-075": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
   "FN-MTXA-076": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-077": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-078": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-079": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
   },
@@ -18759,43 +18335,7 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
   },
-  "FN-MTXA-088": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-089": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-090": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-091": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-092": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
   "FN-MTXA-093": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-094": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-095": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-096": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
-  },
-  "FN-MTXA-097": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
   },
@@ -19130,44 +18670,8 @@
    "file": "new: Mixed Medical Terminology - All Lectures (L27-28 word parts)",
    "movedInFinals": "Lectures 21-28 draft Mixed card folded into the live Mixed All Lectures card (mixed-all-linking.json)"
   },
-  "FN-MTXA-001": {
-   "from": "FN-MT1213-013",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-002": {
-   "from": "FN-MT1213-044",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-003": {
-   "from": "FN-MT1213-046",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-004": {
-   "from": "FN-MT1213-055",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-005": {
-   "from": "FN-MT1213-103",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-006": {
-   "from": "FN-MT1617-089",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-007": {
-   "from": "FN-MT1617-090",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-008": {
-   "from": "FN-MT1617-092",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
   "FN-MTXA-009": {
    "from": "FN-MT1617-093",
-   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
-  },
-  "FN-MTXA-010": {
-   "from": "FN-MT1617-094",
    "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures"
   },
   "FN-MT1820-001": {
@@ -19454,27 +18958,7 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)"
   },
-  "FN-MTXA-109": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-110": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-111": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
   "FN-MTXA-112": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-113": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
-  },
-  "FN-MTXA-114": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)"
   },
@@ -19486,49 +18970,13 @@
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)"
   },
-  "FN-MTXA-117": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L09 word parts)"
-  },
-  "FN-MTXA-118": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)"
-  },
-  "FN-MTXA-119": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)"
-  },
-  "FN-MTXA-120": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)"
-  },
   "FN-MTXA-121": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)"
   },
-  "FN-MTXA-122": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L11 word parts)"
-  },
-  "FN-MTXA-123": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L11 word parts)"
-  },
-  "FN-MTXA-124": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L11 word parts)"
-  },
-  "FN-MTXA-125": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L12-13 word parts)"
-  },
   "FN-MTXA-126": {
    "from": null,
    "file": "new: Mixed Medical Terminology - All Lectures (L12-13 word parts)"
-  },
-  "FN-MTXA-127": {
-   "from": null,
-   "file": "new: Mixed Medical Terminology - All Lectures (L16-17 word parts)"
   },
   "FN-MTXA-128": {
    "from": null,
@@ -20301,6 +19749,834 @@
   "FN-MPP-104": {
    "from": null,
    "file": "new: Medical Physics Practical OSPE device identification (pictures of the virtual devices)"
+  },
+  "FN-MTXM-001": {
+   "from": "MT09005",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-005",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-002": {
+   "from": "MT09006",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-006",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-003": {
+   "from": "MT09007",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-007",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-004": {
+   "from": "MT09010",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-010",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-005": {
+   "from": "MT09016",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-016",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-006": {
+   "from": "MT09017",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-017",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-007": {
+   "from": "MT09019",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-019",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-008": {
+   "from": "MT09020",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-020",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-009": {
+   "from": "MT09021",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-021",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-010": {
+   "from": "MT09022",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-022",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-011": {
+   "from": "MT09023",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-023",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-012": {
+   "from": "MT09026",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-026",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-013": {
+   "from": "MT09027",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-027",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-014": {
+   "from": "MT09029",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-029",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-015": {
+   "from": "MT09030",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-030",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-016": {
+   "from": "MT09031",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-031",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-017": {
+   "from": "MT09032",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-032",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-018": {
+   "from": "MT09033",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-033",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-019": {
+   "from": "MT09034",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-034",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-020": {
+   "from": "MT09035",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-035",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-021": {
+   "from": "MT09037",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-037",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-022": {
+   "from": "MT09038",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-038",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-023": {
+   "from": "MT09039",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-039",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-024": {
+   "from": "MT09050",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-050",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-025": {
+   "from": "MT09055",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-055",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-026": {
+   "from": "MT09056",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-056",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-027": {
+   "from": "MT09059",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-059",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-028": {
+   "from": "MT09060",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-060",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-029": {
+   "from": "MT09061",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-061",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-030": {
+   "from": "MT09063",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-063",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-031": {
+   "from": "MT09065",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-065",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-032": {
+   "from": "MT09066",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-066",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-033": {
+   "from": "MT09068",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-068",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-034": {
+   "from": "MT09069",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-069",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-035": {
+   "from": "MT09070",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-070",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-036": {
+   "from": "MT09072",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-072",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-037": {
+   "from": "MT09073",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-073",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-038": {
+   "from": "MT09074",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-074",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-039": {
+   "from": "MT09075",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-075",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-040": {
+   "from": "MT09076",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-076",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-041": {
+   "from": "MT09080",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-080",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-042": {
+   "from": "MT09081",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-081",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-043": {
+   "from": "MT09083",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-083",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-044": {
+   "from": "MT09084",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-084",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-045": {
+   "from": "MT09086",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-086",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-046": {
+   "from": "MT09087",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-087",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-047": {
+   "from": "MT09090",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-090",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-048": {
+   "from": "MT09096",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-096",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-049": {
+   "from": "MT09097",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-097",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-050": {
+   "from": "MT09098",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-098",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-051": {
+   "from": "MT09099",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-099",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-052": {
+   "from": "MT09100",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-100",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-053": {
+   "from": "MT09101",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-101",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-054": {
+   "from": "MT09103",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-103",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-055": {
+   "from": "MT09107",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-107",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-056": {
+   "from": "MT09111",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-111",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-057": {
+   "from": "MT09112",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-112",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-058": {
+   "from": "MT09114",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-114",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-059": {
+   "from": "MT09115",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-115",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-060": {
+   "from": "MT09117",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-117",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-061": {
+   "from": "MT09120",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-120",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-062": {
+   "from": "MT09121",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-121",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-063": {
+   "from": "MT09123",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-123",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-064": {
+   "from": "MT09125",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-125",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-065": {
+   "from": "MT09126",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-126",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-066": {
+   "from": "MT09127",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-127",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-067": {
+   "from": "MT09129",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-129",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-068": {
+   "from": "MT09130",
+   "file": "PT2 banks/medterm/pt2/mixed-9-17.json",
+   "was": "FN-MTX917-130",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-069": {
+   "from": "FN-MT1213-013",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-001",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-070": {
+   "from": "FN-MT1213-044",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-002",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-071": {
+   "from": "FN-MT1213-046",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-003",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-072": {
+   "from": "FN-MT1213-055",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-004",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-073": {
+   "from": "FN-MT1213-103",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-005",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-074": {
+   "from": "FN-MT1617-089",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-006",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-075": {
+   "from": "FN-MT1617-090",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-007",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-076": {
+   "from": "FN-MT1617-092",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-008",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-077": {
+   "from": "FN-MT1617-094",
+   "file": "copy of a Finals lecture SAQ for Mixed Medical Terminology - All Lectures",
+   "was": "FN-MTXA-010",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-078": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-013",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-079": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-015",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-080": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-016",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-081": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-018",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-082": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-019",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-083": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-021",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-084": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-023",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-085": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-024",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-086": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-025",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-087": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L04 word parts)",
+   "was": "FN-MTXA-027",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-088": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-029",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-089": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-030",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-090": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-031",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-091": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-032",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-092": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-033",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-093": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-034",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-094": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-039",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-095": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-040",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-096": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-041",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-097": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-044",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-098": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-046",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-099": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-048",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-100": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L05 word parts)",
+   "was": "FN-MTXA-049",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-101": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-054",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-102": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-055",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-103": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-059",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-104": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-060",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-105": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-061",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-106": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-064",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-107": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-065",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-108": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-067",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-109": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-068",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-110": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L06 word parts)",
+   "was": "FN-MTXA-069",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-111": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-073",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-112": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-075",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-113": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-077",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-114": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-078",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-115": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-079",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-116": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-088",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-117": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-089",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-118": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-090",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-119": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-091",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-120": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-092",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-121": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-094",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-122": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-095",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-123": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-096",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-124": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L08 word parts)",
+   "was": "FN-MTXA-097",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-125": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-109",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-126": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-110",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-127": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-111",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-128": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-113",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-129": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L07 word parts)",
+   "was": "FN-MTXA-114",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-130": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L09 word parts)",
+   "was": "FN-MTXA-117",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-131": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)",
+   "was": "FN-MTXA-118",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-132": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)",
+   "was": "FN-MTXA-119",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-133": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L10 word parts)",
+   "was": "FN-MTXA-120",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-134": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L11 word parts)",
+   "was": "FN-MTXA-122",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-135": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L11 word parts)",
+   "was": "FN-MTXA-123",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-136": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L11 word parts)",
+   "was": "FN-MTXA-124",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-137": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L12-13 word parts)",
+   "was": "FN-MTXA-125",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
+  },
+  "FN-MTXM-138": {
+   "from": null,
+   "file": "new: Mixed Medical Terminology - All Lectures (L16-17 word parts)",
+   "was": "FN-MTXA-127",
+   "note": "Short answer changed to a multiple choice question (term not in Lectures 18-28)."
   }
  },
  "merged": {
