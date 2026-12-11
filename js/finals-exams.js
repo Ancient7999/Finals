@@ -6,7 +6,6 @@
   const EXAMS = [
     { mat: 'speaking-test-finals', title: 'English Speaking Test', start: '2026-12-06T13:00:00+03:00', end: '2026-12-06T16:00:00+03:00' },
     { mat: 'medphys-practical-finals', title: 'Medical Physics Practical Exam', start: '2026-12-13T09:00:00+03:00', end: '2026-12-13T10:00:00+03:00', place: 'Lab No. 619' },
-    { mat: 'iths-finals', title: 'ITHS Practical Exam', start: '2026-12-14T09:00:00+03:00', end: '2026-12-14T10:00:00+03:00', place: 'Lab No. 108' },
     { mat: 'medphys-practical-finals', title: 'Medical Physics (OSPE)', start: '2026-12-15T12:15:00+03:00', end: '2026-12-15T13:00:00+03:00' },
     { mat: 'english-finals', title: 'English 101', start: '2026-12-20T13:15:00+03:00', end: '2026-12-20T15:30:00+03:00', short: '4 blocks',
       notes: ['Blocks 1 and 2: Vocabulary and Grammar, 22 and 23 MCQs', 'Block 3: Reading, 16 CQs', 'Block 4: Writing Sentences, 5 SAQs'] },
