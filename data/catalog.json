@@ -10,9 +10,9 @@
         {
           "id": "english-finals",
           "title": "English",
-          "subtitle": "English for Medicine Units 3, 5 and 6 (Unit 6 draft) · Grammar Units 3-5 and Writing Skills.",
+          "subtitle": "English for Medicine Units 3, 5 and 6 · Grammar Units 3-5 and Writing Skills.",
           "locked": false,
-          "draft": false,
+          "draft": true,
           "week": "Week 16-18",
           "comingSoon": false,
           "lectures": [
@@ -77,9 +77,9 @@
         {
           "id": "speaking-test-finals",
           "title": "Speaking Test",
-          "subtitle": "Medical Definitions practice · Part B Picture Description study · draft",
+          "subtitle": "Medical Definitions practice · Part B Picture Description study",
           "locked": false,
-          "draft": true,
+          "draft": false,
           "week": "Week 16-18",
           "comingSoon": false,
           "bank": "banks/speaking/medical-definitions.json",
@@ -134,9 +134,9 @@
         {
           "id": "medterm-finals",
           "title": "Medical Terminology",
-          "subtitle": "Lectures 1-17 · Lectures 18-28 draft",
+          "subtitle": "Lectures 1-28",
           "locked": false,
-          "draft": false,
+          "draft": true,
           "week": "Week 16-18",
           "comingSoon": false,
           "study": {
@@ -360,9 +360,9 @@
         {
           "id": "medphys-finals",
           "title": "Medical Physics",
-          "subtitle": "Chapters 1–8 · Chapters 7–8 draft",
+          "subtitle": "Chapters 1–8",
           "locked": false,
-          "draft": false,
+          "draft": true,
           "comingSoon": false,
           "week": "Week 16-18",
           "formulas": {
@@ -590,9 +590,9 @@
         {
           "id": "iths-finals",
           "title": "ITHS",
-          "subtitle": "Lectures 1-14 · Lectures 5-14 draft",
+          "subtitle": "Lectures 1-14",
           "locked": false,
-          "draft": false,
+          "draft": true,
           "week": "Week 16-18",
           "comingSoon": false,
           "lectures": [
