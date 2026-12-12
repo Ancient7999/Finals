@@ -6,6 +6,14 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.81',
+      date: '12/12/2026',
+      changes: [
+        'Balanced Medical Physics Practical question choices.',
+        'Moved virtual device simulations to Medical Physics Practical.'
+      ]
+    },
+    {
       version: '0.80',
       date: '11/12/2026',
       changes: [

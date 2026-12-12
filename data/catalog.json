@@ -96,7 +96,7 @@
         {
           "id": "medphys-practical-cb-finals",
           "title": "Medical Physics Practical (Computer-Based)",
-          "subtitle": "Practicals 1–12 · questions, formulas and a virtual device for each",
+          "subtitle": "Practicals 1–12 · questions and formulas",
           "setsTitle": "Medical Physics · Computer-Based Practical",
           "practicalExam": "cb",
           "locked": false,

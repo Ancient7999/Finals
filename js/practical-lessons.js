@@ -12,6 +12,8 @@
   // a Medical Physics Practical card is one exam (material.practicalExam: "cb" or "ospe"); a lesson with "exams": [...] shows only in those exams, every other lesson is shared by both
   const examOf = () => (window.__activeMaterial && window.__activeMaterial.practicalExam) || '';
   const inExam = L => !Array.isArray(L.exams) || !L.exams.length || !examOf() || L.exams.indexOf(examOf()) >= 0;
+  // the virtual devices belong to the hands-on practical exam only; the computer-based exam has none
+  const devicesOf = L => examOf() === 'cb' ? [] : (L.devices || []);
   function lessonLabel(L) { return (L.label ? L.label + ' · ' : L.num ? 'Practical ' + L.num + ' · ' : '') + L.title; }
   // lesson "badges": [{text, tip, tone}] (e.g. OSPE) show on its tile and on its virtual device cards
   function badgesHTML(list) { if (examOf() === 'cb') return ''; const B = window.StudyBadges; if (!B || !Array.isArray(list) || !list.length) return ''; const h = list.map(b => B.html(b)).join(''); return h ? '<div class="card-badges">' + h + '</div>' : ''; }
@@ -46,10 +48,11 @@
         g.appendChild(b);
       }
     }
-    if ((L.devices || []).length) {
+    const devs = devicesOf(L);
+    if (devs.length) {
       const n = (q.length ? 1 : 0) + ((f.length || keys.length) ? 1 : 0) + 1;
       heading(host, n + ' · Practical'); const g = grid(host);
-      L.devices.forEach((d, i) => {
+      devs.forEach((d, i) => {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'card device-card'; b.dataset.card = 'device-' + L.id + '-' + i;
         b.innerHTML = '<div class="card-top"><span class="form-letter">' + esc(d.title) + '</span></div>' + badgesHTML(L.badges) + '<div class="card-sub">Virtual device · take the readings and fill the table</div>';
         b.addEventListener('click', () => openDevice(L, d));
@@ -64,7 +67,7 @@
       const ids = new Set(); const pool = []; own.forEach(c => (c.pool || []).forEach(q => { if (!ids.has(q.__id)) { ids.add(q.__id); pool.push(q); } }));
       const nf = own.filter(c => /-f$/.test(c.id)).reduce((a, c) => a + c.pool.length, 0);
       const parts = []; const pl = (n, w) => n + ' ' + w + (n === 1 ? '' : 's'); if (pool.length - nf) parts.push(pl(pool.length - nf, 'question')); if (nf) parts.push(pl(nf, 'formula answer'));
-      if ((L.formulas || []).length) parts.push('calculations'); if ((L.devices || []).length) parts.push((L.devices.length > 1 ? L.devices.length + ' devices' : 'virtual device'));
+      if ((L.formulas || []).length) parts.push('calculations'); const dv = devicesOf(L); if (dv.length) parts.push((dv.length > 1 ? dv.length + ' devices' : 'virtual device'));
       let done = 0; try { done = pool.length - ctx.remainingOf(pool).length; } catch (e) {}
       const b = document.createElement('button'); b.type = 'button'; b.className = 'card lesson-card'; b.dataset.card = 'lesson:' + L.id;
       b.innerHTML = '<div class="card-top"><span class="form-letter">' + esc(L.label || (L.num ? 'Practical ' + L.num : 'General')) + '</span></div>' + badgesHTML(L.badges) +
