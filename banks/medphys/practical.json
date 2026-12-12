@@ -1861,6 +1861,37 @@
         "explain": "The relaxed pointer position is the baseline, the pan is loaded 0 to 80 g in steps of 20 g, and a straight load–extension line verifies Hooke's law."
       },
       {
+        "id": "FN-MPP-107",
+        "type": "stepped",
+        "cat": "Practical 3: Hooke's Law",
+        "q": "Units of the spring constant k.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which unit is used for the spring constant k in the SI system?",
+            "options": [
+              "N/m (Newton / Meter)",
+              "N·m (Newton × Meter)",
+              "N/m² (Newton / Meter²)",
+              "N/s (Newton / Second)"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "The SI unit is N/m. Which unit is used for the spring constant k in the CGS system?",
+            "options": [
+              "dyne/cm",
+              "dyne·cm",
+              "dyne/cm²",
+              "dyne/s"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "The spring constant is force divided by extension, \\(k = \\dfrac{F}{\\Delta L}\\), so its unit is N/m (Newton / Meter) in the SI system and dyne/cm in the CGS system (1 dyne/cm = 10⁻³ N/m)."
+      },
+      {
         "id": "FN-MPP-040",
         "type": "stepped",
         "cat": "Practical 5: Viscosity",
@@ -2386,6 +2417,103 @@
           "formula"
         ],
         "displayAnswer": "\\(K = g \\times \\dfrac{1}{s}\\)"
+      },
+      {
+        "id": "FN-MPP-105",
+        "type": "saq",
+        "cat": "Practical 3: Hooke's Law",
+        "q": "Hooke's law states that the applied force is proportional to the extension of the spring. Write the formula that gives the applied force F from the spring constant k and the extension ΔL.",
+        "answer": "F = kΔL",
+        "accept": [
+          "F = k ΔL",
+          "F = k × ΔL",
+          "F = k * ΔL",
+          "F = k·ΔL",
+          "F = k.ΔL",
+          "F = k x ΔL",
+          "F = k(ΔL)",
+          "F = k dL",
+          "F = k × dL",
+          "F = k * dL",
+          "F = kdL",
+          "F = k d L",
+          "F = k delta L",
+          "F = k × delta L",
+          "F = k * delta L",
+          "F = kdeltaL",
+          "F = k deltaL",
+          "F = kΔl",
+          "F = k dl",
+          "F = k delta l",
+          "F = kΔX",
+          "F = k ΔX",
+          "F = k × ΔX",
+          "F = k * ΔX",
+          "F = k dX",
+          "F = k dx",
+          "F = k delta x",
+          "F = kΔx",
+          "F = ΔL k",
+          "F = ΔL × k",
+          "F = ΔL * k"
+        ],
+        "explain": "Hooke's law is F = kΔL: the applied force F equals the spring constant k times the extension ΔL of the spring. Rearranged, it gives the spring constant as \\(k = \\dfrac{F}{\\Delta L}\\).",
+        "symbols": [
+          "Δ",
+          "×",
+          "÷"
+        ],
+        "ignoreSpaces": true,
+        "tags": [
+          "formula"
+        ],
+        "displayAnswer": "F = kΔL"
+      },
+      {
+        "id": "FN-MPP-106",
+        "type": "saq",
+        "cat": "Practical 3: Hooke's Law",
+        "q": "From Hooke's law, write the formula that gives the spring constant k from the applied force F and the extension ΔL.",
+        "answer": "k = F/ΔL",
+        "accept": [
+          "k = F / ΔL",
+          "k = F ÷ ΔL",
+          "k = (F)/(ΔL)",
+          "k = F/(ΔL)",
+          "k = F/dL",
+          "k = F / dL",
+          "k = F ÷ dL",
+          "k = F/(dL)",
+          "k = F/delta L",
+          "k = F / delta L",
+          "k = F ÷ delta L",
+          "k = F/deltaL",
+          "k = F / deltaL",
+          "k = F/(delta L)",
+          "k = F/Δl",
+          "k = F/dl",
+          "k = F/delta l",
+          "k = F/ΔX",
+          "k = F / ΔX",
+          "k = F/dX",
+          "k = F/dx",
+          "k = F/delta x",
+          "k = F/Δx",
+          "K = F/ΔL",
+          "K = F/dL",
+          "K = F/delta L"
+        ],
+        "explain": "The spring constant is the applied force divided by the extension, \\(k = \\dfrac{F}{\\Delta L}\\), from Hooke's law F = kΔL. In SI it is measured in N/m and in CGS in dyne/cm.",
+        "symbols": [
+          "Δ",
+          "/",
+          "÷"
+        ],
+        "ignoreSpaces": true,
+        "tags": [
+          "formula"
+        ],
+        "displayAnswer": "\\(k = \\dfrac{F}{\\Delta L}\\)"
       },
       {
         "id": "FN-MPP-069",
@@ -4224,17 +4352,11 @@
       "formulas": [
         "prSurfaceTension"
       ],
-      "devices": [
-        {
-          "title": "Capillary rise",
-          "src": "practicals/surface-tension-ohms-law/index.html",
-          "view": "st-practical"
-        }
-      ],
+      "devices": [],
       "badges": [
         {
           "text": "OSPE",
-          "tip": "This device is an OSPE station: practise its readings in the virtual device",
+          "tip": "This device is an OSPE station: practise its questions and formulas",
           "tone": "green"
         }
       ]

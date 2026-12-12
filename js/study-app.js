@@ -416,6 +416,14 @@
       q.hidden = !quizOpener;
       q.classList.toggle('finals-dim', !!(material && material.comingSoon));
     }
+    // catalog "study.pdf": {href, label} opens a PDF (e.g. the solved lab workbook) in a new tab
+    const pdf = document.getElementById('studyPdfBtn');
+    if (pdf) {
+      const doc = study.pdf && study.pdf.href ? study.pdf : null;
+      pdf.hidden = !doc;
+      if (doc) { pdf.setAttribute('href', doc.href); pdf.textContent = '📄 ' + (doc.label || 'PDF'); }
+      else pdf.removeAttribute('href');
+    }
     // picture study (catalog "study.images"): same chapter cards, pictures instead of Markdown
     if (study.images && window.StudyImages) {
       StudyImages.build(listEl, material, { focus: opts.focus }).catch(function (err) {

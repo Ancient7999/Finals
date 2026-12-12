@@ -6,6 +6,15 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.84',
+      date: '12/12/2026',
+      changes: [
+        'Added Medical Physics Practical Study Notes and solved lab workbook PDF.',
+        "Added Hooke's Law formula and unit questions.",
+        'Removed Surface Tension virtual device.'
+      ]
+    },
+    {
       version: '0.83',
       date: '12/12/2026',
       changes: [

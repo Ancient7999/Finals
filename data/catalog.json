@@ -80,6 +80,87 @@
             "key": "medphys/practical",
             "title": "Practical calculations",
             "lessonsOnly": true
+          },
+          "study": {
+            "title": "Study notes · Medical Physics Practical",
+            "pdf": {
+              "href": "assets/Medical_Physics_Lab_Workbook_Solved.pdf",
+              "label": "Solved Lab Workbook (PDF)"
+            },
+            "chapters": [
+              {
+                "id": "p01",
+                "src": "content/medphys/practical/p01-vernier-caliper.md",
+                "title": "Practical 1 · Vernier Caliper",
+                "meta": "Main & vernier scales · L.C 0.01 cm · volume & density of a block"
+              },
+              {
+                "id": "p02",
+                "src": "content/medphys/practical/p02-micrometer.md",
+                "title": "Practical 2 · Micrometer Screw Gauge",
+                "meta": "Pitch & head scales · L.C 0.01 mm · volume & density of a sphere"
+              },
+              {
+                "id": "p03",
+                "src": "content/medphys/practical/p03-hookes-law.md",
+                "title": "Practical 3 · Hooke's Law",
+                "meta": "F = kΔL · N/m & dyne/cm · spring constant from the slope"
+              },
+              {
+                "id": "p04",
+                "src": "content/medphys/practical/p04-simple-pendulum.md",
+                "title": "Practical 4 · Simple Pendulum",
+                "meta": "L against T² · slope S · g from 4π² ÷ S"
+              },
+              {
+                "id": "p05",
+                "src": "content/medphys/practical/p05-viscosity.md",
+                "title": "Practical 5 · Viscosity",
+                "meta": "Stokes' method · r² against v · poise"
+              },
+              {
+                "id": "p06",
+                "src": "content/medphys/practical/p06-oscilloscope.md",
+                "title": "Practical 6 · Oscilloscope (CRO)",
+                "meta": "Function generator · waveforms · amplitude, period & frequency"
+              },
+              {
+                "id": "p07a",
+                "src": "content/medphys/practical/p07a-equipotential-lines.md",
+                "title": "Practical 7A · Mapping of Equipotential Lines",
+                "meta": "Equipotentials · field lines at 90° · Coulomb's law"
+              },
+              {
+                "id": "p08",
+                "src": "content/medphys/practical/p08-surface-tension.md",
+                "title": "Practical 8 · Surface Tension",
+                "meta": "Capillary rise · angle of contact · dyne/cm"
+              },
+              {
+                "id": "p09",
+                "src": "content/medphys/practical/p09-ohms-law.md",
+                "title": "Practical 9 · Ohm's Law",
+                "meta": "V = IR · V–I graph · experimental & graphical R"
+              },
+              {
+                "id": "p10a",
+                "src": "content/medphys/practical/p10a-resistors.md",
+                "title": "Practical 10A · Combination of Resistors",
+                "meta": "Series & parallel · theoretical & experimental values"
+              },
+              {
+                "id": "p11",
+                "src": "content/medphys/practical/p11-convex-lens.md",
+                "title": "Practical 11 · Focal Length of a Convex Lens",
+                "meta": "U–V method · graphical intercepts · power in dioptre"
+              },
+              {
+                "id": "p12",
+                "src": "content/medphys/practical/p12-force-table.md",
+                "title": "Practical 12 · Force Table",
+                "meta": "Vector addition · parallelogram method · resultant & equilibrant"
+              }
+            ]
           }
         },
         {
@@ -109,6 +190,87 @@
             "key": "medphys/practical",
             "title": "Practical calculations",
             "lessonsOnly": true
+          },
+          "study": {
+            "title": "Study notes · Medical Physics Practical",
+            "pdf": {
+              "href": "assets/Medical_Physics_Lab_Workbook_Solved.pdf",
+              "label": "Solved Lab Workbook (PDF)"
+            },
+            "chapters": [
+              {
+                "id": "p01",
+                "src": "content/medphys/practical/p01-vernier-caliper.md",
+                "title": "Practical 1 · Vernier Caliper",
+                "meta": "Main & vernier scales · L.C 0.01 cm · volume & density of a block"
+              },
+              {
+                "id": "p02",
+                "src": "content/medphys/practical/p02-micrometer.md",
+                "title": "Practical 2 · Micrometer Screw Gauge",
+                "meta": "Pitch & head scales · L.C 0.01 mm · volume & density of a sphere"
+              },
+              {
+                "id": "p03",
+                "src": "content/medphys/practical/p03-hookes-law.md",
+                "title": "Practical 3 · Hooke's Law",
+                "meta": "F = kΔL · N/m & dyne/cm · spring constant from the slope"
+              },
+              {
+                "id": "p04",
+                "src": "content/medphys/practical/p04-simple-pendulum.md",
+                "title": "Practical 4 · Simple Pendulum",
+                "meta": "L against T² · slope S · g from 4π² ÷ S"
+              },
+              {
+                "id": "p05",
+                "src": "content/medphys/practical/p05-viscosity.md",
+                "title": "Practical 5 · Viscosity",
+                "meta": "Stokes' method · r² against v · poise"
+              },
+              {
+                "id": "p06",
+                "src": "content/medphys/practical/p06-oscilloscope.md",
+                "title": "Practical 6 · Oscilloscope (CRO)",
+                "meta": "Function generator · waveforms · amplitude, period & frequency"
+              },
+              {
+                "id": "p07a",
+                "src": "content/medphys/practical/p07a-equipotential-lines.md",
+                "title": "Practical 7A · Mapping of Equipotential Lines",
+                "meta": "Equipotentials · field lines at 90° · Coulomb's law"
+              },
+              {
+                "id": "p08",
+                "src": "content/medphys/practical/p08-surface-tension.md",
+                "title": "Practical 8 · Surface Tension",
+                "meta": "Capillary rise · angle of contact · dyne/cm"
+              },
+              {
+                "id": "p09",
+                "src": "content/medphys/practical/p09-ohms-law.md",
+                "title": "Practical 9 · Ohm's Law",
+                "meta": "V = IR · V–I graph · experimental & graphical R"
+              },
+              {
+                "id": "p10a",
+                "src": "content/medphys/practical/p10a-resistors.md",
+                "title": "Practical 10A · Combination of Resistors",
+                "meta": "Series & parallel · theoretical & experimental values"
+              },
+              {
+                "id": "p11",
+                "src": "content/medphys/practical/p11-convex-lens.md",
+                "title": "Practical 11 · Focal Length of a Convex Lens",
+                "meta": "U–V method · graphical intercepts · power in dioptre"
+              },
+              {
+                "id": "p12",
+                "src": "content/medphys/practical/p12-force-table.md",
+                "title": "Practical 12 · Force Table",
+                "meta": "Vector addition · parallelogram method · resultant & equilibrant"
+              }
+            ]
           }
         },
         {
