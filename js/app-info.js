@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.85',
+      date: '12/12/2026',
+      changes: [
+        'Added graphs and diagrams to Medical Physics Practical Study Notes.'
+      ]
+    },
+    {
       version: '0.84',
       date: '12/12/2026',
       changes: [
