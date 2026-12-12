@@ -6,6 +6,14 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.83',
+      date: '12/12/2026',
+      changes: [
+        'Included all practical questions, formulas, and virtual devices in Medical Physics Practical (13 Dec).',
+        'Randomized calculation practice generators so numbers do not repeat.'
+      ]
+    },
+    {
       version: '0.82',
       date: '12/12/2026',
       changes: [

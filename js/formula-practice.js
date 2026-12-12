@@ -25,7 +25,10 @@
   /* Calculation questions from the bank, registered per chapter with "formula": {chapter, key}. */
   function bankSource() { return (window.StudyQuiz && typeof StudyQuiz.formulaBank === 'function') ? StudyQuiz.formulaBank() : { questions: [], names: {} }; }
   function bankNames() { return bankSource().names || {}; }
-  function bankFor(chId) { return chId ? bankSource().questions.filter(b => b.formula && b.formula.chapter === chId) : []; }
+  /* premade bank questions are only served for a formula that has no generator; a generated formula
+     always makes new numbers instead of replaying the same fixed questions every session */
+  function covered(k) { return !!(gen && gen.QUESTION_GENERATORS && gen.QUESTION_GENERATORS[k]); }
+  function bankFor(chId) { return chId ? bankSource().questions.filter(b => b.formula && b.formula.chapter === chId && !covered(b.formula.key)) : []; }
   /* formulas on a chapter card: generated ones plus bank-only ones */
   function formulaCount(ch) { const ks = ch.keys.slice(); bankFor(ch.id).forEach(b => { if (ks.indexOf(b.formula.key) < 0) ks.push(b.formula.key); }); return ks.length; }
   function fromBank(b) {
@@ -58,6 +61,20 @@
     let min = Infinity; fams.forEach(k => { const c = famCount(k); if (c < min) min = c; });
     const c = fams.filter(k => famCount(k) === min);
     return c[Math.floor(Math.random() * c.length)];
+  }
+  /* Anti-repeat: the last RECENT_MAX questions of each formula are remembered (in memory and in
+     localStorage, so a new session does not start with the same numbers) and a generated question that
+     matches one of them is thrown away and made again, up to TRIES times. */
+  const RECENT_MAX = 20, TRIES = 25, recentMem = {};
+  function recentList(k) {
+    if (!recentMem[k]) { let a = []; try { a = JSON.parse(ls('fp_recent:' + k) || '[]'); } catch (e) { a = []; } recentMem[k] = Array.isArray(a) ? a.slice(-RECENT_MAX) : []; }
+    return recentMem[k];
+  }
+  function remember(k, text) { const a = recentList(k); a.push(text); while (a.length > RECENT_MAX) a.shift(); ls('fp_recent:' + k, JSON.stringify(a)); }
+  function freshQuestion(fam) {
+    const seen = recentList(fam); let g = null;
+    for (let i = 0; i < TRIES; i++) { g = gen.generateQuestion([fam]); if (seen.indexOf(g.q) < 0) break; }
+    remember(fam, g.q); return g;
   }
   function configFor(mat) { return mat && mat.formulas && window[mat.formulas.gen] ? mat.formulas : null; }
 
@@ -125,10 +142,10 @@ btn.innerHTML = '<div class="card-top">' + titleWithBadge + '</div>' +
 
   /* —— run —— */
   function start(ks, chId) {
-    bankQueue = bankFor(chId).slice();
-    bankKeys = bankQueue.map(b => b.formula.key).filter((k, i, a) => a.indexOf(k) === i);
     const mat = window.__activeMaterial; const c = configFor(mat); if (!c) return;
     cfg = c; gen = window[c.gen];
+    bankQueue = bankFor(chId).slice();
+    bankKeys = bankQueue.map(b => b.formula.key).filter((k, i, a) => a.indexOf(k) === i);
     keys = (ks && ks.length) ? ks.slice() : gen.allKeys();
     history = []; historyIndex = -1;
     $('formulaTitle').textContent = (c.title || 'Formulas');
@@ -142,7 +159,7 @@ btn.innerHTML = '<div class="card-top">' + titleWithBadge + '</div>' +
     wrong = 0; hintLevel = 0; locked = false;
     saveDrawing();
     const fam = pickFamily(random), bi = bankQueue.findIndex(b => b.formula.key === fam);
-    q = bi >= 0 ? fromBank(bankQueue.splice(bi, 1)[0]) : gen.generateQuestion([fam]);
+    q = bi >= 0 ? fromBank(bankQueue.splice(bi, 1)[0]) : freshQuestion(fam);
     history = history.slice(0, historyIndex + 1);
     history.push({ question: q, solved: false, drawing: null, credited: false }); historyIndex++;
     curKey = q.formulaKey;
@@ -335,5 +352,5 @@ btn.innerHTML = '<div class="card-top">' + titleWithBadge + '</div>' +
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire); else wire();
 
-  window.FormulaPractice = { formulaCount, appendSetsSection, start, next: () => next(false), back, get question() { return q; }, drawingPending: () => pending(), get active() { return active(); }, leave, totalAnswered: () => cfg ? total() : 0 };
+  window.FormulaPractice = { formulaCount, appendSetsSection, start, next: () => next(false), back, get question() { return q; }, drawingPending: () => pending(), get active() { return active(); }, leave, totalAnswered: () => cfg ? total() : 0, fresh: freshQuestion };
 })();

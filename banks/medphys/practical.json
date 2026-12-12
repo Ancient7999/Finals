@@ -4063,9 +4063,6 @@
     },
     {
       "id": "p1",
-      "exams": [
-        "cb"
-      ],
       "num": "1",
       "title": "Vernier Caliper",
       "formulas": [
@@ -4089,9 +4086,6 @@
     },
     {
       "id": "p2",
-      "exams": [
-        "cb"
-      ],
       "num": "2",
       "title": "Micrometer",
       "formulas": [
@@ -4115,9 +4109,6 @@
     },
     {
       "id": "p3",
-      "exams": [
-        "cb"
-      ],
       "num": "3",
       "title": "Hooke's Law",
       "formulas": [
@@ -4140,9 +4131,6 @@
     },
     {
       "id": "p4",
-      "exams": [
-        "cb"
-      ],
       "num": "4",
       "title": "Simple Pendulum",
       "formulas": [
@@ -4165,9 +4153,6 @@
     },
     {
       "id": "p5",
-      "exams": [
-        "cb"
-      ],
       "num": "5",
       "title": "Viscosity (Stokes)",
       "formulas": [
@@ -4190,9 +4175,6 @@
     },
     {
       "id": "p6",
-      "exams": [
-        "cb"
-      ],
       "num": "6",
       "title": "Oscilloscope",
       "formulas": [
@@ -4215,9 +4197,6 @@
     },
     {
       "id": "p7a",
-      "exams": [
-        "cb"
-      ],
       "num": "7A",
       "title": "Equipotential Lines",
       "formulas": [
@@ -4240,9 +4219,6 @@
     },
     {
       "id": "p8",
-      "exams": [
-        "cb"
-      ],
       "num": "8",
       "title": "Surface Tension",
       "formulas": [
@@ -4265,9 +4241,6 @@
     },
     {
       "id": "p9",
-      "exams": [
-        "cb"
-      ],
       "num": "9",
       "title": "Ohm's Law",
       "formulas": [
@@ -4290,9 +4263,6 @@
     },
     {
       "id": "p10a",
-      "exams": [
-        "cb"
-      ],
       "num": "10A",
       "title": "Resistors in Series and Parallel",
       "formulas": [
@@ -4320,9 +4290,6 @@
     },
     {
       "id": "p11",
-      "exams": [
-        "cb"
-      ],
       "num": "11",
       "title": "Focal Length of Convex Lens",
       "formulas": [
@@ -4345,9 +4312,6 @@
     },
     {
       "id": "p12",
-      "exams": [
-        "cb"
-      ],
       "num": "12",
       "title": "Force Table",
       "formulas": [
@@ -4370,9 +4334,6 @@
     },
     {
       "id": "general",
-      "exams": [
-        "cb"
-      ],
       "num": "",
       "title": "Aims, Key Terms & Medical Uses",
       "badges": [
