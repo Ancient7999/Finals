@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.82',
+      date: '12/12/2026',
+      changes: [
+        'Separated Medical Physics Practical into Device Identification and virtual devices only.'
+      ]
+    },
+    {
       version: '0.81',
       date: '12/12/2026',
       changes: [

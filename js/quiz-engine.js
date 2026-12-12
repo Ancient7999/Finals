@@ -319,6 +319,7 @@ function syncResetSolvedBtn(){
 }
 function updateCounters(){
   if(BANK) document.getElementById('bankMeta').textContent=(allQuestions().length)+' questions · '+(LECTURE_SET?lectureSolvedTotal():loadSolved().size)+' solved';
+  try{ if(BANK && Array.isArray(BANK.lessons) && window.PracticalLessons && PracticalLessons.refreshHeader) PracticalLessons.refreshHeader(); }catch(e){}
   syncResetSolvedBtn();
   if(quizActive){
     const answeredCount=answers.filter((a,i)=>isAnswered(a,questions[i])).length;
