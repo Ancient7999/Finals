@@ -1,0 +1,1679 @@
+{
+ "id": "finals-english-unit9-pronouns",
+ "subject": "English L1",
+ "subjectId": "engl101",
+ "title": "Grammar Unit 9: Pronouns",
+ "formSize": 120,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENU9PRON-001",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Why do we need pronouns in speech and writing?",
+    "options": [
+     "To make our sentences longer and more detailed",
+     "To make our speech and writing less boring and less repetitive",
+     "To make our writing sound more formal",
+     "To replace verbs and adjectives"
+    ],
+    "correct": 1,
+    "explain": "Pronouns make our speech and writing less boring and less repetitive."
+   },
+   {
+    "id": "FN-ENU9PRON-007",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Which set contains only plural object pronouns?",
+    "options": [
+     "we, you, they",
+     "us, you, them",
+     "me, you, him, her, it",
+     "our, ours, your, yours, their, theirs"
+    ],
+    "correct": 1,
+    "explain": "The plural object pronouns are: us, you, them."
+   },
+   {
+    "id": "FN-ENU9PRON-015",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Subject pronouns come ___ the verb.",
+    "options": [
+     "after",
+     "before",
+     "only at the end of the sentence",
+     "nowhere near"
+    ],
+    "correct": 1,
+    "explain": "Subject pronouns come BEFORE the verb (e.g., 'He is reading...')."
+   },
+   {
+    "id": "FN-ENU9PRON-016",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Object pronouns come ___ the verb.",
+    "options": [
+     "before",
+     "after",
+     "before the subject",
+     "never"
+    ],
+    "correct": 1,
+    "explain": "Object pronouns come AFTER the verb (e.g., 'She called him')."
+   },
+   {
+    "id": "FN-ENU9PRON-027",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'I bought a new phone. ___ is very fast.'",
+    "options": [
+     "It",
+     "They",
+     "Them",
+     "Their"
+    ],
+    "correct": 0,
+    "explain": "A single thing is replaced by 'it': the phone becomes 'it' because no gender is involved."
+   },
+   {
+    "id": "FN-ENU9PRON-032",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Which pronoun can be either singular or plural?",
+    "options": [
+     "I",
+     "we",
+     "you",
+     "he"
+    ],
+    "correct": 2,
+    "explain": "'You' appears in the table in four places: singular subject, singular object, plural subject, and plural object. 'You are my friend' (one person) / 'You are my friends' (many people)."
+   },
+   {
+    "id": "FN-ENU9PRON-037",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'The secret is between you and ___.'",
+    "options": [
+     "I",
+     "me",
+     "my",
+     "mine"
+    ],
+    "correct": 1,
+    "explain": "'Between' is a preposition, so the object pronoun 'me' must follow it. 'Between you and I' is a very common mistake!"
+   },
+   {
+    "id": "FN-ENU9PRON-039",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'Look at ___!' (the children)",
+    "options": [
+     "they",
+     "them",
+     "their",
+     "theirs"
+    ],
+    "correct": 1,
+    "explain": "The pronoun comes after the preposition 'at', so it must be the object pronoun 'them'."
+   },
+   {
+    "id": "FN-ENU9PRON-041",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Which sentence uses a pronoun incorrectly?",
+    "options": [
+     "She called him yesterday.",
+     "The boy gave the rest of the pizza to them.",
+     "Them are wearing sunglasses.",
+     "I saw her at the party."
+    ],
+    "correct": 2,
+    "explain": "'Them' is an object pronoun, but here it sits BEFORE the verb as a subject. The correct sentence is 'They are wearing sunglasses'."
+   },
+   {
+    "id": "FN-ENU9PRON-042",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'This pizza is ___.' (belonging to us)",
+    "options": [
+     "our",
+     "ours",
+     "us",
+     "we"
+    ],
+    "correct": 1,
+    "explain": "No noun follows the pronoun, so use the standalone possessive 'ours'. 'Our' must be followed by a noun ('our pizza')."
+   },
+   {
+    "id": "FN-ENU9PRON-043",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'We love ___ new house.'",
+    "options": [
+     "ours",
+     "us",
+     "our",
+     "we"
+    ],
+    "correct": 2,
+    "explain": "A noun ('house') comes directly after, so use 'our' — the possessive form that sits before a noun."
+   },
+   {
+    "id": "FN-ENU9PRON-048",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'Susie saw that Susie did not fit in with Susie's new friends.' Which pronoun replaces 'Susie's'?",
+    "options": [
+     "she",
+     "her",
+     "hers",
+     "him"
+    ],
+    "correct": 1,
+    "explain": "The possessive sits directly before the noun 'friends', so it becomes 'her new friends'. 'She' can never come before a noun, and 'hers' never comes directly before a noun."
+   },
+   {
+    "id": "FN-ENU9PRON-058",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'The cat drank ___ milk.'",
+    "options": [
+     "it's",
+     "its",
+     "its'",
+     "it"
+    ],
+    "correct": 1,
+    "explain": "'Its' is the possessive form of 'it'. 'It's' means 'it is' (a contraction, not a pronoun), and 'its'' does not exist in English."
+   },
+   {
+    "id": "FN-ENU9PRON-065",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Improve: 'Susie saw that Susie did not fit in with Susie's new friends.'",
+    "options": [
+     "She saw that she did not fit in with her new friends.",
+     "Her saw that she did not fit in with hers new friends.",
+     "She saw that her did not fit in with her new friends.",
+     "Her saw that her did not fit in with her new friends."
+    ],
+    "correct": 0,
+    "explain": "Subject slots take 'she' (×2); before a noun ('new friends') we need the possessive determiner 'her', not 'hers'."
+   },
+   {
+    "id": "FN-ENU9PRON-066",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Improve: 'Susie decided that Susie was not going to allow Susie to behave in such a ridiculous way.'",
+    "options": [
+     "She decided that she was not going to allow herself to behave in such a ridiculous way.",
+     "She decided that she was not going to allow her to behave in such a ridiculous way.",
+     "She decided that herself was not going to allow her to behave in such a ridiculous way.",
+     "She decided that she was not going to allow hers to behave in such a ridiculous way."
+    ],
+    "correct": 0,
+    "explain": "When the subject and object are the same person ('Susie... allow Susie'), English uses the REFLEXIVE pronoun 'herself'."
+   },
+   {
+    "id": "FN-ENU9PRON-068",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Which of the following is a subject pronoun?",
+    "options": [
+     "me",
+     "him",
+     "she",
+     "us"
+    ],
+    "correct": 2,
+    "explain": "Subject pronouns: I, you, he, she, it, we, they. 'Me, him, us' are object pronouns."
+   },
+   {
+    "id": "FN-ENU9PRON-069",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Which of the following is an object pronoun?",
+    "options": [
+     "they",
+     "we",
+     "them",
+     "he"
+    ],
+    "correct": 2,
+    "explain": "Object pronouns: me, you, him, her, it, us, them."
+   },
+   {
+    "id": "FN-ENU9PRON-073",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "'you' (one person) has the reflexive form ______, while 'you' (more than one person) has the reflexive form ______.",
+    "options": [
+     "yourself / yourselves",
+     "yourselves / yourself",
+     "your / yours",
+     "himself / themselves"
+    ],
+    "correct": 0,
+    "explain": "The table lists 'yourself' (singular you) and 'yourselves' (plural you) as distinct reflexive forms."
+   },
+   {
+    "id": "FN-ENU9PRON-077",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "Is this pen your's?",
+     "Is this pen yours'?",
+     "Is this pen yours?",
+     "Is this pen your?"
+    ],
+    "correct": 2,
+    "explain": "Possessive pronouns (mine, yours, hers, ours, theirs) NEVER take an apostrophe. 'Your's' and 'yours'' are both wrong."
+   },
+   {
+    "id": "FN-ENU9PRON-101",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Replace the underlined words: 'The boy looked at the boy in the mirror.'",
+    "options": [
+     "The boy looked at him in the mirror.",
+     "The boy looked at himself in the mirror.",
+     "The boy looked at his in the mirror.",
+     "The boy looked at he in the mirror."
+    ],
+    "correct": 1,
+    "explain": "When the subject and object refer to the same person, use the reflexive pronoun 'himself', not 'him'."
+   },
+   {
+    "id": "FN-ENU9PRON-102",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "Please give the homework to myself.",
+     "Please give the homework to me.",
+     "Please give the homework to I.",
+     "Please give the homework to mine."
+    ],
+    "correct": 1,
+    "explain": "Reflexive pronouns are only used when the subject and object are the same; here the subject is 'you' and the object is 'me'."
+   },
+   {
+    "id": "FN-ENU9PRON-103",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "In standard test grammar taught at this level, 'Everyone should bring ___ book.'",
+    "options": [
+     "their",
+     "his or her",
+     "there",
+     "theirs"
+    ],
+    "correct": 1,
+    "explain": "Words like 'everyone' are grammatically singular; the determiner must agree → 'his or her book.' ('Their' is common in speech but fails subject-verb agreement tests.)"
+   },
+   {
+    "id": "FN-ENU9PRON-104",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 1)",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "Us students studied hard.",
+     "We students studied hard.",
+     "Ours students studied hard.",
+     "Our studied hard."
+    ],
+    "correct": 1,
+    "explain": "Before a noun in subject position ('students'), use the subject pronoun 'we' as an appositive."
+   },
+   {
+    "id": "FN-ENU9PRON-121",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "What is a possessive pronoun?",
+    "options": [
+     "A pronoun that shows possession or ownership",
+     "A pronoun that replaces a verb",
+     "A word that comes only before a noun",
+     "A pronoun used only for people"
+    ],
+    "correct": 0,
+    "explain": "A possessive pronoun shows possession or ownership, as in 'mine' and 'yours'."
+   },
+   {
+    "id": "FN-ENU9PRON-122",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Which sentence correctly uses a possessive pronoun?",
+    "options": [
+     "This pen is my pen, not your pen.",
+     "This pen is mine, not yours.",
+     "This pen is me, not you.",
+     "This pen is my, not your."
+    ],
+    "correct": 1,
+    "explain": "'Mine' and 'yours' stand alone and replace 'my pen' / 'your pen', avoiding repetition."
+   },
+   {
+    "id": "FN-ENU9PRON-123",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Which of the following is not one of the common possessive pronouns listed?",
+    "options": [
+     "mine",
+     "ours",
+     "yours",
+     "their"
+    ],
+    "correct": 3,
+    "explain": "The listed possessive pronouns are: mine, ours, yours, his, hers, its & theirs. 'Their' is a possessive adjective."
+   },
+   {
+    "id": "FN-ENU9PRON-134",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Possessive adjectives ______.",
+    "options": [
+     "stand alone",
+     "come BEFORE a noun",
+     "end in -self",
+     "replace a verb"
+    ],
+    "correct": 1,
+    "explain": "They describe a noun by showing who owns it: my camera, your idea, his coat, her book, its lid, our teacher, their house."
+   },
+   {
+    "id": "FN-ENU9PRON-135",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Possessive pronouns ______.",
+    "options": [
+     "come before a noun",
+     "stand alone and replace a noun to avoid repetition",
+     "must be followed by a noun",
+     "only describe people"
+    ],
+    "correct": 1,
+    "explain": "The key difference: possessive adjectives need a noun; possessive pronouns stand alone."
+   },
+   {
+    "id": "FN-ENU9PRON-142",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Choose the correct pair.",
+    "options": [
+     "This is mine pen. / This pen is my.",
+     "This is my pen. / This pen is mine.",
+     "This is me pen. / This pen is my.",
+     "This is my pen. / This pen is my."
+    ],
+    "correct": 1,
+    "explain": "Key difference: possessive ADJECTIVE before a noun (my pen); possessive PRONOUN alone (mine)."
+   },
+   {
+    "id": "FN-ENU9PRON-144",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'This house is _____.'",
+    "options": [
+     "our",
+     "ours",
+     "we",
+     "us"
+    ],
+    "correct": 1,
+    "explain": "Standing alone → possessive pronoun 'ours'."
+   },
+   {
+    "id": "FN-ENU9PRON-145",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'Now this is _____ car!'",
+    "options": [
+     "mine",
+     "my",
+     "me",
+     "myself"
+    ],
+    "correct": 1,
+    "explain": "Noun 'car' follows → possessive adjective 'my'."
+   },
+   {
+    "id": "FN-ENU9PRON-146",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'This car is _____.'",
+    "options": [
+     "my",
+     "mine",
+     "me",
+     "I"
+    ],
+    "correct": 1,
+    "explain": "Standing alone → possessive pronoun 'mine'."
+   },
+   {
+    "id": "FN-ENU9PRON-148",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'This coat is _____.'",
+    "options": [
+     "he",
+     "his",
+     "him",
+     "himself"
+    ],
+    "correct": 1,
+    "explain": "Possessive pronoun 'his' stands alone (same form as the adjective)."
+   },
+   {
+    "id": "FN-ENU9PRON-150",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Complete: 'The company changed _____ name.'",
+    "options": [
+     "their",
+     "its",
+     "his",
+     "our"
+    ],
+    "correct": 1,
+    "explain": "A thing with no gender → 'its' + noun 'name' (no apostrophe)."
+   },
+   {
+    "id": "FN-ENU9PRON-152",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Complete: 'We love _____ school.'",
+    "options": [
+     "their",
+     "its",
+     "his",
+     "our"
+    ],
+    "correct": 3,
+    "explain": "First-person plural → 'our' + noun."
+   },
+   {
+    "id": "FN-ENU9PRON-153",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "The spinner lands on 'ours'. Which sentence correctly uses it?",
+    "options": [
+     "This is ours house.",
+     "This house is ours.",
+     "Ours house is big.",
+     "This is ours the house."
+    ],
+    "correct": 1,
+    "explain": "Wheel pronouns (I, you, he, she, it, we, they, ours, his, hers, its, theirs) must be used correctly in a sentence; 'ours' stands alone."
+   },
+   {
+    "id": "FN-ENU9PRON-163",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'No one helped it / me.'",
+    "options": [
+     "it",
+     "me"
+    ],
+    "correct": 1,
+    "explain": "Object pronoun needed here — 'helped' does NOT reflect back to the subject, so the reflexive would be wrong. This is a common trap."
+   },
+   {
+    "id": "FN-ENU9PRON-166",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'How are you improving your / yours?'",
+    "options": [
+     "your",
+     "yours"
+    ],
+    "correct": 1,
+    "explain": "Standing alone (noun omitted) → possessive pronoun 'yours'."
+   },
+   {
+    "id": "FN-ENU9PRON-172",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'Daniela and I want to buy a house, so our / we challenge is not spending too much money.'",
+    "options": [
+     "our",
+     "we"
+    ],
+    "correct": 0,
+    "explain": "A noun ('challenge') follows → possessive adjective 'our'. 'We' is a subject pronoun and cannot describe a noun."
+   },
+   {
+    "id": "FN-ENU9PRON-175",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "The cat licked it's paw.",
+     "The cat licked its paw.",
+     "The cat licked its' paw.",
+     "The cat licked it paw."
+    ],
+    "correct": 1,
+    "explain": "'Its' (no apostrophe) is the possessive adjective before the noun 'paw'; 'it's' always means 'it is'."
+   },
+   {
+    "id": "FN-ENU9PRON-176",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "That opinion is your's.",
+     "That opinion is yours.",
+     "That opinion is your.",
+     "That opinion is you's."
+    ],
+    "correct": 1,
+    "explain": "'Yours' never takes an apostrophe — unlike nouns ('Ahmed's'), possessive pronouns have no apostrophe."
+   },
+   {
+    "id": "FN-ENU9PRON-177",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'The choice was entirely _____.'",
+    "options": [
+     "her's",
+     "hers",
+     "her",
+     "she"
+    ],
+    "correct": 1,
+    "explain": "Possessive pronouns never use apostrophes: hers, yours, ours, theirs (NOT her's, your's, our's, their's)."
+   },
+   {
+    "id": "FN-ENU9PRON-178",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'_____ house is bigger than _____.'",
+    "options": [
+     "Our / theirs",
+     "Ours / theirs",
+     "Our / their",
+     "Ours / their"
+    ],
+    "correct": 0,
+    "explain": "First blank: noun 'house' follows → adjective 'our'. Second blank: stands alone → pronoun 'theirs'."
+   },
+   {
+    "id": "FN-ENU9PRON-182",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "'Enjoy _____ at the party, kids!'",
+    "options": [
+     "yourself",
+     "yourselves",
+     "yours",
+     "your"
+    ],
+    "correct": 1,
+    "explain": "Plural 'kids' → plural reflexive 'yourselves'."
+   },
+   {
+    "id": "FN-ENU9PRON-184",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Why is 'No one helped myself' incorrect?",
+    "options": [
+     "Because 'myself' needs a noun after it",
+     "Because there is no reflection back to the subject — the object pronoun 'me' is required",
+     "Because 'helped' is a possessive verb",
+     "Because 'no one' must take a reflexive"
+    ],
+    "correct": 1,
+    "explain": "A reflexive pronoun must match the subject. Since 'no one' ≠ 'I', 'myself' is wrong; say 'No one helped me.'"
+   },
+   {
+    "id": "FN-ENU9PRON-185",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Choose the fully correct sentence.",
+    "options": [
+     "Hers is the red car, but her's needs washing.",
+     "Hers is the red car, but hers needs washing.",
+     "Her is the red car, but hers needs washing.",
+     "Hers is the red car, but her needs washing."
+    ],
+    "correct": 1,
+    "explain": "'Hers' works as a subject pronoun standing alone, AND it never takes an apostrophe. Two traps in one sentence."
+   },
+   {
+    "id": "FN-ENU9PRON-193",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Which sentence is incorrect?",
+    "options": [
+     "She bought herself a gift.",
+     "She bought her a gift.",
+     "She bought hers a gift.",
+     "She bought a gift for herself."
+    ],
+    "correct": 2,
+    "explain": "'Hers' is a possessive pronoun and can never be an indirect object referring to a person. ('Herself' = she is the receiver; 'her' = another female is the receiver.)"
+   },
+   {
+    "id": "FN-ENU9PRON-196",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 2)",
+    "q": "Identify the one sentence that uses a possessive adjective.",
+    "options": [
+     "That backpack is mine.",
+     "Mine is the blue one.",
+     "I forgot my backpack.",
+     "The backpack itself is heavy."
+    ],
+    "correct": 2,
+    "explain": "'My' comes before the noun 'backpack' → possessive adjective. 'Mine' (x2) are pronouns; 'itself' is reflexive/intensive."
+   },
+   {
+    "id": "FN-ENU9PRON-201",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "We use reflexive pronouns when we want to show that:",
+    "options": [
+     "The person who did the action also received the action",
+     "The action was done by someone else",
+     "The subject and object are different people",
+     "The sentence is in the past tense only"
+    ],
+    "correct": 0,
+    "explain": "Directly from the study material definition."
+   },
+   {
+    "id": "FN-ENU9PRON-202",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "What is the reflexive pronoun for 'I'?",
+    "options": [
+     "myself",
+     "yourself",
+     "himself",
+     "itself"
+    ],
+    "correct": 0,
+    "explain": "Standard form matching the subject 'I'."
+   },
+   {
+    "id": "FN-ENU9PRON-203",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "What is the reflexive pronoun for singular 'you'?",
+    "options": [
+     "yourselves",
+     "yourself",
+     "ourselves",
+     "themselves"
+    ],
+    "correct": 1,
+    "explain": "Singular 'you' takes 'yourself'."
+   },
+   {
+    "id": "FN-ENU9PRON-204",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "What is the reflexive pronoun for 'he'?",
+    "options": [
+     "herself",
+     "himself",
+     "itself",
+     "myself"
+    ],
+    "correct": 1,
+    "explain": "Standard masculine form."
+   },
+   {
+    "id": "FN-ENU9PRON-208",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "What is the reflexive pronoun for plural 'you'?",
+    "options": [
+     "yourself",
+     "yourselves",
+     "ourselves",
+     "themselves"
+    ],
+    "correct": 1,
+    "explain": "Plural 'you' takes 'yourselves'."
+   },
+   {
+    "id": "FN-ENU9PRON-211",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "I choose this hoodie _____.",
+    "options": [
+     "himself",
+     "ourselves",
+     "myself",
+     "themselves"
+    ],
+    "correct": 2,
+    "explain": "Subject is 'I' → myself."
+   },
+   {
+    "id": "FN-ENU9PRON-215",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Dad decorated the cake _____.",
+    "options": [
+     "itself",
+     "myself",
+     "himself",
+     "herself"
+    ],
+    "correct": 2,
+    "explain": "Subject is male singular → himself."
+   },
+   {
+    "id": "FN-ENU9PRON-219",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which of the following is not a correct reflexive pronoun?",
+    "options": [
+     "myself",
+     "hisself",
+     "herself",
+     "themselves"
+    ],
+    "correct": 1,
+    "explain": "Common non-standard error. The correct form is 'himself', never 'hisself'."
+   },
+   {
+    "id": "FN-ENU9PRON-220",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "The cat cleaned _____.",
+    "options": [
+     "himself",
+     "herself",
+     "itself",
+     "All of the above could be correct depending on context"
+    ],
+    "correct": 3,
+    "explain": "Animals can take 'itself' or gendered forms if the sex is known."
+   },
+   {
+    "id": "FN-ENU9PRON-223",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "The machine stopped _____.",
+    "options": [
+     "himself",
+     "herself",
+     "itself",
+     "myself"
+    ],
+    "correct": 2,
+    "explain": "Inanimate object → itself. People sometimes wrongly gender machines."
+   },
+   {
+    "id": "FN-ENU9PRON-227",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Nobody blamed _____.",
+    "options": [
+     "himself",
+     "herself",
+     "themselves",
+     "itself"
+    ],
+    "correct": 2,
+    "explain": "Indefinite pronouns like 'nobody', 'everybody', 'someone' traditionally take singular, but modern usage (and most tests) accept or prefer 'themselves' as gender-neutral. Classic trap question."
+   },
+   {
+    "id": "FN-ENU9PRON-229",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which sentence is wrong?",
+    "options": [
+     "He did it by himself.",
+     "She made it herself.",
+     "They did it theirselves.",
+     "We finished it ourselves."
+    ],
+    "correct": 2,
+    "explain": "'Theirselves' is non-standard. Correct form is always 'themselves'."
+   },
+   {
+    "id": "FN-ENU9PRON-233",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which of the following pairs is always incorrect?",
+    "options": [
+     "she / herself",
+     "they / themselves",
+     "you / yourself (when speaking to one person)",
+     "it / himself"
+    ],
+    "correct": 3,
+    "explain": "'It' never takes 'himself'. Gendered forms are reserved for known male/female subjects."
+   },
+   {
+    "id": "FN-ENU9PRON-235",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which set contains only reflexive pronouns?",
+    "options": [
+     "him, her, it",
+     "my, your, his",
+     "myself, herself, themselves",
+     "she, we, they"
+    ],
+    "correct": 2,
+    "explain": "myself, herself, and themselves are all reflexive pronouns."
+   },
+   {
+    "id": "FN-ENU9PRON-236",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which word is an object pronoun, not a reflexive pronoun?",
+    "options": [
+     "myself",
+     "yourself",
+     "him",
+     "ourselves"
+    ],
+    "correct": 2,
+    "explain": "him is an object pronoun. The reflexive form of he is himself."
+   },
+   {
+    "id": "FN-ENU9PRON-239",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Anna, please help ___ to some cake.",
+    "options": [
+     "yourself",
+     "yourselves",
+     "myself",
+     "herself"
+    ],
+    "correct": 0,
+    "explain": "The speaker is addressing one person, Anna, so the correct form is yourself."
+   },
+   {
+    "id": "FN-ENU9PRON-242",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "You and Sara should protect ___.",
+    "options": [
+     "yourself",
+     "yourselves",
+     "herself",
+     "themselves"
+    ],
+    "correct": 1,
+    "explain": "You and Sara is plural you, so the correct reflexive pronoun is yourselves."
+   },
+   {
+    "id": "FN-ENU9PRON-248",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which sentence is grammatically standard?",
+    "options": [
+     "They painted the garage theirselves.",
+     "They painted the garage themselves.",
+     "They painted the garage themself.",
+     "They painted the garage theirself."
+    ],
+    "correct": 1,
+    "explain": "The standard reflexive form for they is themselves. Theirselves is nonstandard."
+   },
+   {
+    "id": "FN-ENU9PRON-250",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Nobody helped us; we did the whole job ___.",
+    "options": [
+     "ourselves",
+     "yourselves",
+     "themselves",
+     "myself"
+    ],
+    "correct": 0,
+    "explain": "The subject is we, so the reflexive pronoun is ourselves."
+   },
+   {
+    "id": "FN-ENU9PRON-257",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "The reflexive pronoun used when addressing more than one person is:",
+    "options": [
+     "yourself",
+     "yourselves",
+     "herself",
+     "itself"
+    ],
+    "correct": 1,
+    "explain": "Plural you becomes yourselves."
+   },
+   {
+    "id": "FN-ENU9PRON-260",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which form is nonstandard and should be avoided?",
+    "options": [
+     "themselves",
+     "ourselves",
+     "theirselves",
+     "yourselves"
+    ],
+    "correct": 2,
+    "explain": "The standard form is themselves, not theirselves."
+   },
+   {
+    "id": "FN-ENU9PRON-266",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Each of the girls cut ___ while preparing food.",
+    "options": [
+     "herself",
+     "themselves",
+     "itself",
+     "ourselves"
+    ],
+    "correct": 0,
+    "explain": "Each is grammatically singular, so the traditional reflexive form is herself."
+   },
+   {
+    "id": "FN-ENU9PRON-267",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "One should be honest with ___.",
+    "options": [
+     "oneself",
+     "myself",
+     "yourself",
+     "himself"
+    ],
+    "correct": 0,
+    "explain": "The impersonal pronoun one takes the reflexive form oneself."
+   },
+   {
+    "id": "FN-ENU9PRON-278",
+    "type": "mcq",
+    "cat": "Unit 9 – Reflexive Pronouns",
+    "q": "Which sentence uses a reflexive pronoun for emphasis rather than as the receiver of the action?",
+    "options": [
+     "She hurt herself.",
+     "The mayor himself opened the bridge.",
+     "The door moved itself.",
+     "He taught himself to swim."
+    ],
+    "correct": 1,
+    "explain": "In The mayor himself opened the bridge, himself emphasizes that the mayor personally did it. The mayor did not receive the action of opening the bridge."
+   },
+   {
+    "id": "FN-ENU9PRON-281",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "In which stage of cellular respiration is the most ATP produced?",
+    "options": [
+     "Glycolysis",
+     "Krebs cycle",
+     "Electron transport chain",
+     "Fermentation"
+    ],
+    "correct": 2,
+    "explain": "The ETC produces ~26-28 ATP via oxidative phosphorylation, far more than glycolysis (2) or the Krebs cycle (2)."
+   },
+   {
+    "id": "FN-ENU9PRON-282",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Which statement about the Krebs cycle is true?",
+    "options": [
+     "It takes place in the cytoplasm",
+     "It uses oxygen as a direct reactant",
+     "It releases carbon dioxide",
+     "It produces the majority of the cell's ATP"
+    ],
+    "correct": 2,
+    "explain": "Classic trap: oxygen is the TERMINAL electron acceptor in the ETC, not a Krebs cycle reactant. The cycle occurs in the mitochondrial matrix and yields only 2 ATP directly."
+   },
+   {
+    "id": "FN-ENU9PRON-283",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "A toxin makes the inner mitochondrial membrane freely permeable to H⁺ ions. Which effect appears first?",
+    "options": [
+     "NADH production stops",
+     "Glycolysis rate immediately doubles",
+     "The proton gradient collapses, halting ATP synthase",
+     "The Krebs cycle speeds up to compensate"
+    ],
+    "correct": 2,
+    "explain": "Requires linking two facts: chemiosmosis depends on the H⁺ gradient, and the gradient exists only because the membrane is normally impermeable. NADH production and glycolysis continue (briefly) without the gradient."
+   },
+   {
+    "id": "FN-ENU9PRON-298",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Everyone except ______ arrived on time.",
+    "options": [
+     "she",
+     "her",
+     "herself"
+    ],
+    "correct": 1,
+    "explain": "Object of the preposition 'except'."
+   },
+   {
+    "id": "FN-ENU9PRON-301",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Who wants ice cream? ______ do!",
+    "options": [
+     "Me",
+     "I",
+     "Myself"
+    ],
+    "correct": 1,
+    "explain": "Short for 'I do'. 'Me do' is informal speech but incorrect in standard written English."
+   },
+   {
+    "id": "FN-ENU9PRON-303",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Neither the boys nor ______ knew the answer.",
+    "options": [
+     "her",
+     "she",
+     "herself"
+    ],
+    "correct": 1,
+    "explain": "Subject of the verb 'knew' (agreement with nearer subject in 'neither...nor')."
+   },
+   {
+    "id": "FN-ENU9PRON-304",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "The person who called was ______.",
+    "options": [
+     "him",
+     "he",
+     "himself"
+    ],
+    "correct": 1,
+    "explain": "Predicate nominative. Many native speakers say 'him' in speech; formal writing demands 'he'."
+   },
+   {
+    "id": "FN-ENU9PRON-307",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "It is ______ who must decide.",
+    "options": [
+     "us",
+     "we",
+     "ourselves"
+    ],
+    "correct": 1,
+    "explain": "Predicate nominative + relative clause. Extremely formal; most people would say 'us'."
+   },
+   {
+    "id": "FN-ENU9PRON-310",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "My sister is taller than ______.",
+    "options": [
+     "I",
+     "me",
+     "myself"
+    ],
+    "correct": 0,
+    "explain": "Elliptical comparison: 'taller than I (am)'. 'Me' is the colloquial trap."
+   },
+   {
+    "id": "FN-ENU9PRON-312",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Everyone, including ______, agreed with the plan.",
+    "options": [
+     "I",
+     "me",
+     "myself"
+    ],
+    "correct": 1,
+    "explain": "Object of the preposition 'including'."
+   },
+   {
+    "id": "FN-ENU9PRON-317",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Each of the girls brought ______ own lunch.",
+    "options": [
+     "their",
+     "her",
+     "hers"
+    ],
+    "correct": 1,
+    "explain": "Traditional agreement with singular 'each'. 'Their' is the modern singular-they trap."
+   },
+   {
+    "id": "FN-ENU9PRON-318",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Neither of the boys remembered to bring ______ notebook.",
+    "options": [
+     "his",
+     "their",
+     "theirs"
+    ],
+    "correct": 0,
+    "explain": "Singular 'neither' traditionally takes singular pronoun. 'Their' is the easy modern escape."
+   },
+   {
+    "id": "FN-ENU9PRON-321",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Everyone is happy for ______.",
+    "options": [
+     "I",
+     "me",
+     "myself",
+     "mine"
+    ],
+    "correct": 1,
+    "explain": "Object of the preposition 'for'. Use 'me'."
+   },
+   {
+    "id": "FN-ENU9PRON-323",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Is that present for ______?",
+    "options": [
+     "I",
+     "me",
+     "myself",
+     "mine"
+    ],
+    "correct": 1,
+    "explain": "Object of the preposition 'for'. Use 'me'."
+   },
+   {
+    "id": "FN-ENU9PRON-336",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Come on in and tell ______ the news!",
+    "options": [
+     "we",
+     "us",
+     "our",
+     "ourselves"
+    ],
+    "correct": 1,
+    "explain": "Object of the verb 'tell'. Use 'us'."
+   },
+   {
+    "id": "FN-ENU9PRON-337",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "I know where ______ can go.",
+    "options": [
+     "we",
+     "us",
+     "our",
+     "ourselves"
+    ],
+    "correct": 0,
+    "explain": "Subject of the verb 'can go'. Use 'we'."
+   },
+   {
+    "id": "FN-ENU9PRON-342",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "______ are the best of friends.",
+    "options": [
+     "They",
+     "Them",
+     "Their",
+     "Themselves"
+    ],
+    "correct": 0,
+    "explain": "Subject of the verb 'are'. Use 'They'."
+   },
+   {
+    "id": "FN-ENU9PRON-348",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "No one is taller than ______.",
+    "options": [
+     "he",
+     "him",
+     "his",
+     "himself"
+    ],
+    "correct": 0,
+    "explain": "Understood as 'taller than he is'. Formal English prefers the subject form in comparisons."
+   },
+   {
+    "id": "FN-ENU9PRON-353",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Who wants ice cream? — ______!",
+    "options": [
+     "I",
+     "Me",
+     "Myself",
+     "Mine"
+    ],
+    "correct": 0,
+    "explain": "Short answer for 'I want ice cream'. Formal English still prefers 'I' (though 'Me!' is common in casual speech)."
+   },
+   {
+    "id": "FN-ENU9PRON-355",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Everyone except ______ was invited.",
+    "options": [
+     "he",
+     "him",
+     "his",
+     "himself"
+    ],
+    "correct": 1,
+    "explain": "'Except' is a preposition, so it takes the object form 'him'."
+   },
+   {
+    "id": "FN-ENU9PRON-356",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Let's keep this secret between ______.",
+    "options": [
+     "we",
+     "us",
+     "our",
+     "ourselves"
+    ],
+    "correct": 1,
+    "explain": "Object of the preposition 'between'. Use 'us'."
+   },
+   {
+    "id": "FN-ENU9PRON-358",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "Neither ______ nor ______ knew the answer.",
+    "options": [
+     "she / I",
+     "her / me",
+     "she / me",
+     "her / I"
+    ],
+    "correct": 0,
+    "explain": "Compound subject connected by 'neither…nor'. Both take subject forms."
+   },
+   {
+    "id": "FN-ENU9PRON-362",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "The person responsible is ______.",
+    "options": [
+     "he",
+     "him",
+     "his",
+     "himself"
+    ],
+    "correct": 0,
+    "explain": "Predicate nominative after linking verb 'is'. Use subject form."
+   },
+   {
+    "id": "FN-ENU9PRON-363",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 4)",
+    "q": "All of ______ were surprised by the news.",
+    "options": [
+     "we",
+     "us",
+     "our",
+     "ourselves"
+    ],
+    "correct": 1,
+    "explain": "Object of the preposition 'of'. Use 'us'."
+   },
+   {
+    "id": "FN-ENU9PRON-373",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'She performs surgery,' what type is 'She'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 0,
+    "explain": "'She' performs the main action, so it is a subject pronoun."
+   },
+   {
+    "id": "FN-ENU9PRON-375",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'This is my chart,' what type is 'my'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 2,
+    "explain": "'My' shows ownership and comes before the noun 'chart'."
+   },
+   {
+    "id": "FN-ENU9PRON-377",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which set is the subject pronouns?",
+    "options": [
+     "I, you, he, she, it, we, they",
+     "me, you, him, her, it, us, them",
+     "my, your, his, her, its, our, their",
+     "mine, yours, his, hers, ours, theirs"
+    ],
+    "correct": 0,
+    "explain": "These pronouns perform the main action."
+   },
+   {
+    "id": "FN-ENU9PRON-378",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which set is the object pronouns?",
+    "options": [
+     "I, you, he, she, it, we, they",
+     "me, you, him, her, it, us, them",
+     "my, your, his, her, its, our, their",
+     "mine, yours, his, hers, ours, theirs"
+    ],
+    "correct": 1,
+    "explain": "These pronouns receive the action or treatment."
+   },
+   {
+    "id": "FN-ENU9PRON-379",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which set is the possessive adjectives?",
+    "options": [
+     "I, you, he, she, it, we, they",
+     "me, you, him, her, it, us, them",
+     "my, your, his, her, its, our, their",
+     "mine, yours, his, hers, ours, theirs"
+    ],
+    "correct": 2,
+    "explain": "These show ownership and are used before nouns."
+   },
+   {
+    "id": "FN-ENU9PRON-380",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which set is the possessive pronouns?",
+    "options": [
+     "I, you, he, she, it, we, they",
+     "me, you, him, her, it, us, them",
+     "my, your, his, her, its, our, their",
+     "mine, yours, his, hers, ours, theirs"
+    ],
+    "correct": 3,
+    "explain": "These show ownership and stand alone."
+   },
+   {
+    "id": "FN-ENU9PRON-386",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which list gives the five incorrect pronouns in order of appearance?",
+    "options": [
+     "Her, he, it, his, your",
+     "He, him, its, him, yours",
+     "She, him, it, his, your",
+     "Her, him, its, his, yours"
+    ],
+    "correct": 0,
+    "explain": "The incorrect pronouns are Her, he, it, his, and your."
+   },
+   {
+    "id": "FN-ENU9PRON-387",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which list gives the correct replacements in order?",
+    "options": [
+     "He, him, its, him, yours",
+     "Her, he, it, his, your",
+     "He, his, it, him, your",
+     "She, him, its, him, yours"
+    ],
+    "correct": 0,
+    "explain": "Her becomes He; he becomes him; it becomes its; his becomes him; your becomes yours."
+   },
+   {
+    "id": "FN-ENU9PRON-400",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Change 'Mr. Davis is in bed 4' to a correct pronoun.",
+    "options": [
+     "He is in bed 4.",
+     "Him is in bed 4.",
+     "His is in bed 4.",
+     "She is in bed 4."
+    ],
+    "correct": 0,
+    "explain": "Mr. Davis is male and the subject, so use subject pronoun 'He.'"
+   },
+   {
+    "id": "FN-ENU9PRON-410",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Choose the correct word: ___ time to check the patient.",
+    "options": [
+     "Its",
+     "It's",
+     "Its'",
+     "It"
+    ],
+    "correct": 1,
+    "explain": "'It's' means 'it is.'"
+   },
+   {
+    "id": "FN-ENU9PRON-411",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Choose the correct word: The surgeons forgot ___ scrubs.",
+    "options": [
+     "their",
+     "theirs",
+     "there",
+     "they're"
+    ],
+    "correct": 0,
+    "explain": "'Their' is a possessive adjective before the noun 'scrubs.'"
+   },
+   {
+    "id": "FN-ENU9PRON-412",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Choose the correct word: The scrubs are ___.",
+    "options": [
+     "their",
+     "theirs",
+     "there",
+     "they're"
+    ],
+    "correct": 1,
+    "explain": "'Theirs' is a possessive pronoun and stands alone."
+   },
+   {
+    "id": "FN-ENU9PRON-413",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Choose the correct word: I told ___ the news.",
+    "options": [
+     "him",
+     "his",
+     "he",
+     "himself"
+    ],
+    "correct": 0,
+    "explain": "'Told' takes an object pronoun: told him."
+   },
+   {
+    "id": "FN-ENU9PRON-415",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Choose the correct word: This chart is ___.",
+    "options": [
+     "your",
+     "yours",
+     "you",
+     "yourself"
+    ],
+    "correct": 1,
+    "explain": "'Yours' is a possessive pronoun standing alone."
+   },
+   {
+    "id": "FN-ENU9PRON-416",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Choose the correct word: ___ chart is ready.",
+    "options": [
+     "Your",
+     "Yours",
+     "You",
+     "Yourself"
+    ],
+    "correct": 0,
+    "explain": "'Your' is a possessive adjective before the noun 'chart.'"
+   },
+   {
+    "id": "FN-ENU9PRON-420",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'The nurse checked him,' why is 'him' not 'he'?",
+    "options": [
+     "Because 'him' is the object of the verb 'checked'",
+     "Because 'him' is the subject of the sentence",
+     "Because 'him' is a possessive adjective",
+     "Because 'him' is a reflexive pronoun"
+    ],
+    "correct": 0,
+    "explain": "The verb 'checked' takes an object pronoun."
+   },
+   {
+    "id": "FN-ENU9PRON-421",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which sentence uses pronouns correctly?",
+    "options": [
+     "The responsibility is yours.",
+     "The responsibility is your.",
+     "The responsibility is you.",
+     "The responsibility is yours'."
+    ],
+    "correct": 0,
+    "explain": "After 'is,' a possessive pronoun that stands alone is needed: yours."
+   },
+   {
+    "id": "FN-ENU9PRON-422",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which sentence uses pronouns correctly?",
+    "options": [
+     "Dr. Smith told him the patient was stable.",
+     "Dr. Smith told his the patient was stable.",
+     "Dr. Smith told he the patient was stable.",
+     "Dr. Smith told himself the patient was stable."
+    ],
+    "correct": 0,
+    "explain": "'Told' takes the object pronoun 'him.'"
+   },
+   {
+    "id": "FN-ENU9PRON-423",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which sentence uses 'its' correctly?",
+    "options": [
+     "The equipment lost its power supply.",
+     "The equipment lost it's power supply.",
+     "The equipment lost its' power supply.",
+     "The equipment lost it power supply."
+    ],
+    "correct": 0,
+    "explain": "'Its' is possessive; 'it's' means 'it is.'"
+   },
+   {
+    "id": "FN-ENU9PRON-433",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'The decision was his,' what type is 'his'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 3,
+    "explain": "Here 'his' stands alone, so it is a possessive pronoun."
+   },
+   {
+    "id": "FN-ENU9PRON-435",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'Please check on her,' what type is 'her'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 1,
+    "explain": "After the preposition 'on,' 'her' is an object pronoun."
+   },
+   {
+    "id": "FN-ENU9PRON-436",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'Her family is waiting,' what type is 'Her'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 2,
+    "explain": "Here 'Her' comes before the noun 'family,' so it is a possessive adjective."
+   },
+   {
+    "id": "FN-ENU9PRON-437",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'Technicians are fixing it,' what type is 'it'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 1,
+    "explain": "'It' receives the action of fixing, so it is an object pronoun."
+   },
+   {
+    "id": "FN-ENU9PRON-438",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "In 'Its screen is cracked,' what type is 'Its'?",
+    "options": [
+     "Subject pronoun",
+     "Object pronoun",
+     "Possessive adjective",
+     "Possessive pronoun"
+    ],
+    "correct": 2,
+    "explain": "'Its' comes before the noun 'screen,' so it is a possessive adjective."
+   }
+  ]
+ }
+}

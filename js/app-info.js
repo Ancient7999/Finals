@@ -6,6 +6,14 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.86',
+      date: '14/12/2026',
+      changes: [
+        'English section updates.',
+        'Fixed Exam Live status for ITHS Practical.'
+      ]
+    },
+    {
       version: '0.85',
       date: '12/12/2026',
       changes: [

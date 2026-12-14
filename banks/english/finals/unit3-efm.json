@@ -3,7 +3,7 @@
  "subject": "ENGL101",
  "subjectId": "engl101",
  "title": "Unit 3: Basic Principles in Medicine + Digestive, Respiratory, and Circulatory Systems",
- "formSize": 203,
+ "formSize": 202,
  "forms": [
   "A"
  ],
@@ -179,7 +179,7 @@
      "Water collagen and minerals",
      "Blood cells and plasma",
      "Muscle fibers and tendons",
-     "Air and fluid only"
+     "Air and fluid"
     ],
     "correct": 0,
     "explain": "Bone is a living growing tissue made up of water, collagen, and minerals such as calcium phosphate. Blood cells are in blood. Muscle fibers and tendons are soft tissue. Air and fluid alone do not form bone."
@@ -192,7 +192,7 @@
     "options": [
      "Carry blood away from the heart",
      "Carry blood back to the heart",
-     "Exchange nutrients with tissues",
+     "Exchange nutrients with the body tissues",
      "Form the heart chambers"
     ],
     "correct": 0,
@@ -248,7 +248,7 @@
     "options": [
      "Organ that pumps blood around the body",
      "Bone that protects the lungs",
-     "Vessel that returns blood to the heart",
+     "Blood vessel that returns blood to the heart",
      "Tissue made of water and collagen"
     ],
     "correct": 0,
@@ -342,29 +342,29 @@
     "id": "FN-ENU3EFM-017",
     "type": "mcq",
     "cat": "Unit 3: Basic Principles in Medicine",
-    "q": "What does superior mean?",
+    "q": "Which word means closer to the head?",
     "options": [
-     "Above or toward the head",
-     "Below or toward the feet",
-     "Toward the front",
-     "Toward the back"
+     "Inferior",
+     "Anterior",
+     "Posterior",
+     "Superior"
     ],
-    "correct": 0,
-    "explain": "Superior means above or toward the head. Inferior means below or toward the feet. Anterior is front. Posterior is back."
+    "correct": 3,
+    "explain": "Superior means above or toward the head. Inferior means below or toward the feet, anterior is toward the front and posterior is toward the back."
    },
    {
     "id": "FN-ENU3EFM-018",
     "type": "mcq",
     "cat": "Unit 3: Basic Principles in Medicine",
-    "q": "What does inferior mean?",
+    "q": "Which word means closer to the feet?",
     "options": [
-     "Below or toward the feet",
-     "Above or toward the head",
-     "Toward the center",
-     "Toward the surface"
+     "Medial",
+     "Superficial",
+     "Superior",
+     "Inferior"
     ],
-    "correct": 0,
-    "explain": "Inferior means below or toward the feet. Superior is above or toward the head. Medial is toward the center. Superficial is toward the surface."
+    "correct": 3,
+    "explain": "Inferior means below or toward the feet. Superior is above or toward the head, medial is toward the center and superficial is toward the surface."
    },
    {
     "id": "FN-ENU3EFM-019",
@@ -599,9 +599,9 @@
     "q": "What is the primary purpose of ligaments?",
     "options": [
      "Connect bones at joints",
-     "Produce new blood cells",
-     "Shield the brain",
-     "Store body minerals"
+     "Produce new red blood cells",
+     "Shield the brain from injury",
+     "Store body minerals such as calcium"
     ],
     "correct": 0,
     "explain": "Ligaments connect bones together at the joints. They are strong and can stretch. Producing blood cells, shielding the brain, and storing minerals are other bone functions."
@@ -871,29 +871,15 @@
     "explain": "Lateral is a location on one side of the body or an organ. Medial is nearer the center. Anterior is front. Posterior is back."
    },
    {
-    "id": "FN-ENU3EFM-046",
-    "type": "mcq",
-    "cat": "Unit 3: Basic Principles in Medicine",
-    "q": "Which imperative fits: ______ the full dose of IV antibiotics?",
-    "options": [
-     "Administer",
-     "Elevate",
-     "Sterilize",
-     "Wash"
-    ],
-    "correct": 0,
-    "explain": "Administer the full dose of IV antibiotics. Elevate is for a limb. Sterilize is for equipment. Wash is for hands or wounds."
-   },
-   {
     "id": "FN-ENU3EFM-047",
     "type": "mcq",
     "cat": "Unit 3: Basic Principles in Medicine",
-    "q": "What is the most appropriate action if a patient shows signs of an allergic reaction to a medication?",
+    "q": "What do you do when a patient shows an allergic reaction to a drug?",
     "options": [
      "Discontinue the medication immediately and notify the doctor",
-     "Administer another dose to counteract the bad symptoms",
-     "Monitor the patient closely without changing anything else",
-     "Help the patient change position to relieve their discomfort"
+     "Administer another dose at once and keep watching the symptoms",
+     "Monitor the patient closely and change nothing else at all",
+     "Help the patient change position and give more of the drug"
     ],
     "correct": 0,
     "explain": "Discontinue the medication immediately if the patient has any signs of an allergic reaction, such as a rash. Administer starts the dose. Monitor checks signs. Help is for positioning."
@@ -1133,19 +1119,19 @@
     "cat": "Unit 3 – Anatomy Vocabulary",
     "q": "Which flat bone is located on the back of the shoulder?",
     "options": [
-     "Shoulder blade",
-     "Breastbone",
+     "Scapula",
+     "Sternum",
      "Pelvis",
-     "Collarbone"
+     "Clavicle"
     ],
     "correct": 0,
-    "explain": "The shoulder blade is the flat bone on the back of the shoulder. The breastbone is the sternum, the pelvis is near the base of the spine, and the collarbone is at the front of the shoulder area."
+    "explain": "The scapula is the shoulder blade, the flat bone on the back of the shoulder. The sternum is the breastbone at the front of the chest, the pelvis is near the base of the spine, and the clavicle is the collarbone at the front of the shoulder."
    },
    {
     "id": "FN-ENU3EFM-054",
     "type": "mcq",
     "cat": "Unit 3 – Cardiovascular Vocabulary",
-    "q": "In the cardiovascular vocabulary list, pump means to move or ___ around.",
+    "q": "In 'the heart pumps blood', pump means to move or ___ around.",
     "options": [
      "push",
      "break",
@@ -1204,7 +1190,9 @@
     "q": "What does internal mean?",
     "options": [
      "On the inside",
-     "Toward the back"
+     "On the outside",
+     "On the surface",
+     "At the back"
     ],
     "correct": 0,
     "explain": "Internal means on the inside. Toward the back is posterior."
@@ -1521,12 +1509,12 @@
     "id": "FN-ENU3EFM-081",
     "type": "mcq",
     "cat": "Unit 3 – Digestive System",
-    "q": "Gastric juices help turn the bolus into a thick what?",
+    "q": "What do gastric juices turn the bolus into?",
     "options": [
-     "Liquid",
-     "Solid",
-     "Gas",
-     "Powder"
+     "A thick liquid",
+     "A solid mass",
+     "A gas",
+     "A fine powder"
     ],
     "correct": 0,
     "explain": "Gastric juices help turn the bolus into a thick liquid. Solid, gas, and powder do not describe the resulting mixture in the stomach."
@@ -1751,7 +1739,7 @@
     "id": "FN-ENU3EFM-087",
     "type": "mcq",
     "cat": "Unit 3 – Respiratory System",
-    "q": "The respiratory system's main function is to supply oxygen to all parts of the body through breathing: inhaling oxygen-rich air and exhaling air filled with what?",
+    "q": "What does the body breathe out?",
     "options": [
      "Carbon dioxide",
      "Nitrogen gas",
@@ -1768,7 +1756,7 @@
     "q": "When we breathe in, air enters which structure?",
     "options": [
      "Nose",
-     "Anus",
+     "Esophagus",
      "Stomach",
      "Liver"
     ],
@@ -1798,10 +1786,10 @@
      "Carbon dioxide",
      "Oxygen",
      "Nitrogen",
-     "Bile"
+     "Carbon monoxide"
     ],
     "correct": 0,
-    "explain": "The blood picks up carbon dioxide from body cells. Oxygen is delivered to cells. Nitrogen and bile are not the gas picked up from cells."
+    "explain": "The blood picks up carbon dioxide from body cells and carries it away. Oxygen is delivered to the cells, nitrogen is inert and simply travels dissolved in the blood, and carbon monoxide is not produced by cells — it binds haemoglobin when it is breathed in."
    },
    {
     "id": "FN-ENU3EFM-091",
@@ -1942,7 +1930,9 @@
     "q": "An artery is a blood vessel that carries blood in which direction?",
     "options": [
      "Away from the heart",
-     "Toward the heart"
+     "Toward the heart",
+     "Around the heart",
+     "Inside the heart"
     ],
     "correct": 0,
     "explain": "An artery carries blood away from the heart. A vein carries blood back toward the heart."
@@ -1984,7 +1974,7 @@
      "Veins carry blood back to the heart",
      "Veins carry blood away from the heart",
      "Veins have thicker walls than arteries",
-     "Veins carry only oxygenated blood"
+     "Veins carry oxygenated blood"
     ],
     "correct": 0,
     "explain": "Veins carry blood back to the heart. Their walls are thinner than arteries, and skin veins may look blue. Arteries carry blood away; thicker walls and oxygen-only blood are false."
@@ -2021,11 +2011,11 @@
     "id": "FN-ENU3EFM-103",
     "type": "mcq",
     "cat": "Unit 3 – Circulatory System",
-    "q": "Veins on the skin are especially visible on the hands and arms. Which description matches?",
+    "q": "What colour are veins that show on the hands and arms?",
     "options": [
      "They are blue",
-     "They are slightly pink",
-     "They are big and bulgy",
+     "They are pink",
+     "They are green",
      "They are gray"
     ],
     "correct": 0,
@@ -2054,7 +2044,7 @@
      "Villi",
      "Alveoli",
      "Bronchi",
-     "Capillaries only"
+     "Capillaries"
     ],
     "correct": 0,
     "explain": "These are absorbed into the blood through tiny pores in the villi, the fronds that project from the intestinal wall. Alveoli, bronchi, and capillaries only are not the structures named for this absorption."
@@ -2063,7 +2053,7 @@
     "id": "FN-ENU3EFM-106",
     "type": "mcq",
     "cat": "Unit 3 – Digestive System",
-    "q": "Hunger pangs occur when the body needs food or expects a routine meal; appetite is a pleasurable sensation from digestive juices in the mouth and stomach. What do hunger pangs result from?",
+    "q": "What do hunger pangs result from?",
     "options": [
      "Stomach contractions",
      "Breathing patterns",
@@ -2091,12 +2081,12 @@
     "id": "FN-ENU3EFM-108",
     "type": "mcq",
     "cat": "Unit 3 – Circulatory System",
-    "q": "The heart is located in the middle of the chest and slightly to the left. Blood from the ventricles goes to the lungs and to every cell. Which statement aligns?",
+    "q": "Which statement about the way blood passes through the heart is correct?",
     "options": [
-     "Blood enters the upper atria first, then the lower ventricles.",
-     "Blood enters the lower ventricles first, then the upper atria.",
-     "The heart lies entirely on the right side of the chest.",
-     "The ventricles send blood only to the lungs, not cells."
+     "Blood enters the upper atria first, then the lower ventricles",
+     "Blood enters the lower ventricles first, and the upper atria last",
+     "The heart sits entirely on the right side of the chest",
+     "The ventricles send blood to the lungs and not to cells"
     ],
     "correct": 0,
     "explain": "Blood enters the upper atria, then the lower ventricles. The heart is mid-chest, slightly left. Ventricles send blood to the lungs and every cell. Valves stop blood flowing backwards."
@@ -2123,7 +2113,7 @@
     "options": [
      "Brain and chest; stomach and lower body",
      "Brain and chest; arms and legs",
-     "Stomach and lower body; heart and lungs",
+     "Stomach and lower body; the heart and lungs",
      "Arms and legs; brain and chest"
     ],
     "correct": 0,
@@ -2133,13 +2123,15 @@
     "id": "FN-ENU3EFM-111",
     "type": "mcq",
     "cat": "Unit 3 – Circulatory System",
-    "q": "The heart beats or pumps 100,000 times a day. The pulse can be felt on the inside of the wrist. What is the adult pulse rate?",
+    "q": "What is the adult pulse rate?",
     "options": [
      "60 to 100 beats per minute",
-     "90 to 120 beats per minute"
+     "90 to 120 beats per minute",
+     "30 to 60 beats per minute",
+     "120 to 150 beats per minute"
     ],
     "correct": 0,
-    "explain": "Adults are 60 to 100 beats per minute; children are 90 to 120. The heart beats about 100,000 times a day, and the pulse is felt inside the wrist."
+    "explain": "An adult pulse rate is 60 to 100 beats per minute; in children it is 90 to 120. The heart beats about 100,000 times a day, and the pulse can be felt on the inside of the wrist."
    },
    {
     "id": "FN-ENU3EFM-112",
@@ -2835,12 +2827,12 @@
     "id": "FN-ENU3EFM-161",
     "type": "mcq",
     "cat": "Unit 3 – Respiratory System",
-    "q": "In respiratory vocabulary, the nasal cavity is another name for the ___.",
+    "q": "What is another name for the nasal cavity?",
     "options": [
-     "nose",
-     "throat",
-     "voice box",
-     "windpipe"
+     "Nose",
+     "Throat",
+     "Voice box",
+     "Windpipe"
     ],
     "correct": 0,
     "explain": "The nasal cavity is the space inside the nose. The throat is the pharynx, the voice box is the larynx, and the windpipe is the trachea."
@@ -4308,7 +4300,7 @@
     "q": "Which option gives the two meanings of the verb 'regulate'?",
     "options": [
      "To control or maintain something, and to make something regular",
-     "To remove something completely, and to make something irregular",
+     "To remove something completely, and also to make something irregular",
      "To increase something, and to decrease something",
      "To stop something, and to start something"
     ],

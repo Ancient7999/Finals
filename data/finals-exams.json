@@ -18,9 +18,8 @@
   {
     "mat": "iths-practical-finals",
     "title": "ITHS Practical",
-    "start": "2026-12-14T00:00:00+03:00",
-    "end": "2026-12-14T23:59:59+03:00",
-    "dateOnly": true
+    "start": "2026-12-14T09:00:00+03:00",
+    "end": "2026-12-14T10:00:00+03:00"
   },
   {
     "mat": "medphys-practical-cb-finals",

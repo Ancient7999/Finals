@@ -43,13 +43,13 @@
     "cat": "Unit 3 – Imperatives",
     "q": "Which statement is true about the form of an imperative verb?",
     "options": [
-     "The imperative form is the same for all",
+     "The imperative form is the same for all persons",
      "The imperative form changes for groups of people",
-     "The imperative form always includes an explicit subject",
-     "The imperative form always includes 'to' before verbs"
+     "The imperative form includes an explicit subject",
+     "The imperative form uses to before the verb"
     ],
     "correct": 0,
-    "explain": "The imperative form is the same for one person or many. It uses the base form without 'to' or a subject."
+    "explain": "An imperative uses the base form for every person: \"Sit down\" is the same for one student or a whole class. It has no explicit subject, and no \"to\" before the verb."
    },
    {
     "id": "FN-ENU3IMP-004",

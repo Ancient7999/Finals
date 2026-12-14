@@ -278,12 +278,12 @@
     "q": "What usually causes coronary heart disease?",
     "options": [
      "Buildup of fatty material and plaque",
-     "Abnormal DNA mutation patterns",
-     "Parasite transmission methods",
-     "Failed tissue renewal processes"
+     "Abnormal growth and mutation of cells",
+     "Transmission by parasites and insects",
+     "Failure of tissue renewal and repair"
     ],
     "correct": 0,
-    "explain": "Coronary heart disease is usually caused by a buildup of fatty material and plaque. DNA mutations relate to cancer, parasites define parasitic, and failed renewal is degenerative."
+    "explain": "Coronary heart disease is usually caused by a buildup of fatty material and plaque in the arteries that supply the heart. DNA mutation relates to cancer, parasite transmission to parasitic disease, and failed renewal to degenerative disease."
    },
    {
     "id": "FN-ENM5-016",
@@ -343,12 +343,12 @@
     "q": "What is dementia?",
     "options": [
      "Loss of memory and thinking abilities",
-     "Narrowing of coronary arteries",
-     "Abnormal growth of cells in tissues",
-     "Infection caused by a parasite"
+     "Narrowing of arteries and blood flow",
+     "Abnormal growth and spread of cells",
+     "Infection spread by water and food"
     ],
     "correct": 0,
-    "explain": "Dementia is a general term for loss of memory and other thinking abilities severe enough to interfere with daily life. Artery narrowing is coronary, cell growth is neoplastic, and parasite infection is parasitic."
+    "explain": "Dementia is a general term for the loss of memory and other thinking abilities severe enough to interfere with daily life. Artery narrowing is coronary disease, abnormal cell growth is neoplastic, and an infection spread by water or food is parasitic or infectious."
    },
    {
     "id": "FN-ENM5-018",
@@ -679,12 +679,12 @@
     "q": "Which antonym matches affluent?",
     "options": [
      "Poor, underprivileged, or deprived",
-     "Sedentary lifestyle pattern",
-     "Underdeveloped area type",
-     "Unhealthy condition status"
+     "Inactive, sedentary, or unfit lifestyle",
+     "Unwell, sick, hospitalised, or ill",
+     "Young, teenage, youthful, or child"
     ],
     "correct": 0,
-    "explain": "Affluent is opposite of poor, underprivileged, or deprived. Sedentary is inactive, underdeveloped is rural, and unhealthy is ill."
+    "explain": "Affluent is the opposite of poor, underprivileged, or deprived. Inactive describes a sedentary lifestyle, unwell describes poor health, and young is an age word."
    },
    {
     "id": "FN-ENM5-037",
@@ -693,12 +693,12 @@
     "q": "Which antonym matches developed?",
     "options": [
      "Underdeveloped, rural, or inner city",
-     "Sedentary lifestyle pattern",
-     "Poor condition status",
-     "Unhealthy health status"
+     "Inactive, sedentary, or unfit lifestyle",
+     "Poor, underprivileged, or deprived",
+     "Unwell, sick, hospitalised, or ill"
     ],
     "correct": 0,
-    "explain": "Developed is opposite of underdeveloped, rural, or inner city. Sedentary is inactive, poor is underprivileged, and unhealthy is ill."
+    "explain": "Developed is the opposite of underdeveloped, rural, or inner city. Inactive describes a sedentary lifestyle, poor describes income, and unwell describes health."
    },
    {
     "id": "FN-ENM5-038",
@@ -721,12 +721,12 @@
     "q": "Which antonym matches healthy?",
     "options": [
      "Unhealthy, unfit, unwell, or ill",
-     "Sedentary lifestyle pattern",
-     "Poor condition status",
-     "Male gender category"
+     "Inactive, sedentary lifestyle habit",
+     "Poor, underprivileged background",
+     "Young, teenage, or still a child"
     ],
     "correct": 0,
-    "explain": "Healthy is opposite of unhealthy, unfit, unwell, ill, or sick. Sedentary is lifestyle, poor is income, and male is gender."
+    "explain": "Healthy is the opposite of unhealthy, unfit, unwell, or ill. Inactive describes a sedentary lifestyle, poor describes income, and young is an age word."
    },
    {
     "id": "FN-ENM5-040",
@@ -734,13 +734,13 @@
     "cat": "Unit 5: Causes and Effects of Disease",
     "q": "Which antonym matches old?",
     "options": [
-     "Young, middle-aged, or teenage",
-     "Unhealthy status condition",
-     "Poor condition status",
-     "Sedentary lifestyle pattern"
+     "Young, middle-aged, teenage, or child",
+     "Unwell, sick, hospitalised, or ill",
+     "Poor, underprivileged, or deprived",
+     "Inactive, sedentary, or unfit lifestyle"
     ],
     "correct": 0,
-    "explain": "Old is opposite of young, middle-aged, teenage, or child. Unhealthy is health, poor is income, and sedentary is lifestyle."
+    "explain": "Old is the opposite of young, middle-aged, teenage, or child. Unwell is a health word, poor is an income word, and sedentary is a lifestyle word."
    },
    {
     "id": "FN-ENM5-041",
@@ -805,9 +805,9 @@
     "q": "What is a sedentary lifestyle linked to?",
     "options": [
      "Health conditions like obesity",
-     "Active renewal of tissues",
-     "Parasite transmission",
-     "Normal body function"
+     "Active renewal of tissues in the body",
+     "Parasite transmission between hosts",
+     "Normal body function without illness"
     ],
     "correct": 0,
     "explain": "A sedentary lifestyle can lead to health conditions like obesity. Active renewal is normal, parasite is infectious, and normal function is not disease."
@@ -847,7 +847,7 @@
     "q": "What do mortality rates show?",
     "options": [
      "Number of fatalities in a time period",
-     "Extent of disease spread among people",
+     "Extent of disease spread among all people",
      "Groups who share a characteristic",
      "Benefits of healthy food choices"
     ],
@@ -889,12 +889,12 @@
     "q": "Why are vaccines important?",
     "options": [
      "Prevent disease and strengthen immunity",
-     "Cause abnormal cell growth patterns",
-     "Fail normal tissue renewal processes",
-     "Transmit parasites to other people"
+     "Cause abnormal cell growth and tissue damage",
+     "Stop normal tissue renewal and speed ageing",
+     "Spread parasites and infect other people"
     ],
     "correct": 0,
-    "explain": "Vaccines prevent people from getting the disease in the first place and strengthen the immune system. Cell growth is neoplastic, failed renewal is degenerative, and parasites are infectious."
+    "explain": "Vaccines prevent people from getting the disease in the first place and strengthen the immune system. Abnormal cell growth is neoplastic, lost renewal is degenerative, and parasites are infectious agents."
    },
    {
     "id": "FN-ENM5-052",
@@ -1027,13 +1027,13 @@
     "cat": "Unit 5: Causes and Effects of Disease",
     "q": "Which word means lucidity in a medical context?",
     "options": [
-     "Clear thinking and mental awareness",
-     "Unable to control bladder or bowel",
-     "Caused by a specific pathogen type",
-     "Related to the main digestive tract"
+     "Having clear thinking and mental awareness",
+     "Unable to control bladder and bowel",
+     "Caused by a pathogen and spread by direct contact",
+     "Related to the stomach and intestines"
     ],
     "correct": 0,
-    "explain": "Lucidity means clear thinking and awareness. Incontinent is bladder control, infection is pathogen, and gastroenteritis is stomach and intestines."
+    "explain": "Lucidity means clear thinking and mental awareness. Incontinence means being unable to control the bladder or bowel, an infection is caused by a pathogen, and gastroenteritis relates to the stomach and intestines."
    },
    {
     "id": "FN-ENM5-060",
@@ -1196,12 +1196,12 @@
     "q": "What does the pain scale measure?",
     "options": [
      "Pain level from 0 to 10",
-     "Number of symptoms present",
-     "How long a disease lasts",
-     "Risk of developing disease"
+     "Pain level from 1 to 5",
+     "Pain level from 0 to 100",
+     "Pain level from 1 to 20"
     ],
     "correct": 0,
-    "explain": "The pain scale measures a patient's pain level or intensity, from 0 (no pain) to 10 (worst pain possible). Symptom count, duration, and risk are different measures."
+    "explain": "The pain scale records the patient's pain level, or intensity, from 0 (no pain) to 10 (worst pain possible). Ranges such as 1 to 5, 1 to 20 or 0 to 100 are not the pain scale used here."
    },
    {
     "id": "FN-ENM5-072",
@@ -1482,27 +1482,27 @@
     "cat": "Unit 5: Sinusitis",
     "q": "Sinusitis is present when the tissue lining the sinuses becomes what?",
     "options": [
-     "Swollen or inflamed",
-     "Dry and narrowed",
-     "Clear and open",
-     "Rigid and closed"
+     "Swollen and inflamed",
+     "Dry and narrowed passages",
+     "Clear and open all year",
+     "Rigid and closed tightly"
     ],
     "correct": 0,
-    "explain": "Sinusitis is present when the tissue lining the sinuses becomes swollen or inflamed from an inflammatory reaction or an infection from a virus, bacteria, or fungus."
+    "explain": "Sinusitis is present when the tissue lining the sinuses becomes swollen or inflamed, either from an inflammatory reaction or from infection by a virus, bacterium or fungus."
    },
    {
     "id": "FN-ENM5B-002",
     "type": "mcq",
     "cat": "Unit 5: Sinusitis",
-    "q": "What allows bacteria and germs to grow more easily in the sinuses?",
+    "q": "What lets bacteria grow more easily in the sinuses?",
     "options": [
-     "Blocked openings or mucus buildup",
-     "Occurs without any mucus present",
-     "Never involves blocked openings",
-     "Is unrelated to germ growth"
+     "Blocked openings with trapped mucus",
+     "Wide passages with thin draining mucus",
+     "Dry air with very low humidity",
+     "Cold weather with dusty dry air"
     ],
     "correct": 0,
-    "explain": "When the sinus openings become blocked or too much mucus builds up, bacteria and other germs can grow more easily. The other statements contradict this."
+    "explain": "When the sinus openings become blocked or too much mucus builds up, bacteria and other germs grow more easily. Open passages drain mucus and do not favour growth."
    },
    {
     "id": "FN-ENM5B-003",
@@ -1538,10 +1538,10 @@
     "cat": "Unit 5: Sinusitis",
     "q": "Which of the following may increase the risk of sinusitis?",
     "options": [
-     "Going to high places",
-     "Strong immunity",
-     "Quitting smoking",
-     "Weak odors"
+     "Travelling to high places",
+     "Having strong immunity to infection",
+     "Quitting smoking for good",
+     "Drinking plenty of water"
     ],
     "correct": 0,
     "explain": "Changes in altitude (going to high places, flying or scuba diving) may increase risk. Strong immunity, quitting smoking, and weak odors do not."
@@ -1553,9 +1553,9 @@
     "q": "Which of these is a listed symptom of sinusitis?",
     "options": [
      "Pain behind the eyes",
-     "Loss of vision",
-     "Joint stiffness",
-     "Hearing loss"
+     "Loss of vision in one eye",
+     "Joint stiffness in the knees",
+     "Hearing loss in one ear"
     ],
     "correct": 0,
     "explain": "Pressure-like pain or pain behind the eyes is a listed symptom. Loss of vision, joint stiffness, and hearing loss are not listed symptoms of sinusitis."
@@ -1564,15 +1564,15 @@
     "id": "FN-ENM5B-007",
     "type": "mcq",
     "cat": "Unit 5: Sinusitis",
-    "q": "Be careful with the use of over-the-counter spray nasal decongestants. They may help at first, but using them for more than 3 to 5 days can make nasal stuffiness worse and lead to dependence. Which statement aligns?",
+    "q": "Why should a nasal decongestant spray not be used for more than 3 to 5 days?",
     "options": [
-     "Available over the counter",
-     "Bought as prescribed drugs alone",
-     "Never cause dependence",
-     "Help after 5 days of use"
+     "It can make stuffiness worse and cause dependence",
+     "It stops working after one day and does not return",
+     "It is prescribed and sold by pharmacies",
+     "It damages the sinus lining and the nasal bones"
     ],
     "correct": 0,
-    "explain": "Over-the-counter spray nasal decongestants may help at first but using them more than 3 to 5 days can worsen stuffiness and lead to dependence. They are not prescribed drugs alone."
+    "explain": "Over-the-counter spray decongestants may help at first, but using them for more than 3 to 5 days can make nasal stuffiness worse and lead to dependence. They need no prescription."
    },
    {
     "id": "FN-ENM5B-008",
@@ -1659,71 +1659,71 @@
     "id": "FN-ENM5B-010",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
-    "q": "Pulmonary means related to lungs (organs used for breathing). Coronary means related to the heart-protective ring of blood vessels surrounding the heart and supplying it with oxygen and other nutrients. Which matches pulmonary?",
+    "q": "Which term means 'related to the lungs'?",
     "options": [
-     "Related to the lungs",
-     "Related to the heart vessels",
-     "Related to abnormal cell growth",
-     "Related to parasites"
+     "Pulmonary",
+     "Coronary",
+     "Neoplastic",
+     "Parasitic"
     ],
     "correct": 0,
-    "explain": "Pulmonary is related to lungs. Coronary is related to the heart-protective ring of blood vessels. Neoplastic is abnormal cell growth. Parasitic is related to parasites."
+    "explain": "Pulmonary means related to the lungs, the organs used for breathing. Coronary means related to the ring of blood vessels that surrounds the heart, neoplastic means abnormal growth of cells, and parasitic means caused by parasites."
    },
    {
     "id": "FN-ENM5B-011",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
-    "q": "Neoplastic means conditions that cause abnormal growth of cells. Degenerative means a condition in which a part of the body gradually slows down the functioning and last stops working. Which matches neoplastic?",
+    "q": "Which term means 'causing abnormal growth of cells'?",
     "options": [
-     "Abnormal growth of cells",
-     "Gradual slowing of function",
-     "Present at birth not inherited",
-     "Passed from parent to child"
+     "Neoplastic",
+     "Degenerative",
+     "Congenital",
+     "Hereditary"
     ],
     "correct": 0,
-    "explain": "Neoplastic means conditions that cause abnormal growth of cells. Degenerative is gradual slowing and stopping of function. Congenital is present at birth but not necessarily inherited. Hereditary is passed from parent to child."
+    "explain": "Neoplastic means conditions that cause abnormal growth of cells. Degenerative means a body part gradually slows down and stops working, congenital means present at birth but not necessarily inherited, and hereditary means passed from parent to child."
    },
    {
     "id": "FN-ENM5B-012",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
-    "q": "Inflammatory means a condition in which the patient suffers from inflammation. Congenital means a condition present at birth but not necessarily inherited from the parents. Which matches inflammatory?",
+    "q": "Which term means 'suffering from inflammation'?",
     "options": [
-     "Patient suffers inflammation",
-     "Present at birth not inherited",
-     "Related to a mother",
-     "Period before and after birth"
+     "Inflammatory",
+     "Congenital",
+     "Maternal",
+     "Perinatal"
     ],
     "correct": 0,
-    "explain": "Inflammatory is a condition in which the patient suffers from inflammation. Congenital is present at birth but not necessarily inherited. Maternal is related to or belonging or characteristic of a mother. Perinatal is the period immediately before and after birth."
+    "explain": "Inflammatory means a condition in which the patient suffers from inflammation. Congenital means present at birth but not necessarily inherited from the parents, maternal relates to a mother, and perinatal is the period immediately before and after birth."
    },
    {
     "id": "FN-ENM5B-013",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
-    "q": "Infectious means diseases that are transmitted from one person to another. Non-communicable means diseases that are not transmitted through contact with an infected person. Which matches infectious?",
+    "q": "Which term describes a disease passed from one person to another?",
     "options": [
-     "Transmitted person to person",
-     "Not transmitted by contact",
-     "Caused by or relating to parasites",
-     "Related to lungs"
+     "Infectious",
+     "Non-communicable",
+     "Degenerative",
+     "Neoplastic"
     ],
     "correct": 0,
-    "explain": "Infectious means diseases transmitted from one person to another. Non-communicable means not transmitted through contact with an infected person. Parasitic is caused by or relating to parasites. Pulmonary is related to lungs."
+    "explain": "Infectious diseases are transmitted from one person to another. Non-communicable diseases are not transmitted through contact with an infected person, degenerative means a part of the body gradually slows down, and neoplastic means conditions that cause abnormal growth of cells."
    },
    {
     "id": "FN-ENM5B-014",
     "type": "mcq",
     "cat": "Unit 5: Vocabulary",
-    "q": "A sedentary lifestyle is led by people who don’t exercise a lot. A parasitic disease in the body can include worms in the stomach or examples such as malaria. A non-communicable disease cannot be spread from one person to another and can refer to coronary diseases. Which aligns with sedentary?",
+    "q": "Which term describes a lifestyle with little or no exercise?",
     "options": [
-     "Led by people who don’t exercise",
-     "Includes worms in the stomach",
-     "Cannot be spread person to person",
-     "Is contagious"
+     "Sedentary",
+     "Parasitic",
+     "Non-communicable",
+     "Contagious"
     ],
     "correct": 0,
-    "explain": "A sedentary lifestyle is led by people who don’t exercise a lot. Parasitic can include worms or malaria. Non-communicable cannot be spread and can include coronary diseases. Contagious does not match sedentary."
+    "explain": "A sedentary lifestyle is led by people who do not exercise a lot. Parasitic diseases include worms in the stomach or malaria, non-communicable diseases cannot be spread from one person to another, and contagious is another word for infectious."
    },
    {
     "id": "FN-ENM5B-015",
@@ -1743,7 +1743,7 @@
     "id": "FN-ENM5B-016",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "Signs and symptoms associated with diarrhea may include: loose, watery stools, abdominal cramps and pain, fever, blood in the stool, bloating and nausea. A number of pathogens and conditions can cause diarrhea including viruses, bacteria, parasites, medications, lactose intolerance, fructose, surgery and other digestive disorders. The meaning of associated is which?",
+    "q": "In the phrase 'signs and symptoms associated with diarrhea', what does associated mean?",
     "options": [
      "Linked",
      "Separated",
@@ -1751,7 +1751,7 @@
      "Achieved"
     ],
     "correct": 0,
-    "explain": "Associated means linked. Separated, disconnected, and achieved do not match."
+    "explain": "Associated means linked or connected, so the signs and symptoms associated with diarrhea are the ones that go together with it: loose stools, cramps, fever, blood in the stool, bloating and nausea. Separated, disconnected and achieved mean something else."
    },
    {
     "id": "FN-ENM5B-017",
@@ -1759,33 +1759,33 @@
     "cat": "Unit 5: Diarrhea",
     "q": "Which statement about Rotavirus and viral vs bacterial diarrhea is true?",
     "options": [
-     "Rotavirus common in children",
-     "Rotavirus rare in children",
-     "Viral always has blood and mucus",
-     "Bacterial never has mucus"
+     "Rotavirus is a common cause of diarrhea in children",
+     "Rotavirus is a rare cause of diarrhea in children",
+     "Viral diarrhea is bloody and full of mucus",
+     "Bacterial diarrhea does not contain mucus"
     ],
     "correct": 0,
-    "explain": "Rotavirus is a common cause of acute childhood diarrhea. Viral infection generally produces diarrhea without blood or mucus. Bacterial diarrhea is more likely to have mucus and blood."
+    "explain": "Rotavirus is a common cause of acute diarrhea in children. Viral infection generally produces diarrhea without blood or mucus, while bacterial diarrhea is more likely to contain mucus."
    },
    {
     "id": "FN-ENM5B-018",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "Contaminated food or water can transmit bacteria and parasites (an organism that lives on or in a host organism and gets its food from or at the expense of its host) to your body. When traveling in developing countries, diarrhea caused by bacteria and parasites is often called traveler’s diarrhea. Traveler’s diarrhea is caused by which?",
+    "q": "Traveler's diarrhea, common in developing countries, is usually caused by what?",
     "options": [
      "Bacteria and parasites",
      "Viruses and bacteria",
      "Parasites and viruses",
-     "Parasites alone"
+     "Parasites on their own"
     ],
     "correct": 0,
-    "explain": "Traveler’s diarrhea is caused by bacteria and parasites. Viruses and bacteria, parasites and viruses, and parasites alone do not match."
+    "explain": "Contaminated food or water can transmit bacteria and parasites, and diarrhea caused this way while travelling in developing countries is often called traveler's diarrhea."
    },
    {
     "id": "FN-ENM5B-019",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "Some people have diarrhea after undergoing abdominal surgery or gallbladder removal surgery. Other digestive disorders that can cause diarrhea include irritable bowel syndrome and colitis, a chronic digestive disease characterized by inflammation of the inner lining of the colon. What is colitis?",
+    "q": "Colitis is a chronic disease that inflames what?",
     "options": [
      "Inflammation of colon lining",
      "Inflammation of stomach lining",
@@ -1793,21 +1793,21 @@
      "Type of abdominal surgery"
     ],
     "correct": 0,
-    "explain": "Colitis is a chronic digestive disease characterized by inflammation of the inner lining of the colon. Stomach lining, a symptom of IBS, and a type of surgery do not match."
+    "explain": "Colitis is a chronic digestive disease characterized by inflammation of the inner lining of the colon. Like irritable bowel syndrome, it is one of the digestive disorders that can cause diarrhea, but it is not a surgery."
    },
    {
     "id": "FN-ENM5B-020",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "Most cases of diarrhea clear on their own within a couple of days without treatment. Antibiotics might help treat diarrhea caused by bacteria or parasites. If a virus is causing your diarrhea, antibiotics won’t help. Your doctor will highly recommend drinking water, juice or broth. Which doesn’t help with viral diarrhea?",
+    "q": "Which treatment does not help diarrhea caused by a virus?",
     "options": [
-     "Antibiotics",
-     "Water and juice",
-     "Broth",
-     "Fluids through a vein"
+     "Giving antibiotic tablets",
+     "Giving water and juice",
+     "Giving broth and soup",
+     "Giving fluids into a vein"
     ],
     "correct": 0,
-    "explain": "If a virus is causing diarrhea, antibiotics won’t help. Water, juice, broth, and fluids through a vein are recommended."
+    "explain": "If a virus is causing the diarrhea, antibiotics will not help. Most cases clear on their own within a couple of days, and drinking water, juice or broth, or receiving fluids into a vein, replaces what is lost."
    },
    {
     "id": "FN-ENM5B-021",
@@ -1827,29 +1827,29 @@
     "id": "FN-ENM5B-022",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "However, the most common rheumatic disease is a non-infectious, non-inflammatory degenerative joint disease — osteoarthritis. To some degree, it affects nearly all older adults, causing swelling, pain, and stiffness in joints. Treatment may include heat, exercises, and drugs that reduce pain and inflammation. Which matches?",
+    "q": "Which disease is a non-infectious, non-inflammatory degenerative joint disease?",
     "options": [
-     "Non-infectious joint disease",
-     "Communicable disease",
-     "Contagious disease",
-     "Infectious disease"
+     "Osteoarthritis",
+     "Rheumatoid arthritis",
+     "Osteoporosis",
+     "Rheumatism"
     ],
     "correct": 0,
-    "explain": "Osteoarthritis is a non-infectious, non-inflammatory degenerative joint disease. It is not communicable, contagious, or infectious."
+    "explain": "Osteoarthritis is the most common rheumatic disease: non-infectious, non-inflammatory and degenerative. It affects nearly all older adults, causing swelling, pain and stiffness in the joints."
    },
    {
     "id": "FN-ENM5B-023",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "Osteoporosis (a condition in which bone loss exceeds bone replacement so that the bones become less dense, more porous, and more brittle) often leads to fractures, especially of the hipbone. Which matches?",
+    "q": "In osteoporosis, what happens to the bones?",
     "options": [
      "Bone loss exceeds replacement",
-     "Rheumatoid arthritis",
-     "Rheumatism",
-     "Osteoarthritis"
+     "Bone replacement exceeds loss",
+     "Bones become soft and flexible",
+     "Bones fuse at the joints"
     ],
     "correct": 0,
-    "explain": "Osteoporosis is a condition in which bone loss exceeds bone replacement so bones become less dense, more porous, and more brittle. Rheumatoid arthritis, rheumatism, and osteoarthritis do not match this definition."
+    "explain": "In osteoporosis, bone loss exceeds bone replacement, so the bones become less dense, more porous and more brittle, which often leads to fractures of the hipbone."
    },
    {
     "id": "FN-ENM5B-024",
@@ -1857,33 +1857,33 @@
     "cat": "Unit 5: Degenerative Diseases",
     "q": "Which statement about sensory changes in the elderly is true?",
     "options": [
-     "Elderly senses less acute",
-     "Cataracts are transparent",
-     "Touch worsens with age",
-     "Hearing improves with age"
+     "Elderly people sense things less acutely",
+     "Cataracts leave the eye lens transparent",
+     "The sense of touch gets sharper with age",
+     "The sense of hearing gets sharper with age"
     ],
     "correct": 0,
-    "explain": "Many conditions decrease the sensory perception of the elderly. Cataracts are opaque, not transparent. Taste, smell, and hearing deteriorate."
+    "explain": "In old age the senses become less acute, so sight, hearing and touch all decline. Cataracts make the lens cloudy, not transparent."
    },
    {
     "id": "FN-ENM5B-025",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "Alzheimer’s disease is a chronic neurodegenerative disease that usually starts slowly and gradually worsens over time. It is caused by the degeneration of the neurons. The most common early symptom is difficulty in remembering recent events. Neurodegenerative means which?",
+    "q": "Alzheimer’s disease gradually destroys neurons. What does neurodegenerative mean?",
     "options": [
-     "Causes decline of neurons",
-     "Causes neurotic degeneration",
-     "A neurologist’s concern",
-     "An old age disease"
+     "Causing neurons to decline",
+     "Causing neurons to grow",
+     "Causing nerve pain",
+     "Causing nerve swelling"
     ],
     "correct": 0,
-    "explain": "Neurodegenerative means it causes decline of neurons. The other options do not match the description."
+    "explain": "Neurodegenerative means the condition causes the decline of neurons, which is why Alzheimer's starts slowly and gradually worsens over time."
    },
    {
     "id": "FN-ENM5B-026",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "As the disease advances, symptoms can include problems with language, disorientation (including easily getting lost), mood swings, loss of motivation, not managing self-care, and behavioral issues. As a person’s condition declines, they often withdraw from family and society. Which is NOT a sign of Alzheimer’s?",
+    "q": "Which of these is not a sign of Alzheimer's disease?",
     "options": [
      "Lucidity",
      "Forgetfulness",
@@ -1891,35 +1891,35 @@
      "Mood swings"
     ],
     "correct": 0,
-    "explain": "Lucidity is not a sign of Alzheimer’s. Forgetfulness, disorientation, and mood swings are listed symptoms."
+    "explain": "Difficulty remembering recent events, disorientation, mood swings, loss of motivation and problems with language are listed symptoms. Lucidity means clear thinking, so it is not a sign of the disease."
    },
    {
     "id": "FN-ENM5B-027",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "Gradually, bodily functions are lost, ultimately leading to death. Although the speed of progression can vary, the typical life expectancy following diagnosis is three to nine years. Which aligns?",
+    "q": "What is the typical life expectancy after a diagnosis of Alzheimer's disease?",
     "options": [
-     "Life expectancy 3–9 years",
-     "Increases life expectancy",
-     "Affects diagnosis alone",
-     "Affects memories briefly"
+     "Three to nine years",
+     "Ten to fifteen years",
+     "Six months to a year",
+     "Twenty to thirty years"
     ],
     "correct": 0,
-    "explain": "The typical life expectancy following diagnosis is three to nine years. It does not increase life expectancy."
+    "explain": "Although the speed of progression varies, the typical life expectancy following diagnosis is three to nine years, as bodily functions are gradually lost."
    },
    {
     "id": "FN-ENM5B-028",
     "type": "mcq",
     "cat": "Unit 5: Vocabulary",
-    "q": "Some infections can lead to the loss of a leg, resulting in a lifelong disability. Many people who are deaf do not consider themselves disabled; they believe they are normal and can live normal lives. Patients in hospitals often experience considerable discomfort when they have to remain in bed for days or weeks. The doctors had to disassociate themselves from that medical group because of its bad reputation. Although Mary Mallon staged a disappearance by changing her name and taking on different jobs, she was discovered anyway. Which matches lifelong loss of a leg?",
+    "q": "An infection that costs a person a leg leaves them with a lifelong what?",
     "options": [
      "Disability",
-     "Disabled",
      "Discomfort",
-     "Disappearance"
+     "Disappearance",
+     "Disassociation"
     ],
     "correct": 0,
-    "explain": "Some infections can lead to the loss of a leg, resulting in a lifelong disability. Disabled refers to people who are deaf. Discomfort is experienced in bed. Disappearance is changing name and jobs."
+    "explain": "Some infections lead to the loss of a leg, resulting in a lifelong disability. Discomfort is what bed-bound patients feel, and disappearance and disassociation are the other verbs in the passage."
    },
    {
     "id": "FN-ENM5B-029",
@@ -1939,71 +1939,71 @@
     "id": "FN-ENM5B-030",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "Some terms associated with osteoporosis are “full of pores and fragile.” Cataracts are not transparent. Elderly people’s senses are less acute than when they were younger. Osteoporosis is not the most common arthritic disease. Which is true?",
+    "q": "Which description fits bones affected by osteoporosis?",
     "options": [
-     "Terms: pores and fragile",
-     "Cataracts are transparent",
-     "Elderly senses more acute",
-     "Osteoporosis most common"
+     "Full of pores and fragile",
+     "Transparent and completely clear",
+     "Acute and extremely sensitive",
+     "Soft and very flexible"
     ],
     "correct": 0,
-    "explain": "Osteoporosis: bones become less dense, more porous, and more brittle (full of pores and fragile). Cataracts are opaque. Elderly senses are less acute. Osteoarthritis is the most common rheumatic disease."
+    "explain": "Osteoporotic bones are less dense, more porous and more brittle, so they can be described as full of pores and fragile. Cataracts, not bones, are not transparent, and elderly senses are less acute than they were."
    },
    {
     "id": "FN-ENM5B-031",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "A parasite is an organism that lives on or in a host organism and gets its food from or at the expense of its host. Contaminated food or water can transmit bacteria and parasites. Which aligns?",
+    "q": "A parasite is an organism that does what?",
     "options": [
-     "Lives in host, takes food",
-     "Never lives in a host",
-     "Causes viral diarrhea",
-     "Found in water alone"
+     "Lives in a host and feeds from it",
+     "Lives alone and makes its own food",
+     "Lives in water and harms nothing",
+     "Lives in the air and spreads viruses"
     ],
     "correct": 0,
-    "explain": "A parasite is an organism that lives on or in a host and gets its food from or at the expense of its host. Contaminated food or water can transmit them."
+    "explain": "A parasite lives on or in a host organism and gets its food from, or at the expense of, that host. Contaminated food or water can transmit bacteria and parasites to the body."
    },
    {
     "id": "FN-ENM5B-032",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "Treatment for osteoarthritis may include heat, exercises, and drugs that reduce pain and inflammation. Osteoporosis often leads to fractures, especially of the hipbone. Which aligns?",
+    "q": "Which treatments are used for osteoarthritis?",
     "options": [
-     "Heat and exercises",
-     "Has no treatment",
-     "Never leads to fractures",
-     "Affects the eyes"
+     "Heat, exercise and pain drugs",
+     "Surgery on the hipbone to pin it",
+     "No treatment at all is ever needed",
+     "Diet, rest and sleep and nothing else"
     ],
     "correct": 0,
-    "explain": "Treatment for osteoarthritis may include heat, exercises, and drugs that reduce pain and inflammation. Osteoporosis often leads to fractures, especially of the hipbone."
+    "explain": "Treatment for osteoarthritis may include heat, exercises and drugs that reduce pain and inflammation. Surgery on the hipbone is linked to osteoporosis fractures, not to this treatment list."
    },
    {
     "id": "FN-ENM5B-033",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
-    "q": "Maternal means related to or belonging or characteristic of a mother. Perinatal means the period immediately before and after birth. Hereditary means characteristics or diseases passed from a parent to a child. Which matches maternal?",
+    "q": "Which term means 'related to or belonging to a mother'?",
     "options": [
-     "Related to a mother",
-     "Period before and after birth",
-     "Passed from parent to child",
-     "Present at birth not inherited"
+     "Maternal",
+     "Congenital",
+     "Hereditary",
+     "Perinatal"
     ],
     "correct": 0,
-    "explain": "Maternal is related to or belonging or characteristic of a mother. Perinatal is the period immediately before and after birth. Hereditary is passed from parent to child. Congenital is present at birth but not necessarily inherited."
+    "explain": "Maternal means related to, belonging to, or characteristic of a mother. Congenital means present at birth but not necessarily inherited, hereditary means passed from a parent to a child, and perinatal is the period immediately before and after birth."
    },
    {
     "id": "FN-ENM5B-034",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
-    "q": "Parasitic means caused by or relating to parasites. Non-communicable means diseases that are not transmitted through contact with an infected person. Which matches parasitic?",
+    "q": "Which term means 'caused by or relating to parasites'?",
     "options": [
-     "Caused by parasites",
-     "Not transmitted by contact",
-     "Transmitted person to person",
-     "Related to lungs"
+     "Parasitic",
+     "Pulmonary",
+     "Infectious",
+     "Non-communicable"
     ],
     "correct": 0,
-    "explain": "Parasitic means caused by or relating to parasites. Non-communicable means not transmitted through contact. Infectious means transmitted from one person to another. Pulmonary is related to lungs."
+    "explain": "Parasitic means caused by or relating to parasites. Pulmonary means related to the lungs, infectious means transmitted from one person to another, and non-communicable means not transmitted through contact with an infected person."
    },
    {
     "id": "FN-ENM5B-035",
@@ -2056,7 +2056,7 @@
      "High-pitched tones",
      "Low-pitched tones",
      "All tones equally",
-     "Middle tones only"
+     "Middle tones"
     ],
     "correct": 0,
     "explain": "Deterioration of nerves in the inner ear causes characteristic old-age hearing loss, most severe in the high-pitched tones."
@@ -2079,15 +2079,15 @@
     "id": "FN-ENM5B-040",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "Diarrhea can follow which of these?",
+    "q": "Which of these can cause diarrhea after an operation?",
     "options": [
-     "Abdominal surgery or gallbladder removal",
+     "Abdominal surgery",
      "Viral infection",
      "Traveler’s diarrhea",
      "Lactose intolerance"
     ],
     "correct": 0,
-    "explain": "Some people have diarrhea after undergoing abdominal surgery or gallbladder removal surgery. Viral infection, traveler’s diarrhea, and lactose intolerance are also listed causes."
+    "explain": "Some people have diarrhea after abdominal surgery or gallbladder removal. Viral infection, traveler’s diarrhea and lactose intolerance are other causes, but they do not follow an operation."
    },
    {
     "id": "FN-ENM5B-041",
@@ -2095,13 +2095,13 @@
     "cat": "Unit 5: Degenerative Diseases",
     "q": "As Alzheimer’s advances, patients often do what?",
     "options": [
-     "Withdraw from family and society",
-     "Become more social",
-     "Recover full memory",
+     "Withdraw from family and friends",
+     "Become more social and active",
+     "Recover their memory fully",
      "Gain physical strength"
     ],
     "correct": 0,
-    "explain": "As a person’s condition declines, they often withdraw from family and society. Gradually bodily functions are lost, ultimately leading to death."
+    "explain": "As a person's condition declines they often withdraw from family and society, while bodily functions are gradually lost."
    },
    {
     "id": "FN-ENM5B-042",

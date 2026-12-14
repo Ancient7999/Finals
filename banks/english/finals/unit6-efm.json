@@ -43,12 +43,12 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is pharmacology?",
     "options": [
-     "The study of living organisms.",
-     "The study of chemical processes of living organisms.",
-     "The study of interactions of drugs with living organisms.",
-     "The smallest body unit."
+     "The study of interactions of drugs with living organisms",
+     "The study of the chemical processes of living organisms, without drugs",
+     "The study of living organisms and their body systems in general",
+     "The smallest unit of the body, such as a cell"
     ],
-    "correct": 2,
+    "correct": 0,
     "explain": "Pharmacology is the study of interactions of drugs with living organisms. It is also the science that studies how drugs work and how they affect the body."
    },
    {
@@ -57,13 +57,13 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What does pharmacology study?",
     "options": [
-     "How drugs work and how they affect the body.",
-     "The structure of the body only.",
-     "Chemical processes unrelated to drugs.",
-     "Living organisms without drugs."
+     "How drugs work and how they affect the body",
+     "The structure of the human body and its organs",
+     "The chemical processes of the body and its cells",
+     "The structure of living organisms and their parts"
     ],
     "correct": 0,
-    "explain": "Pharmacology is the science that studies how drugs work and how they affect the body. Autonomic pharmacology studies the effects of drugs on the autonomic nervous system."
+    "explain": "Pharmacology is the science that studies how drugs work and how they affect the body. Anatomy studies structure, biochemistry studies the chemical processes of the body, and biology studies living organisms; autonomic pharmacology studies the effects of drugs on the autonomic nervous system."
    },
    {
     "id": "FN-ENM6-005",
@@ -71,10 +71,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is autonomic pharmacology mainly concerned with?",
     "options": [
-     "The effects of drugs on different parts of the autonomic nervous system.",
-     "How drugs work in general.",
-     "Early medicines discovered by trial and error.",
-     "Chemical processes of living organisms."
+     "The effects of drugs on different parts of the autonomic nervous system",
+     "How drugs work in general and how they affect the whole body of a patient",
+     "The early medicines that were discovered by trial and error in the past",
+     "The chemical processes that take place inside all living organisms, including people"
     ],
     "correct": 0,
     "explain": "Autonomic pharmacology studies the effects of drugs on different parts of the autonomic nervous system. Pharmacology in general studies how drugs work and affect the body."
@@ -86,8 +86,8 @@
     "q": "How did scientists discover many early medicines?",
     "options": [
      "Through trial and error.",
-     "Through modern laboratory synthesis only.",
-     "By studying the autonomic nervous system exclusively.",
+     "Through modern laboratory synthesis.",
+     "By studying the autonomic nervous system.",
      "By analyzing chemical processes."
     ],
     "correct": 0,
@@ -113,10 +113,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is a suppressant?",
     "options": [
-     "A drug or other substance which prevents or restrains something.",
-     "A man-made substance.",
-     "Something that makes one unable to move.",
-     "The study of drug interactions."
+     "A drug or other substance which prevents or restrains something",
+     "A man-made substance produced in a laboratory or a factory from chemicals",
+     "Something that makes a person or an animal unable to move any part of the body",
+     "The study of how drugs or other substances interact with each other"
     ],
     "correct": 0,
     "explain": "A suppressant is a drug or other substance which prevents or restrains something. The related verb is suppress."
@@ -127,10 +127,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What does synthesize mean?",
     "options": [
-     "To make or form something by combining parts or elements.",
-     "To make unable to move.",
-     "To prevent or restrain something.",
-     "To study living organisms."
+     "To make or form something by combining parts or elements",
+     "To make a person or an animal quite unable to move any part of the body",
+     "To prevent or restrain something from happening, growing or getting worse",
+     "To study living organisms and the way that their bodies work in detail"
     ],
     "correct": 0,
     "explain": "Synthesize means to make or form something by combining parts or elements. Synthetic means man-made and is the opposite of natural."
@@ -231,10 +231,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What are painkillers?",
     "options": [
-     "Medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains.",
-     "Agents that always eliminate all sensation completely.",
-     "Drugs used only for treating viral infections.",
-     "Substances applied only to clean surfaces."
+     "Medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains",
+     "Agents that eliminate all sensation in the whole body completely and for a very long time afterwards",
+     "Drugs that are used for treating viral infections such as influenza, measles and the common cold",
+     "Substances that are applied to clean surfaces, disinfected medical tools and other hospital equipment"
     ],
     "correct": 0,
     "explain": "Painkillers are medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains. An analgesic achieves analgesia, relief from pain."
@@ -245,10 +245,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "How do analgesics differ from anesthetics?",
     "options": [
-     "Analgesics relieve pain while anesthetics temporarily affect and may eliminate sensation.",
-     "Both completely eliminate sensation in exactly the same way.",
-     "Analgesics are only creams and anesthetics are only pills.",
-     "They are identical in every way and purpose."
+     "Analgesics relieve pain while anesthetics temporarily affect and may eliminate sensation",
+     "Both of them eliminate all sensation in the same way, at the same speed and for the same length of time",
+     "Analgesics are creams and ointments, while anesthetics are pills and capsules",
+     "They serve the same purpose and work on the body in the same way"
     ],
     "correct": 0,
     "explain": "Painkillers or analgesics are different from anesthetics, which temporarily affect and in some instances completely eliminate sensation."
@@ -271,15 +271,15 @@
     "id": "FN-ENM6-015",
     "type": "mcq",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "How can painkillers be taken?",
+    "q": "Which forms of painkiller are rubbed onto the skin?",
     "options": [
-     "By mouth as liquids or pills, by injections, or via the back passage (the anus).",
-     "Taken only by injection into the body.",
-     "Taken only by mouth as liquids or pills.",
-     "Taken only as creams, ointments, or patches."
+     "Creams, ointments and patches",
+     "Liquids, syrups and drops",
+     "Injections, infusions and vaccines",
+     "Tablets, capsules and granules"
     ],
     "correct": 0,
-    "explain": "They can be taken by mouth as liquids or pills, by injections, or via the back passage (the anus). Some are also available as creams, ointments, or patches."
+    "explain": "Some painkillers are available as creams, ointments or patches, which are rubbed onto the skin. Others are taken by mouth as liquids or pills, given by injection, or put into the back passage."
    },
    {
     "id": "FN-ENM6-016",
@@ -287,10 +287,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What are over-the-counter painkillers?",
     "options": [
-     "Painkillers that can be bought from a pharmacy or shop without a prescription.",
-     "Painkillers that always require a prescription from a GP.",
-     "Medicines that have no advantages or risks at all.",
-     "Drugs used only for treating neuropathic pain."
+     "Painkillers that can be bought from a pharmacy or shop without a prescription",
+     "Painkillers that require a written prescription from your GP before you can buy them",
+     "Medicines that have no advantages and no risks for the person taking them every day",
+     "Drugs that are used for treating neuropathic pain and for no other kind of pain"
     ],
     "correct": 0,
     "explain": "Over-the-counter painkillers can be bought from a pharmacy or shop without needing a prescription from your GP."
@@ -303,8 +303,8 @@
     "options": [
      "No, each has advantages and risks.",
      "Yes, they have no side effects.",
-     "Yes, they only relieve pain without risks.",
-     "Only OTC ones are always safe."
+     "Yes, they relieve pain without risks.",
+     "Over-the-counter ones are safe."
     ],
     "correct": 0,
     "explain": "There are many different pain medicines, and each one has advantages and risks."
@@ -315,10 +315,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is true about analgesic choice?",
     "options": [
-     "It is determined by the type of pain, and some types respond better to certain medicines.",
-     "The same analgesic is highly effective for all types of pain including neuropathic.",
-     "Everyone has the exact same response to every pain reliever.",
-     "Traditional analgesics are always best for neuropathic pain."
+     "It is determined by the type of pain, and some types respond better to certain medicines",
+     "The same analgesic is highly effective for all types of pain, including neuropathic pain, in every patient",
+     "Everyone has the same response to every pain reliever that is given to them, whatever their age",
+     "Traditional analgesics are the best choice for neuropathic pain, whatever the patient's age"
     ],
     "correct": 0,
     "explain": "Some types of pain respond better to certain medicines than others. Each person may have a slightly different response. For neuropathic pain, traditional analgesics are less effective, and there is often benefit from tricyclic antidepressants and anticonvulsants."
@@ -369,10 +369,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you do even when you feel fine?",
     "options": [
-     "Do not skip pills or stop taking a medicine.",
-     "Stop the medicine immediately.",
-     "Skip doses to save money.",
-     "Share the medicine with others."
+     "Do not skip pills or stop taking a medicine",
+     "Stop taking the medicine immediately, even when you feel completely fine",
+     "Skip some of your doses so that you can save a little money",
+     "Share your medicine with other people who have the same problem"
     ],
     "correct": 0,
     "explain": "Do not skip pills or stop taking a medicine, even when you feel fine. Each medicine has a different purpose and needs to be taken as prescribed."
@@ -383,10 +383,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "Which is a way to stay on schedule with medicine?",
     "options": [
-     "Take your medicine at set times and use reminders like a pillbox or alarm.",
-     "Take medicines at different times every single day.",
-     "Refill your prescription only after you finish all pills.",
-     "Put all of your medicine in checked luggage when traveling."
+     "Take your medicine at set times and use reminders like a pillbox or alarm",
+     "Take your medicines at different times every single day and do not write the times down",
+     "Refill your prescription after you have finished the last pill in the bottle",
+     "Put all of your medicine in your checked luggage whenever you travel by plane abroad"
     ],
     "correct": 0,
     "explain": "Take medicine at set times. Find ways to remind yourself using a pillbox, alarm, or note on the bathroom mirror. Refill while you still have plenty left."
@@ -397,10 +397,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you do when traveling with medicine?",
     "options": [
-     "Keep all medicines in your carry-on bag and bring copies of prescriptions.",
-     "Put all medicines in your checked luggage only.",
-     "Leave all prescriptions at home when you travel.",
-     "Share your medicines with travel companions."
+     "Keep all medicines in your carry-on bag and bring copies of prescriptions",
+     "Put all of your medicines in your checked luggage and keep none of them with you",
+     "Leave all of your prescriptions at home when you travel and do not take any copies",
+     "Share your medicines freely with the people who travel with you on the same trip"
     ],
     "correct": 0,
     "explain": "When traveling, keep all medicines in your carry-on bag in case you and your checked luggage get separated. Also, bring copies of each of your prescriptions."
@@ -411,10 +411,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "How can you make sure you do not run out of medicine?",
     "options": [
-     "Know when it needs to be refilled, use a medicine planner, calendar reminder, or smart device alert.",
-     "Refill the prescription only after the last pill is gone.",
-     "Rely only on your memory without any tools or reminders.",
-     "Stop taking the medicine as soon as you feel better."
+     "Know when it needs to be refilled, use a medicine planner, calendar reminder, or smart device alert",
+     "Refill the prescription after the last pill in the bottle has been taken, and then wait a few days",
+     "Rely on your memory alone and do not use a pill planner, a wall calendar or any alert on your phone",
+     "Stop taking the medicine as soon as you start to feel better, and do not tell your doctor about it"
     ],
     "correct": 0,
     "explain": "Know when your medicine needs to be refilled so you do not run out. Using a medicine planner, writing a reminder on your calendar, or setting an alert helps. Certain suppliers such as mail order pharmacies may take longer."
@@ -439,10 +439,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "Where should medicines be stored?",
     "options": [
-     "In a cool, dry, dark place.",
-     "In a hot area.",
-     "In a steamy bathroom.",
-     "In direct sunlight."
+     "In a cool, dry, dark place",
+     "In a hot area near a radiator or a heater",
+     "In a steamy bathroom where the air is damp",
+     "In direct sunlight on a sunny window sill"
     ],
     "correct": 0,
     "explain": "Store medicines in a cool, dry, dark place. Do not store them in a steamy bathroom."
@@ -467,10 +467,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you do about old or expired medicine?",
     "options": [
-     "Ask your pharmacy how you should dispose of it.",
-     "Throw it in the trash without asking.",
-     "Share it with others.",
-     "Keep it indefinitely."
+     "Ask your pharmacy how you should dispose of it",
+     "Throw it in the ordinary household trash without asking anyone about it",
+     "Share it with friends or family who take the same medicine",
+     "Keep it in the cupboard indefinitely in case you need it again"
     ],
     "correct": 0,
     "explain": "Ask your pharmacy how you should dispose of old or expired medicine."
@@ -481,10 +481,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "When adding a new medicine, what should you do?",
     "options": [
-     "Review all your medicines regularly and ask questions such as if there is another way to treat the condition.",
-     "Stop all other medications immediately without asking.",
-     "Assume you need every medicine forever and never review them.",
-     "Avoid talking to your healthcare provider about your medicines."
+     "Review all your medicines regularly and ask questions such as if there is another way to treat the condition",
+     "Stop taking all of your other medications immediately without asking your doctor, nurse or pharmacist",
+     "Assume that you need every one of your medicines forever and do not review the list with your doctor",
+     "Avoid talking to your healthcare provider at all about your medicines, their side effects or why you take them"
     ],
     "correct": 0,
     "explain": "Review all your medicines regularly with your healthcare provider. Ask if there is another way to treat the condition, if you really need any other medicine, how long to take each, and if any are no longer needed."
@@ -521,10 +521,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you do if you have side effects from medicine?",
     "options": [
-     "Tell your doctor, keep taking it as directed, and talk to your healthcare team.",
-     "Stop the medicine without telling anyone at all.",
-     "Ignore the side effects completely and continue.",
-     "Share the medicine to see if others have the same effects."
+     "Tell your doctor, keep taking it as directed, and talk to your healthcare team",
+     "Stop taking the medicine straight away without telling anyone at all about it whatsoever",
+     "Ignore the side effects completely and just continue taking the medicine as before",
+     "Share the medicine with other people to see whether they have the same side effects"
     ],
     "correct": 0,
     "explain": "Tell your doctor if you have any side effects. They may change the dosage or schedule. Be sure to keep taking your medicine as directed, and always talk to your healthcare team. Your feedback helps find the best plan."
@@ -535,10 +535,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is athlete's foot?",
     "options": [
-     "A fungal infection that is contagious and affects the skin on the foot and sometimes the hands.",
-     "A beneficial condition that athletes always develop.",
-     "A type of painkiller used for muscle aches.",
-     "An anesthetic used for biopsies and procedures."
+     "A fungal infection that is contagious and affects the skin on the foot and sometimes the hands",
+     "A beneficial condition that every athlete develops from hard training and that does not need treatment",
+     "A type of strong painkiller that is used for muscle aches, joint pain and other everyday aches",
+     "An anesthetic drug that is used for skin biopsies, small operations and many other hospital procedures"
     ],
     "correct": 0,
     "explain": "Athlete's foot is a fungal infection that is contagious and affects the skin on the foot, and sometimes the hands. It often occurs due to moisture or contaminated public pools and locker rooms."
@@ -564,7 +564,7 @@
     "q": "Walking on wet grass in the morning is described as what?",
     "options": [
      "Therapeutic.",
-     "Special only.",
+     "Special.",
      "Toxic.",
      "Contaminated."
     ],
@@ -579,7 +579,7 @@
     "options": [
      "Anesthetics.",
      "Relaxants.",
-     "Analgesics only.",
+     "Analgesics.",
      "Antibiotics."
     ],
     "correct": 0,
@@ -633,10 +633,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is a cell?",
     "options": [
-     "The smallest body unit.",
-     "A type of drug.",
-     "A chemical process.",
-     "A pain reliever."
+     "The smallest body unit",
+     "A type of drug that is used in hospitals",
+     "A chemical process inside the body",
+     "A pain reliever sold in pharmacies"
     ],
     "correct": 0,
     "explain": "A cell is the smallest body unit. The related adjective is cellular."
@@ -648,7 +648,7 @@
     "q": "What does anatomical relate to?",
     "options": [
      "The body structure.",
-     "Chemical processes only.",
+     "Chemical processes.",
      "Drug interactions.",
      "Viral infections."
     ],
@@ -688,12 +688,12 @@
      },
      {
       "id": "2",
-      "prompt": "How do painkillers or analgesics differ from anesthetics?",
+      "prompt": "How do analgesics differ from anesthetics?",
       "options": [
-       "They relieve pain but do not temporarily eliminate sensation like anesthetics.",
-       "They are the same as anesthetics.",
-       "They only clean surfaces.",
-       "They treat bacterial infections."
+       "They do not stop sensation",
+       "They do not relieve pain",
+       "They have no effect at all",
+       "They are given only by injection"
       ],
       "correct": 0
      }
@@ -706,10 +706,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "Which statement about neuropathic pain is true?",
     "options": [
-     "Traditional analgesics are less effective, and benefit often comes from tricyclic antidepressants and anticonvulsants.",
-     "The same analgesic is highly effective for neuropathic pain and all other types.",
-     "Neuropathic pain always responds best to OTC painkillers alone.",
-     "No other drug classes help with neuropathic pain."
+     "Traditional analgesics are less effective, and benefit often comes from tricyclic antidepressants and anticonvulsants",
+     "The same analgesic is highly effective for neuropathic pain, and also for every other type of pain that a patient can have",
+     "Neuropathic pain responds best to over-the-counter painkillers used on their own, without any other drug class at all",
+     "Traditional painkillers are the drugs that help neuropathic pain, so no other drug class is needed for it"
     ],
     "correct": 0,
     "explain": "For neuropathic pain, traditional analgesics are less effective, and there is often benefit from classes of drugs that are not normally considered analgesics, such as tricyclic antidepressants and anticonvulsants."
@@ -720,10 +720,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you do if you are having trouble paying for your medicine?",
     "options": [
-     "Talk to your doctor. Do not split pills to save money.",
-     "Split the pills to save money.",
-     "Share the medicine with others.",
-     "Stop taking it without consulting anyone."
+     "Talk to your doctor. Do not split pills to save money",
+     "Split the pills in half so that they last longer and you save money",
+     "Share the medicine with someone else who cannot afford to pay for it",
+     "Stop taking it altogether without consulting your doctor or anyone else"
     ],
     "correct": 0,
     "explain": "Do not split your pills to save money. Talk to your doctor if you are having trouble paying for your medicine."
@@ -734,10 +734,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is recommended regarding interaction with people who have athlete's foot?",
     "options": [
-     "Reduce interaction because it can pass on if you are not careful.",
-     "Increase interaction to build immunity.",
-     "Ignore the infection completely.",
-     "Share shoes with them."
+     "Reduce interaction because it can pass on if you are not careful",
+     "Increase interaction with them so that you build up immunity to the infection",
+     "Ignore the infection completely and carry on as if nothing were wrong",
+     "Share your shoes, socks, towels and anything else that touches the feet"
     ],
     "correct": 0,
     "explain": "It is recommended to reduce interaction with those with the infection as it can pass on to you if you are not careful. The infection is contagious."
@@ -759,10 +759,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What can a family member or friend help with when taking more than one medicine?",
     "options": [
-     "Organizing your pills to prevent dangerous mistakes.",
-     "Deciding the dose without a doctor.",
-     "Sharing their own medicines.",
-     "Stopping all medicines when you feel fine."
+     "Organizing your pills each week to prevent dangerous mistakes",
+     "Deciding the dose for you without asking any doctor first",
+     "Sharing their own medicines with you whenever yours happen to run out",
+     "Stopping all of your medicines whenever you happen to feel fine"
     ],
     "correct": 0,
     "explain": "Get help organizing your pills if you need it. A family member or friend can help prevent you from making a mistake that could be dangerous to your health."
@@ -773,10 +773,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you ask for when you start a new medicine?",
     "options": [
-     "A fact sheet or other patient information.",
-     "Permission to split the pills.",
-     "A list of people to share it with.",
-     "Advice to stop all other medicines."
+     "A fact sheet or other patient information from the pharmacist",
+     "Permission to split the pills in half or to take them less often",
+     "A list of the people or the friends that you could share the medicine with",
+     "Advice to stop taking all of your other medicines or to cut them down"
     ],
     "correct": 0,
     "explain": "Ask your pharmacist or doctor for a fact sheet or other patient information when you start a new medicine."
@@ -789,7 +789,7 @@
     "options": [
      "A copy of your medicine list.",
      "Your actual pills.",
-     "Only your expired medicines.",
+     "Your expired medicines.",
      "A list of doctors to avoid."
     ],
     "correct": 0,
@@ -801,10 +801,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What should you tell your healthcare providers?",
     "options": [
-     "If you are taking any other supplements or over-the-counter medicines.",
-     "Only the names of prescription medicines.",
-     "Nothing about other products you take.",
-     "Only about medicines you plan to share."
+     "If you are taking any other supplements or over-the-counter medicines",
+     "The names of the medicines that your doctor has stopped",
+     "Nothing at all about any of the other products that you take at home or buy yourself",
+     "About the medicines that you plan to share with a friend or family member"
     ],
     "correct": 0,
     "explain": "Make sure you tell your healthcare providers if you are taking any other supplements or medicines over the counter."

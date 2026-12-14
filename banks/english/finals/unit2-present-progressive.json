@@ -1,0 +1,1162 @@
+{
+ "id": "finals-english-unit2-present-progressive",
+ "subject": "English L1",
+ "subjectId": "engl101",
+ "title": "Grammar Unit 2: Present Progressive",
+ "formSize": 82,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENU2PP-001",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "What is the exact meaning of the word \"deteriorating\" in a medical or general context?",
+    "options": [
+     "Improving",
+     "Becoming better",
+     "Getting worse",
+     "Developing"
+    ],
+    "correct": 2,
+    "explain": "\"Deteriorating\" means becoming progressively worse or declining in quality, function, or health."
+   },
+   {
+    "id": "FN-ENU2PP-002",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "What is the primary function of human memory?",
+    "options": [
+     "To help recall information",
+     "To deteriorate information",
+     "To process visual stimuli only",
+     "To regulate body temperature"
+    ],
+    "correct": 0,
+    "explain": "Memory is the cognitive process that allows individuals to encode, store, and recall information when needed."
+   },
+   {
+    "id": "FN-ENU2PP-003",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "Which of the following is generally not considered a primary psychological or physiological factor that directly impairs memory processes?",
+    "options": [
+     "Poor physical health",
+     "Negative mood states",
+     "A balanced and nutritious diet",
+     "Extreme tiredness"
+    ],
+    "correct": 2,
+    "explain": "While poor health, negative moods, and extreme tiredness can negatively impact memory processes, a balanced diet supports cognitive function rather than impairing it."
+   },
+   {
+    "id": "FN-ENU2PP-004",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "If a student is feeling highly anxious and stressed before an exam, what is the most likely cognitive result?",
+    "options": [
+     "Improved visual learning",
+     "Deteriorating memory processes",
+     "Enhanced kinesthetic learning",
+     "Better recall of complex strategies"
+    ],
+    "correct": 1,
+    "explain": "High levels of anxiety and stress release cortisol, which can interfere with the brain's ability to encode and retrieve memories, leading to deteriorating memory processes."
+   },
+   {
+    "id": "FN-ENU2PP-005",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "What are the three primary learning styles often recognized in educational psychology?",
+    "options": [
+     "Visual, Reading, Kinesthetic",
+     "Auditory, Writing, Visual",
+     "Visual, Auditory, Kinesthetic",
+     "Kinesthetic, Tactile, Auditory"
+    ],
+    "correct": 2,
+    "explain": "The three primary learning styles are Visual (learning by seeing), Auditory (learning by hearing), and Kinesthetic (learning by doing)."
+   },
+   {
+    "id": "FN-ENU2PP-006",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "Which of the following activities is least likely to actively challenge cognitive recall and improve memory?",
+    "options": [
+     "Drawing",
+     "Playing crossword puzzles",
+     "Playing Sudoku",
+     "Watching passive television"
+    ],
+    "correct": 3,
+    "explain": "Active cognitive exercises like drawing, crosswords, and Sudoku require mental effort and recall, whereas passive activities like watching television do not significantly challenge memory processes."
+   },
+   {
+    "id": "FN-ENU2PP-007",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "Which types of food are widely recognized for supporting good memory function and brain health?",
+    "options": [
+     "Eggs, Spinach, Bananas",
+     "Processed meats, Sugary drinks, Fast food",
+     "Deep-fried foods, Refined carbs, Soda",
+     "Artificial sweeteners, Trans fats, Alcohol"
+    ],
+    "correct": 0,
+    "explain": "Nutrient-rich foods like eggs, spinach, and bananas provide essential vitamins, minerals, and antioxidants that support brain health and memory function."
+   },
+   {
+    "id": "FN-ENU2PP-008",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "In the context of learning styles, which of the following is often categorized separately from the primary trio of Visual, Auditory, and Kinesthetic?",
+    "options": [
+     "Reading/Writing",
+     "Tactile",
+     "Spatial",
+     "Logical"
+    ],
+    "correct": 0,
+    "explain": "While Visual, Auditory, and Kinesthetic are often grouped as the three primary physical and sensory learning styles, Reading/Writing is frequently categorized as a distinct cognitive preference in models like VARK."
+   },
+   {
+    "id": "FN-ENU2PP-009",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "Which of the following is a true statement regarding human memory?",
+    "options": [
+     "Memory helps to deteriorate information.",
+     "Memory helps recall information.",
+     "Memory is completely unaffected by mood or health.",
+     "Memory function is primarily supported by physical digestion."
+    ],
+    "correct": 1,
+    "explain": "The fundamental purpose of memory is to encode, store, and recall information. It is highly susceptible to factors like mood, health, and stress."
+   },
+   {
+    "id": "FN-ENU2PP-010",
+    "type": "mcq",
+    "cat": "Unit 2 – General",
+    "q": "What is the physiological relationship between extreme tiredness and memory?",
+    "options": [
+     "Tiredness improves memory recall by relaxing the brain.",
+     "Tiredness is a negative factor that impairs memory processes.",
+     "Tiredness acts as a nutrient that supports memory.",
+     "Tiredness is a specific learning style for absorbing information."
+    ],
+    "correct": 1,
+    "explain": "Extreme tiredness and sleep deprivation prevent the brain from properly consolidating memories, making it a significant negative factor that impairs memory processes."
+   },
+   {
+    "id": "FN-ENU2PP-013",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "What cognitive benefit is associated with practicing calm thoughts?",
+    "options": [
+     "It is good for memory retention",
+     "It improves dental hygiene",
+     "It increases jogging speed",
+     "It improves driving skills"
+    ],
+    "correct": 0,
+    "explain": "Reducing stress through calm thoughts lowers cortisol levels, which protects the hippocampus and supports healthy memory function."
+   },
+   {
+    "id": "FN-ENU2PP-014",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "How does engaging with interesting websites affect the brain?",
+    "options": [
+     "It makes the brain stronger",
+     "It reverses the aging process",
+     "It only improves oral health",
+     "It stops cognitive improvement"
+    ],
+    "correct": 0,
+    "explain": "Engaging with novel and interesting digital content stimulates neural pathways, effectively making the brain stronger and more resilient."
+   },
+   {
+    "id": "FN-ENU2PP-015",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "What effect do word puzzles have on cognitive health?",
+    "options": [
+     "They help make the brain younger",
+     "They weaken neural connections",
+     "They only benefit physical muscles",
+     "They halt memory formation"
+    ],
+    "correct": 0,
+    "explain": "Solving word puzzles challenges the brain, promoting cognitive reserve and helping to maintain a younger, more agile mind."
+   },
+   {
+    "id": "FN-ENU2PP-019",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "The present progressive tense is primarily used to describe actions that are:",
+    "options": [
+     "in progress now or around the present time",
+     "always true or factual",
+     "finished in the distant past",
+     "strictly future plans only"
+    ],
+    "correct": 0,
+    "explain": "The present progressive tense describes actions that are currently happening or temporary situations occurring around the present moment."
+   },
+   {
+    "id": "FN-ENU2PP-020",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following sentences is written in the present progressive tense?",
+    "options": [
+     "She is thinking beautiful calm thoughts.",
+     "Chemicals in blueberries improve your brain.",
+     "Many scientists think so.",
+     "Exercise helps the brain."
+    ],
+    "correct": 0,
+    "explain": "The sentence uses the auxiliary verb 'is' followed by the present participle 'thinking', which is the standard structure for the present progressive."
+   },
+   {
+    "id": "FN-ENU2PP-021",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following sentences is written in the simple present tense?",
+    "options": [
+     "Chemicals in blueberries improve your brain.",
+     "They are all improving their brains.",
+     "She is thinking calm thoughts.",
+     "He is walking to work."
+    ],
+    "correct": 0,
+    "explain": "The verb 'improve' is in its base form, indicating a general fact or truth, which is the primary use of the simple present tense."
+   },
+   {
+    "id": "FN-ENU2PP-022",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which sentence best describes a general truth using the simple present tense?",
+    "options": [
+     "Exercise helps the brain, not just the body.",
+     "Anthony is jogging in the park.",
+     "She is brushing her teeth.",
+     "They are improving their brains."
+    ],
+    "correct": 0,
+    "explain": "General truths and scientific facts are expressed using the simple present tense, as seen with the verb 'helps'."
+   },
+   {
+    "id": "FN-ENU2PP-025",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Choose the correct verb form: Jane usually wears her watch on her right arm, but this week she ___ it on her left arm.",
+    "options": [
+     "is wearing",
+     "wears",
+     "wear",
+     "wearing"
+    ],
+    "correct": 0,
+    "explain": "The phrase 'this week' indicates a temporary deviation from a routine, which requires the present progressive tense 'is wearing'."
+   },
+   {
+    "id": "FN-ENU2PP-026",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Choose the correct verb form: Joe usually drives to work, but this month he ___ to work every day.",
+    "options": [
+     "is walking",
+     "walks",
+     "walk",
+     "walking"
+    ],
+    "correct": 0,
+    "explain": "The time marker 'this month' highlights a temporary situation contrasting with his usual habit, necessitating the present progressive 'is walking'."
+   },
+   {
+    "id": "FN-ENU2PP-027",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Choose the correct verb form: Mario always goes to bed after midnight, but this week he ___ to bed so late.",
+    "options": [
+     "is not going",
+     "does not go",
+     "not go",
+     "not going"
+    ],
+    "correct": 0,
+    "explain": "To express a temporary negative action happening around the present time, the negative present progressive 'is not going' is used."
+   },
+   {
+    "id": "FN-ENU2PP-028",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "What is the standard grammatical structure for the present continuous tense?",
+    "options": [
+     "subject + be + verb-ing",
+     "subject + verb1 + verb2",
+     "subject + do + verb",
+     "subject + have + verb-ed"
+    ],
+    "correct": 0,
+    "explain": "The present continuous (or progressive) is formed by combining the appropriate form of the verb 'to be' with the present participle (-ing form) of the main verb."
+   },
+   {
+    "id": "FN-ENU2PP-029",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which auxiliary verb correctly completes the sentence: 'I ___ thinking.'",
+    "options": [
+     "am",
+     "is",
+     "are",
+     "be"
+    ],
+    "correct": 0,
+    "explain": "The first-person singular pronoun 'I' always pairs with the auxiliary verb 'am' in the present tense."
+   },
+   {
+    "id": "FN-ENU2PP-030",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which auxiliary verb correctly completes the sentence: 'He, She, It ___ thinking.'",
+    "options": [
+     "is",
+     "am",
+     "are",
+     "be"
+    ],
+    "correct": 0,
+    "explain": "Third-person singular pronouns (he, she, it) require the auxiliary verb 'is' in the present tense."
+   },
+   {
+    "id": "FN-ENU2PP-033",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following is a grammatically correct negative contraction?",
+    "options": [
+     "They aren't working.",
+     "They isn't working.",
+     "They not working.",
+     "They doesn't working."
+    ],
+    "correct": 0,
+    "explain": "The pronoun 'They' pairs with 'are', and the correct negative contraction for 'are not' is 'aren't'."
+   },
+   {
+    "id": "FN-ENU2PP-038",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Why is the 'e' kept in the -ing form of the verb 'be' (being)?",
+    "options": [
+     "Because the 'e' is not silent",
+     "Because it is a gerund",
+     "Because it ends in a vowel",
+     "Because it is an irregular verb"
+    ],
+    "correct": 0,
+    "explain": "Unlike verbs with a silent 'e', the 'e' in 'be' and 'see' is pronounced, so it is retained when adding -ing."
+   },
+   {
+    "id": "FN-ENU2PP-039",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "What is the correct -ing form of the verb 'die'?",
+    "options": [
+     "dying",
+     "dieing",
+     "dyeing",
+     "diing"
+    ],
+    "correct": 0,
+    "explain": "For verbs ending in '-ie', the rule is to change the 'ie' to 'y' before adding -ing."
+   },
+   {
+    "id": "FN-ENU2PP-040",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following -ing spellings is incorrect?",
+    "options": [
+     "runing",
+     "running",
+     "stopping",
+     "sitting"
+    ],
+    "correct": 0,
+    "explain": "The verb 'run' ends in a single vowel and consonant, so the 'n' must be doubled to make 'running'. 'Runing' is misspelled."
+   },
+   {
+    "id": "FN-ENU2PP-044",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following is an incorrect short answer to a yes/no question?",
+    "options": [
+     "Yes, he's.",
+     "Yes, he is.",
+     "No, he isn't.",
+     "No, he's not."
+    ],
+    "correct": 0,
+    "explain": "In affirmative short answers, the pronoun and the auxiliary verb cannot be contracted. 'Yes, he's' is grammatically incorrect."
+   },
+   {
+    "id": "FN-ENU2PP-047",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following Wh- questions is correctly formed?",
+    "options": [
+     "What is the teacher explaining now?",
+     "What the teacher is explaining now?",
+     "What does the teacher explaining now?",
+     "What is explaining the teacher now?"
+    ],
+    "correct": 0,
+    "explain": "The correct structure places the Wh-word first, followed by the auxiliary 'is', the subject 'the teacher', and the main verb 'explaining'."
+   },
+   {
+    "id": "FN-ENU2PP-048",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "In formal academic writing, which of the following sentences is preferred?",
+    "options": [
+     "Anthony is not running today.",
+     "Anthony isn't running today.",
+     "Anthony ain't running today.",
+     "Anthony not running today."
+    ],
+    "correct": 0,
+    "explain": "Formal writing generally avoids contractions, making the full form 'is not' the most appropriate choice for academic contexts."
+   },
+   {
+    "id": "FN-ENU2PP-049",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which sentence correctly contrasts a routine action with a temporary action?",
+    "options": [
+     "Joe usually drives, but this month he is walking.",
+     "Joe usually is driving, but this month he walks.",
+     "Joe drives usually, but this month he walking.",
+     "Joe is usually drive, but this month he is walk."
+    ],
+    "correct": 0,
+    "explain": "The adverb 'usually' pairs with the simple present for routines, while 'this month' pairs with the present progressive for temporary actions."
+   },
+   {
+    "id": "FN-ENU2PP-050",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which sentence incorrectly uses the present progressive tense with the adverb 'usually'?",
+    "options": [
+     "She is usually wearing her watch on her right arm.",
+     "She usually wears her watch on her right arm.",
+     "She is wearing her watch on her left arm this week.",
+     "She wears her watch on her right arm."
+    ],
+    "correct": 0,
+    "explain": "The adverb 'usually' indicates a habit or routine, which requires the simple present tense, not the present progressive."
+   },
+   {
+    "id": "FN-ENU2PP-051",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following sentences is missing the required auxiliary verb?",
+    "options": [
+     "She thinking calm thoughts.",
+     "She is thinking calm thoughts.",
+     "She is not thinking calm thoughts.",
+     "Is she thinking calm thoughts?"
+    ],
+    "correct": 0,
+    "explain": "The present progressive tense strictly requires a form of the verb 'to be' as an auxiliary. 'She thinking' is grammatically incomplete."
+   },
+   {
+    "id": "FN-ENU2PP-052",
+    "type": "mcq",
+    "cat": "Unit 2 – Present Progressive (Set 1)",
+    "q": "Which of the following questions has incorrect word order?",
+    "options": [
+     "What the teacher is explaining now?",
+     "What is the teacher explaining now?",
+     "What is the teacher doing now?",
+     "Who is explaining the lesson now?"
+    ],
+    "correct": 0,
+    "explain": "In English questions, the auxiliary verb must precede the subject. 'What the teacher is' uses statement word order instead of question word order."
+   },
+   {
+    "id": "FN-ENU2PP-054",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "He always ___ a suit to work.",
+    "options": [
+     "wears",
+     "wear",
+     "is wearing",
+     "do wear"
+    ],
+    "correct": 0,
+    "explain": "The third-person singular pronoun 'he' requires the verb to end in '-s' in the simple present tense."
+   },
+   {
+    "id": "FN-ENU2PP-061",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Poor people ___ a lot of money.",
+    "options": [
+     "don't have",
+     "doesn't have",
+     "aren't having",
+     "not have"
+    ],
+    "correct": 0,
+    "explain": "The plural subject 'poor people' takes 'don't'. 'Have' indicating possession is a stative verb, so 'aren't having' is incorrect."
+   },
+   {
+    "id": "FN-ENU2PP-063",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which is the correct yes/no question for the statement: 'He takes the bus to school.'?",
+    "options": [
+     "Does he take the bus to school?",
+     "Do he take the bus to school?",
+     "Does he takes the bus to school?",
+     "Is he take the bus to school?"
+    ],
+    "correct": 0,
+    "explain": "To form a yes/no question in the simple present with 'he', use the auxiliary 'does' followed by the base verb 'take'."
+   },
+   {
+    "id": "FN-ENU2PP-064",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which is the correct yes/no question for the statement: 'They don't live in a big city.'?",
+    "options": [
+     "Do they live in a big city?",
+     "Does they live in a big city?",
+     "Do they lives in a big city?",
+     "Are they live in a big city?"
+    ],
+    "correct": 0,
+    "explain": "The plural subject 'they' requires the auxiliary 'do', and the main verb remains in its base form 'live'."
+   },
+   {
+    "id": "FN-ENU2PP-065",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which is the correct yes/no question for the statement: 'The students work hard.'?",
+    "options": [
+     "Do the students work hard?",
+     "Does the students work hard?",
+     "Do the students works hard?",
+     "Are the students work hard?"
+    ],
+    "correct": 0,
+    "explain": "The plural subject 'the students' takes the auxiliary 'do', and the main verb 'work' does not take an '-s'."
+   },
+   {
+    "id": "FN-ENU2PP-067",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which is the correct yes/no question for the statement: 'I speak French.'?",
+    "options": [
+     "Do you speak French?",
+     "Does you speak French?",
+     "Do you speaks French?",
+     "Are you speak French?"
+    ],
+    "correct": 0,
+    "explain": "When converting a first-person statement to a second-person question, 'I' changes to 'you', which takes the auxiliary 'do'."
+   },
+   {
+    "id": "FN-ENU2PP-069",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Statement: 'He speaks four languages.' Which question correctly asks for the number of languages?",
+    "options": [
+     "How many languages does he speak?",
+     "How many languages do he speak?",
+     "How many languages does he speaks?",
+     "How much languages does he speak?"
+    ],
+    "correct": 0,
+    "explain": "'How many' is used for countable nouns. The singular subject 'he' requires the auxiliary 'does', and the main verb is 'speak'."
+   },
+   {
+    "id": "FN-ENU2PP-076",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "It often ___ in April.",
+    "options": [
+     "rains",
+     "rain",
+     "is raining",
+     "does rain"
+    ],
+    "correct": 0,
+    "explain": "The dummy subject 'it' referring to weather takes the third-person singular verb 'rains' in the simple present."
+   },
+   {
+    "id": "FN-ENU2PP-077",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which sentence uses the frequency adverb 'seldom' correctly?",
+    "options": [
+     "He seldom drinks coffee.",
+     "He drinks seldom coffee.",
+     "He seldom drink coffee.",
+     "He is seldom drink coffee."
+    ],
+    "correct": 0,
+    "explain": "Frequency adverbs are placed before the main verb. The singular subject 'he' requires the verb 'drinks'."
+   },
+   {
+    "id": "FN-ENU2PP-083",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Peter ___ mathematics, but he ___ history.",
+    "options": [
+     "likes / doesn't like",
+     "like / don't like",
+     "is liking / isn't liking",
+     "likes / don't like"
+    ],
+    "correct": 0,
+    "explain": "Stative verbs like 'like' are used in the simple present. The singular subject 'Peter' takes 'likes' and the negative 'doesn't like'."
+   },
+   {
+    "id": "FN-ENU2PP-098",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "___ she like tea?",
+    "options": [
+     "Does",
+     "Is",
+     "Do",
+     "Has"
+    ],
+    "correct": 0,
+    "explain": "'Like' is a main stative verb, so questions in the simple present require the auxiliary 'does' for the singular subject 'she'."
+   },
+   {
+    "id": "FN-ENU2PP-099",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "She ___ like tea.",
+    "options": [
+     "doesn't",
+     "isn't",
+     "don't",
+     "hasn't"
+    ],
+    "correct": 0,
+    "explain": "To negate a main verb like 'like' in the simple present, use the auxiliary 'doesn't' for third-person singular subjects."
+   },
+   {
+    "id": "FN-ENU2PP-100",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "___ you usually get up early?",
+    "options": [
+     "Do",
+     "Are",
+     "Does",
+     "Is"
+    ],
+    "correct": 0,
+    "explain": "The adverb 'usually' indicates a routine requiring the simple present. The subject 'you' takes the auxiliary 'do'."
+   },
+   {
+    "id": "FN-ENU2PP-123",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "___ at night?",
+    "options": [
+     "Do you ever dream",
+     "Are you ever dreaming",
+     "You ever dream",
+     "Does you ever dream"
+    ],
+    "correct": 0,
+    "explain": "The phrase ever at night asks about a general, habitual experience, requiring the Present Simple. The progressive would unusually focus on a temporary action rather than a general habit."
+   },
+   {
+    "id": "FN-ENU2PP-126",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Why ___ to what he has to say.",
+    "options": [
+     "don't you ever listen",
+     "aren't you ever listening",
+     "you don't ever listen",
+     "doesn't you ever listen"
+    ],
+    "correct": 0,
+    "explain": "This sentence criticizes a repeated, general habit, requiring the Present Simple. The progressive would describe a temporary action rather than a character trait."
+   },
+   {
+    "id": "FN-ENU2PP-127",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "I ___ meat. I'm a vegetarian.",
+    "options": [
+     "don't eat",
+     "am not eating",
+     "doesn't eat",
+     "not eat"
+    ],
+    "correct": 0,
+    "explain": "Being a vegetarian is a general fact and lifestyle habit, requiring the Present Simple. The progressive would incorrectly mean the person is simply not eating meat at this exact moment."
+   },
+   {
+    "id": "FN-ENU2PP-149",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which of the following phrases functions as a dependent time clause?",
+    "options": [
+     "I study well",
+     "Before I take an exam",
+     "She cooks dinner",
+     "It rains heavily"
+    ],
+    "correct": 1,
+    "explain": "\"Before I take an exam\" contains a subordinating conjunction and a subject-verb pair, but it cannot stand alone as a complete sentence, making it a dependent clause."
+   },
+   {
+    "id": "FN-ENU2PP-151",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which of the following sentences containing a time clause is incorrectly punctuated?",
+    "options": [
+     "When it rains, I stay home.",
+     "Before I take an exam, I study well.",
+     "I stay home, when it rains.",
+     "After she cooks dinner, she eats it."
+    ],
+    "correct": 2,
+    "explain": "When the independent main clause comes first (\"I stay home\"), no comma is used to separate it from the subordinate time clause (\"when it rains\")."
+   },
+   {
+    "id": "FN-ENU2PP-154",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "What is the primary definition and use of the Present Simple tense?",
+    "options": [
+     "For actions happening right now at the moment of speaking.",
+     "For facts or things that are always true or generally true.",
+     "To talk about something that is happening around the time of speaking.",
+     "For temporary situations that will change soon."
+    ],
+    "correct": 1,
+    "explain": "The Present Simple tense is primarily used to express general truths, scientific facts, and permanent states or habits."
+   },
+   {
+    "id": "FN-ENU2PP-155",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which sentence illustrates the use of the Present Continuous for an action happening right now?",
+    "options": [
+     "Whales live in the ocean.",
+     "It rains a lot in winter.",
+     "I am teaching an English lesson.",
+     "She goes to the gym after work."
+    ],
+    "correct": 2,
+    "explain": "The sentence 'I am teaching an English lesson' uses the Present Continuous (am + verb-ing) to describe an action that is actively in progress at the moment of speaking."
+   },
+   {
+    "id": "FN-ENU2PP-156",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which of the following statements incorrectly categorizes the tense used for a given sentence?",
+    "options": [
+     "'Water boils at 100 degrees' uses Present Simple because it is a general truth.",
+     "'A dog has four legs' uses Present Simple because it is a biological fact.",
+     "'Steve is washing his hair' uses Present Simple because hygiene is a daily habit.",
+     "'Whales live in the ocean' uses Present Simple because it describes their natural habitat."
+    ],
+    "correct": 2,
+    "explain": "The sentence 'Steve is washing his hair' uses the Present Continuous to describe an action happening right now, not the Present Simple for a daily habit."
+   },
+   {
+    "id": "FN-ENU2PP-157",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which tense is used to describe an action happening around the current time, such as reading a book over a period of days, even if not reading it at the exact moment of speaking?",
+    "options": [
+     "Present Simple",
+     "Present Continuous",
+     "Past Simple",
+     "Future Perfect"
+    ],
+    "correct": 1,
+    "explain": "The Present Continuous is used for temporary actions or projects happening around the present period of time, even if the physical action is paused at the exact moment of speaking."
+   },
+   {
+    "id": "FN-ENU2PP-158",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which time expression is correctly paired with the Present Simple tense?",
+    "options": [
+     "'Every day' -> Present Continuous",
+     "'At the moment' -> Present Simple",
+     "'Three times a month' -> Present Simple",
+     "'Still' -> Present Simple"
+    ],
+    "correct": 2,
+    "explain": "'Three times a month' indicates a repeated frequency or habit, which correctly pairs with the Present Simple tense."
+   },
+   {
+    "id": "FN-ENU2PP-162",
+    "type": "mcq",
+    "cat": "Unit 2 – Mixed Practice",
+    "q": "Which group of frequency adverbs is typically used with the Present Simple tense?",
+    "options": [
+     "Always, often, generally, sometimes, never",
+     "Now, right now, still",
+     "Once, twice, three times",
+     "In the morning, afternoon, night only"
+    ],
+    "correct": 0,
+    "explain": "Adverbs of frequency such as always, often, generally, sometimes, and never are standard markers for habits and routines in the Present Simple tense."
+   },
+   {
+    "id": "FN-ENU2PP-168",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "I ___ tea to coffee.",
+    "options": [
+     "am preferring",
+     "prefer",
+     "prefers",
+     "am prefer"
+    ],
+    "correct": 1,
+    "explain": "'Prefer' expresses a state of liking or emotion, making it a stative verb that is not used in continuous forms."
+   },
+   {
+    "id": "FN-ENU2PP-169",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "I ___ a new phone.",
+    "options": [
+     "am needing",
+     "needs",
+     "need",
+     "am need"
+    ],
+    "correct": 2,
+    "explain": "'Need' expresses necessity and is a stative verb, so it remains in the simple present tense."
+   },
+   {
+    "id": "FN-ENU2PP-175",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "How much ___ ?",
+    "options": [
+     "is that dress costing",
+     "does that dress cost",
+     "that dress costs",
+     "do that dress cost"
+    ],
+    "correct": 1,
+    "explain": "'Cost' indicating price is stative. Questions in the simple present use 'do' or 'does' plus the base verb. The singular subject 'that dress' requires 'does'."
+   },
+   {
+    "id": "FN-ENU2PP-176",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "How much ___ ?",
+    "options": [
+     "are you weighing",
+     "you weigh",
+     "does you weigh",
+     "do you weigh"
+    ],
+    "correct": 3,
+    "explain": "When 'weigh' means to possess a certain weight, it is stative. The question form requires the auxiliary 'do' with the subject 'you'."
+   },
+   {
+    "id": "FN-ENU2PP-179",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "___ in Paris?",
+    "options": [
+     "Do they live",
+     "Are they living",
+     "Does they live",
+     "They live"
+    ],
+    "correct": 0,
+    "explain": "When asking about a permanent home, 'live' takes the simple present. The plural subject 'they' requires the auxiliary 'do'."
+   },
+   {
+    "id": "FN-ENU2PP-185",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Where ___ ?",
+    "options": [
+     "does he live",
+     "is he living",
+     "he lives",
+     "does he lives"
+    ],
+    "correct": 0,
+    "explain": "Asking about a permanent residence requires the simple present. The auxiliary 'does' is used with 'he', and the main verb remains in its base form 'live'."
+   },
+   {
+    "id": "FN-ENU2PP-186",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "She ___ spiders.",
+    "options": [
+     "is hating",
+     "hate",
+     "hating",
+     "hates"
+    ],
+    "correct": 3,
+    "explain": "'Hate' is a stative verb of emotion. The third-person singular subject 'she' requires the simple present form 'hates'."
+   },
+   {
+    "id": "FN-ENU2PP-187",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "He ___ his job.",
+    "options": [
+     "is loving",
+     "love",
+     "loving",
+     "loves"
+    ],
+    "correct": 3,
+    "explain": "'Love' is a stative verb expressing emotion, so it takes the simple present tense 'loves' for the third-person singular subject 'he'."
+   },
+   {
+    "id": "FN-ENU2PP-192",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "I ___ the answer.",
+    "options": [
+     "know",
+     "am knowing",
+     "knows",
+     "is knowing"
+    ],
+    "correct": 0,
+    "explain": "'Know' is a stative verb representing a mental state and can never be used in the continuous form."
+   },
+   {
+    "id": "FN-ENU2PP-193",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "You ___ right!",
+    "options": [
+     "is being",
+     "are being",
+     "being",
+     "are"
+    ],
+    "correct": 3,
+    "explain": "Stating a factual condition uses the simple present 'are'. The continuous 'are being' would incorrectly imply the person is temporarily acting right."
+   },
+   {
+    "id": "FN-ENU2PP-195",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "He ___ the news every evening.",
+    "options": [
+     "is watching",
+     "watch",
+     "watches",
+     "are watching"
+    ],
+    "correct": 2,
+    "explain": "'Every evening' indicates a habit, requiring the simple present. The verb 'watch' takes '-es' for the third-person singular subject 'he'."
+   },
+   {
+    "id": "FN-ENU2PP-196",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "She ___ my name.",
+    "options": [
+     "doesn't remember",
+     "isn't remembering",
+     "not remembers",
+     "don't remember"
+    ],
+    "correct": 0,
+    "explain": "'Remember' is a stative verb of memory. The negative simple present for the third-person singular 'she' is 'doesn't remember'."
+   },
+   {
+    "id": "FN-ENU2PP-198",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "He ___ very tall.",
+    "options": [
+     "is being",
+     "is",
+     "are",
+     "does be"
+    ],
+    "correct": 1,
+    "explain": "A permanent physical characteristic takes the simple present 'is'. The continuous form would incorrectly describe temporary behavior."
+   },
+   {
+    "id": "FN-ENU2PP-215",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Which sentence is grammatically correct?",
+    "options": [
+     "I am not agreeing with you.",
+     "I not agree with you.",
+     "I doesn't agree with you.",
+     "I don't agree with you."
+    ],
+    "correct": 3,
+    "explain": "'Agree' is a stative verb, so its negative form must be constructed with 'do/does not' plus the base verb, not the continuous form."
+   },
+   {
+    "id": "FN-ENU2PP-219",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Which sentence contains a mistake?",
+    "options": [
+     "I don't believe a word he says.",
+     "This milk tastes sour.",
+     "We are having a party tonight.",
+     "She is knowing the answer."
+    ],
+    "correct": 3,
+    "explain": "The verb 'know' describes a mental state and is strictly stative, meaning it cannot be used in the continuous form. The other sentences correctly use stative verbs in the simple present or dynamic verbs in the continuous."
+   },
+   {
+    "id": "FN-ENU2PP-221",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "What is the difference between 'He is silly' and 'He is being silly'?",
+    "options": [
+     "There is no difference between the two sentences.",
+     "The second sentence is grammatically incorrect.",
+     "The first sentence is grammatically incorrect.",
+     "The first describes his character; the second describes his behaviour at the moment."
+    ],
+    "correct": 3,
+    "explain": "The simple present 'is' states a permanent character trait, whereas the continuous 'is being' marks temporary behavior that may not reflect his true nature."
+   },
+   {
+    "id": "FN-ENU2PP-222",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Which sentence is not correct?",
+    "options": [
+     "I think it will rain tomorrow.",
+     "I am thinking of moving abroad.",
+     "I am thinking that you are right.",
+     "What do you think of my idea?"
+    ],
+    "correct": 2,
+    "explain": "When 'think' expresses an opinion or belief, it must remain in the simple present. The continuous form is only used for the active process of considering something."
+   },
+   {
+    "id": "FN-ENU2PP-223",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "In the sentence 'I am seeing Ana tonight', the verb 'see' means:",
+    "options": [
+     "understand",
+     "meet or have a date with someone",
+     "watch something carefully",
+     "have the ability to see"
+    ],
+    "correct": 1,
+    "explain": "In this context, 'see' is used dynamically to mean meeting or visiting someone, which allows it to take the continuous form for a future arrangement."
+   },
+   {
+    "id": "FN-ENU2PP-224",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "In which sentence is 'have' used statively (possession)?",
+    "options": [
+     "We are having an argument.",
+     "She is having a baby next month.",
+     "They have a house by the sea.",
+     "I am having second thoughts."
+    ],
+    "correct": 2,
+    "explain": "Only 'have a house' expresses true possession, which is stative. Arguing, giving birth, and experiencing thoughts are actions or experiences, making those uses dynamic."
+   },
+   {
+    "id": "FN-ENU2PP-226",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Which statement is true regarding stative verbs in informal English?",
+    "options": [
+     "Stative verbs are never used in the continuous in any variety of English.",
+     "'I'm loving it' is the only correct way to express enjoyment.",
+     "'Love' is a dynamic verb.",
+     "In informal and advertising English, 'I'm loving it' is sometimes heard for emphasis, although 'love' is traditionally stative."
+    ],
+    "correct": 3,
+    "explain": "While traditional grammar rules dictate that 'love' is a stative verb and should remain in the simple present, modern informal English and advertising frequently use the continuous form for emphasis."
+   },
+   {
+    "id": "FN-ENU2PP-228",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "This dress is costing fifty dollars and is belonging to the manager.",
+     "This dress cost fifty dollars and belong to the manager.",
+     "This dress costs fifty dollars and belongs to the manager.",
+     "This dress is cost fifty dollars and is belong to the manager."
+    ],
+    "correct": 2,
+    "explain": "Both 'cost' (indicating price) and 'belong' are stative verbs, so they must take the simple present tense with the third-person singular '-s' ending."
+   },
+   {
+    "id": "FN-ENU2PP-232",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Which pair contains two sentences that are both correct but mean different things?",
+    "options": [
+     "He has a car. / He is having a car.",
+     "I understand you. / I am understanding you.",
+     "It costs a lot. / It is costing a lot.",
+     "What do you think? / What are you thinking?"
+    ],
+    "correct": 3,
+    "explain": "'What do you think?' asks for an opinion (stative), while 'What are you thinking?' asks about the active mental process happening right now (dynamic). The continuous versions in the other pairs are grammatically incorrect."
+   },
+   {
+    "id": "FN-ENU2PP-234",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "To whom ___ ?",
+    "options": [
+     "does this key belong",
+     "is this key belonging",
+     "this key belongs",
+     "does this key belongs"
+    ],
+    "correct": 0,
+    "explain": "'Belong' is stative, so questions use 'do/does' plus the subject and base verb. The auxiliary 'does' already carries the third-person singular marker, so the main verb remains 'belong'."
+   },
+   {
+    "id": "FN-ENU2PP-236",
+    "type": "mcq",
+    "cat": "Unit 2 – Stative Verbs",
+    "q": "Both questions are correct: 'Where do you live?' and 'Where are you living these days?' Why?",
+    "options": [
+     "Because 'live' is always a stative verb.",
+     "Because 'live' can express a permanent home (simple present) or a temporary residence (present continuous).",
+     "Because 'live' is always a dynamic verb.",
+     "Because one of the two questions contains a mistake."
+    ],
+    "correct": 1,
+    "explain": "The verb 'live' is versatile: the simple present denotes a settled, permanent home, while the present continuous describes a temporary stay."
+   }
+  ]
+ }
+}

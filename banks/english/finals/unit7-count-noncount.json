@@ -1,0 +1,1525 @@
+{
+ "id": "finals-english-unit7-count-noncount",
+ "subject": "English L1",
+ "subjectId": "engl101",
+ "title": "Unit 7: Count and Non-Count Nouns",
+ "formSize": 86,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENU7-001",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which noun can be counted with numbers?",
+    "options": [
+     "Car",
+     "Money",
+     "Advice",
+     "Information"
+    ],
+    "correct": 0,
+    "explain": "Car is a count noun, so it takes numbers and a plural form: three cars. Money, advice and information cannot be counted with numbers."
+   },
+   {
+    "id": "FN-ENU7-002",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which noun is a non-count noun?",
+    "options": [
+     "Furniture",
+     "Apple",
+     "Credit card",
+     "Passport"
+    ],
+    "correct": 0,
+    "explain": "Furniture is a non-count noun, so it has no plural and takes no number. Apple, credit card and passport are count nouns."
+   },
+   {
+    "id": "FN-ENU7-003",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which set lists only count nouns?",
+    "options": [
+     "Banks, cars and lines",
+     "Advice, money and damage",
+     "Information, software and homework",
+     "Milk, coffee and furniture"
+    ],
+    "correct": 0,
+    "explain": "Banks, cars and lines are all count nouns: one bank, ten lines, three cars. The other sets mix non-count nouns such as advice, software and milk."
+   },
+   {
+    "id": "FN-ENU7-004",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which set lists only non-count nouns?",
+    "options": [
+     "Advice, information and software",
+     "Fridges, tables and counters",
+     "Passports, documents and computers",
+     "Apples, books and credit cards"
+    ],
+    "correct": 0,
+    "explain": "Advice, information and software cannot be counted with numbers. The other sets name objects that take a number and a plural."
+   },
+   {
+    "id": "FN-ENU7-005",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which phrase measures a non-count noun?",
+    "options": [
+     "A bar of chocolate",
+     "A box of apples",
+     "A bag of carrots",
+     "A jar of pencils"
+    ],
+    "correct": 0,
+    "explain": "A bar of chocolate measures the non-count noun chocolate. A box of apples, a bag of carrots and a jar of pencils all count whole objects, so they need a plural count noun rather than a non-count one."
+   },
+   {
+    "id": "FN-ENU7-006",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "A singular count noun always needs which kind of word before it?",
+    "options": [
+     "A determiner",
+     "A preposition",
+     "A pronoun",
+     "An adverb"
+    ],
+    "correct": 0,
+    "explain": "A determiner such as a, an, the, this, that, my or our must come before a singular count noun. A determiner is not a preposition, pronoun or adverb."
+   },
+   {
+    "id": "FN-ENU7-007",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence uses a singular count noun correctly?",
+    "options": [
+     "I have a brother.",
+     "I have brother.",
+     "I have brother a.",
+     "I have two brother."
+    ],
+    "correct": 0,
+    "explain": "A singular count noun needs a determiner, so the sentence needs a before brother. It also needs the plural brothers after two."
+   },
+   {
+    "id": "FN-ENU7-008",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence is correct?",
+    "options": [
+     "This computer is fast.",
+     "Computer is fast.",
+     "This computer are fast.",
+     "Computers is fast."
+    ],
+    "correct": 0,
+    "explain": "This is a determiner, so this computer is correct and takes the singular verb is. A singular count noun cannot stand alone, and computers needs are."
+   },
+   {
+    "id": "FN-ENU7-009",
+    "type": "multi",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which words can come before a singular count noun?",
+    "options": [
+     "A",
+     "An",
+     "The",
+     "This",
+     "My",
+     "Very"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "explain": "A, an, the, this and my are all determiners. Very is an adverb that describes an adjective, so it cannot stand before a noun."
+   },
+   {
+    "id": "FN-ENU7-010",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence uses a plural count noun without a determiner?",
+    "options": [
+     "Electric cars are the future",
+     "I can't find my keys anywhere",
+     "I can't find a keys anywhere",
+     "This cars are new and clean"
+    ],
+    "correct": 0,
+    "explain": "A plural count noun can be used with or without a determiner, so electric cars is correct. A cannot go with keys, and this cannot go with the plural cars."
+   },
+   {
+    "id": "FN-ENU7-011",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which phrase is wrong?",
+    "options": [
+     "A keys",
+     "My keys",
+     "The keys",
+     "Electric cars"
+    ],
+    "correct": 0,
+    "explain": "A and an never go with a plural noun, so a keys is wrong. My keys, the keys and electric cars are all correct."
+   },
+   {
+    "id": "FN-ENU7-012",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence is correct?",
+    "options": [
+     "I can't find my keys.",
+     "I can't find a keys.",
+     "I can't find keys my.",
+     "I can't find the a keys."
+    ],
+    "correct": 0,
+    "explain": "The possessive determiner my fits the plural keys, so my keys is correct. A keys breaks the rule against a with a plural, and the other two phrases use the wrong word order or two determiners."
+   },
+   {
+    "id": "FN-ENU7-013",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence uses the non-count noun correctly?",
+    "options": [
+     "They gave us information about the crime.",
+     "They gave us informations about the crime.",
+     "They gave us an information about the crime.",
+     "They gave us two informations about the crime."
+    ],
+    "correct": 0,
+    "explain": "Information is a non-count noun, so it has no plural and takes no a or an. Informations and an information both break that rule."
+   },
+   {
+    "id": "FN-ENU7-014",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "What is wrong with the sentence 'She gave me two advices'?",
+    "options": [
+     "Advice cannot take a number",
+     "Advice needs a capital letter",
+     "Two must follow the noun",
+     "Advice needs the article the"
+    ],
+    "correct": 0,
+    "explain": "Advice is a non-count noun, so numbers cannot be used with it. One says some advice or a piece of advice instead."
+   },
+   {
+    "id": "FN-ENU7-015",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence is correct?",
+    "options": [
+     "He can't get work because of identity theft.",
+     "He can't get a work because of identity theft.",
+     "He can't get works because of identity theft.",
+     "He can't get two work because of identity theft."
+    ],
+    "correct": 0,
+    "explain": "Work is a non-count noun here, so it takes no a, no plural and no number. A work, works and two work all break the non-count rules."
+   },
+   {
+    "id": "FN-ENU7-016",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which verb completes the sentence 'Safety ___ important to everyone'?",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "be"
+    ],
+    "correct": 0,
+    "explain": "Safety is a non-count noun, so it takes a singular verb: safety is important. Are and were are plural, and be cannot carry the tense alone."
+   },
+   {
+    "id": "FN-ENU7-017",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which verb completes the sentence 'There ___ information online'?",
+    "options": [
+     "was",
+     "were",
+     "are",
+     "have"
+    ],
+    "correct": 0,
+    "explain": "Information is a non-count noun and takes a singular verb, so there was information is correct. Were and are are plural forms, and have does not fit there."
+   },
+   {
+    "id": "FN-ENU7-018",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence has correct subject-verb agreement?",
+    "options": [
+     "The news is good.",
+     "The news are good.",
+     "The news were good.",
+     "The news have good."
+    ],
+    "correct": 0,
+    "explain": "News ends in s but is a non-count noun, so it takes the singular verb is. Are and were are plural, and have good is not a correct verb phrase."
+   },
+   {
+    "id": "FN-ENU7-019",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which noun cannot take a plural form?",
+    "options": [
+     "Research",
+     "Document",
+     "Computer",
+     "Passport"
+    ],
+    "correct": 0,
+    "explain": "Research is a non-count noun, so researches is not used. Document, computer and passport are count nouns with the plurals documents, computers and passports."
+   },
+   {
+    "id": "FN-ENU7-020",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which pair shows a correct plural?",
+    "options": [
+     "Document → documents",
+     "Equipment → equipments",
+     "Research → researches",
+     "Software → softwares"
+    ],
+    "correct": 0,
+    "explain": "Document is a count noun, so it takes the plural documents. Equipment, research and software are non-count nouns with no plural form."
+   },
+   {
+    "id": "FN-ENU7-021",
+    "type": "saq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Type the plural of 'identity'.",
+    "answer": "Identities",
+    "explain": "Identity ends in a consonant and y, so the y changes to i and the plural adds -es: identities."
+   },
+   {
+    "id": "FN-ENU7-022",
+    "type": "saq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Type the plural of 'passport'.",
+    "answer": "Passports",
+    "explain": "Passport is a count noun, so it adds -s for the plural: passports. It keeps the final t of the base word."
+   },
+   {
+    "id": "FN-ENU7-023",
+    "type": "saq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Type the plural of 'e-mail'.",
+    "answer": "E-mails",
+    "explain": "E-mail is a count noun, so the plural adds -s to the whole word: e-mails. The hyphen stays in place."
+   },
+   {
+    "id": "FN-ENU7-024",
+    "type": "multi",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which of these are non-count nouns?",
+    "options": [
+     "Bread",
+     "Cash",
+     "Rice",
+     "Water",
+     "Passport",
+     "Credit card"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "explain": "Bread, cash, rice and water cannot be counted with numbers. Passport and credit card are count nouns, so they take a number and a plural."
+   },
+   {
+    "id": "FN-ENU7-025",
+    "type": "multi",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which of these are count nouns?",
+    "options": [
+     "Apple",
+     "Book",
+     "Passport",
+     "Milk",
+     "Money"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Apple, book and passport are count nouns: an apple, two books, three passports. Milk and money are non-count nouns."
+   },
+   {
+    "id": "FN-ENU7-026",
+    "type": "matching",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Link each non-count noun to what it names.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Advice"
+     },
+     {
+      "id": "2",
+      "text": "Bread"
+     },
+     {
+      "id": "3",
+      "text": "Cash"
+     },
+     {
+      "id": "4",
+      "text": "Furniture"
+     },
+     {
+      "id": "5",
+      "text": "Research"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "A suggestion about what to do"
+     },
+     {
+      "id": "B",
+      "text": "A food baked from flour"
+     },
+     {
+      "id": "C",
+      "text": "Coins and notes"
+     },
+     {
+      "id": "D",
+      "text": "Tables, chairs and beds"
+     },
+     {
+      "id": "E",
+      "text": "Careful study of a subject"
+     },
+     {
+      "id": "F",
+      "text": "A card that proves who you are"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Advice is a suggestion, bread is a baked food, cash is coins and notes, furniture is tables and chairs, and research is careful study. The identity card is a count noun, so it is the unused meaning."
+   },
+   {
+    "id": "FN-ENU7-027",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiners fit non-count nouns in affirmative sentences?",
+    "options": [
+     "Some, a little, a lot of",
+     "Some, a few, many, several",
+     "Many, much, a few, several",
+     "Much, a few, many, several"
+    ],
+    "correct": 0,
+    "explain": "Non-count nouns take some, a little and a lot of in affirmative sentences. A few, many and several belong with count nouns."
+   },
+   {
+    "id": "FN-ENU7-028",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiner fits non-count nouns in negative sentences?",
+    "options": [
+     "Much",
+     "Many",
+     "A few",
+     "Several"
+    ],
+    "correct": 0,
+    "explain": "Much goes with non-count nouns in negatives, as in there isn't much juice. Many, a few and several belong with count nouns."
+   },
+   {
+    "id": "FN-ENU7-029",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which question phrase pairs with non-count nouns?",
+    "options": [
+     "How much",
+     "How many",
+     "How few",
+     "How several"
+    ],
+    "correct": 0,
+    "explain": "How much asks about an amount, as in how much money. How many asks about count nouns, and the other two are not question phrases in English."
+   },
+   {
+    "id": "FN-ENU7-030",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which question phrase pairs with count nouns?",
+    "options": [
+     "How many",
+     "How much",
+     "How little",
+     "How a lot"
+    ],
+    "correct": 0,
+    "explain": "How many asks about a number of separate items, as in how many students. How much asks about an amount of a non-count noun."
+   },
+   {
+    "id": "FN-ENU7-031",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiners fit count nouns in affirmative sentences?",
+    "options": [
+     "Some, a few, many",
+     "Some, a little, much",
+     "Much, a little, a lot of",
+     "Any, much, a little"
+    ],
+    "correct": 0,
+    "explain": "Count nouns take some, a few and many in affirmative sentences. A little and much belong with non-count nouns."
+   },
+   {
+    "id": "FN-ENU7-032",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'There isn't ___ juice left in your glass.'",
+    "options": [
+     "much",
+     "many",
+     "a few",
+     "few"
+    ],
+    "correct": 0,
+    "explain": "Juice is a non-count noun, so the negative takes much. Many and a few need a plural count noun."
+   },
+   {
+    "id": "FN-ENU7-033",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'Are there ___ students in class?'",
+    "options": [
+     "many",
+     "much",
+     "a little",
+     "little"
+    ],
+    "correct": 0,
+    "explain": "Students is a plural count noun, so the question takes many. Much and a little need a non-count noun."
+   },
+   {
+    "id": "FN-ENU7-034",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'How ___ money do you have?'",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "a few"
+    ],
+    "correct": 0,
+    "explain": "Money is a non-count noun, so the question uses how much. Many, few and a few need a count noun."
+   },
+   {
+    "id": "FN-ENU7-035",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'I read ___ books every day.'",
+    "options": [
+     "many",
+     "much",
+     "a little",
+     "little"
+    ],
+    "correct": 0,
+    "explain": "Books is a plural count noun, so many fits the affirmative sentence. Much, a little and little need a non-count noun."
+   },
+   {
+    "id": "FN-ENU7-036",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'I have ___ sugar with my tea.'",
+    "options": [
+     "a little",
+     "a few",
+     "many",
+     "few"
+    ],
+    "correct": 0,
+    "explain": "Sugar is a non-count noun, so a small amount is a little. A few, many and few need a plural count noun."
+   },
+   {
+    "id": "FN-ENU7-037",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'I have ___ books in my room.'",
+    "options": [
+     "a few",
+     "a little",
+     "much",
+     "little"
+    ],
+    "correct": 0,
+    "explain": "Books is a plural count noun, so a few fits. A little, much and little belong with non-count nouns."
+   },
+   {
+    "id": "FN-ENU7-038",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiner fits both count and non-count nouns?",
+    "options": [
+     "A lot of",
+     "A few",
+     "A little",
+     "Many"
+    ],
+    "correct": 0,
+    "explain": "A lot of works with both types, as in a lot of books and a lot of sugar. A few and many need count nouns, and a little needs a non-count noun."
+   },
+   {
+    "id": "FN-ENU7-039",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'There was ___ cream in my tea.'",
+    "options": [
+     "some",
+     "many",
+     "a few",
+     "few"
+    ],
+    "correct": 0,
+    "explain": "Cream is a non-count noun, so some is correct in the affirmative sentence. Many, a few and few need a plural count noun."
+   },
+   {
+    "id": "FN-ENU7-040",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'There isn't ___ information about the new drug.'",
+    "options": [
+     "any",
+     "some",
+     "a few",
+     "many"
+    ],
+    "correct": 0,
+    "explain": "Any is used with a negative sentence, and information is non-count. Some is for affirmative sentences, and a few and many need a count noun."
+   },
+   {
+    "id": "FN-ENU7-041",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'She told me interesting pieces of ___.'",
+    "options": [
+     "news",
+     "a news",
+     "newses",
+     "news story"
+    ],
+    "correct": 0,
+    "explain": "News is a non-count noun, so pieces of news is correct. It takes no a and no plural, and a news story is a different count phrase."
+   },
+   {
+    "id": "FN-ENU7-042",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "There aren't ___ car parks in the centre of Oxford.",
+    "options": [
+     "many",
+     "much",
+     "a little",
+     "some"
+    ],
+    "correct": 0,
+    "explain": "Car parks is a plural count noun in a negative sentence, so many fits. Much and a little need a non-count noun, and some is not used after a negative."
+   },
+   {
+    "id": "FN-ENU7-043",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Hurry up! We only have ___ time before the coach leaves.",
+    "options": [
+     "a little",
+     "a few",
+     "many",
+     "much"
+    ],
+    "correct": 0,
+    "explain": "Time is a non-count noun, so a small amount is a little. A few and many need a count noun, and much would not fit this affirmative sentence."
+   },
+   {
+    "id": "FN-ENU7-044",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "There are ___ shops near the university.",
+    "options": [
+     "a few",
+     "a little",
+     "any",
+     "much"
+    ],
+    "correct": 0,
+    "explain": "Shops is a plural count noun in an affirmative sentence, so a few fits. A little and much need a non-count noun, and any is for negatives and questions."
+   },
+   {
+    "id": "FN-ENU7-045",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "It's very quiet. There aren't ___ people here today.",
+    "options": [
+     "many",
+     "much",
+     "some",
+     "a lot"
+    ],
+    "correct": 0,
+    "explain": "People is a plural count noun in a negative sentence, so many fits. Much needs a non-count noun, some is affirmative, and a lot needs of before the noun."
+   },
+   {
+    "id": "FN-ENU7-046",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "I'd like to have ___ prawns in my salad.",
+    "options": [
+     "some",
+     "much",
+     "a little",
+     "any"
+    ],
+    "correct": 0,
+    "explain": "Prawns is a plural count noun in an affirmative sentence, so some fits. Much and a little need a non-count noun, and any is for negatives and questions."
+   },
+   {
+    "id": "FN-ENU7-047",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "There is ___ cheese in my pizza.",
+    "options": [
+     "a lot of",
+     "many",
+     "a few",
+     "few"
+    ],
+    "correct": 0,
+    "explain": "Cheese is a non-count noun, and a lot of fits both noun types. Many, a few and few need a plural count noun."
+   },
+   {
+    "id": "FN-ENU7-048",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "There isn't ___ water in the glass.",
+    "options": [
+     "any",
+     "some",
+     "many",
+     "a few"
+    ],
+    "correct": 0,
+    "explain": "Any is used in a negative sentence, and water is non-count. Some is affirmative, and many and a few need a count noun."
+   },
+   {
+    "id": "FN-ENU7-049",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "I am here with ___ friends.",
+    "options": [
+     "some",
+     "much",
+     "a little",
+     "any"
+    ],
+    "correct": 0,
+    "explain": "Friends is a plural count noun in an affirmative sentence, so some fits. Much and a little need a non-count noun, and any is not used here."
+   },
+   {
+    "id": "FN-ENU7-050",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "There isn't ___ orange here.",
+    "options": [
+     "any",
+     "many",
+     "a",
+     "an"
+    ],
+    "correct": 0,
+    "explain": "Any completes the negative sentence. A and an cannot follow isn't, and many needs a plural noun."
+   },
+   {
+    "id": "FN-ENU7-051",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "There are ___ eggs in the carton.",
+    "options": [
+     "a lot of",
+     "a great deal of",
+     "a small amount of",
+     "a little"
+    ],
+    "correct": 0,
+    "explain": "Eggs is a plural count noun in an affirmative sentence, so a lot of fits. A great deal of and a small amount of need a non-count noun, and a little also goes with non-count nouns."
+   },
+   {
+    "id": "FN-ENU7-052",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of bread'?",
+    "options": [
+     "loaf",
+     "slice",
+     "cube",
+     "scoop"
+    ],
+    "correct": 0,
+    "explain": "Bread is shaped into a loaf, so a loaf of bread is the measurement. Slice, cube and scoop measure other foods."
+   },
+   {
+    "id": "FN-ENU7-053",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of hand cream'?",
+    "options": [
+     "tube",
+     "loaf",
+     "sheet",
+     "cube"
+    ],
+    "correct": 0,
+    "explain": "Hand cream comes in a tube, so a tube of hand cream is correct. Loaf, sheet and cube measure bread, paper and sugar."
+   },
+   {
+    "id": "FN-ENU7-054",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of ice cream'?",
+    "options": [
+     "scoop",
+     "slice",
+     "tube",
+     "loaf"
+    ],
+    "correct": 0,
+    "explain": "A scoop of ice cream names one rounded serving. Slice, tube and loaf measure pizza, cream and bread."
+   },
+   {
+    "id": "FN-ENU7-055",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of pizza'?",
+    "options": [
+     "slice",
+     "bar",
+     "cube",
+     "sheet"
+    ],
+    "correct": 0,
+    "explain": "Pizza is cut into slices, so a slice of pizza is correct. Bar, cube and sheet measure chocolate, sugar and paper."
+   },
+   {
+    "id": "FN-ENU7-056",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of sugar' for tea?",
+    "options": [
+     "teaspoon",
+     "box",
+     "loaf",
+     "slice"
+    ],
+    "correct": 0,
+    "explain": "A teaspoon of sugar names a small amount for tea. A box holds cereal, and a loaf and a slice measure bread."
+   },
+   {
+    "id": "FN-ENU7-057",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'three ___ of sugar' in a cup?",
+    "options": [
+     "cubes",
+     "loaves",
+     "tubes",
+     "sheets"
+    ],
+    "correct": 0,
+    "explain": "Sugar in a cup comes as cubes, so three cubes of sugar is correct. Loaves, tubes and sheets measure bread, cream and paper."
+   },
+   {
+    "id": "FN-ENU7-058",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of cereal'?",
+    "options": [
+     "box",
+     "slice",
+     "scoop",
+     "bar"
+    ],
+    "correct": 0,
+    "explain": "Cereal is sold in a box, so a box of cereal is correct. Slice, scoop and bar measure pizza, ice cream and chocolate."
+   },
+   {
+    "id": "FN-ENU7-059",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'two ___ of cola'?",
+    "options": [
+     "cans",
+     "loaves",
+     "sheets",
+     "cubes"
+    ],
+    "correct": 0,
+    "explain": "Cola is sold in cans, so two cans of cola is correct. The other three words measure bread, paper and sugar."
+   },
+   {
+    "id": "FN-ENU7-060",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of paper'?",
+    "options": [
+     "sheet",
+     "bar",
+     "glass",
+     "cube"
+    ],
+    "correct": 0,
+    "explain": "Paper comes in sheets, so a sheet of paper is correct. Bar, glass and cube measure chocolate, milk and sugar."
+   },
+   {
+    "id": "FN-ENU7-061",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of cake'?",
+    "options": [
+     "piece",
+     "glass",
+     "gallon",
+     "carton"
+    ],
+    "correct": 0,
+    "explain": "Cake is cut into pieces, so a piece of cake is correct. Glass, gallon and carton measure liquids."
+   },
+   {
+    "id": "FN-ENU7-062",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of rice'?",
+    "options": [
+     "package",
+     "slice",
+     "scoop",
+     "glass"
+    ],
+    "correct": 0,
+    "explain": "Rice is sold in a package, so a package of rice is correct. Slice and scoop measure pizza and ice cream, and glass measures a liquid."
+   },
+   {
+    "id": "FN-ENU7-063",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'a ___ of coffee' in a café?",
+    "options": [
+     "cup",
+     "bar",
+     "sheet",
+     "loaf"
+    ],
+    "correct": 0,
+    "explain": "Coffee is served in a cup, so a cup of coffee is correct. Bar, sheet and loaf measure chocolate, paper and bread."
+   },
+   {
+    "id": "FN-ENU7-064",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which measurement word completes 'two ___ of milk' in the fridge?",
+    "options": [
+     "cartons",
+     "sheets",
+     "cubes",
+     "slices"
+    ],
+    "correct": 0,
+    "explain": "Milk is sold in cartons, so two cartons of milk is correct. Sheets, cubes and slices measure paper, sugar and pizza."
+   },
+   {
+    "id": "FN-ENU7-065",
+    "type": "matching",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Link each measurement word to the non-count noun it measures.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "A loaf of"
+     },
+     {
+      "id": "2",
+      "text": "A tube of"
+     },
+     {
+      "id": "3",
+      "text": "A scoop of"
+     },
+     {
+      "id": "4",
+      "text": "A box of"
+     },
+     {
+      "id": "5",
+      "text": "A sheet of"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "bread"
+     },
+     {
+      "id": "B",
+      "text": "hand cream"
+     },
+     {
+      "id": "C",
+      "text": "ice cream"
+     },
+     {
+      "id": "D",
+      "text": "cereal"
+     },
+     {
+      "id": "E",
+      "text": "paper"
+     },
+     {
+      "id": "F",
+      "text": "milk"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "A loaf measures bread, a tube measures hand cream, a scoop measures ice cream, a box measures cereal and a sheet measures paper. Milk is measured in a glass, bottle or carton."
+   },
+   {
+    "id": "FN-ENU7-066",
+    "type": "matching",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Link each determiner to the noun type it fits.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Much"
+     },
+     {
+      "id": "2",
+      "text": "Many"
+     },
+     {
+      "id": "3",
+      "text": "A little"
+     },
+     {
+      "id": "4",
+      "text": "A few"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "An amount, mostly in negatives and questions"
+     },
+     {
+      "id": "B",
+      "text": "Separate items, mostly in negatives and questions"
+     },
+     {
+      "id": "C",
+      "text": "A small amount of a mass"
+     },
+     {
+      "id": "D",
+      "text": "A small number of separate items"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Much asks about an amount and many about separate items, mostly in negatives and questions. A little names a small amount of a mass, and a few names a small number of separate items."
+   },
+   {
+    "id": "FN-ENU7-067",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which pair is correct?",
+    "options": [
+     "A pound of beef → three pounds of beef",
+     "A pound of beef → three pound of beef",
+     "A pound of beef → three pounds of beefs",
+     "A pound of beef → three beefs"
+    ],
+    "correct": 0,
+    "explain": "A measurement word takes a plural form, but the non-count noun stays the same: three pounds of beef. The other options keep the measurement singular or add a plural to beef."
+   },
+   {
+    "id": "FN-ENU7-068",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which phrase is correct?",
+    "options": [
+     "A glass of milk",
+     "A milk of glass",
+     "A milk from the farm",
+     "Two milks in the fridge"
+    ],
+    "correct": 0,
+    "explain": "Milk is non-count, so it is measured with a count word: a glass of milk. Milk takes no a and no plural."
+   },
+   {
+    "id": "FN-ENU7-069",
+    "type": "saq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Type the plural of 'loaf'.",
+    "answer": "Loaves",
+    "explain": "Loaf ends in f, so the plural changes the f to v and adds -es: loaves. The measurement word takes the plural, while the non-count noun stays the same."
+   },
+   {
+    "id": "FN-ENU7-070",
+    "type": "saq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Type the plural of 'carton'.",
+    "answer": "Cartons",
+    "explain": "Carton is a count noun, so it simply adds -s: cartons. The non-count noun after it, such as milk, does not change."
+   },
+   {
+    "id": "FN-ENU7-071",
+    "type": "saq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'How ___ sugar do you want?' Type the missing word.",
+    "answer": "Much",
+    "explain": "Sugar is a non-count noun, so the question uses how much. Many would need a plural count noun such as cookies."
+   },
+   {
+    "id": "FN-ENU7-072",
+    "type": "saq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Complete the sentence: 'How ___ potatoes did you buy?' Type the missing word.",
+    "answer": "Many",
+    "explain": "Potatoes is a plural count noun, so the question uses how many. Much would need a non-count noun such as sugar."
+   },
+   {
+    "id": "FN-ENU7-073",
+    "type": "stepped",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Work from a noun to the rules that govern it: information.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which type of noun is information?",
+      "options": [
+       "A non-count noun",
+       "A count noun",
+       "A plural count noun",
+       "A proper noun"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which article can never come before information?",
+      "options": [
+       "A or an",
+       "The",
+       "This",
+       "My"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which verb form does information take?",
+      "options": [
+       "A singular verb",
+       "A plural verb",
+       "A verb with do",
+       "A verb in the past only"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Information is a non-count noun, so it takes no a or an and no plural. The, this and my still work, as in the information, and the verb is singular: the information is useful."
+   },
+   {
+    "id": "FN-ENU7-074",
+    "type": "stepped",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Work from a determiner to the nouns it fits: advice.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which determiners fit advice in an affirmative sentence?",
+      "options": [
+       "Some and a little",
+       "Many and a few",
+       "A and an",
+       "Several and few"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase with advice is wrong?",
+      "options": [
+       "Two advices",
+       "Some advice",
+       "A piece of advice",
+       "Much advice"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which verb is correct with advice?",
+      "options": [
+       "Is",
+       "Are",
+       "Were",
+       "Have"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Advice is a non-count noun, so it takes some, a little and much, and a piece of advice counts it. It cannot take a number, so two advices is wrong, and it takes a singular verb: the advice is useful."
+   },
+   {
+    "id": "FN-ENU7-075",
+    "type": "stepped",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Work from a non-count noun to a correct sentence: equipment.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which sentence uses equipment correctly?",
+      "options": [
+       "The equipment is new.",
+       "The equipment are new.",
+       "The equipments are new.",
+       "An equipment is new."
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase counts equipment?",
+      "options": [
+       "A piece of equipment",
+       "An equipment",
+       "Two equipments",
+       "Many equipment"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which determiner fits equipment?",
+      "options": [
+       "Some",
+       "Many",
+       "A few",
+       "One"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Equipment is a non-count noun, so it takes a singular verb and no plural: the equipment is new. It is counted with a piece of equipment and takes determiners such as some and a lot of."
+   },
+   {
+    "id": "FN-ENU7-076",
+    "type": "stepped",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Work from a quantity to its noun type: a little.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which noun type does a little fit?",
+      "options": [
+       "Non-count nouns",
+       "Count nouns",
+       "Plural count nouns",
+       "Proper nouns"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase with a little is correct?",
+      "options": [
+       "A little sugar",
+       "A little books",
+       "A little students",
+       "A little cars"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which quantity means the same for count nouns?",
+      "options": [
+       "A few",
+       "Much",
+       "A lot",
+       "Any"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "A little names a small amount of a non-count noun such as sugar. Its count counterpart is a few, as in a few books, while much and any follow their own sentence rules."
+   },
+   {
+    "id": "FN-ENU7-077",
+    "type": "stepped",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Work from a question word to the noun it asks about: much.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which nouns does much ask about?",
+      "options": [
+       "Non-count nouns",
+       "Plural count nouns",
+       "Singular count nouns",
+       "Proper nouns"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase with much is correct?",
+      "options": [
+       "How much money",
+       "How much students",
+       "How much books",
+       "How much cars"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which sentence uses much correctly?",
+      "options": [
+       "There isn't much juice left.",
+       "There isn't much glasses left.",
+       "There are much juice left.",
+       "There is much students left."
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Much asks about an amount of a non-count noun such as money or juice. It appears mainly in negatives and questions, and it needs a singular verb and a non-count noun."
+   },
+   {
+    "id": "FN-ENU7-078",
+    "type": "stepped",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Work from a noun to a correct sentence: news.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which type of noun is news?",
+      "options": [
+       "A non-count noun",
+       "A count singular noun",
+       "A count plural noun",
+       "A proper noun"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which verb agrees with news?",
+      "options": [
+       "Is",
+       "Are",
+       "Were",
+       "Have"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which sentence is correct?",
+      "options": [
+       "The news was surprising.",
+       "The news were surprising.",
+       "A news was surprising.",
+       "Two news were surprising."
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "News ends in s but is a non-count noun, so it takes a singular verb: the news was surprising. It takes no a and no plural, and it can be counted with a piece of news."
+   },
+   {
+    "id": "FN-ENU7-079",
+    "type": "multi",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentences are correct?",
+    "options": [
+     "There is some milk in the fridge.",
+     "There are some books on the table.",
+     "There is a glass of milk on the table.",
+     "There are two milks in the fridge.",
+     "I need an advice.",
+     "She gave me information."
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "explain": "Milk, advice and information are non-count nouns, so milk needs some or a glass of, and advice takes no a. Two milks and an advice break the non-count rules, while books is count and takes are."
+   },
+   {
+    "id": "FN-ENU7-080",
+    "type": "multi",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentences use a non-count noun correctly?",
+    "options": [
+     "The information is useful.",
+     "She gave me two advices.",
+     "We need some equipment.",
+     "The furnitures are new.",
+     "I have a work to do."
+    ],
+    "correct": [
+     0,
+     2
+    ],
+    "explain": "Information and equipment are non-count, so they take no plural: the information is useful and some equipment. Advices, furnitures and a work are all wrong forms."
+   },
+   {
+    "id": "FN-ENU7-081",
+    "type": "multi",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentences use a count noun correctly?",
+    "options": [
+     "I have three cars.",
+     "She bought an apple.",
+     "There are many students here.",
+     "He gave me an information.",
+     "We need two equipments."
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Cars, apple and students are count nouns, so they take numbers, a or an, and plural verbs. Information and equipment are non-count, so an information and two equipments are wrong."
+   },
+   {
+    "id": "FN-ENU7-082",
+    "type": "multi",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiners fit count plural nouns?",
+    "options": [
+     "Some",
+     "A few",
+     "Many",
+     "Much",
+     "A little",
+     "Any"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "explain": "Count plural nouns take some, a few, many and any, as in are there any books. Much and a little belong with non-count nouns."
+   },
+   {
+    "id": "FN-ENU7-083",
+    "type": "multi",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiners fit non-count nouns?",
+    "options": [
+     "Some",
+     "A little",
+     "Much",
+     "Many",
+     "A few",
+     "Any"
+    ],
+    "correct": [
+     0,
+     1,
+     2,
+     5
+    ],
+    "explain": "Non-count nouns take some, a little, much and any, as in is there any milk. Many and a few need a plural count noun."
+   },
+   {
+    "id": "FN-ENU7-084",
+    "type": "mcq",
+    "cat": "Unit 7 – Quantifiers and Measurement Words",
+    "q": "Which determiner completes 'There is ___ cheese left in the fridge'?",
+    "options": [
+     "a lot of",
+     "many",
+     "a few",
+     "few"
+    ],
+    "correct": 0,
+    "explain": "Cheese is non-count, and a lot of fits both noun types. Many, a few and few need a plural count noun."
+   },
+   {
+    "id": "FN-ENU7-085",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which sentence is correct?",
+    "options": [
+     "I had a nice shirt, but I spilled coffee on it.",
+     "I had nice shirt, but I spilled a coffee on it.",
+     "I had a nice shirt, but I spilled two coffees on it.",
+     "I had a nice shirts, but I spilled coffees on it."
+    ],
+    "correct": 0,
+    "explain": "Shirt is a singular count noun and needs a, while coffee is non-count and takes no a. Two coffees adds a number to a non-count noun, and a nice shirts mixes a with a plural."
+   },
+   {
+    "id": "FN-ENU7-086",
+    "type": "mcq",
+    "cat": "Unit 7 – Count and Non-Count Nouns",
+    "q": "Which correction does 'I need more informations about this topic' need?",
+    "options": [
+     "Delete the letter s from informations",
+     "Add the article a before the word more",
+     "Change the word more into the word many",
+     "Add the article an after the word more"
+    ],
+    "correct": 0,
+    "explain": "Information is a non-count noun, so it has no plural: more information. More already works with non-count nouns, so no article is added."
+   }
+  ]
+ }
+}

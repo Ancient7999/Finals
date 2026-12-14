@@ -1,0 +1,3323 @@
+{
+ "id": "finals-english-unit1-simple-present",
+ "subject": "English L1",
+ "subjectId": "engl101",
+ "title": "Grammar Unit 1: Simple Present",
+ "formSize": 237,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENU1SP-001",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "The simple present describes:",
+    "options": [
+     "Actions happening right now",
+     "Habits, general truths, feelings or thoughts",
+     "Actions that happened in the past",
+     "Actions that will happen in the future"
+    ],
+    "correct": 1,
+    "explain": "The simple present describes habits, general truths, feelings or thoughts."
+   },
+   {
+    "id": "FN-ENU1SP-003",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Which of the following is not described by the simple present tense?",
+    "options": [
+     "Habits",
+     "General truths",
+     "Feelings or thoughts",
+     "Actions in progress at this moment"
+    ],
+    "correct": 3,
+    "explain": "Actions in progress at this moment are described by the present continuous, not the simple present."
+   },
+   {
+    "id": "FN-ENU1SP-009",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'She _______ to shop online.'",
+    "options": [
+     "love",
+     "loves",
+     "loving",
+     "is love"
+    ],
+    "correct": 1,
+    "explain": "With she (3rd person singular), the verb takes -s: 'She loves to shop online.'"
+   },
+   {
+    "id": "FN-ENU1SP-011",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Choose the correct negative sentence:",
+    "options": [
+     "I not shop online.",
+     "I don't shop online.",
+     "I doesn't shop online.",
+     "I am not shop online."
+    ],
+    "correct": 1,
+    "explain": "With I/You/We/They, we use 'do not' (don't) + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-012",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Choose the correct negative sentence:",
+    "options": [
+     "She don't shop online.",
+     "She doesn't shop online.",
+     "She not shop online.",
+     "She isn't shop online."
+    ],
+    "correct": 1,
+    "explain": "With He/She/It, we use 'does not' (doesn't) + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-013",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'They _______ shop online.' (negative)",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't",
+     "aren't"
+    ],
+    "correct": 1,
+    "explain": "With 'They', we use 'don't' + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-014",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'He _______ shop online.' (negative)",
+    "options": [
+     "don't",
+     "doesn't",
+     "isn't",
+     "aren't"
+    ],
+    "correct": 1,
+    "explain": "With 'He', we use 'doesn't' + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-015",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Which sentence is incorrect?",
+    "options": [
+     "She doesn't speak French.",
+     "She don't speak French.",
+     "They don't speak French.",
+     "He doesn't speak French."
+    ],
+    "correct": 1,
+    "explain": "'She don't' is incorrect. With she, we must use 'doesn't'."
+   },
+   {
+    "id": "FN-ENU1SP-017",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'I _______ online.'",
+    "options": [
+     "am",
+     "is",
+     "are",
+     "be"
+    ],
+    "correct": 0,
+    "explain": "With 'I', we use 'am'."
+   },
+   {
+    "id": "FN-ENU1SP-018",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'She _______ online.'",
+    "options": [
+     "am",
+     "is",
+     "are",
+     "be"
+    ],
+    "correct": 1,
+    "explain": "With He/She/It, we use 'is'."
+   },
+   {
+    "id": "FN-ENU1SP-020",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "Ali and I am brothers.",
+     "Ali and I is brothers.",
+     "Ali and I are brothers.",
+     "Ali and I be brothers."
+    ],
+    "correct": 2,
+    "explain": "'Ali and I' = We, so we use 'are'."
+   },
+   {
+    "id": "FN-ENU1SP-021",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'I _______ online.' (negative)",
+    "options": [
+     "am not",
+     "is not",
+     "are not",
+     "do not"
+    ],
+    "correct": 0,
+    "explain": "Negative of 'I am' is 'I am not'."
+   },
+   {
+    "id": "FN-ENU1SP-022",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'He _______ online.' (negative)",
+    "options": [
+     "am not",
+     "is not",
+     "are not",
+     "do not"
+    ],
+    "correct": 1,
+    "explain": "Negative of 'He is' is 'He is not'."
+   },
+   {
+    "id": "FN-ENU1SP-024",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "What is the contraction of 'I am'?",
+    "options": [
+     "I'm",
+     "I're",
+     "I's",
+     "I'am"
+    ],
+    "correct": 0,
+    "explain": "The contraction of 'I am' is 'I'm'."
+   },
+   {
+    "id": "FN-ENU1SP-025",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "What is the contraction of 'You are'?",
+    "options": [
+     "You'm",
+     "You're",
+     "You's",
+     "Your"
+    ],
+    "correct": 1,
+    "explain": "The contraction of 'You are' is 'You're'."
+   },
+   {
+    "id": "FN-ENU1SP-026",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "What is the contraction of 'He is'?",
+    "options": [
+     "He'm",
+     "He're",
+     "He's",
+     "He'is"
+    ],
+    "correct": 2,
+    "explain": "The contraction of 'He is' is 'He's'."
+   },
+   {
+    "id": "FN-ENU1SP-047",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Which verb does not follow the general rule of adding -s for 3rd person singular?",
+    "options": [
+     "work",
+     "sleep",
+     "have",
+     "read"
+    ],
+    "correct": 2,
+    "explain": "'Have' is irregular: it becomes 'has', not 'haves'."
+   },
+   {
+    "id": "FN-ENU1SP-063",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'Where _______ I eat?'",
+    "options": [
+     "do",
+     "does",
+     "is",
+     "are"
+    ],
+    "correct": 0,
+    "explain": "With 'I', we use 'do'."
+   },
+   {
+    "id": "FN-ENU1SP-064",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'When _______ he play?'",
+    "options": [
+     "do",
+     "does",
+     "is",
+     "are"
+    ],
+    "correct": 1,
+    "explain": "With 'he', we use 'does'."
+   },
+   {
+    "id": "FN-ENU1SP-066",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Complete: 'Who _______ the internet?'",
+    "options": [
+     "do use",
+     "does use",
+     "uses",
+     "use"
+    ],
+    "correct": 2,
+    "explain": "When WHO is the subject, we don't use do/does. The verb takes -s: 'Who uses the internet?'"
+   },
+   {
+    "id": "FN-ENU1SP-081",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Correct the sentence: 'She like her new phone.'",
+    "options": [
+     "She liking her new phone.",
+     "She likes her new phone.",
+     "She is like her new phone.",
+     "She do like her new phone."
+    ],
+    "correct": 1,
+    "explain": "With 'She', the verb takes -s: 'She likes her new phone.'"
+   },
+   {
+    "id": "FN-ENU1SP-087",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Aysha (isn't – doesn't) a teacher.",
+    "options": [
+     "isn't",
+     "doesn't",
+     "don't",
+     "aren't"
+    ],
+    "correct": 0,
+    "explain": "With a noun complement (a teacher), we use the verb 'to be': 'Aysha isn't a teacher.'"
+   },
+   {
+    "id": "FN-ENU1SP-089",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "The students and I (am not – don't) like football.",
+    "options": [
+     "am not",
+     "don't",
+     "doesn't",
+     "isn't"
+    ],
+    "correct": 1,
+    "explain": "'The students and I' = We, so we use 'don't'."
+   },
+   {
+    "id": "FN-ENU1SP-095",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 1)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "Who does help his brother?",
+     "Who helps his brother?",
+     "Who do helps his brother?",
+     "Who does helps his brother?"
+    ],
+    "correct": 1,
+    "explain": "When WHO is the subject, we don't use do/does: 'Who helps his brother?'"
+   },
+   {
+    "id": "FN-ENU1SP-110",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "He ______ (do) his homework every evening.",
+    "options": [
+     "do",
+     "does",
+     "doing",
+     "did"
+    ],
+    "correct": 1,
+    "explain": "3rd person singular 'he' requires 'does'."
+   },
+   {
+    "id": "FN-ENU1SP-113",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Joan ______ (wash) her hair every day.",
+    "options": [
+     "wash",
+     "washes",
+     "washing",
+     "washed"
+    ],
+    "correct": 1,
+    "explain": "3rd person singular + verb ending in -sh → washes."
+   },
+   {
+    "id": "FN-ENU1SP-114",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "The museum ______ (close) at seven in the evening.",
+    "options": [
+     "close",
+     "closes",
+     "closing",
+     "closed"
+    ],
+    "correct": 1,
+    "explain": "3rd person singular subject 'the museum' requires -s."
+   },
+   {
+    "id": "FN-ENU1SP-115",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Daniel ______ (brush) his teeth every morning.",
+    "options": [
+     "brush",
+     "brushes",
+     "brushing",
+     "brushed"
+    ],
+    "correct": 1,
+    "explain": "3rd person singular + verb ending in -sh → brushes."
+   },
+   {
+    "id": "FN-ENU1SP-116",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "She ______ (study) Science at university.",
+    "options": [
+     "study",
+     "studies",
+     "studying",
+     "studied"
+    ],
+    "correct": 1,
+    "explain": "Consonant + y → change y to i and add -es."
+   },
+   {
+    "id": "FN-ENU1SP-117",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Every Saturday, Paul ______ (give) us a lift to the city.",
+    "options": [
+     "give",
+     "gives",
+     "giving",
+     "gave"
+    ],
+    "correct": 1,
+    "explain": "3rd person singular 'Paul' requires -s."
+   },
+   {
+    "id": "FN-ENU1SP-125",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "dinner / they / at 7:30 / eat → Correct sentence:",
+    "options": [
+     "They eats dinner at 7:30.",
+     "They eat dinner at 7:30.",
+     "They eating dinner at 7:30.",
+     "They ate dinner at 7:30."
+    ],
+    "correct": 1,
+    "explain": "Subject 'they' is plural → base form."
+   },
+   {
+    "id": "FN-ENU1SP-131",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Sam speaks French, but he ______ speak Russian.",
+    "options": [
+     "don't",
+     "doesn't",
+     "do",
+     "does"
+    ],
+    "correct": 1,
+    "explain": "3rd person singular negative → doesn't."
+   },
+   {
+    "id": "FN-ENU1SP-134",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Where ______ you work?",
+    "options": [
+     "do",
+     "does",
+     "don't",
+     "doesn't"
+    ],
+    "correct": 0,
+    "explain": "Subject 'you' uses do."
+   },
+   {
+    "id": "FN-ENU1SP-137",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "What time does she get up?",
+    "options": [
+     "She goes to bed at 10:00.",
+     "She walks to school.",
+     "She gets up at 7:00.",
+     "No, she doesn't.",
+     "She does her homework."
+    ],
+    "correct": 2,
+    "explain": "The question asks what time she gets up, so the matching answer is 'She gets up at 7:00.'"
+   },
+   {
+    "id": "FN-ENU1SP-138",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "How does she go to school?",
+    "options": [
+     "She goes to bed at 10:00.",
+     "She walks to school.",
+     "She gets up at 7:00.",
+     "No, she doesn't.",
+     "She does her homework."
+    ],
+    "correct": 1,
+    "explain": "The question asks how she goes to school, so the matching answer is 'She walks to school.'"
+   },
+   {
+    "id": "FN-ENU1SP-139",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Does she have breakfast every day?",
+    "options": [
+     "She goes to bed at 10:00.",
+     "She walks to school.",
+     "She gets up at 7:00.",
+     "No, she doesn't.",
+     "She does her homework."
+    ],
+    "correct": 3,
+    "explain": "The question asks whether she has breakfast every day, so the matching short answer is 'No, she doesn't.'"
+   },
+   {
+    "id": "FN-ENU1SP-140",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "What does she do in the afternoon?",
+    "options": [
+     "She goes to bed at 10:00.",
+     "She walks to school.",
+     "She gets up at 7:00.",
+     "No, she doesn't.",
+     "She does her homework."
+    ],
+    "correct": 4,
+    "explain": "The question asks what she does in the afternoon, so the matching answer is 'She does her homework.'"
+   },
+   {
+    "id": "FN-ENU1SP-141",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "When does she go to bed?",
+    "options": [
+     "She goes to bed at 10:00.",
+     "She walks to school.",
+     "She gets up at 7:00.",
+     "No, she doesn't.",
+     "She does her homework."
+    ],
+    "correct": 0,
+    "explain": "The question asks when she goes to bed, so the matching answer is 'She goes to bed at 10:00.'"
+   },
+   {
+    "id": "FN-ENU1SP-142",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Which is the correct 3rd person singular of 'try'?",
+    "options": [
+     "trys",
+     "tries",
+     "tryes",
+     "trying"
+    ],
+    "correct": 1,
+    "explain": "Consonant + y → change y to i and add -es."
+   },
+   {
+    "id": "FN-ENU1SP-146",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "The news ______ (be) interesting every day. (Note: 'news' is singular)",
+    "options": [
+     "are",
+     "is",
+     "be",
+     "being"
+    ],
+    "correct": 1,
+    "explain": "'News' is an uncountable/singular noun → is."
+   },
+   {
+    "id": "FN-ENU1SP-147",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "She studies hard. → Correct question:",
+    "options": [
+     "Does she studies hard?",
+     "Does she study hard?",
+     "Do she study hard?",
+     "Is she study hard?"
+    ],
+    "correct": 1,
+    "explain": "After Does we always use the base form, never the -s form."
+   },
+   {
+    "id": "FN-ENU1SP-148",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "He goes to the gym. → Correct negative:",
+    "options": [
+     "He doesn't goes to the gym.",
+     "He don't go to the gym.",
+     "He doesn't go to the gym.",
+     "He isn't go to the gym."
+    ],
+    "correct": 2,
+    "explain": "doesn't + base form. Never keep the -s after doesn't."
+   },
+   {
+    "id": "FN-ENU1SP-149",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Neither Tom nor Jerry ______ (like) spinach.",
+    "options": [
+     "like",
+     "likes",
+     "liking",
+     "liked"
+    ],
+    "correct": 1,
+    "explain": "With 'neither...nor', the verb agrees with the closer subject (Jerry = singular)."
+   },
+   {
+    "id": "FN-ENU1SP-150",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Which sentence is fully correct?",
+    "options": [
+     "She flys to Paris every summer and enjoys the food.",
+     "She flies to Paris every summer and enjoys the food.",
+     "She flies to Paris every summer and enjoy the food.",
+     "She fly to Paris every summer and enjoys the food."
+    ],
+    "correct": 1,
+    "explain": "flies (y→i+es) and enjoys (vowel+y +s). Both must be correct."
+   },
+   {
+    "id": "FN-ENU1SP-152",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Which is correct?",
+    "options": [
+     "Does she teaches English?",
+     "Does she teach English?",
+     "Does she teaching English?",
+     "Does she taught English?"
+    ],
+    "correct": 1,
+    "explain": "After Does/Doesn't the main verb is always in base form."
+   },
+   {
+    "id": "FN-ENU1SP-153",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Choose the correct sentence:",
+    "options": [
+     "Every morning he reads the newspaper.",
+     "He every morning reads the newspaper.",
+     "He reads every morning the newspaper.",
+     "Reads he the newspaper every morning."
+    ],
+    "correct": 0,
+    "explain": "Adverbial of time can begin the sentence: 'Every morning he reads the newspaper.' The other options place the time expression incorrectly."
+   },
+   {
+    "id": "FN-ENU1SP-156",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Which is the correct 3rd person of 'do'?",
+    "options": [
+     "dos",
+     "does",
+     "do's",
+     "doing"
+    ],
+    "correct": 1,
+    "explain": "'do' is irregular in the 3rd person: does, not dos."
+   },
+   {
+    "id": "FN-ENU1SP-159",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 2)",
+    "q": "Which set is completely correct?",
+    "options": [
+     "he goes, she watches, it flies, they enjoy",
+     "he gos, she watchs, it flys, they enjoies",
+     "he goes, she watches, it flys, they enjoys",
+     "he goes, she watches, it flies, they enjoys"
+    ],
+    "correct": 0,
+    "explain": "goes (-es), watches (-es), flies (y→i+es), enjoy (plural → no -s)."
+   },
+   {
+    "id": "FN-ENU1SP-170",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Make negative: He works at a hospital.",
+    "options": [
+     "He doesn't work at a hospital.",
+     "He don't work at a hospital.",
+     "He not works at a hospital.",
+     "He doesn't works at a hospital."
+    ],
+    "correct": 0,
+    "explain": "Third-person singular negative uses doesn't + base verb work."
+   },
+   {
+    "id": "FN-ENU1SP-172",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Make a wh-question: He works at a hospital.",
+    "options": [
+     "Where does he work?",
+     "Where he works?",
+     "Where does he works?",
+     "Where do he work?"
+    ],
+    "correct": 0,
+    "explain": "Where asks about place. Use does + base verb work."
+   },
+   {
+    "id": "FN-ENU1SP-173",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Make negative: They watch TV in the evenings.",
+    "options": [
+     "They don't watch TV in the evenings.",
+     "They doesn't watch TV in the evenings.",
+     "They don't watches TV in the evenings.",
+     "They not watch TV in the evenings."
+    ],
+    "correct": 0,
+    "explain": "They takes don't + base verb watch."
+   },
+   {
+    "id": "FN-ENU1SP-176",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Make negative: Jane goes to school every day.",
+    "options": [
+     "Jane doesn't go to school every day.",
+     "Jane don't go to school every day.",
+     "Jane doesn't goes to school every day.",
+     "Jane not go to school every day."
+    ],
+    "correct": 0,
+    "explain": "Jane is third-person singular, so doesn't + base verb go."
+   },
+   {
+    "id": "FN-ENU1SP-182",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Make negative: Their father is a firefighter.",
+    "options": [
+     "Their father is not a firefighter.",
+     "Their father doesn't a firefighter.",
+     "Their father not is a firefighter.",
+     "Their father don't be a firefighter."
+    ],
+    "correct": 0,
+    "explain": "Be verb is negated with is not. Do/does is not used with be."
+   },
+   {
+    "id": "FN-ENU1SP-190",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "She (work) at the Sip Café.",
+    "options": [
+     "works",
+     "work",
+     "is work",
+     "working"
+    ],
+    "correct": 0,
+    "explain": "Third-person singular she takes works."
+   },
+   {
+    "id": "FN-ENU1SP-192",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "She (open) the café and (set) the tables.",
+    "options": [
+     "opens / sets",
+     "open / set",
+     "opens / set",
+     "open / sets"
+    ],
+    "correct": 0,
+    "explain": "Both verbs describe she, so both take -s: opens, sets."
+   },
+   {
+    "id": "FN-ENU1SP-194",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "The first customers (come) in at about 7:30.",
+    "options": [
+     "come",
+     "comes",
+     "coming",
+     "is come"
+    ],
+    "correct": 0,
+    "explain": "The first customers is plural, so use come."
+   },
+   {
+    "id": "FN-ENU1SP-195",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Mandy (take) a break at 10 o'clock.",
+    "options": [
+     "takes",
+     "take",
+     "taking",
+     "is take"
+    ],
+    "correct": 0,
+    "explain": "Mandy is third-person singular, so takes."
+   },
+   {
+    "id": "FN-ENU1SP-197",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "This is Michael. He (be) 10 years old.",
+    "options": [
+     "is",
+     "are",
+     "am",
+     "be"
+    ],
+    "correct": 0,
+    "explain": "He takes is."
+   },
+   {
+    "id": "FN-ENU1SP-200",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Michael (not have) any brothers or sisters.",
+    "options": [
+     "does not have",
+     "do not have",
+     "not has",
+     "doesn't has"
+    ],
+    "correct": 0,
+    "explain": "Third-person singular negative uses does not + base verb have. It can also be doesn't have."
+   },
+   {
+    "id": "FN-ENU1SP-202",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "He (like) school a lot.",
+    "options": [
+     "likes",
+     "like",
+     "liking",
+     "is like"
+    ],
+    "correct": 0,
+    "explain": "He likes."
+   },
+   {
+    "id": "FN-ENU1SP-203",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "He (go) every day from 9am till 3:30pm.",
+    "options": [
+     "goes",
+     "go",
+     "gos",
+     "is go"
+    ],
+    "correct": 0,
+    "explain": "He goes."
+   },
+   {
+    "id": "FN-ENU1SP-207",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "___ you often do the shopping?",
+    "options": [
+     "Do",
+     "Does",
+     "Don't",
+     "Doesn't"
+    ],
+    "correct": 0,
+    "explain": "Question with you uses Do + base verb do."
+   },
+   {
+    "id": "FN-ENU1SP-208",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "___ her mother work in the bank?",
+    "options": [
+     "Do",
+     "Does",
+     "Don't",
+     "Doesn't"
+    ],
+    "correct": 1,
+    "explain": "Question with her mother (third-person singular) uses Does + base verb work."
+   },
+   {
+    "id": "FN-ENU1SP-211",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "___ your teacher speak German?",
+    "options": [
+     "Do",
+     "Does",
+     "Don't",
+     "Doesn't"
+    ],
+    "correct": 1,
+    "explain": "Your teacher is third-person singular, so question uses Does + base verb speak."
+   },
+   {
+    "id": "FN-ENU1SP-212",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "He ___ do karate.",
+    "options": [
+     "do",
+     "does",
+     "don't",
+     "doesn't"
+    ],
+    "correct": 3,
+    "explain": "Negative with he uses doesn't + base verb do. The main verb remains do."
+   },
+   {
+    "id": "FN-ENU1SP-213",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Susan ___ learn Spanish at school.",
+    "options": [
+     "do",
+     "does",
+     "don't",
+     "doesn't"
+    ],
+    "correct": 3,
+    "explain": "Susan is third-person singular, so negative uses doesn't + base verb learn."
+   },
+   {
+    "id": "FN-ENU1SP-218",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "He doesn't do karate.",
+     "He doesn't karate.",
+     "He not do karate.",
+     "He don't do karate."
+    ],
+    "correct": 0,
+    "explain": "After doesn't, the main verb is base form do. He takes doesn't, not don't."
+   },
+   {
+    "id": "FN-ENU1SP-219",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Choose the correct sentence.",
+    "options": [
+     "She doesn't spend her free time with her friends.",
+     "She doesn't spends her free time with her friends.",
+     "She don't spend her free time with her friends.",
+     "She not spend her free time with her friends."
+    ],
+    "correct": 0,
+    "explain": "After doesn't, use base verb spend, not spends."
+   },
+   {
+    "id": "FN-ENU1SP-220",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Choose the correct question.",
+    "options": [
+     "Does her mother work in the bank?",
+     "Does her mother works in the bank?",
+     "Do her mother work in the bank?",
+     "Does her mother working in the bank?"
+    ],
+    "correct": 0,
+    "explain": "After Does, use base verb work."
+   },
+   {
+    "id": "FN-ENU1SP-223",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "What time do you leave for work?",
+     "What time you do leave for work?",
+     "What time do you leave work for?",
+     "What time does you leave for work?"
+    ],
+    "correct": 0,
+    "explain": "Leave for work means depart to go to work. Use do with you."
+   },
+   {
+    "id": "FN-ENU1SP-224",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "How often do you clean your room?",
+     "How often you clean your room?",
+     "How often does you clean your room?",
+     "How often do you clean room your?"
+    ],
+    "correct": 0,
+    "explain": "Use do with you. Possessive your comes before room."
+   },
+   {
+    "id": "FN-ENU1SP-228",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 3)",
+    "q": "Which sentence correctly uses seldom?",
+    "options": [
+     "We seldom have lunch at noon.",
+     "We have seldom lunch at noon.",
+     "We seldom has lunch at noon.",
+     "Seldom we have lunch at noon."
+    ],
+    "correct": 0,
+    "explain": "Seldom goes before the main verb. We takes have."
+   },
+   {
+    "id": "FN-ENU1SP-235",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "I _________ what to do with this?",
+    "options": [
+     "don't know",
+     "doesn't know",
+     "am not knowing",
+     "not know"
+    ],
+    "correct": 0,
+    "explain": "First-person singular 'I' takes 'do not' (don't) in the simple present negative."
+   },
+   {
+    "id": "FN-ENU1SP-236",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "He _________ even his own name.",
+    "options": [
+     "don't remember",
+     "doesn't remember",
+     "isn't remember",
+     "not remember"
+    ],
+    "correct": 1,
+    "explain": "Third-person singular 'He' requires 'does not' (doesn't) + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-237",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "The boy _________ his homework.",
+    "options": [
+     "doesn't do",
+     "don't do",
+     "doesn't does",
+     "don't does"
+    ],
+    "correct": 0,
+    "explain": "'The boy' is third-person singular. The negative auxiliary is 'doesn't', followed by the base form 'do'."
+   },
+   {
+    "id": "FN-ENU1SP-238",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "The girls _________ to go.",
+    "options": [
+     "don't want",
+     "doesn't want",
+     "don't wants",
+     "doesn't wants"
+    ],
+    "correct": 0,
+    "explain": "'The girls' is plural, requiring 'don't' + base verb 'want'."
+   },
+   {
+    "id": "FN-ENU1SP-239",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "That boy _________ to go to school.",
+    "options": [
+     "don't like",
+     "doesn't like",
+     "don't likes",
+     "doesn't likes"
+    ],
+    "correct": 1,
+    "explain": "'That boy' is singular. We use 'doesn't' and the base verb 'like'."
+   },
+   {
+    "id": "FN-ENU1SP-240",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "Most children _________ math or grammar.",
+    "options": [
+     "don't like",
+     "doesn't like",
+     "aren't liking",
+     "isn't liking"
+    ],
+    "correct": 0,
+    "explain": "'Children' is the irregular plural of 'child'. Plural subjects take 'don't'."
+   },
+   {
+    "id": "FN-ENU1SP-241",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "Pigeons _________ make nests.",
+    "options": [
+     "don't",
+     "doesn't",
+     "aren't",
+     "isn't"
+    ],
+    "correct": 0,
+    "explain": "'Pigeons' is plural. The auxiliary 'don't' is used before the main verb 'make'."
+   },
+   {
+    "id": "FN-ENU1SP-242",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "Vegetarians _________ fish or meat.",
+    "options": [
+     "don't eat",
+     "doesn't eat",
+     "don't eats",
+     "doesn't eats"
+    ],
+    "correct": 0,
+    "explain": "'Vegetarians' is plural, requiring 'don't' + base verb 'eat'."
+   },
+   {
+    "id": "FN-ENU1SP-244",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "I _________ cricket.",
+    "options": [
+     "don't like",
+     "doesn't like",
+     "am not like",
+     "not like"
+    ],
+    "correct": 0,
+    "explain": "First-person 'I' takes 'don't' + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-245",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "Every boy and girl in the school _________ to go on the field trip.",
+    "options": [
+     "don't want",
+     "doesn't want",
+     "haven't wanted",
+     "aren't wanting"
+    ],
+    "correct": 1,
+    "explain": "The distributive determiner 'Every' makes the compound subject singular, so 'doesn't' is required."
+   },
+   {
+    "id": "FN-ENU1SP-250",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "The boy, along with his sisters, _________ like to go to school.",
+    "options": [
+     "don't",
+     "doesn't",
+     "aren't",
+     "haven't"
+    ],
+    "correct": 1,
+    "explain": "The subject is 'The boy' (singular). The phrase 'along with his sisters' does not change the number of the subject, so 'doesn't' is correct."
+   },
+   {
+    "id": "FN-ENU1SP-252",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "A large number of pigeons _________ make nests here, but the exact number of nests _________ matter to the farmer.",
+    "options": [
+     "don't / doesn't",
+     "doesn't / don't",
+     "don't / don't",
+     "doesn't / doesn't"
+    ],
+    "correct": 0,
+    "explain": "'A number of' takes a plural verb 'don't'. 'The number of' takes a singular verb 'doesn't'."
+   },
+   {
+    "id": "FN-ENU1SP-253",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "The fact that most children _________ like math or grammar _________ surprise the new teacher.",
+    "options": [
+     "don't / doesn't",
+     "doesn't / don't",
+     "don't / don't",
+     "doesn't / doesn't"
+    ],
+    "correct": 0,
+    "explain": "The first blank is in a dependent clause with 'children' (plural) so 'don't'. The second blank is the main verb for 'The fact' (singular) so 'doesn't'."
+   },
+   {
+    "id": "FN-ENU1SP-254",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 4)",
+    "q": "Eating fish or meat _________ appeal to vegans, but avoiding dairy and eggs _________ seem to be a challenge for some.",
+    "options": [
+     "don't / don't",
+     "doesn't / doesn't",
+     "don't / doesn't",
+     "doesn't / don't"
+    ],
+    "correct": 1,
+    "explain": "Gerund phrases act as singular nouns, so both blanks take 'doesn't'."
+   },
+   {
+    "id": "FN-ENU1SP-255",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "What does the contraction \"don't\" stand for?",
+    "options": [
+     "does not",
+     "do not",
+     "did not",
+     "is not"
+    ],
+    "correct": 1,
+    "explain": "don't = do + not. It is the negative auxiliary used with I/you/we/they in the simple present."
+   },
+   {
+    "id": "FN-ENU1SP-260",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Make negative: \"You speak English.\"",
+    "options": [
+     "You not speak English.",
+     "You doesn't speak English.",
+     "You don't speak English.",
+     "You don't speaks English."
+    ],
+    "correct": 2,
+    "explain": "You takes don't, and the verb stays in base form."
+   },
+   {
+    "id": "FN-ENU1SP-261",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Make negative: \"He speaks English.\"",
+    "options": [
+     "He don't speak English.",
+     "He doesn't speaks English.",
+     "He doesn't speak English.",
+     "He not speaks English."
+    ],
+    "correct": 2,
+    "explain": "He takes doesn't, and the -s is dropped from 'speaks'."
+   },
+   {
+    "id": "FN-ENU1SP-265",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which set of subject pronouns takes \"don't\"?",
+    "options": [
+     "he, she, it",
+     "I, you, we, they",
+     "she and it only",
+     "Only plural nouns"
+    ],
+    "correct": 1,
+    "explain": "don't = first person (I, we), second person (you), and third person plural (they) — plus all plural subjects."
+   },
+   {
+    "id": "FN-ENU1SP-270",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "I ___ eat meat.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't",
+     "not"
+    ],
+    "correct": 1,
+    "explain": "I is first person singular — but singular does not mean doesn't. I always takes don't."
+   },
+   {
+    "id": "FN-ENU1SP-276",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Make negative: \"She plays tennis.\"",
+    "options": [
+     "She doesn't plays tennis.",
+     "She don't play tennis.",
+     "She doesn't play tennis.",
+     "She not play tennis."
+    ],
+    "correct": 2,
+    "explain": "she → doesn't; plays → play (the -s transfers to 'does')."
+   },
+   {
+    "id": "FN-ENU1SP-278",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which sentence is incorrect?",
+    "options": [
+     "He doesn't speak English.",
+     "She doesn't speak English.",
+     "It doesn't speak English.",
+     "You doesn't speak English."
+    ],
+    "correct": 3,
+    "explain": "you = second person → don't, never doesn't."
+   },
+   {
+    "id": "FN-ENU1SP-282",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Fill both blanks: \"He ___ not a teacher, and he ___ not teach math.\"",
+    "options": [
+     "doesn't / isn't",
+     "isn't / doesn't",
+     "don't / isn't",
+     "isn't / don't"
+    ],
+    "correct": 1,
+    "explain": "'be' negates itself (isn't a teacher); action verbs need do-support (doesn't teach)."
+   },
+   {
+    "id": "FN-ENU1SP-283",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "She ___ happy today.",
+    "options": [
+     "doesn't",
+     "don't",
+     "isn't",
+     "not"
+    ],
+    "correct": 2,
+    "explain": "Adjective complement → the verb is 'be' → isn't. Don't/doesn't never attach to 'be'."
+   },
+   {
+    "id": "FN-ENU1SP-284",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which sentence is correct?",
+    "options": [
+     "She doesn't be tired.",
+     "She isn't tired.",
+     "She don't tired.",
+     "She doesn't tired."
+    ],
+    "correct": 1,
+    "explain": "'be' is its own auxiliary: She is not (isn't) tired. The other options illegally combine do/does with be or drop the verb entirely."
+   },
+   {
+    "id": "FN-ENU1SP-286",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which is correct, and why?",
+    "options": [
+     "\"He doesn't has a pen.\" — third person requires 'has'",
+     "\"He doesn't have a pen.\" — the -s moved to 'does', so the main verb reverts to base form",
+     "Both are correct in different regions",
+     "Neither is correct"
+    ],
+    "correct": 1,
+    "explain": "The rule applied to 'have': has → have after doesn't. The One -S Law applies here too."
+   },
+   {
+    "id": "FN-ENU1SP-290",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Everyone ___ know the answer.",
+    "options": [
+     "don't",
+     "doesn't",
+     "aren't",
+     "not"
+    ],
+    "correct": 1,
+    "explain": "'Everyone' means many people but is grammatically singular → doesn't."
+   },
+   {
+    "id": "FN-ENU1SP-296",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Choose the correct placement of 'always':",
+    "options": [
+     "He doesn't tell always the truth.",
+     "He doesn't always tell the truth.",
+     "He doesn't always tells the truth.",
+     "He always doesn't tell the truth."
+    ],
+    "correct": 1,
+    "explain": "Frequency adverbs go between the auxiliary and the main verb — and the main verb stays base form."
+   },
+   {
+    "id": "FN-ENU1SP-299",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which one is a simple present negative statement (not a question, not past)?",
+    "options": [
+     "Did he not speak English?",
+     "He didn't speak English.",
+     "He doesn't speak English.",
+     "Doesn't he speak English?"
+    ],
+    "correct": 2,
+    "explain": "Only 'He doesn't speak English' is present tense + negative + statement. The first is a past question, the second is a past statement, and the fourth is a present question."
+   },
+   {
+    "id": "FN-ENU1SP-300",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "\"Yesterday he ___ come to class.\"",
+    "options": [
+     "doesn't",
+     "don't",
+     "didn't",
+     "isn't"
+    ],
+    "correct": 2,
+    "explain": "'Yesterday' forces past tense → didn't, not doesn't."
+   },
+   {
+    "id": "FN-ENU1SP-302",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "\"He doesn't speak English, ___?\"",
+    "options": [
+     "doesn't he",
+     "does he",
+     "don't he",
+     "isn't he"
+    ],
+    "correct": 1,
+    "explain": "Negative statement → positive question tag, matching the auxiliary: 'does he?'"
+   },
+   {
+    "id": "FN-ENU1SP-303",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "\"She ___ not like fish.\" (fill one word; 'not' is already written)",
+    "options": [
+     "doesn't",
+     "does",
+     "don't",
+     "is"
+    ],
+    "correct": 1,
+    "explain": "'She does not like fish' — the full form. Since 'not' is already separate, the blank needs 'does', not the contraction."
+   },
+   {
+    "id": "FN-ENU1SP-304",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "\"They ___ not work here.\" (fill one word; 'not' is already written)",
+    "options": [
+     "don't",
+     "do",
+     "does",
+     "are"
+    ],
+    "correct": 1,
+    "explain": "'They do not work here' — don't expands to 'do + not', so with 'not' present, write 'do'."
+   },
+   {
+    "id": "FN-ENU1SP-307",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "\"I don't like coffee.\" — \"___\"",
+    "options": [
+     "Me too",
+     "Me neither",
+     "So do I",
+     "I don't too"
+    ],
+    "correct": 1,
+    "explain": "To agree with a negative statement, use 'Me neither' (or 'Neither do I')."
+   },
+   {
+    "id": "FN-ENU1SP-309",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "\"She doesn't enjoy ___ movies.\"",
+    "options": [
+     "watch",
+     "watches",
+     "watching",
+     "to watching"
+    ],
+    "correct": 2,
+    "explain": "After 'enjoy', the verb takes -ing: 'enjoy watching'. The don't/doesn't + base rule only governs the verb directly after the auxiliary."
+   },
+   {
+    "id": "FN-ENU1SP-310",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which statement is completely true?",
+    "options": [
+     "The third-person -s lives on the main verb in positives and transfers to the auxiliary (does) in negatives — exactly one -s per clause",
+     "The -s is deleted in negatives and appears nowhere",
+     "The -s must appear on both the verb and the auxiliary",
+     "The -s appears only with the subject 'I'"
+    ],
+    "correct": 0,
+    "explain": "He speaks → He doesn't speak. The -s is conserved, not destroyed — it just changes address."
+   },
+   {
+    "id": "FN-ENU1SP-311",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Only one sentence is fully correct. Which?",
+    "options": [
+     "My friends doesn't likes tea.",
+     "My friend don't like tea.",
+     "My friend doesn't likes tea.",
+     "My friend doesn't like tea."
+    ],
+    "correct": 3,
+    "explain": "The first has wrong agreement + double -s; the second has wrong agreement; the third has double -s. The fourth satisfies both rules at once."
+   },
+   {
+    "id": "FN-ENU1SP-314",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which sentence correctly says that both of your parents are non-smokers?",
+    "options": [
+     "Neither of my parents don't smoke.",
+     "Neither of my parents doesn't smoke.",
+     "Neither of my parents smokes.",
+     "Both A and B are correct."
+    ],
+    "correct": 2,
+    "explain": "'Neither' already contains a negative — adding don't/doesn't creates a double negative, so the verb stays affirmative."
+   },
+   {
+    "id": "FN-ENU1SP-318",
+    "type": "mcq",
+    "cat": "Unit 1 – Negative Forms",
+    "q": "Which transformation breaks the One -S Law?",
+    "options": [
+     "She works here → She doesn't work here",
+     "It works → It doesn't work",
+     "He works → He doesn't works",
+     "They work → They don't work"
+    ],
+    "correct": 2,
+    "explain": "The third option leaves -s on the main verb and also puts it on the auxiliary — two -s markers in one clause, which English forbids."
+   },
+   {
+    "id": "FN-ENU1SP-320",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "What is the primary function of using 'Do' or 'Does' in English?",
+    "options": [
+     "To form negative sentences only.",
+     "To make a question in the simple present tense.",
+     "To indicate future actions.",
+     "To replace all modal verbs."
+    ],
+    "correct": 1,
+    "explain": "Do or Does is used to make a question in the simple present tense."
+   },
+   {
+    "id": "FN-ENU1SP-321",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "Which auxiliary verb is used with the subject group 'I / you / we / they' in simple present questions?",
+    "options": [
+     "Does",
+     "Did",
+     "Do",
+     "Is"
+    ],
+    "correct": 2,
+    "explain": "The auxiliary 'Do' is used with I, you, we, they in simple present questions."
+   },
+   {
+    "id": "FN-ENU1SP-322",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "Which pronouns take the auxiliary 'Does' in simple present questions?",
+    "options": [
+     "He / She / It",
+     "He / She / They",
+     "It / We / You",
+     "Everyone / Someone / Anyone"
+    ],
+    "correct": 0,
+    "explain": "The auxiliary 'Does' is used with he, she, it (and singular nouns)."
+   },
+   {
+    "id": "FN-ENU1SP-323",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "Which auxiliary verb should be used with the word 'Everybody' in a simple present question?",
+    "options": [
+     "Do everybody...?",
+     "Does everybody...?",
+     "Are everybody...?",
+     "Have everybody...?"
+    ],
+    "correct": 1,
+    "explain": "Words like 'everybody' look plural but are grammatically singular, so they take 'Does'."
+   },
+   {
+    "id": "FN-ENU1SP-324",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "In the question '___ this person speak English?', why is the correct auxiliary 'Does' rather than 'Do'?",
+    "options": [
+     "Because 'person' ends in 'n'.",
+     "Because 'this' indicates proximity.",
+     "Because 'This person' refers to a third-person singular noun equivalent to he/she/it.",
+     "Because questions always start with Does if there is no comma."
+    ],
+    "correct": 2,
+    "explain": "'This person' is third-person singular, equivalent to he/she/it, so it takes 'Does'."
+   },
+   {
+    "id": "FN-ENU1SP-325",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "In the question 'Do you speak English?', what happens to the main verb 'speak' when 'Do' is added?",
+    "options": [
+     "Yes, it becomes 'speaks'.",
+     "No, it remains in its base form.",
+     "Yes, it becomes 'speaking'.",
+     "It depends on whether 'you' is formal or informal."
+    ],
+    "correct": 1,
+    "explain": "The main verb stays in base form; the auxiliary carries the grammatical information."
+   },
+   {
+    "id": "FN-ENU1SP-326",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "Compare 'He speaks English.' and 'Does he speak English?' What transformation is applied to the main verb?",
+    "options": [
+     "The 's' moves from 'speaks' to 'does'.",
+     "The 's' disappears entirely from the sentence.",
+     "The 's' is removed from the main verb because the auxiliary 'Does' already marks the third-person singular.",
+     "The verb changes to past tense."
+    ],
+    "correct": 2,
+    "explain": "In the affirmative, the -s is on the main verb. In the question, the -s is on the auxiliary 'Does', so the main verb returns to base form."
+   },
+   {
+    "id": "FN-ENU1SP-327",
+    "type": "mcq",
+    "cat": "Unit 1 – Yes/No Questions",
+    "q": "How do you form a question for the sentence 'She wants something'?",
+    "options": [
+     "Auxiliary: Do, Subject: She, Main Verb: wants",
+     "Auxiliary: Does, Subject: She, Main Verb: want",
+     "Auxiliary: Is, Subject: She, Main Verb: wanting",
+     "Auxiliary: Has, Subject: She, Main Verb: wanted"
+    ],
+    "correct": 1,
+    "explain": "With 'she' (third-person singular), use 'Does' + subject + base verb: 'Does she want...?'"
+   },
+   {
+    "id": "FN-ENU1SP-328",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... do you live? (B) I live in Mexico City.",
+    "options": [
+     "How",
+     "Where",
+     "Who"
+    ],
+    "correct": 1,
+    "explain": "Where asks about place, and 'in Mexico City' is a place. How would ask about manner, and Who would ask about a person."
+   },
+   {
+    "id": "FN-ENU1SP-330",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... old are you? (B) I'm twenty-three.",
+    "options": [
+     "Why",
+     "What",
+     "How"
+    ],
+    "correct": 2,
+    "explain": "How old is the fixed expression for asking age. Why asks for a reason, and What old is not grammatical."
+   },
+   {
+    "id": "FN-ENU1SP-331",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... is that? (B) It's a butterfly.",
+    "options": [
+     "What",
+     "Where",
+     "Who"
+    ],
+    "correct": 0,
+    "explain": "What asks for identity or thing, and 'a butterfly' is a thing. Where asks about location, and Who asks about a person."
+   },
+   {
+    "id": "FN-ENU1SP-334",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... is your best friend? (B) Sofia is my best friend.",
+    "options": [
+     "What",
+     "Who",
+     "Why"
+    ],
+    "correct": 1,
+    "explain": "Who asks about a person, and 'Sofia' is a person. What asks for identity, and Why asks for a reason."
+   },
+   {
+    "id": "FN-ENU1SP-335",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... do you usually get up? (B) I usually get up at six o'clock.",
+    "options": [
+     "When",
+     "Why",
+     "Who"
+    ],
+    "correct": 0,
+    "explain": "When asks about time, and 'at six o'clock' is a time. Why asks for a reason, and Who asks about a person."
+   },
+   {
+    "id": "FN-ENU1SP-337",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... are you at home today? (B) I feel sick.",
+    "options": [
+     "Where",
+     "Who",
+     "Why"
+    ],
+    "correct": 2,
+    "explain": "Why asks for a reason, and 'I feel sick' explains the reason. Where asks about location, and Who asks about a person."
+   },
+   {
+    "id": "FN-ENU1SP-338",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... day is it? (B) It's Monday.",
+    "options": [
+     "When",
+     "What",
+     "Who"
+    ],
+    "correct": 1,
+    "explain": "What day is the correct expression for asking the name of the day. When day is not standard English, and Who day is not used."
+   },
+   {
+    "id": "FN-ENU1SP-339",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... can I start work? (B) You can start now!",
+    "options": [
+     "What",
+     "When",
+     "Who"
+    ],
+    "correct": 1,
+    "explain": "When asks about time, and 'now' is a time. What asks about a thing, and Who asks about a person."
+   },
+   {
+    "id": "FN-ENU1SP-341",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... are you late? (B) My car is broken down.",
+    "options": [
+     "Why",
+     "Who",
+     "Where"
+    ],
+    "correct": 0,
+    "explain": "Why asks for a reason, and 'My car is broken down' is the reason. Who asks about a person, and Where asks about location."
+   },
+   {
+    "id": "FN-ENU1SP-342",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... are your bags? (B) They are over there.",
+    "options": [
+     "Where",
+     "Why",
+     "How"
+    ],
+    "correct": 0,
+    "explain": "Where asks about location, and 'over there' is a location. Why asks for a reason, and How asks about manner."
+   },
+   {
+    "id": "FN-ENU1SP-343",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ... are you today? (B) I'm fine, thanks.",
+    "options": [
+     "How",
+     "Who",
+     "Where"
+    ],
+    "correct": 0,
+    "explain": "How are you asks about health or state, and 'I'm fine' is a state. Who asks about identity, and Where asks about location."
+   },
+   {
+    "id": "FN-ENU1SP-344",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ___ do you live, in a house or an apartment? (B) I live in an apartment.",
+    "options": [
+     "How",
+     "Where",
+     "Who"
+    ],
+    "correct": 1,
+    "explain": "Where asks about place, and the answer gives a type of dwelling. How would ask about manner or lifestyle, and Who asks about a person."
+   },
+   {
+    "id": "FN-ENU1SP-345",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ___ old is your sister? (B) She is nineteen.",
+    "options": [
+     "Why",
+     "What",
+     "How"
+    ],
+    "correct": 2,
+    "explain": "How old is the correct phrase for asking age. Why asks for a reason, and What old is not grammatical."
+   },
+   {
+    "id": "FN-ENU1SP-346",
+    "type": "mcq",
+    "cat": "Unit 1 – Wh- Questions",
+    "q": "(A) ___ is that in the garden? (B) It's a butterfly.",
+    "options": [
+     "What",
+     "Where",
+     "Who"
+    ],
+    "correct": 0,
+    "explain": "What asks for identity, and the answer identifies the thing. Where asks about location, and Who asks about a person."
+   },
+   {
+    "id": "FN-ENU1SP-352",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which adverb means about 50%?",
+    "options": [
+     "Often",
+     "Sometimes",
+     "Usually",
+     "Seldom"
+    ],
+    "correct": 1,
+    "explain": "Sometimes is approximately 50% frequency."
+   },
+   {
+    "id": "FN-ENU1SP-353",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which percentage pair is correct?",
+    "options": [
+     "90% Usually; 80% Normally/Generally",
+     "70% Sometimes; 50% Often",
+     "10% Never; 5% Seldom",
+     "30% Always; 0% Occasionally"
+    ],
+    "correct": 0,
+    "explain": "Usually is about 90%, and Normally/Generally is about 80%."
+   },
+   {
+    "id": "FN-ENU1SP-354",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "'I always study after class' follows which pattern?",
+    "options": [
+     "Subject + BE + Adverb",
+     "Subject + Adverb + Main Verb",
+     "Adverb + Subject + Main Verb",
+     "Main Verb + Subject + Adverb"
+    ],
+    "correct": 1,
+    "explain": "With a main verb, the adverb comes before the main verb."
+   },
+   {
+    "id": "FN-ENU1SP-355",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "'He is always happy' follows which pattern?",
+    "options": [
+     "Subject + Adverb + Main Verb",
+     "Subject + BE + Adverb",
+     "BE + Subject + Adverb",
+     "Adverb + BE + Subject"
+    ],
+    "correct": 1,
+    "explain": "With BE, the adverb comes after BE."
+   },
+   {
+    "id": "FN-ENU1SP-356",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "Daniel always passes his exams.",
+     "Daniel passes always his exams.",
+     "Daniel always pass his exams.",
+     "Daniel is always passes his exams."
+    ],
+    "correct": 0,
+    "explain": "Adverb before main verb: Daniel always passes his exams."
+   },
+   {
+    "id": "FN-ENU1SP-358",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which sentence is correct?",
+    "options": [
+     "I don't never shop online.",
+     "I don't usually shop online.",
+     "I usually don't never shop online.",
+     "I never don't shop online."
+    ],
+    "correct": 1,
+    "explain": "Use 'don't usually'. 'Don't never' is a double negative."
+   },
+   {
+    "id": "FN-ENU1SP-359",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which sentence is incorrect?",
+    "options": [
+     "I don't usually shop online.",
+     "I don't never shop online.",
+     "I never shop online.",
+     "I rarely shop online."
+    ],
+    "correct": 1,
+    "explain": "'Don't never' is a double negative and is incorrect."
+   },
+   {
+    "id": "FN-ENU1SP-360",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Why is 'I don't never shop online' incorrect?",
+    "options": [
+     "It uses never in a negative statement, creating a double negative.",
+     "It uses usually in a negative statement.",
+     "It uses sometimes after not.",
+     "It uses always in a negative statement."
+    ],
+    "correct": 0,
+    "explain": "Never already means 'not at all', so don't + never is a double negative."
+   },
+   {
+    "id": "FN-ENU1SP-363",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "'not + sometimes + verb' is:",
+    "options": [
+     "correct",
+     "incorrect",
+     "correct only with BE",
+     "correct only in questions"
+    ],
+    "correct": 1,
+    "explain": "The pattern 'not + sometimes + verb' is incorrect."
+   },
+   {
+    "id": "FN-ENU1SP-366",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "What time do you eat dinner? I eat ___ 8:00 pm.",
+    "options": [
+     "in",
+     "on",
+     "at",
+     "during"
+    ],
+    "correct": 2,
+    "explain": "Use 'at' with clock times: at 8:00 pm."
+   },
+   {
+    "id": "FN-ENU1SP-367",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "When do you check your emails? I check my emails ___ the day.",
+    "options": [
+     "at",
+     "on",
+     "during",
+     "in"
+    ],
+    "correct": 2,
+    "explain": "Use 'during' with periods of the day."
+   },
+   {
+    "id": "FN-ENU1SP-369",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "How often do you shop? I shop ___ a week.",
+    "options": [
+     "once",
+     "one",
+     "first",
+     "always"
+    ],
+    "correct": 0,
+    "explain": "'Once a week' means one time per week."
+   },
+   {
+    "id": "FN-ENU1SP-372",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "I ___ an online dictionary for my classes.",
+    "options": [
+     "use",
+     "uses",
+     "am use",
+     "using"
+    ],
+    "correct": 0,
+    "explain": "The subject 'I' takes the base verb 'use'."
+   },
+   {
+    "id": "FN-ENU1SP-373",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "My friend Mark ___ for clothes online.",
+    "options": [
+     "shop",
+     "shops",
+     "shopping",
+     "is shop"
+    ],
+    "correct": 1,
+    "explain": "Third-person singular takes -s: shops."
+   },
+   {
+    "id": "FN-ENU1SP-374",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Our classmates Marta and Raul ___ their email at the library.",
+    "options": [
+     "check",
+     "checks",
+     "checking",
+     "is check"
+    ],
+    "correct": 0,
+    "explain": "The compound subject is plural, so 'check' is correct."
+   },
+   {
+    "id": "FN-ENU1SP-375",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "My best friend Ana ___ on any social networking sites.",
+    "options": [
+     "isn't",
+     "aren't",
+     "don't",
+     "doesn't"
+    ],
+    "correct": 0,
+    "explain": "The verb 'be' is negated with 'isn't' for a singular subject."
+   },
+   {
+    "id": "FN-ENU1SP-376",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Ana and her sister Claudia ___ groceries online.",
+    "options": [
+     "don't buy",
+     "doesn't buy",
+     "isn't buy",
+     "not buy"
+    ],
+    "correct": 0,
+    "explain": "The plural subject takes 'don't buy'."
+   },
+   {
+    "id": "FN-ENU1SP-377",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "My family ___ a lot of time online.",
+    "options": [
+     "spend",
+     "spends",
+     "spending",
+     "is spend"
+    ],
+    "correct": 1,
+    "explain": "'Family' is treated as singular here, so 'spends'."
+   },
+   {
+    "id": "FN-ENU1SP-379",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Technology ___ my relationships.",
+    "options": [
+     "doesn't hurt",
+     "don't hurt",
+     "isn't hurt",
+     "not hurt"
+    ],
+    "correct": 0,
+    "explain": "'Technology' is singular, so 'doesn't hurt'."
+   },
+   {
+    "id": "FN-ENU1SP-388",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which frequency expression means 'every day'?",
+    "options": [
+     "once a week",
+     "every day",
+     "twice a week",
+     "never"
+    ],
+    "correct": 1,
+    "explain": "'Every day' means daily."
+   },
+   {
+    "id": "FN-ENU1SP-394",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Arrange correctly: own / Do / a computer? / you",
+    "options": [
+     "Do you own a computer?",
+     "Do you a computer own?",
+     "You do own a computer?",
+     "Own do you a computer?"
+    ],
+    "correct": 0,
+    "explain": "The correct question order is: Do + subject + base verb?"
+   },
+   {
+    "id": "FN-ENU1SP-395",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Arrange correctly: the news / Do / read / you / online?",
+    "options": [
+     "Do you read the news online?",
+     "Do you online read the news?",
+     "Read you do the news online?",
+     "Do read you the news online?"
+    ],
+    "correct": 0,
+    "explain": "The correct order is: Do + you + read + the news + online?"
+   },
+   {
+    "id": "FN-ENU1SP-412",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which example does not match its use?",
+    "options": [
+     "'I usually read the news' = habit",
+     "'The average person spends 13 hours a week online' = fact",
+     "'Some people worry about money' = feeling/thought",
+     "'I shop once a week' = fact"
+    ],
+    "correct": 3,
+    "explain": "'I shop once a week' is a frequency expression, not a fact."
+   },
+   {
+    "id": "FN-ENU1SP-431",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
+    "q": "Which frequency adverb is correctly matched?",
+    "options": [
+     "Often = 70%",
+     "Sometimes = 30%",
+     "Usually = 50%",
+     "Never = 10%"
+    ],
+    "correct": 0,
+    "explain": "Often/Frequently is about 70%; Sometimes is 50%; Usually is 90%; Never is 0%."
+   },
+   {
+    "id": "FN-ENU1SP-446",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "Which adverb corresponds exactly to the 50% frequency mark?",
+    "options": [
+     "Often",
+     "Sometimes",
+     "Occasionally",
+     "Normally"
+    ],
+    "correct": 1,
+    "explain": "Sometimes is the adverb used for approximately 50% frequency."
+   },
+   {
+    "id": "FN-ENU1SP-447",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "Which pair of adverbs shares the 70% frequency tier?",
+    "options": [
+     "Usually / Normally",
+     "Often / Frequently",
+     "Seldom / Rarely",
+     "Hardly ever / Never"
+    ],
+    "correct": 1,
+    "explain": "Often and Frequently both indicate about 70% frequency."
+   },
+   {
+    "id": "FN-ENU1SP-448",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "In the sentence structure 'Subject + be + Adverb', where does the adverb go?",
+    "options": [
+     "Before the verb 'BE'",
+     "After the verb 'BE'",
+     "At the very end of the sentence only",
+     "It can float anywhere"
+    ],
+    "correct": 1,
+    "explain": "With the verb 'to be', the frequency adverb comes after the verb, e.g., 'He is always happy.'"
+   },
+   {
+    "id": "FN-ENU1SP-449",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "Which two adverbs are grouped together at the lowest non-zero percentage (5%)?",
+    "options": [
+     "Seldom / Rarely",
+     "Hardly ever / Rarely",
+     "Never / Seldom",
+     "Occasionally / Seldom"
+    ],
+    "correct": 1,
+    "explain": "Hardly ever and Rarely both indicate about 5% frequency."
+   },
+   {
+    "id": "FN-ENU1SP-450",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "If a person goes to bed late 3 times out of 10 days, which adverb best fits this behavior?",
+    "options": [
+     "Seldom (10%)",
+     "Occasionally (30%)",
+     "Sometimes (50%)",
+     "Hardly ever (5%)"
+    ],
+    "correct": 1,
+    "explain": "3 out of 10 days is 30%, which corresponds to 'Occasionally'."
+   },
+   {
+    "id": "FN-ENU1SP-451",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "Which sentence is grammatically incorrect?",
+    "options": [
+     "Daniel passes always his exams.",
+     "Susan has always lived in New York.",
+     "He is usually happy.",
+     "I often read in bed at night."
+    ],
+    "correct": 0,
+    "explain": "With a main verb, the frequency adverb comes before the verb: 'Daniel always passes his exams.'"
+   },
+   {
+    "id": "FN-ENU1SP-452",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "Complete the pattern: Subject + Auxiliary Verb + _______ + Main Verb.",
+    "options": [
+     "Adjective",
+     "Adverb of Frequency",
+     "Preposition",
+     "Noun"
+    ],
+    "correct": 1,
+    "explain": "The pattern is Subject + Auxiliary Verb + Adverb of Frequency + Main Verb, e.g., 'Susan has always lived in New York.'"
+   },
+   {
+    "id": "FN-ENU1SP-453",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "Which sentence correctly uses the adverb 'usually' with the verb 'walk'?",
+    "options": [
+     "He usually is walk to work.",
+     "He is usually walking to work.",
+     "He usually walks to work.",
+     "Is he usually walk to work?"
+    ],
+    "correct": 2,
+    "explain": "With an action verb like 'walk', the frequency adverb comes before the main verb: 'He usually walks to work.'"
+   },
+   {
+    "id": "FN-ENU1SP-454",
+    "type": "mcq",
+    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
+    "q": "If 'rarely' means about 5% and 'seldom' means about 10%, which statement is correct?",
+    "options": [
+     "Rarely happens more often than seldom.",
+     "Rarely happens less often than seldom.",
+     "They happen equally often.",
+     "Cannot be determined."
+    ],
+    "correct": 1,
+    "explain": "5% is less frequent than 10%, so 'rarely' happens less often than 'seldom'."
+   },
+   {
+    "id": "FN-ENU1SP-459",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which sentence means pajamas happen before bed?",
+    "options": [
+     "Maha wears her pajamas before she goes to bed.",
+     "Maha wears her pajamas after she goes to bed.",
+     "Maha goes to bed before she wears her pajamas.",
+     "When Maha wears pajamas, she goes to bed."
+    ],
+    "correct": 0,
+    "explain": "Before introduces the second event, so pajamas happen first."
+   },
+   {
+    "id": "FN-ENU1SP-460",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which sentence means teeth brushing happens after dinner?",
+    "options": [
+     "Maha brushes her teeth after she eats her dinner.",
+     "Maha brushes her teeth before she eats her dinner.",
+     "Maha eats her dinner after she brushes her teeth.",
+     "When Maha brushes her teeth, she eats dinner."
+    ],
+    "correct": 0,
+    "explain": "After introduces the first event, so dinner happens first."
+   },
+   {
+    "id": "FN-ENU1SP-461",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which word introduces the first event?",
+    "options": [
+     "after",
+     "before",
+     "while",
+     "until"
+    ],
+    "correct": 0,
+    "explain": "After introduces the first event."
+   },
+   {
+    "id": "FN-ENU1SP-462",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which word introduces the second event?",
+    "options": [
+     "before",
+     "after",
+     "as soon as",
+     "when"
+    ],
+    "correct": 0,
+    "explain": "Before introduces the second event."
+   },
+   {
+    "id": "FN-ENU1SP-470",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "What tense is used in time clauses?",
+    "options": [
+     "simple present",
+     "simple past",
+     "future",
+     "present continuous"
+    ],
+    "correct": 0,
+    "explain": "The examples use simple present."
+   },
+   {
+    "id": "FN-ENU1SP-488",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Use while when events happen:",
+    "options": [
+     "at the same time",
+     "immediately after",
+     "before",
+     "only in the past"
+    ],
+    "correct": 0,
+    "explain": "While is used for simultaneous events."
+   },
+   {
+    "id": "FN-ENU1SP-492",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "When means:",
+    "options": [
+     "almost at the same time",
+     "exactly at the same time",
+     "immediately after",
+     "before"
+    ],
+    "correct": 0,
+    "explain": "When means almost at the same time."
+   },
+   {
+    "id": "FN-ENU1SP-493",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Use when to introduce which event?",
+    "options": [
+     "the first event",
+     "the second event",
+     "the result",
+     "the condition"
+    ],
+    "correct": 0,
+    "explain": "Use when to introduce the first event."
+   },
+   {
+    "id": "FN-ENU1SP-495",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Use before to introduce which event?",
+    "options": [
+     "the second event",
+     "the first event",
+     "the result",
+     "the condition"
+    ],
+    "correct": 0,
+    "explain": "Before introduces the second event."
+   },
+   {
+    "id": "FN-ENU1SP-498",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Use a comma if:",
+    "options": [
+     "the time clause comes first",
+     "the main clause comes first",
+     "there is no time clause",
+     "the sentence is a fragment"
+    ],
+    "correct": 0,
+    "explain": "Use a comma if the time clause comes first."
+   },
+   {
+    "id": "FN-ENU1SP-500",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "A time clause by itself is:",
+    "options": [
+     "not a complete sentence",
+     "a complete sentence",
+     "a question",
+     "a command"
+    ],
+    "correct": 0,
+    "explain": "A time clause by itself is not a complete sentence."
+   },
+   {
+    "id": "FN-ENU1SP-501",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which sentence is correct?",
+    "options": [
+     "When she talks, I listen to her.",
+     "When she talks. I listen to her.",
+     "When she talks I listen to her.",
+     "When she talks, I listen to her,"
+    ],
+    "correct": 0,
+    "explain": "A comma is needed after the time clause when it comes first."
+   },
+   {
+    "id": "FN-ENU1SP-507",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Use if when:",
+    "options": [
+     "one event depends on another",
+     "events happen at the same time",
+     "the time clause comes first",
+     "there is no condition"
+    ],
+    "correct": 0,
+    "explain": "Use if when one event depends on another."
+   },
+   {
+    "id": "FN-ENU1SP-508",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "A condition by itself is:",
+    "options": [
+     "not a complete sentence",
+     "a complete sentence",
+     "a command",
+     "a question"
+    ],
+    "correct": 0,
+    "explain": "A condition by itself is not a complete sentence."
+   },
+   {
+    "id": "FN-ENU1SP-511",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which is correct punctuation?",
+    "options": [
+     "If I can't reach, I use a ladder.",
+     "If I can't reach. I use a ladder.",
+     "If I can't reach I use a ladder.",
+     "If I can't reach, I use a ladder,"
+    ],
+    "correct": 0,
+    "explain": "Use a comma after the if-clause when it comes first."
+   },
+   {
+    "id": "FN-ENU1SP-512",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which is a fragment?",
+    "options": [
+     "If I can't reach.",
+     "If I can't reach, I use a ladder.",
+     "I use a ladder if I can't reach.",
+     "I use a ladder."
+    ],
+    "correct": 0,
+    "explain": "A condition by itself is not a complete sentence."
+   },
+   {
+    "id": "FN-ENU1SP-513",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "___ he gets out of bed in the morning, John turns on his computer.",
+    "options": [
+     "As soon as",
+     "Before",
+     "While",
+     "If"
+    ],
+    "correct": 0,
+    "explain": "As soon as means immediately after he gets out of bed."
+   },
+   {
+    "id": "FN-ENU1SP-514",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "___ he turns on his computer, he checks his email.",
+    "options": [
+     "After",
+     "Before",
+     "While",
+     "If"
+    ],
+    "correct": 0,
+    "explain": "He turns on the computer first, then checks email."
+   },
+   {
+    "id": "FN-ENU1SP-515",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "He plays an online game ___ he goes to work.",
+    "options": [
+     "before",
+     "when",
+     "while",
+     "after"
+    ],
+    "correct": 0,
+    "explain": "He plays before he goes to work."
+   },
+   {
+    "id": "FN-ENU1SP-516",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "___ he is at work, John checks his email many times a day.",
+    "options": [
+     "While",
+     "As soon as",
+     "Before",
+     "After"
+    ],
+    "correct": 0,
+    "explain": "While shows the events happen during the same time period."
+   },
+   {
+    "id": "FN-ENU1SP-517",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "___ John gets home, he turns on his computer again.",
+    "options": [
+     "As soon as",
+     "Before",
+     "While",
+     "If"
+    ],
+    "correct": 0,
+    "explain": "As soon as means immediately after he gets home."
+   },
+   {
+    "id": "FN-ENU1SP-519",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "John sometimes eats dinner ___ he sits in front of his computer.",
+    "options": [
+     "while",
+     "after",
+     "before",
+     "as soon as"
+    ],
+    "correct": 0,
+    "explain": "While shows simultaneous actions."
+   },
+   {
+    "id": "FN-ENU1SP-520",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "John visits a social networking site ___ he goes to bed.",
+    "options": [
+     "before",
+     "as soon as",
+     "while",
+     "after"
+    ],
+    "correct": 0,
+    "explain": "He visits the site before going to bed."
+   },
+   {
+    "id": "FN-ENU1SP-529",
+    "type": "mcq",
+    "cat": "Unit 1 – Time Clauses",
+    "q": "Which site is for maps?",
+    "options": [
+     "a map site",
+     "a weather site",
+     "an online dictionary",
+     "a library site"
+    ],
+    "correct": 0,
+    "explain": "A map site is for driving directions."
+   },
+   {
+    "id": "FN-ENU1SP-530",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt asks about owning an animal?",
+    "options": [
+     "has a pet",
+     "has allergies",
+     "has a celebrity autograph",
+     "has the same eye color as you do"
+    ],
+    "correct": 0,
+    "explain": "'Has a pet' asks about owning an animal."
+   },
+   {
+    "id": "FN-ENU1SP-532",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt asks about medical sensitivities?",
+    "options": [
+     "has allergies",
+     "has a pet",
+     "has a celebrity autograph",
+     "has the same eye color as you do"
+    ],
+    "correct": 0,
+    "explain": "'Has allergies' asks about medical sensitivities."
+   },
+   {
+    "id": "FN-ENU1SP-534",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt mentions eating a specific food weekly?",
+    "options": [
+     "eats burger every week",
+     "drinks coffee every morning",
+     "wakes up early",
+     "wears socks to bed"
+    ],
+    "correct": 0,
+    "explain": "'Eats burger every week' mentions eating a specific food weekly."
+   },
+   {
+    "id": "FN-ENU1SP-535",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt identifies someone by handedness?",
+    "options": [
+     "is a lefty (left handed)",
+     "has the same eye color as you do",
+     "wears socks to bed",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Is a lefty (left handed)' identifies someone by handedness."
+   },
+   {
+    "id": "FN-ENU1SP-537",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt asks about a film genre preference?",
+    "options": [
+     "likes horror movies",
+     "likes math",
+     "likes very spicy food",
+     "doesn't like pizza"
+    ],
+    "correct": 0,
+    "explain": "'Likes horror movies' asks about a film genre preference."
+   },
+   {
+    "id": "FN-ENU1SP-538",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt describes a morning beverage habit?",
+    "options": [
+     "drinks coffee every morning",
+     "wakes up early",
+     "eats burger every week",
+     "wears socks to bed"
+    ],
+    "correct": 0,
+    "explain": "'Drinks coffee every morning' describes a morning beverage habit."
+   },
+   {
+    "id": "FN-ENU1SP-539",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt involves a famous person's signature?",
+    "options": [
+     "has a celebrity autograph",
+     "has a pet",
+     "has allergies",
+     "has the same eye color as you do"
+    ],
+    "correct": 0,
+    "explain": "'Has a celebrity autograph' involves a famous person's signature."
+   },
+   {
+    "id": "FN-ENU1SP-540",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt is about multilingual ability?",
+    "options": [
+     "speaks more than two languages",
+     "likes math",
+     "wants to be a surgeon",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Speaks more than two languages' is about multilingual ability."
+   },
+   {
+    "id": "FN-ENU1SP-541",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt says someone does not enjoy sugary treats?",
+    "options": [
+     "doesn't like sweets",
+     "doesn't like pizza",
+     "does not like broccoli",
+     "is a vegetarian"
+    ],
+    "correct": 0,
+    "explain": "'Doesn't like sweets' says someone does not enjoy sugary treats."
+   },
+   {
+    "id": "FN-ENU1SP-542",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt describes a person who does not eat meat?",
+    "options": [
+     "is a vegetarian",
+     "doesn't like sweets",
+     "does not like broccoli",
+     "doesn't like pizza"
+    ],
+    "correct": 0,
+    "explain": "'Is a vegetarian' describes a person who does not eat meat."
+   },
+   {
+    "id": "FN-ENU1SP-545",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt describes a bedtime clothing habit?",
+    "options": [
+     "wears socks to bed",
+     "wakes up early",
+     "drinks coffee every morning",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Wears socks to bed' describes a bedtime clothing habit."
+   },
+   {
+    "id": "FN-ENU1SP-546",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt begins with the relative pronoun 'who'?",
+    "options": [
+     "who is afraid of spiders",
+     "has a pet",
+     "likes horror movies",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Who is afraid of spiders' begins with the relative pronoun 'who'."
+   },
+   {
+    "id": "FN-ENU1SP-548",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt asks about a school subject preference?",
+    "options": [
+     "likes math",
+     "likes horror movies",
+     "likes very spicy food",
+     "speaks more than two languages"
+    ],
+    "correct": 0,
+    "explain": "'Likes math' asks about a school subject preference."
+   },
+   {
+    "id": "FN-ENU1SP-555",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt is most easily confused with 'speaks more than two languages'?",
+    "options": [
+     "likes math",
+     "wants to be a surgeon",
+     "can't swim",
+     "wakes up early"
+    ],
+    "correct": 2,
+    "explain": "Both 'speaks more than two languages' and 'can't swim' describe an ability or inability."
+   },
+   {
+    "id": "FN-ENU1SP-562",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt does not use a negative contraction?",
+    "options": [
+     "does not like broccoli",
+     "doesn't like pizza",
+     "doesn't like sweets",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Does not like broccoli' uses 'does not' instead of the contraction 'doesn't'."
+   },
+   {
+    "id": "FN-ENU1SP-564",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt includes a parenthetical explanation?",
+    "options": [
+     "is a lefty (left handed)",
+     "has a pet",
+     "likes math",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Is a lefty (left handed)' includes the parenthetical explanation 'left handed'."
+   },
+   {
+    "id": "FN-ENU1SP-565",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt mentions a number greater than one?",
+    "options": [
+     "speaks more than two languages",
+     "has a pet",
+     "likes math",
+     "wakes up early"
+    ],
+    "correct": 0,
+    "explain": "'Speaks more than two languages' contains the number word 'two'."
+   },
+   {
+    "id": "FN-ENU1SP-567",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt mentions a meal-related frequency?",
+    "options": [
+     "eats burger every week",
+     "drinks coffee every morning",
+     "wakes up early",
+     "wears socks to bed"
+    ],
+    "correct": 0,
+    "explain": "'Eats burger every week' includes the frequency 'every week'."
+   },
+   {
+    "id": "FN-ENU1SP-568",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt mentions a drink-related frequency?",
+    "options": [
+     "drinks coffee every morning",
+     "eats burger every week",
+     "wakes up early",
+     "wears socks to bed"
+    ],
+    "correct": 0,
+    "explain": "'Drinks coffee every morning' includes the frequency 'every morning'."
+   },
+   {
+    "id": "FN-ENU1SP-570",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which pair is correctly matched to food or diet?",
+    "options": [
+     "doesn't like pizza and is a vegetarian",
+     "has a pet and has allergies",
+     "likes math and can't swim",
+     "wakes up early and wears socks to bed"
+    ],
+    "correct": 0,
+    "explain": "Both 'doesn't like pizza' and 'is a vegetarian' are related to food or diet."
+   },
+   {
+    "id": "FN-ENU1SP-572",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which pair is correctly matched to morning routine?",
+    "options": [
+     "drinks coffee every morning and wakes up early",
+     "wears socks to bed and can't swim",
+     "has a celebrity autograph and speaks more than two languages",
+     "likes very spicy food and doesn't like sweets"
+    ],
+    "correct": 0,
+    "explain": "Both 'drinks coffee every morning' and 'wakes up early' are morning routines."
+   },
+   {
+    "id": "FN-ENU1SP-574",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which pair is correctly matched to possession?",
+    "options": [
+     "has a pet and has a celebrity autograph",
+     "has allergies and is a lefty (left handed)",
+     "likes horror movies and likes math",
+     "drinks coffee every morning and wears socks to bed"
+    ],
+    "correct": 0,
+    "explain": "Both 'has a pet' and 'has a celebrity autograph' describe something the person has."
+   },
+   {
+    "id": "FN-ENU1SP-576",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt is the only fear-related one?",
+    "options": [
+     "who is afraid of spiders",
+     "likes horror movies",
+     "has allergies",
+     "can't swim"
+    ],
+    "correct": 0,
+    "explain": "'Who is afraid of spiders' describes a fear; liking horror movies is a genre preference, not necessarily a fear."
+   },
+   {
+    "id": "FN-ENU1SP-578",
+    "type": "mcq",
+    "cat": "Unit 1 – Who Questions",
+    "q": "Which prompt is the only one that mentions a hand?",
+    "options": [
+     "is a lefty (left handed)",
+     "has the same eye color as you do",
+     "can't swim",
+     "likes math"
+    ],
+    "correct": 0,
+    "explain": "'Is a lefty (left handed)' mentions the hand through the parenthetical phrase 'left handed'."
+   },
+   {
+    "id": "FN-ENU1SP-580",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Fernanda and I ___ from Guatemala.",
+    "options": [
+     "am",
+     "is",
+     "are",
+     "be"
+    ],
+    "correct": 2,
+    "explain": "The compound subject 'Fernanda and I' is plural, so use 'are'."
+   },
+   {
+    "id": "FN-ENU1SP-581",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "But we ___ there now.",
+    "options": [
+     "don't live",
+     "doesn't live",
+     "aren't live",
+     "not live"
+    ],
+    "correct": 0,
+    "explain": "With 'we', use 'don't' + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-588",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "We ___ back home very often.",
+    "options": [
+     "don't go",
+     "doesn't go",
+     "aren't go",
+     "not go"
+    ],
+    "correct": 0,
+    "explain": "With 'we', use 'don't' + base verb."
+   },
+   {
+    "id": "FN-ENU1SP-591",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "As a result, Fernanda rarely ___ them.",
+    "options": [
+     "sees",
+     "see",
+     "seeing",
+     "is see"
+    ],
+    "correct": 0,
+    "explain": "Fernanda is third-person singular, so use 'sees'."
+   },
+   {
+    "id": "FN-ENU1SP-592",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "I rarely ___ my parents, either.",
+    "options": [
+     "see",
+     "sees",
+     "seeing",
+     "am see"
+    ],
+    "correct": 0,
+    "explain": "With 'I', use the base verb 'see'."
+   },
+   {
+    "id": "FN-ENU1SP-595",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "I rarely see my parents, ___.",
+    "options": [
+     "either",
+     "too",
+     "also",
+     "so"
+    ],
+    "correct": 0,
+    "explain": "'Either' is used to agree with a negative statement."
+   },
+   {
+    "id": "FN-ENU1SP-597",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "My friend Mark ___ for clothes online.",
+    "options": [
+     "shops",
+     "shop",
+     "shopping",
+     "is shop"
+    ],
+    "correct": 0,
+    "explain": "Mark is third-person singular, so use 'shops'."
+   },
+   {
+    "id": "FN-ENU1SP-599",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "My family ___ a lot of time online.",
+    "options": [
+     "spends",
+     "spend",
+     "spending",
+     "is spend"
+    ],
+    "correct": 0,
+    "explain": "'My family' is treated as a singular unit here, so use 'spends'."
+   },
+   {
+    "id": "FN-ENU1SP-601",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Technology ___ my relationships.",
+    "options": [
+     "doesn't hurt",
+     "don't hurt",
+     "isn't hurt",
+     "not hurts"
+    ],
+    "correct": 0,
+    "explain": "Technology is singular, so use 'doesn't' + base verb 'hurt'."
+   },
+   {
+    "id": "FN-ENU1SP-603",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is the correct Yes/No question for: My friend Mark shops for clothes online.",
+    "options": [
+     "Does your friend Mark shop for clothes online?",
+     "Do your friend Mark shop for clothes online?",
+     "Does your friend Mark shops for clothes online?",
+     "Is your friend Mark shop for clothes online?"
+    ],
+    "correct": 0,
+    "explain": "Mark is third-person singular, so use 'Does' + base verb 'shop'."
+   },
+   {
+    "id": "FN-ENU1SP-607",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is the correct Yes/No question for: My family spends a lot of time online.",
+    "options": [
+     "Does your family spend a lot of time online?",
+     "Do your family spend a lot of time online?",
+     "Does your family spends a lot of time online?",
+     "Is your family spend a lot of time online?"
+    ],
+    "correct": 0,
+    "explain": "Family is singular here, so use 'Does' + base verb 'spend'."
+   },
+   {
+    "id": "FN-ENU1SP-608",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is the correct Yes/No question for: My brother Sam interacts with our family.",
+    "options": [
+     "Does your brother Sam interact with your family?",
+     "Do your brother Sam interact with your family?",
+     "Does your brother Sam interacts with your family?",
+     "Is your brother Sam interact with your family?"
+    ],
+    "correct": 0,
+    "explain": "Sam is singular, so use 'Does' + base verb 'interact'; 'my/our' changes to 'your' in the question."
+   },
+   {
+    "id": "FN-ENU1SP-612",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is the correct Wh-question for: I use an online dictionary for my classes.",
+    "options": [
+     "What do you use for your classes?",
+     "What does you use for your classes?",
+     "What do you use for my classes?",
+     "What you use for your classes?"
+    ],
+    "correct": 0,
+    "explain": "Use 'do you' and change 'my' to 'your'."
+   },
+   {
+    "id": "FN-ENU1SP-620",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which subject takes 'is'?",
+    "options": [
+     "Fernanda",
+     "Fernanda and I",
+     "Fernanda's parents",
+     "our two children"
+    ],
+    "correct": 0,
+    "explain": "Fernanda is singular."
+   },
+   {
+    "id": "FN-ENU1SP-621",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which subject takes 'spends'?",
+    "options": [
+     "My family",
+     "My family and friends",
+     "Ana and Claudia",
+     "Fernanda and I"
+    ],
+    "correct": 0,
+    "explain": "My family is singular here."
+   },
+   {
+    "id": "FN-ENU1SP-622",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which subject takes 'isn't'?",
+    "options": [
+     "My best friend Ana",
+     "Ana and her sister Claudia",
+     "My family and friends",
+     "Our classmates Marta and Raul"
+    ],
+    "correct": 0,
+    "explain": "Ana is singular and uses 'be'."
+   },
+   {
+    "id": "FN-ENU1SP-623",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which subject takes 'aren't'?",
+    "options": [
+     "Fernanda's parents",
+     "Fernanda",
+     "My family",
+     "Technology"
+    ],
+    "correct": 0,
+    "explain": "Parents is plural and uses 'be'."
+   },
+   {
+    "id": "FN-ENU1SP-624",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is correct?",
+    "options": [
+     "two children",
+     "two childs",
+     "two childrens",
+     "two child"
+    ],
+    "correct": 0,
+    "explain": "The plural of child is children."
+   },
+   {
+    "id": "FN-ENU1SP-625",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is correct?",
+    "options": [
+     "Plane tickets are expensive.",
+     "Plane tickets is expensive.",
+     "Plane ticket are expensive.",
+     "Plane tickets be expensive."
+    ],
+    "correct": 0,
+    "explain": "Plane tickets is plural, so use 'are'."
+   },
+   {
+    "id": "FN-ENU1SP-627",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Every day signals ___.",
+    "options": [
+     "simple present routine",
+     "past tense",
+     "future",
+     "present continuous only"
+    ],
+    "correct": 0,
+    "explain": "Every day is a common simple present time expression."
+   },
+   {
+    "id": "FN-ENU1SP-628",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is the correct spelling of the term for keeping in contact via the internet?",
+    "options": [
+     "online",
+     "on line",
+     "in online",
+     "at online"
+    ],
+    "correct": 0,
+    "explain": "The correct spelling is 'online' (one word)."
+   },
+   {
+    "id": "FN-ENU1SP-629",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is plural?",
+    "options": [
+     "families",
+     "family",
+     "child",
+     "parent"
+    ],
+    "correct": 0,
+    "explain": "Families is the plural form."
+   },
+   {
+    "id": "FN-ENU1SP-630",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which is plural?",
+    "options": [
+     "friends",
+     "friend",
+     "parent",
+     "child"
+    ],
+    "correct": 0,
+    "explain": "Friends is the plural form."
+   },
+   {
+    "id": "FN-ENU1SP-631",
+    "type": "mcq",
+    "cat": "Unit 1 – Simple Present (Set 6)",
+    "q": "Which sentence is wrong?",
+    "options": [
+     "Does your family spends a lot of time online?",
+     "Does your family spend a lot of time online?",
+     "Do your family and friends use the computer?",
+     "Does technology hurt your relationships?"
+    ],
+    "correct": 0,
+    "explain": "After 'does', use the base verb 'spend', not 'spends'."
+   }
+  ]
+ }
+}

@@ -251,10 +251,10 @@
     "cat": "Writing Skills - Sentence Structure",
     "q": "Which sentence is complex?",
     "options": [
-     "The technician wiped the tray carefully.",
-     "The technician wiped and stacked the trays.",
+     "The technician wiped the tray very carefully today.",
+     "The technician wiped and stacked the trays slowly.",
      "The technician wiped the tray after lunch ended.",
-     "The technician and the cook wiped the trays."
+     "The technician and the cook wiped the trays together."
     ],
     "correct": 2,
     "explain": "A complex sentence joins an independent clause with a dependent clause. The connector 'after' links the wiping clause with the lunch clause."
@@ -1421,12 +1421,12 @@
     "cat": "Writing Skills - Sentence Structure",
     "q": "Which sentence is compound-complex?",
     "options": [
-     "The nurse napped, and the doctor arrived after lunch.",
-     "The nurse napped when the doctor arrived after lunch.",
      "The nurse napped, and the doctor arrived when the shift ended.",
-     "The nurse and the doctor napped after the long shift."
+     "The nurse napped, and the doctor arrived after a long lunch.",
+     "The nurse napped when the doctor arrived after a long lunch.",
+     "The nurse and the doctor napped after a very long shift."
     ],
-    "correct": 2,
+    "correct": 0,
     "explain": "A compound-complex sentence has two main clauses and one dependent clause. It joins two main clauses with 'and' and adds a dependent 'when' clause."
    },
    {

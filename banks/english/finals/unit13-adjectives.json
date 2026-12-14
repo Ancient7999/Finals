@@ -1,0 +1,1351 @@
+{
+ "id": "finals-english-unit13-adjectives",
+ "subject": "English L1",
+ "subjectId": "engl101",
+ "title": "Unit 13: Adjectives",
+ "formSize": 78,
+ "forms": [
+  "A"
+ ],
+ "bank": {
+  "A": [
+   {
+    "id": "FN-ENU13-001",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "What do adjectives describe?",
+    "options": [
+     "Nouns",
+     "Verbs",
+     "Adverbs",
+     "Prepositions"
+    ],
+    "correct": 0,
+    "explain": "Adjectives give more information about a noun, such as a smart student or a kind nurse. Verbs, adverbs and prepositions are different word classes."
+   },
+   {
+    "id": "FN-ENU13-002",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which word is the adjective in 'The smart student is studying'?",
+    "options": [
+     "smart",
+     "student",
+     "studying",
+     "the"
+    ],
+    "correct": 0,
+    "explain": "Smart describes the noun student, so it is the adjective. Student is the noun, studying is the verb and the is a determiner."
+   },
+   {
+    "id": "FN-ENU13-003",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Where does an adjective usually go in a phrase?",
+    "options": [
+     "Before the noun",
+     "After the noun",
+     "After the object",
+     "Before the verb"
+    ],
+    "correct": 0,
+    "explain": "An adjective usually comes before the noun it describes, as in the happy patient. It can also follow a linking verb such as be, seem, feel or look."
+   },
+   {
+    "id": "FN-ENU13-004",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrase places the adjective correctly?",
+    "options": [
+     "The happy patient",
+     "The patient happy",
+     "Patient the happy",
+     "The happy is patient"
+    ],
+    "correct": 0,
+    "explain": "The adjective happy comes before the noun patient. The other phrases put the adjective after the noun or break the word order of the phrase."
+   },
+   {
+    "id": "FN-ENU13-005",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which verbs can be followed by an adjective?",
+    "options": [
+     "Be, seem, feel and look",
+     "Do, make, take and give",
+     "Have, get, give and keep",
+     "Go, come, run, jump and walk"
+    ],
+    "correct": 0,
+    "explain": "Adjectives follow linking verbs such as be, seem, feel and look, as in the nurse is kind. The other verbs are action verbs and take adverbs."
+   },
+   {
+    "id": "FN-ENU13-006",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which sentence puts the adjective after a linking verb?",
+    "options": [
+     "The nurse is kind.",
+     "The kind nurse works.",
+     "The nurse kind is.",
+     "Kind the nurse is."
+    ],
+    "correct": 0,
+    "explain": "The adjective kind follows the linking verb is, so the nurse is kind is correct. The second sentence places it before the noun, and the last two are ungrammatical."
+   },
+   {
+    "id": "FN-ENU13-007",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which pair is adjective plus noun?",
+    "options": [
+     "Happy patient",
+     "Patient happy",
+     "Happily patient",
+     "Happiness patient"
+    ],
+    "correct": 0,
+    "explain": "Happy is an adjective and patient is a noun, so happy patient is correct. Happily is an adverb and happiness is a noun, so neither can describe patient."
+   },
+   {
+    "id": "FN-ENU13-008",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which sentence uses an adjective correctly?",
+    "options": [
+     "Their house is beautiful.",
+     "Their house beautiful is.",
+     "They house beautiful.",
+     "Their beautiful is house."
+    ],
+    "correct": 0,
+    "explain": "Beautiful follows the linking verb is and describes the house. The other sentences misplace the adjective or use the wrong pronoun."
+   },
+   {
+    "id": "FN-ENU13-009",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which sentence places an adjective before the noun?",
+    "options": [
+     "They have a beautiful house.",
+     "They have a house beautiful.",
+     "They have beautiful a house.",
+     "Beautiful they have a house."
+    ],
+    "correct": 0,
+    "explain": "The adjective beautiful stands between the article and the noun. The other options put it after the noun or move it to the front of the sentence."
+   },
+   {
+    "id": "FN-ENU13-010",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which sentence describes a film that causes interest?",
+    "options": [
+     "That film looks interesting.",
+     "That film looks interest.",
+     "That film looks interestingly.",
+     "That film looks an interesting."
+    ],
+    "correct": 0,
+    "explain": "Interesting is the adjective that describes the film, and it follows the linking verb looks. Interest is a noun or verb, interestingly is an adverb, and an interesting needs a noun after it."
+   },
+   {
+    "id": "FN-ENU13-011",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Nouns used as adjectives before another noun should be in which form?",
+    "options": [
+     "Singular",
+     "Plural",
+     "Past participle",
+     "Comparative"
+    ],
+    "correct": 0,
+    "explain": "A noun used as an adjective stays singular, as in a shoe shop or sport pants. Only the main noun takes the plural."
+   },
+   {
+    "id": "FN-ENU13-012",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrase is correct?",
+    "options": [
+     "An eight-hour work day",
+     "An eight-hours work day",
+     "An eights-hour work day",
+     "An eight-hour works day"
+    ],
+    "correct": 0,
+    "explain": "The noun hour used as an adjective stays singular, so eight-hour work day is correct. The plural belongs only to the main noun day."
+   },
+   {
+    "id": "FN-ENU13-013",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrase is correct for pants made of cotton for sport?",
+    "options": [
+     "Cotton sport pants",
+     "Sport cotton pants",
+     "Cotton pants sport",
+     "Pants cotton sport"
+    ],
+    "correct": 0,
+    "explain": "The material comes before the purpose, so cotton sport pants is correct. The other orders put the material last or place the main noun first."
+   },
+   {
+    "id": "FN-ENU13-014",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrase is correct for shoes made of black leather?",
+    "options": [
+     "Black leather shoes",
+     "Leather black shoes",
+     "Black shoes leather",
+     "Leather shoes black"
+    ],
+    "correct": 0,
+    "explain": "Colour comes before material, so black leather shoes is correct. The noun shoes comes last."
+   },
+   {
+    "id": "FN-ENU13-015",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrase is correct for shoes used for running?",
+    "options": [
+     "Running shoes",
+     "Shoes running",
+     "Run shoes",
+     "Runs shoes"
+    ],
+    "correct": 0,
+    "explain": "The purpose comes before the main noun, so running shoes is correct. Run and runs are verb forms and cannot be used in this position."
+   },
+   {
+    "id": "FN-ENU13-016",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrase is correct for a course that trains you?",
+    "options": [
+     "An interesting training course",
+     "An interesting train course",
+     "A training interesting course",
+     "A course interesting training"
+    ],
+    "correct": 0,
+    "explain": "The opinion adjective comes first and the noun training describes the purpose. Train is a verb, so it cannot take the place of training."
+   },
+   {
+    "id": "FN-ENU13-017",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjective is the opposite of 'careful'?",
+    "options": [
+     "Careless",
+     "Carefully",
+     "Caring",
+     "Cared"
+    ],
+    "correct": 0,
+    "explain": "Careless means without care, so it is the opposite of careful. Carefully is an adverb, and caring and cared have different meanings."
+   },
+   {
+    "id": "FN-ENU13-018",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjective is the opposite of 'hard-working'?",
+    "options": [
+     "Lazy",
+     "Busy",
+     "Tired",
+     "Serious"
+    ],
+    "correct": 0,
+    "explain": "Lazy means unwilling to work, so it is the opposite of hard-working. Busy and tired describe other states, and serious describes an attitude."
+   },
+   {
+    "id": "FN-ENU13-019",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjective is the opposite of 'outgoing'?",
+    "options": [
+     "Shy",
+     "Friendly",
+     "Happy",
+     "Strong"
+    ],
+    "correct": 0,
+    "explain": "Shy means reserved with other people, so it is the opposite of outgoing. Friendly is close in meaning to outgoing, and happy and strong describe other qualities."
+   },
+   {
+    "id": "FN-ENU13-020",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjective is the opposite of 'weak'?",
+    "options": [
+     "Strong",
+     "Thin",
+     "Short",
+     "Sick"
+    ],
+    "correct": 0,
+    "explain": "Strong is the direct opposite of weak. Thin, short and sick describe other physical states."
+   },
+   {
+    "id": "FN-ENU13-021",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjective is the opposite of 'ordinary'?",
+    "options": [
+     "Special",
+     "Serious",
+     "Smart",
+     "Silly"
+    ],
+    "correct": 0,
+    "explain": "Special means not ordinary, so it is the opposite. Serious, smart and silly describe other qualities."
+   },
+   {
+    "id": "FN-ENU13-022",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjective describes a person who says thank you?",
+    "options": [
+     "Polite",
+     "Impolite",
+     "Careless",
+     "Lazy"
+    ],
+    "correct": 0,
+    "explain": "Polite describes good manners, so it fits a person who says thank you. Impolite means the opposite, and careless and lazy describe other behaviour."
+   },
+   {
+    "id": "FN-ENU13-023",
+    "type": "multi",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which words are adjectives?",
+    "options": [
+     "Happy",
+     "Kind",
+     "Beautiful",
+     "Quickly",
+     "The",
+     "Under"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Happy, kind and beautiful describe nouns. Quickly is an adverb, the is a determiner and under is a preposition."
+   },
+   {
+    "id": "FN-ENU13-024",
+    "type": "multi",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which adjectives describe people?",
+    "options": [
+     "Polite",
+     "Friendly",
+     "Hard-working",
+     "Leather",
+     "Beige",
+     "Cotton"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Polite, friendly and hard-working describe character or behaviour. Leather, beige and cotton describe material or colour, not a person."
+   },
+   {
+    "id": "FN-ENU13-025",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "What does an adjective ending in -ed describe?",
+    "options": [
+     "How a person feels",
+     "What a thing is like",
+     "What a thing causes",
+     "Where something is"
+    ],
+    "correct": 0,
+    "explain": "An -ed adjective names a feeling, as in I felt relaxed. An -ing adjective describes the thing or situation that causes the feeling."
+   },
+   {
+    "id": "FN-ENU13-026",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "What does an adjective ending in -ing describe?",
+    "options": [
+     "Things, activities and ideas",
+     "A person's feelings",
+     "A finished action in the past",
+     "A state that has already ended"
+    ],
+    "correct": 0,
+    "explain": "An -ing adjective describes the thing that causes the feeling, such as an interesting book or a boring film. An -ed adjective describes how a person feels."
+   },
+   {
+    "id": "FN-ENU13-027",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which ending is used after people or animals?",
+    "options": [
+     "-ed",
+     "-ing",
+     "-ly",
+     "-est"
+    ],
+    "correct": 0,
+    "explain": "People and animals feel things, so they take the -ed adjective, as in the tired nurse. The -ing form describes the cause of the feeling."
+   },
+   {
+    "id": "FN-ENU13-028",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which ending is used after objects, activities or ideas?",
+    "options": [
+     "-ing",
+     "-ed",
+     "-s",
+     "-er"
+    ],
+    "correct": 0,
+    "explain": "Objects and activities cause feelings, so they take the -ing adjective, as in a tiring exercise. The -ed form describes the person who feels it."
+   },
+   {
+    "id": "FN-ENU13-029",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I feel ___ after the massage.'",
+    "options": [
+     "relaxed",
+     "relaxing",
+     "relax",
+     "relaxes"
+    ],
+    "correct": 0,
+    "explain": "The speaker's feeling takes the -ed form, so relaxed is correct. Relaxing describes the massage itself, and relax and relaxes are verb forms."
+   },
+   {
+    "id": "FN-ENU13-030",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The massage was ___.'",
+    "options": [
+     "relaxing",
+     "relaxed",
+     "relax",
+     "relaxes"
+    ],
+    "correct": 0,
+    "explain": "The massage causes the feeling, so the -ing form relaxing is correct. Relaxed would describe the person who feels calm."
+   },
+   {
+    "id": "FN-ENU13-031",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The patient is ___.'",
+    "options": [
+     "tired",
+     "tiring",
+     "tire",
+     "tires"
+    ],
+    "correct": 0,
+    "explain": "The patient feels the tiredness, so the -ed form is correct. Tiring would describe the activity that caused it."
+   },
+   {
+    "id": "FN-ENU13-032",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The exercise is ___.'",
+    "options": [
+     "tiring",
+     "tired",
+     "tire",
+     "tires"
+    ],
+    "correct": 0,
+    "explain": "The exercise causes the tiredness, so the -ing form is correct. Tired describes how the person feels afterwards."
+   },
+   {
+    "id": "FN-ENU13-033",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The nurse was very ___ after a long shift.'",
+    "options": [
+     "tired",
+     "tiring",
+     "tire",
+     "tires"
+    ],
+    "correct": 0,
+    "explain": "The nurse feels the tiredness, so the -ed adjective fits. A tiring shift would describe the shift itself."
+   },
+   {
+    "id": "FN-ENU13-034",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The video about handwashing is ___.'",
+    "options": [
+     "educating",
+     "educated",
+     "education",
+     "educate"
+    ],
+    "correct": 0,
+    "explain": "The video is the thing that teaches, so the -ing form describes it. Educated would describe a person who has been taught, and education is a noun."
+   },
+   {
+    "id": "FN-ENU13-035",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The loud noise from the machine is ___.'",
+    "options": [
+     "annoying",
+     "annoyed",
+     "annoy",
+     "annoys"
+    ],
+    "correct": 0,
+    "explain": "The noise causes the feeling, so annoying describes it. Annoyed describes the person who feels irritated."
+   },
+   {
+    "id": "FN-ENU13-036",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The patient was ___ by the doctor's kind words.'",
+    "options": [
+     "comforted",
+     "comforting",
+     "comfort",
+     "comforts"
+    ],
+    "correct": 0,
+    "explain": "The patient receives the comfort, so the -ed form is correct. Comforting would describe the words that gave the comfort."
+   },
+   {
+    "id": "FN-ENU13-037",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'My neighbours are very ___ because they make too much noise.'",
+    "options": [
+     "annoyed",
+     "annoying",
+     "annoy",
+     "annoys"
+    ],
+    "correct": 0,
+    "explain": "The neighbours feel irritated by the noise, which is made by someone else, so the -ed form fits. Annoying would describe the neighbours as the cause."
+   },
+   {
+    "id": "FN-ENU13-038",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'John was ___ when he saw the dinosaur bones.'",
+    "options": [
+     "amazed",
+     "amazing",
+     "amaze",
+     "amazes"
+    ],
+    "correct": 0,
+    "explain": "John feels the amazement, so the -ed form is correct. Amazing would describe the bones that caused it."
+   },
+   {
+    "id": "FN-ENU13-039",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'He thought the movie was ___.'",
+    "options": [
+     "boring",
+     "bored",
+     "bore",
+     "bores"
+    ],
+    "correct": 0,
+    "explain": "The movie causes the boredom, so boring describes it. Bored would describe the person watching."
+   },
+   {
+    "id": "FN-ENU13-040",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I'm ___. Does our train leave at six-thirty or seven-thirty?'",
+    "options": [
+     "confused",
+     "confusing",
+     "confuse",
+     "confuses"
+    ],
+    "correct": 0,
+    "explain": "The speaker feels confused, so the -ed form is correct. Confusing would describe the timetable that caused the confusion."
+   },
+   {
+    "id": "FN-ENU13-041",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'Cloudy, rainy days always make me feel ___.'",
+    "options": [
+     "depressed",
+     "depressing",
+     "depress",
+     "depresses"
+    ],
+    "correct": 0,
+    "explain": "The speaker feels depressed, so the -ed form follows feel. Depressing would describe the cloudy days that cause the feeling."
+   },
+   {
+    "id": "FN-ENU13-042",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I'm never late because it's ___ when everyone looks at me.'",
+    "options": [
+     "embarrassing",
+     "embarrassed",
+     "embarrass",
+     "embarrasses"
+    ],
+    "correct": 0,
+    "explain": "The situation causes the embarrassment, so the -ing form is correct. Embarrassed would describe the person who feels it."
+   },
+   {
+    "id": "FN-ENU13-043",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'Action movies are ___, which is why I like them.'",
+    "options": [
+     "exciting",
+     "excited",
+     "excite",
+     "excites"
+    ],
+    "correct": 0,
+    "explain": "The movies cause the excitement, so exciting describes them. Excited would describe the audience."
+   },
+   {
+    "id": "FN-ENU13-044",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I think large spiders are ___.'",
+    "options": [
+     "frightening",
+     "frightened",
+     "frighten",
+     "frightens"
+    ],
+    "correct": 0,
+    "explain": "The spiders cause the fear, so the -ing form describes them. Frightened would describe the person who is afraid."
+   },
+   {
+    "id": "FN-ENU13-045",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'After the eight-hour flight, we were all ___.'",
+    "options": [
+     "exhausted",
+     "exhausting",
+     "exhaust",
+     "exhausts"
+    ],
+    "correct": 0,
+    "explain": "The passengers feel the exhaustion, so the -ed form is correct. Exhausting would describe the flight that caused it."
+   },
+   {
+    "id": "FN-ENU13-046",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I'm ___ about my job because my new boss does not like me.'",
+    "options": [
+     "worried",
+     "worrying",
+     "worry",
+     "worries"
+    ],
+    "correct": 0,
+    "explain": "The speaker feels worried, so the -ed form is correct. Worrying would describe the situation that causes the worry."
+   },
+   {
+    "id": "FN-ENU13-047",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I was ___ by the good news.'",
+    "options": [
+     "pleased",
+     "pleasing",
+     "please",
+     "pleases"
+    ],
+    "correct": 0,
+    "explain": "The speaker feels pleased, so the -ed form is correct. Pleasing would describe the news that caused the feeling."
+   },
+   {
+    "id": "FN-ENU13-048",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'Anne spent a very ___ day at home.'",
+    "options": [
+     "relaxing",
+     "relaxed",
+     "relax",
+     "relaxes"
+    ],
+    "correct": 0,
+    "explain": "The day is the situation that causes the calm feeling, so the -ing form fits. Relaxed would describe Anne herself."
+   },
+   {
+    "id": "FN-ENU13-049",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: '___ customers are important for a business.'",
+    "options": [
+     "Satisfied",
+     "Satisfying",
+     "Satisfy",
+     "Satisfies"
+    ],
+    "correct": 0,
+    "explain": "The customers feel satisfied, so the -ed adjective comes before the noun. Satisfying would describe what pleases them."
+   },
+   {
+    "id": "FN-ENU13-050",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'Did you hear the ___ news?'",
+    "options": [
+     "shocking",
+     "shocked",
+     "shock",
+     "shocks"
+    ],
+    "correct": 0,
+    "explain": "The news causes the shock, so the -ing form fits before the noun. Shocked would describe the people who heard it."
+   },
+   {
+    "id": "FN-ENU13-051",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I was ___ when my son shouted Boo.'",
+    "options": [
+     "surprised",
+     "surprising",
+     "surprise",
+     "surprises"
+    ],
+    "correct": 0,
+    "explain": "The speaker feels the surprise, so the -ed form is correct. Surprising would describe the shout that caused it."
+   },
+   {
+    "id": "FN-ENU13-052",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The chocolate cake looks ___.'",
+    "options": [
+     "tempting",
+     "tempted",
+     "tempt",
+     "tempts"
+    ],
+    "correct": 0,
+    "explain": "The cake causes the temptation, so the -ing form is correct. Tempted would describe the person who wants to eat it."
+   },
+   {
+    "id": "FN-ENU13-053",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'I hate roller coasters because they are ___.'",
+    "options": [
+     "terrifying",
+     "terrified",
+     "terrify",
+     "terrifies"
+    ],
+    "correct": 0,
+    "explain": "The roller coasters cause the fear, so terrifying describes them. Terrified would describe the person who rides them."
+   },
+   {
+    "id": "FN-ENU13-054",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which adjective corrects the sentence 'The boy was boring, so he could not see out of the window'?",
+    "options": [
+     "Bored",
+     "Boring",
+     "Bore",
+     "Bores"
+    ],
+    "correct": 0,
+    "explain": "The boy felt bored because there was nothing to do, so the -ed form is needed. Boring would say that the boy himself was dull."
+   },
+   {
+    "id": "FN-ENU13-055",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which sentence uses an -ed adjective for a feeling?",
+    "options": [
+     "I felt exhausted after the shift.",
+     "The long shift was really exhausting.",
+     "The long shift exhausts people quickly.",
+     "Exhausting shifts are very common here."
+    ],
+    "correct": 0,
+    "explain": "I felt exhausted names the feeling, so the -ed form is correct. The other sentences describe the shift as the cause of the feeling."
+   },
+   {
+    "id": "FN-ENU13-056",
+    "type": "mcq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which sentence describes the cause of a feeling?",
+    "options": [
+     "The shift was exhausting.",
+     "I felt exhausted.",
+     "The nurse was exhausted.",
+     "We were exhausted."
+    ],
+    "correct": 0,
+    "explain": "The shift causes the exhaustion, so the -ing form describes it. The other sentences describe how the people felt."
+   },
+   {
+    "id": "FN-ENU13-057",
+    "type": "matching",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Link each adjective to its opposite.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Healthy"
+     },
+     {
+      "id": "2",
+      "text": "Rich"
+     },
+     {
+      "id": "3",
+      "text": "Strong"
+     },
+     {
+      "id": "4",
+      "text": "Tall"
+     },
+     {
+      "id": "5",
+      "text": "Old"
+     },
+     {
+      "id": "6",
+      "text": "Fat"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Sick"
+     },
+     {
+      "id": "B",
+      "text": "Poor"
+     },
+     {
+      "id": "C",
+      "text": "Weak"
+     },
+     {
+      "id": "D",
+      "text": "Short"
+     },
+     {
+      "id": "E",
+      "text": "Young"
+     },
+     {
+      "id": "F",
+      "text": "Thin"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Healthy is the opposite of sick, rich of poor, strong of weak, tall of short, old of young and fat of thin. All six pairs describe people."
+   },
+   {
+    "id": "FN-ENU13-058",
+    "type": "matching",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Link each feeling to the situation that causes it.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Tired"
+     },
+     {
+      "id": "2",
+      "text": "Bored"
+     },
+     {
+      "id": "3",
+      "text": "Confused"
+     },
+     {
+      "id": "4",
+      "text": "Worried"
+     },
+     {
+      "id": "5",
+      "text": "Satisfied"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "After an eight-hour flight"
+     },
+     {
+      "id": "B",
+      "text": "With nothing to do all afternoon"
+     },
+     {
+      "id": "C",
+      "text": "By instructions that make no sense"
+     },
+     {
+      "id": "D",
+      "text": "About a new boss who seems to dislike you"
+     },
+     {
+      "id": "E",
+      "text": "With a service that could not be better"
+     },
+     {
+      "id": "F",
+      "text": "By a film that everyone loves"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Each left-hand word names a feeling, so it takes the -ed form and fits the situation that produced it. The film is the cause of a feeling, so it is the unused option."
+   },
+   {
+    "id": "FN-ENU13-059",
+    "type": "matching",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Link each -ing adjective to the noun it can describe.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "A tiring"
+     },
+     {
+      "id": "2",
+      "text": "A boring"
+     },
+     {
+      "id": "3",
+      "text": "An interesting"
+     },
+     {
+      "id": "4",
+      "text": "A relaxing"
+     },
+     {
+      "id": "5",
+      "text": "A frightening"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "exercise"
+     },
+     {
+      "id": "B",
+      "text": "film"
+     },
+     {
+      "id": "C",
+      "text": "article"
+     },
+     {
+      "id": "D",
+      "text": "massage"
+     },
+     {
+      "id": "E",
+      "text": "experience"
+     },
+     {
+      "id": "F",
+      "text": "patient"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "The -ing adjective describes the thing that causes a feeling, so a tiring exercise and a boring film are correct. A patient is a person, so it takes an -ed adjective instead."
+   },
+   {
+    "id": "FN-ENU13-060",
+    "type": "saq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Type the adjective that means the opposite of 'polite'.",
+    "answer": "Impolite",
+    "explain": "The prefix im- makes the negative form, so impolite is the opposite of polite. It describes bad manners."
+   },
+   {
+    "id": "FN-ENU13-061",
+    "type": "saq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Type the adjective for a person who tells jokes to make people laugh.",
+    "answer": "Funny",
+    "explain": "Funny describes someone or something that makes people laugh. Its opposite in the list is serious."
+   },
+   {
+    "id": "FN-ENU13-062",
+    "type": "saq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Type the adjective that describes a person who is not lazy.",
+    "answer": "Hard-working",
+    "accept": [
+     "Hardworking"
+    ],
+    "explain": "Hard-working means that a person works with effort, so it is the opposite of lazy. The hyphen joins the two parts of the compound adjective."
+   },
+   {
+    "id": "FN-ENU13-063",
+    "type": "saq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Type the adjective for a person who eats well and exercises.",
+    "answer": "Healthy",
+    "explain": "Healthy describes a person in good physical condition. Its opposite is sick."
+   },
+   {
+    "id": "FN-ENU13-064",
+    "type": "saq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Type the -ed adjective from the pair 'tiring' and 'tired'.",
+    "answer": "Tired",
+    "explain": "Tired names the feeling, so it is the -ed form of the pair. Tiring describes the activity that causes the feeling."
+   },
+   {
+    "id": "FN-ENU13-065",
+    "type": "saq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Type the -ing adjective from the pair 'exhausted' and 'exhausting'.",
+    "answer": "Exhausting",
+    "explain": "Exhausting describes the cause of the feeling, so it is the -ing form. Exhausted names how a person feels."
+   },
+   {
+    "id": "FN-ENU13-066",
+    "type": "saq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The film was ___ (bored or boring).' Type the missing word.",
+    "answer": "Boring",
+    "explain": "The film is the cause of the feeling, so the -ing form is correct. Bored would describe the audience."
+   },
+   {
+    "id": "FN-ENU13-067",
+    "type": "saq",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Complete the sentence: 'The students felt ___ (confused or confusing).' Type the missing word.",
+    "answer": "Confused",
+    "explain": "The students feel the confusion, so the -ed form is correct. Confusing would describe the instructions that caused it."
+   },
+   {
+    "id": "FN-ENU13-068",
+    "type": "stepped",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Work from a feeling to its adjective pair.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which ending describes how a person feels?",
+      "options": [
+       "-ed",
+       "-ing",
+       "-ly",
+       "-ness"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which adjective completes 'The patient is ___ after the operation'?",
+      "options": [
+       "tired",
+       "tiring",
+       "tire",
+       "tires"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which phrase describes the operation itself?",
+      "options": [
+       "A tiring operation",
+       "A tired operation",
+       "A tire operation",
+       "A tires operation"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The -ed form names the patient's feeling, and the -ing form describes the operation that caused it. Only the -ed adjective can follow is about a person."
+   },
+   {
+    "id": "FN-ENU13-069",
+    "type": "stepped",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Work from a cause to the feeling it produces.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which ending describes the cause of a feeling?",
+      "options": [
+       "-ing",
+       "-ed",
+       "-ly",
+       "-est"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which adjective completes 'The film was ___'?",
+      "options": [
+       "boring",
+       "bored",
+       "bore",
+       "bores"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "How did the audience feel during that film?",
+      "options": [
+       "Bored",
+       "Boring",
+       "Bore",
+       "Bores"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "The film is the cause, so it takes the -ing adjective, and the audience feels the result, so it takes the -ed adjective. The pair always describes the same experience from two sides."
+   },
+   {
+    "id": "FN-ENU13-070",
+    "type": "stepped",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Work from a noun to a correct compound phrase: an eight-hour work day.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which form does the noun hour take inside the compound?",
+      "options": [
+       "Singular",
+       "Plural",
+       "Past participle",
+       "Comparative"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase is correct?",
+      "options": [
+       "An eight-hour work day",
+       "An eight-hours work day",
+       "An eights-hour work day",
+       "An eight-hour works day"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Where does the plural go in the phrase?",
+      "options": [
+       "On the main noun day",
+       "On the word hour",
+       "On the word eight",
+       "On every word"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "A noun used as an adjective stays singular, so eight-hour is correct. The plural belongs to the main noun, giving eight-hour work days."
+   },
+   {
+    "id": "FN-ENU13-071",
+    "type": "stepped",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Work from a sentence to the same meaning with one adjective.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which sentence uses an adjective after be?",
+      "options": [
+       "Some workers are unhappy.",
+       "Some unhappy workers complain.",
+       "Unhappy be some workers.",
+       "Some workers unhappy are."
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase puts the same adjective before a noun?",
+      "options": [
+       "Unhappy workers",
+       "Workers unhappy",
+       "Unhappy is workers",
+       "Workers are unhappy"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Why does the plural appear on workers?",
+      "options": [
+       "It is the main noun",
+       "It is the adjective",
+       "It follows are",
+       "It follows some"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "An adjective can follow be or stand before a noun, as in some workers are unhappy and unhappy workers. Only the main noun takes the plural."
+   },
+   {
+    "id": "FN-ENU13-072",
+    "type": "multi",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which adjectives describe a feeling?",
+    "options": [
+     "Bored",
+     "Tired",
+     "Excited",
+     "Boring",
+     "Tiring",
+     "Exciting"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "Bored, tired and excited name how a person feels, so they are the -ed forms. Boring, tiring and exciting describe the things that cause those feelings."
+   },
+   {
+    "id": "FN-ENU13-073",
+    "type": "multi",
+    "cat": "Unit 13 – -ed and -ing Adjectives",
+    "q": "Which sentences are correct?",
+    "options": [
+     "I am interested in medicine.",
+     "Medicine is interesting.",
+     "I am interesting in medicine.",
+     "Medicine is interested.",
+     "The students were confused by the question."
+    ],
+    "correct": [
+     0,
+     1,
+     4
+    ],
+    "explain": "A person feels interested or confused, so those take the -ed form. Medicine and questions cause the feeling, so they take the -ing form, which makes I am interesting in medicine wrong."
+   },
+   {
+    "id": "FN-ENU13-074",
+    "type": "multi",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which phrases use a noun as an adjective correctly?",
+    "options": [
+     "Cotton sport pants",
+     "Black leather shoes",
+     "Running shoes",
+     "An eight-hours work day",
+     "A sports cotton pants",
+     "Shoes running"
+    ],
+    "correct": [
+     0,
+     1,
+     2
+    ],
+    "explain": "The noun used as an adjective stays singular and comes before the main noun, as in cotton sport pants and running shoes. Eight-hours and shoes running break both rules."
+   },
+   {
+    "id": "FN-ENU13-075",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which spelling is correct?",
+    "options": [
+     "Ridiculous",
+     "Ridiculus",
+     "Ridiculos",
+     "Ridiculuous"
+    ],
+    "correct": 0,
+    "explain": "The correct spelling is r-i-d-i-c-u-l-o-u-s. The other forms change or add vowels in the middle of the word."
+   },
+   {
+    "id": "FN-ENU13-076",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which spelling is correct?",
+    "options": [
+     "Beautiful",
+     "Beautifull",
+     "Beutiful",
+     "Beautifil"
+    ],
+    "correct": 0,
+    "explain": "Beautiful has one l at the end and keeps the ea after b. The other spellings double the final l or drop a vowel."
+   },
+   {
+    "id": "FN-ENU13-077",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which spelling is correct?",
+    "options": [
+     "Reasonable",
+     "Reasonible",
+     "Resonable",
+     "Reasonabel"
+    ],
+    "correct": 0,
+    "explain": "Reasonable keeps the full word reason and adds -able. Reasonible changes the a to i, and the third form adds an extra e."
+   },
+   {
+    "id": "FN-ENU13-078",
+    "type": "mcq",
+    "cat": "Unit 13 – Adjectives",
+    "q": "Which sentence uses an adjective, not an adverb?",
+    "options": [
+     "The doctor seems serious.",
+     "The doctor speaks seriously.",
+     "The doctor works seriously.",
+     "The doctor seriously speaks."
+    ],
+    "correct": 0,
+    "explain": "An adjective follows a linking verb such as seems, so serious is correct. Seriously is an adverb that describes how an action is done."
+   }
+  ]
+ }
+}
