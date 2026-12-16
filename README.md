@@ -17,7 +17,7 @@ GitHub Pages study app for **Finals** (Final Exam). Everything listed here sits 
 | Medical Physics Practical | Device identification, Practicals 1–12, formulas and virtual devices. |
 | Medical Physics Practical (Computer-Based) | Practicals 1–12, questions and formulas. |
 | Speaking Test | Medical Definitions, plus Part B Picture Description study. |
-| ITHS Practical | Not available yet. |
+| ITHS Practical | Not available. |
 
 A `draft` flag in `data/catalog.json` is what puts the Draft badge on a material card or on one of its sets; `locked` hides it behind "Not available yet".
 
