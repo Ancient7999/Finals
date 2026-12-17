@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 11 - Musculoskeletal System",
- "formSize": 104,
+ "formSize": 106,
  "forms": [
   "A"
  ],
@@ -3123,6 +3123,34 @@
     ],
     "correct": 0,
     "explain": "The bone-marrow diagram shows the outer surface of the bone, then red marrow, then yellow marrow toward the center."
+   },
+   {
+    "id": "FN-MT11-105",
+    "type": "mcq",
+    "cat": "MT_lec11",
+    "q": "What are the components of the term osteotomy?",
+    "options": [
+     "CF+S",
+     "R+S",
+     "CF+CF+S",
+     "P+S"
+    ],
+    "correct": 0,
+    "explain": "Osteotomy is built from Oste/o, meaning bone and the combining form, and -tomy, meaning incision and the suffix, so its components are CF+S. It denotes incision into bone."
+   },
+   {
+    "id": "FN-MT11-106",
+    "type": "mcq",
+    "cat": "MT_lec11",
+    "q": "What does the suffix -tomy mean?",
+    "options": [
+     "Incision",
+     "Excision",
+     "Repair",
+     "Opening"
+    ],
+    "correct": 0,
+    "explain": "The suffix -tomy means incision, as in craniotomy and osteotomy. Excision is -ectomy, repair is -plasty, and creation of an opening is -stomy."
    }
   ]
  }

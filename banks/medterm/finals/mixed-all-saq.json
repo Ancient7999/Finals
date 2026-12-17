@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medterm",
  "title": "Mixed Medical Terminology - All Lectures: SAQs & MCQs",
- "formSize": 280,
+ "formSize": 279,
  "forms": [
   "A"
  ],
@@ -62,23 +62,22 @@
    },
    {
     "id": "FN-MTX917-009",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every combining form that means vessel.",
-    "answers": [
-     [
-      "Angi/o"
-     ],
-     [
-      "Vas/o"
-     ],
-     [
-      "Vascul/o"
-     ]
+    "q": "Select every combining form that means vessel.",
+    "explain": "Angi/o, Vas/o, and Vascul/o all mean vessel, as in angiogram, vasospasm and vasculopathy. The other options are word parts with different meanings.",
+    "options": [
+     "Ven/o",
+     "Angi/o",
+     "Vas/o",
+     "Vascul/o",
+     "Aort/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Angi/o, Vas/o, and Vascul/o all mean vessel, as in angiogram, vasospasm and vasculopathy."
+    "correct": [
+     1,
+     2,
+     3
+    ]
    },
    {
     "id": "FN-MTXM-004",
@@ -124,20 +123,20 @@
    },
    {
     "id": "FN-MTX917-018",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every word part that means exaggerated fear or sensitivity.",
-    "explain": "The combining form Phob/o and the suffix -phobia both mean exaggerated fear or sensitivity, as in hydrophobia and emetophobia.",
-    "answers": [
-     [
-      "Phob/o"
-     ],
-     [
-      "-phobia"
-     ]
+    "q": "Select every word part that means exaggerated fear or sensitivity.",
+    "explain": "The combining form Phob/o and the suffix -phobia both mean exaggerated fear or sensitivity, as in hydrophobia and emetophobia. The other options are word parts with different meanings.",
+    "options": [
+     "Phob/o",
+     "-phobia",
+     "-plasia",
+     "-plegia"
     ],
-    "anyOrder": true,
-    "fieldLabel": "word part"
+    "correct": [
+     0,
+     1
+    ]
    },
    {
     "id": "FN-MTXM-007",
@@ -228,12 +227,17 @@
    },
    {
     "id": "FN-MTX917-025",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means neck?",
-    "answer": "Cervic/o",
-    "accept": [],
-    "explain": "Cervic/o means neck, as in cervicobrachial."
+    "explain": "Cervic/o means neck, as in cervicobrachial. The other options are word parts with different meanings.",
+    "options": [
+     "Myel/o",
+     "Cervic/o",
+     "Crani/o",
+     "Spondyl/o"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTXM-012",
@@ -265,12 +269,17 @@
    },
    {
     "id": "FN-MTX917-028",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means surgical puncture?",
-    "answer": "-centesis",
-    "accept": [],
-    "explain": "-centesis means surgical puncture, as in thoracocentesis."
+    "explain": "-centesis means surgical puncture, as in thoracocentesis. The other options are word parts with different meanings.",
+    "options": [
+     "-plasty",
+     "-rrhaphy",
+     "-centesis",
+     "-desis"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-014",
@@ -372,12 +381,17 @@
    },
    {
     "id": "FN-MTX917-036",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means diaphragm?",
-    "answer": "Phren/o",
-    "accept": [],
-    "explain": "Phren/o means diaphragm, as in phrenoptosis."
+    "explain": "Phren/o means diaphragm, as in phrenoptosis. The other options are word parts with different meanings.",
+    "options": [
+     "Thorac/o",
+     "Pharyng/o",
+     "Phren/o",
+     "Pneum/o"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-021",
@@ -423,23 +437,22 @@
    },
    {
     "id": "FN-MTX917-040",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every combining form that means tooth.",
-    "answers": [
-     [
-      "Dent/o"
-     ],
-     [
-      "Dent/i"
-     ],
-     [
-      "Odont/o"
-     ]
+    "q": "Select every combining form that means tooth.",
+    "explain": "Dent/o, Dent/i, and Odont/o all mean tooth, as in dentist and odontalgia; the root Dent- is the same tooth sense. The other options are word parts with different meanings.",
+    "options": [
+     "Dent/o",
+     "Dent/i",
+     "Odont/o",
+     "Gingiv/o",
+     "Stomat/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Dent/o, Dent/i, and Odont/o all mean tooth, as in dentist and odontalgia; the root Dent- is the same tooth sense."
+    "correct": [
+     0,
+     1,
+     2
+    ]
    },
    {
     "id": "FN-MTX917-049",
@@ -492,12 +505,17 @@
    },
    {
     "id": "FN-MTX917-053",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means cancer?",
-    "answer": "Carcin/o",
-    "accept": [],
-    "explain": "Carcin/o means cancer, as in carcinoma."
+    "explain": "Carcin/o means cancer, as in carcinoma. The other options are word parts with different meanings.",
+    "options": [
+     "Hist/o",
+     "Carcin/o",
+     "Aden/o",
+     "Cyt/o"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTX917-054",
@@ -538,12 +556,17 @@
    },
    {
     "id": "FN-MTX917-057",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means woman?",
-    "answer": "Gynec/o",
-    "accept": [],
-    "explain": "Gynec/o means woman, as in gynecologist."
+    "explain": "Gynec/o means woman, as in gynecologist. The other options are word parts with different meanings.",
+    "options": [
+     "Path/o",
+     "Gynec/o",
+     "Derm/o",
+     "Cyt/o"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTX917-058",
@@ -984,20 +1007,20 @@
    },
    {
     "id": "FN-MTX917-105",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every combining form that means color.",
-    "answers": [
-     [
-      "Chrom/o"
-     ],
-     [
-      "Chromat/o"
-     ]
+    "q": "Select every combining form that means color.",
+    "explain": "Chrom/o and Chromat/o both mean color, as in hemochromatosis. The other options are word parts with different meanings.",
+    "options": [
+     "Chromat/o",
+     "Cyt/o",
+     "Hydr/o",
+     "Chrom/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Chrom/o and Chromat/o both mean color, as in hemochromatosis."
+    "correct": [
+     3,
+     0
+    ]
    },
    {
     "id": "FN-MTXM-055",
@@ -1015,20 +1038,20 @@
    },
    {
     "id": "FN-MTX917-109",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every combining form that means thymus.",
-    "answers": [
-     [
-      "Thym/o"
-     ],
-     [
-      "Thym/i"
-     ]
+    "q": "Select every combining form that means thymus.",
+    "explain": "Thym/o and Thym/i both mean thymus. The other options are word parts with different meanings.",
+    "options": [
+     "Myel/o",
+     "Thym/o",
+     "Thym/i",
+     "Splen/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Thym/o and Thym/i both mean thymus."
+    "correct": [
+     1,
+     2
+    ]
    },
    {
     "id": "FN-MTXM-056",
@@ -1361,14 +1384,17 @@
    },
    {
     "id": "FN-MTXA-009",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "What is the correct spelling of the small grape-like projection hanging from the soft palate?",
-    "answer": "Uvula",
-    "accept": [
-     "Uvula"
+    "explain": "The correct spelling is uvula, the small grape-like projection from the back middle edge of the soft palate. The other options are misspellings.",
+    "options": [
+     "Uvula",
+     "Uvulla",
+     "Uvela",
+     "Uvala"
     ],
-    "explain": "The correct spelling is uvula, the small grape-like projection from the back middle edge of the soft palate."
+    "correct": 0
    },
    {
     "id": "FN-MTXM-077",
@@ -1386,37 +1412,37 @@
    },
    {
     "id": "FN-MTXA-011",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means without.",
-    "answers": [
-     [
-      "A-"
-     ],
-     [
-      "An-"
-     ]
+    "q": "Select every prefix that means without.",
+    "explain": "A- and An- both mean without, as in aphagia and anesthesia; an- is used before a vowel. The other options are word parts with different meanings.",
+    "options": [
+     "Anti-",
+     "Ab-",
+     "A-",
+     "An-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "A- and An- both mean without, as in aphagia and anesthesia; an- is used before a vowel."
+    "correct": [
+     2,
+     3
+    ]
    },
    {
     "id": "FN-MTXA-012",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means against or opposed to.",
-    "answers": [
-     [
-      "Anti-"
-     ],
-     [
-      "Contra-"
-     ]
+    "q": "Select every prefix that means against or opposed to.",
+    "explain": "Anti- and Contra- both mean against or opposed to, as in antitoxic and contraindication. The other options are word parts with different meanings.",
+    "options": [
+     "Pro-",
+     "Anti-",
+     "Contra-",
+     "Ad-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Anti- and Contra- both mean against or opposed to, as in antitoxic and contraindication."
+    "correct": [
+     1,
+     2
+    ]
    },
    {
     "id": "FN-MTXM-078",
@@ -1434,12 +1460,17 @@
    },
    {
     "id": "FN-MTXA-014",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means to, toward, or near?",
-    "answer": "Ad-",
-    "accept": [],
-    "explain": "Ad- means to, toward, or near."
+    "explain": "Ad- means to, toward, or near. The other options are word parts with different meanings.",
+    "options": [
+     "Ab-",
+     "Epi-",
+     "Para-",
+     "Ad-"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXM-079",
@@ -1471,20 +1502,20 @@
    },
    {
     "id": "FN-MTXA-017",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means around.",
-    "answers": [
-     [
-      "Circum-"
-     ],
-     [
-      "Peri-"
-     ]
+    "q": "Select every prefix that means around.",
+    "explain": "Circum- and Peri- both mean around, as in circumoral and pericardial. The other options are word parts with different meanings.",
+    "options": [
+     "Circum-",
+     "Peri-",
+     "Ante-",
+     "Post-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Circum- and Peri- both mean around, as in circumoral and pericardial."
+    "correct": [
+     0,
+     1
+    ]
    },
    {
     "id": "FN-MTXM-081",
@@ -1516,23 +1547,22 @@
    },
    {
     "id": "FN-MTXA-020",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means out or away.",
-    "answers": [
-     [
-      "E-"
-     ],
-     [
-      "Ec-"
-     ],
-     [
-      "Ex-"
-     ]
+    "q": "Select every prefix that means out or away.",
+    "explain": "E-, Ec-, and Ex- all mean out or away, as in eccentric and ex-vivo. The other options are word parts with different meanings.",
+    "options": [
+     "Ec-",
+     "Ex-",
+     "Ad-",
+     "Post-",
+     "E-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "E-, Ec-, and Ex- all mean out or away, as in eccentric and ex-vivo."
+    "correct": [
+     4,
+     0,
+     1
+    ]
    },
    {
     "id": "FN-MTXM-083",
@@ -1550,12 +1580,17 @@
    },
    {
     "id": "FN-MTXA-022",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means upon?",
-    "answer": "Epi-",
-    "accept": [],
-    "explain": "Epi- means upon, as in epidermal."
+    "explain": "Epi- means upon, as in epidermal. The other options are word parts with different meanings.",
+    "options": [
+     "Para-",
+     "Peri-",
+     "Ad-",
+     "Epi-"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXM-084",
@@ -1601,12 +1636,17 @@
    },
    {
     "id": "FN-MTXA-026",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means alongside of or abnormal?",
-    "answer": "Para-",
-    "accept": [],
-    "explain": "Para- means alongside of or abnormal."
+    "explain": "Para- means alongside of or abnormal. The other options are word parts with different meanings.",
+    "options": [
+     "Peri-",
+     "Epi-",
+     "Circum-",
+     "Para-"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXM-087",
@@ -1624,23 +1664,22 @@
    },
    {
     "id": "FN-MTXA-028",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means before.",
-    "answers": [
-     [
-      "Ante-"
-     ],
-     [
-      "Pre-"
-     ],
-     [
-      "Pro-"
-     ]
+    "q": "Select every prefix that means before.",
+    "explain": "Ante-, Pre-, and Pro- all mean before. The other options are word parts with different meanings.",
+    "options": [
+     "Epi-",
+     "Ante-",
+     "Pre-",
+     "Pro-",
+     "Post-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Ante-, Pre-, and Pro- all mean before."
+    "correct": [
+     1,
+     2,
+     3
+    ]
    },
    {
     "id": "FN-MTXM-088",
@@ -1728,58 +1767,67 @@
    },
    {
     "id": "FN-MTXA-035",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means painful, difficult, or faulty?",
-    "answer": "Dys-",
-    "accept": [],
-    "explain": "Dys- means painful, difficult, or faulty."
+    "explain": "Dys- means painful, difficult, or faulty. The other options are word parts with different meanings.",
+    "options": [
+     "Hemi-",
+     "Poly-",
+     "Dys-",
+     "Eu-"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXA-036",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means good, normal, or true?",
-    "answer": "Eu-",
-    "accept": [],
-    "explain": "Eu- means good, normal, or true."
+    "explain": "Eu- means good, normal, or true. The other options are word parts with different meanings.",
+    "options": [
+     "An-",
+     "Eu-",
+     "Dys-",
+     "A-"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTXA-037",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means half.",
-    "answers": [
-     [
-      "Hemi-"
-     ],
-     [
-      "Semi-"
-     ]
+    "q": "Select every prefix that means half.",
+    "explain": "Hemi- and Semi- both mean half. The other options are word parts with different meanings.",
+    "options": [
+     "Hemi-",
+     "Semi-",
+     "Hyper-",
+     "Poly-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Hemi- and Semi- both mean half."
+    "correct": [
+     0,
+     1
+    ]
    },
    {
     "id": "FN-MTXA-038",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means above or excessive.",
-    "answers": [
-     [
-      "Hyper-"
-     ],
-     [
-      "Super-"
-     ],
-     [
-      "Supra-"
-     ]
+    "q": "Select every prefix that means above or excessive.",
+    "explain": "Hyper-, Super-, and Supra- all mean above or excessive, as in hyperproteinemia and supernumerary. The other options are word parts with different meanings.",
+    "options": [
+     "Semi-",
+     "Hyper-",
+     "Super-",
+     "Supra-",
+     "Hemi-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Hyper-, Super-, and Supra- all mean above or excessive, as in hyperproteinemia and supernumerary."
+    "correct": [
+     1,
+     2,
+     3
+    ]
    },
    {
     "id": "FN-MTXM-094",
@@ -1825,38 +1873,39 @@
    },
    {
     "id": "FN-MTXA-042",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means many.",
-    "answers": [
-     [
-      "Poly-"
-     ],
-     [
-      "Multi-"
-     ]
+    "q": "Select every prefix that means many.",
+    "explain": "Poly- and Multi- both mean many. The other options are word parts with different meanings.",
+    "options": [
+     "Multi-",
+     "Mono-",
+     "Uni-",
+     "Poly-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Poly- and Multi- both mean many."
+    "correct": [
+     3,
+     0
+    ]
    },
    {
     "id": "FN-MTXA-043",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every prefix that means one.",
-    "answers": [
-     [
-      "Mono-",
-      "Mon-"
-     ],
-     [
-      "Uni-"
-     ]
+    "q": "Select every prefix that means one.",
+    "explain": "Mono- and Uni- both mean one, and Mono- is shortened to Mon- before a vowel, as in monorchism. The other options are word parts with different meanings.",
+    "options": [
+     "Multi-",
+     "Mono-",
+     "Mon-",
+     "Uni-",
+     "Poly-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "prefix",
-    "explain": "Mono- and Uni- both mean one, and Mono- is shortened to Mon- before a vowel, as in monorchism."
+    "correct": [
+     1,
+     2,
+     3
+    ]
    },
    {
     "id": "FN-MTXM-097",
@@ -1874,20 +1923,20 @@
    },
    {
     "id": "FN-MTXA-045",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every word part that means few or deficient.",
-    "explain": "The prefix Oligo- and the combining form Olig/o both mean few or deficient, as in oligospermia and oliguria.",
-    "answers": [
-     [
-      "Oligo-"
-     ],
-     [
-      "Olig/o"
-     ]
+    "q": "Select every word part that means few or deficient.",
+    "explain": "The prefix Oligo- and the combining form Olig/o both mean few or deficient, as in oligospermia and oliguria. The other options are word parts with different meanings.",
+    "options": [
+     "Oligo-",
+     "Olig/o",
+     "Poly-",
+     "Multi-"
     ],
-    "anyOrder": true,
-    "fieldLabel": "word part"
+    "correct": [
+     0,
+     1
+    ]
    },
    {
     "id": "FN-MTXM-098",
@@ -1905,12 +1954,17 @@
    },
    {
     "id": "FN-MTXA-047",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which prefix means after or behind?",
-    "answer": "Post-",
-    "accept": [],
-    "explain": "Post- means after or behind."
+    "explain": "Post- means after or behind. The other options are word parts with different meanings.",
+    "options": [
+     "Ante-",
+     "Pro-",
+     "Post-",
+     "Pre-"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-099",
@@ -1942,47 +1996,62 @@
    },
    {
     "id": "FN-MTXA-050",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means paralysis?",
-    "answer": "-plegia",
-    "accept": [],
-    "explain": "-plegia means paralysis, as in hemiplegia."
+    "explain": "-plegia means paralysis, as in hemiplegia. The other options are word parts with different meanings.",
+    "options": [
+     "-plasia",
+     "-cele",
+     "-algia",
+     "-plegia"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXA-051",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means formation or development?",
-    "answer": "-plasia",
-    "accept": [],
-    "explain": "-plasia means formation or development, as in dysplasia."
+    "explain": "-plasia means formation or development, as in dysplasia. The other options are word parts with different meanings.",
+    "options": [
+     "-pathy",
+     "-stasis",
+     "-plasia",
+     "-plegia"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXA-052",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means pain.",
-    "answers": [
-     [
-      "-algia"
-     ],
-     [
-      "-dynia"
-     ]
+    "q": "Select every suffix that means pain.",
+    "explain": "-algia and -dynia both mean pain, as in cephalalgia and cephalodynia. The other options are word parts with different meanings.",
+    "options": [
+     "-plegia",
+     "-algia",
+     "-dynia",
+     "-cele"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-algia and -dynia both mean pain, as in cephalalgia and cephalodynia."
+    "correct": [
+     1,
+     2
+    ]
    },
    {
     "id": "FN-MTXA-053",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means pouching or hernia?",
-    "answer": "-cele",
-    "accept": [],
-    "explain": "-cele means pouching or hernia."
+    "explain": "-cele means pouching or hernia. The other options are word parts with different meanings.",
+    "options": [
+     "-cele",
+     "-plasia",
+     "-pathy",
+     "-rrhage"
+    ],
+    "correct": 0
    },
    {
     "id": "FN-MTXM-101",
@@ -2014,38 +2083,48 @@
    },
    {
     "id": "FN-MTXA-056",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means origin or production.",
-    "answers": [
-     [
-      "-genesis"
-     ],
-     [
-      "-gen"
-     ]
+    "q": "Select every suffix that means origin or production.",
+    "explain": "-genesis and -gen both mean origin or production. The other options are word parts with different meanings.",
+    "options": [
+     "-graphy",
+     "-genesis",
+     "-gen",
+     "-gram"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-genesis and -gen both mean origin or production."
+    "correct": [
+     1,
+     2
+    ]
    },
    {
     "id": "FN-MTXA-057",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means formation or presence of?",
-    "answer": "-iasis",
-    "accept": [],
-    "explain": "-iasis means formation or presence of."
+    "explain": "-iasis means formation or presence of. The other options are word parts with different meanings.",
+    "options": [
+     "-iasis",
+     "-osis",
+     "-itis",
+     "-oma"
+    ],
+    "correct": 0
    },
    {
     "id": "FN-MTXA-058",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means inflammation?",
-    "answer": "-itis",
-    "accept": [],
-    "explain": "-itis means inflammation."
+    "explain": "-itis means inflammation. The other options are word parts with different meanings.",
+    "options": [
+     "-osis",
+     "-iasis",
+     "-oma",
+     "-itis"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXM-103",
@@ -2091,21 +2170,31 @@
    },
    {
     "id": "FN-MTXA-062",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means tumor?",
-    "answer": "-oma",
-    "accept": [],
-    "explain": "-oma means tumor."
+    "explain": "-oma means tumor. The other options are word parts with different meanings.",
+    "options": [
+     "-itis",
+     "-osis",
+     "-iasis",
+     "-oma"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXA-063",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means condition or increase?",
-    "answer": "-osis",
-    "accept": [],
-    "explain": "-osis means condition or increase."
+    "explain": "-osis means condition or increase. The other options are word parts with different meanings.",
+    "options": [
+     "-iasis",
+     "-oma",
+     "-osis",
+     "-itis"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-106",
@@ -2137,20 +2226,20 @@
    },
    {
     "id": "FN-MTXA-066",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means to burst forth.",
-    "answers": [
-     [
-      "-rrhage"
-     ],
-     [
-      "-rrhagia"
-     ]
+    "q": "Select every suffix that means to burst forth.",
+    "explain": "-rrhage and -rrhagia both mean to burst forth, as in hemorrhage. The other options are word parts with different meanings.",
+    "options": [
+     "-rrhagia",
+     "-rrhaphy",
+     "-stasis",
+     "-rrhage"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-rrhage and -rrhagia both mean to burst forth, as in hemorrhage."
+    "correct": [
+     3,
+     0
+    ]
    },
    {
     "id": "FN-MTXM-108",
@@ -2196,30 +2285,45 @@
    },
    {
     "id": "FN-MTXA-070",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means binding?",
-    "answer": "-desis",
-    "accept": [],
-    "explain": "-desis means binding, as in arthrodesis."
+    "explain": "-desis means binding, as in arthrodesis. The other options are word parts with different meanings.",
+    "options": [
+     "-pexy",
+     "-plasty",
+     "-rrhaphy",
+     "-desis"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXA-071",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means excision or removal?",
-    "answer": "-ectomy",
-    "accept": [],
-    "explain": "-ectomy means excision or removal, as in hysterectomy."
+    "explain": "-ectomy means excision or removal, as in hysterectomy. The other options are word parts with different meanings.",
+    "options": [
+     "-tomy",
+     "-plasty",
+     "-ectomy",
+     "-stomy"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXA-072",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means record?",
-    "answer": "-gram",
-    "accept": [],
-    "explain": "-gram means record."
+    "explain": "-gram means record. The other options are word parts with different meanings.",
+    "options": [
+     "-scopy",
+     "-gram",
+     "-graphy",
+     "-scope"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTXM-111",
@@ -2237,12 +2341,17 @@
    },
    {
     "id": "FN-MTXA-074",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means process of recording?",
-    "answer": "-graphy",
-    "accept": [],
-    "explain": "-graphy means process of recording."
+    "explain": "-graphy means process of recording. The other options are word parts with different meanings.",
+    "options": [
+     "-gram",
+     "-scopy",
+     "-scope",
+     "-graphy"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXM-112",
@@ -2260,20 +2369,20 @@
    },
    {
     "id": "FN-MTXA-076",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means condition of.",
-    "answers": [
-     [
-      "-ia"
-     ],
-     [
-      "-ism"
-     ]
+    "q": "Select every suffix that means condition of.",
+    "explain": "-ia and -ism both mean condition of, as in hyperphonia and hyperthyroidism. The other options are word parts with different meanings.",
+    "options": [
+     "-oma",
+     "-ia",
+     "-ism",
+     "-itis"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-ia and -ism both mean condition of, as in hyperphonia and hyperthyroidism."
+    "correct": [
+     1,
+     2
+    ]
    },
    {
     "id": "FN-MTXM-113",
@@ -2319,83 +2428,104 @@
    },
    {
     "id": "FN-MTXA-080",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means suspension or fixation?",
-    "answer": "-pexy",
-    "accept": [],
-    "explain": "-pexy means suspension or fixation, as in nephropexy."
+    "explain": "-pexy means suspension or fixation, as in nephropexy. The other options are word parts with different meanings.",
+    "options": [
+     "-rrhaphy",
+     "-pexy",
+     "-desis",
+     "-plasty"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTXA-081",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means surgical repair or reconstruction?",
-    "answer": "-plasty",
-    "accept": [],
-    "explain": "-plasty means surgical repair or reconstruction."
-   },
-   {
-    "id": "FN-MTXA-082",
-    "type": "saq",
-    "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Which suffix means suture?",
-    "answer": "-rrhaphy",
-    "accept": [],
-    "explain": "-rrhaphy means suture, as in osteorrhaphy."
+    "explain": "-plasty means surgical repair or reconstruction. The other options are word parts with different meanings.",
+    "options": [
+     "-plasty",
+     "-pexy",
+     "-desis",
+     "-stomy"
+    ],
+    "correct": 0
    },
    {
     "id": "FN-MTXA-083",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means instrument for examination?",
-    "answer": "-scope",
-    "accept": [],
-    "explain": "-scope means instrument for examination."
+    "explain": "-scope means instrument for examination. The other options are word parts with different meanings.",
+    "options": [
+     "-gram",
+     "-graphy",
+     "-scope",
+     "-scopy"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXA-084",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means process of examination?",
-    "answer": "-scopy",
-    "accept": [],
-    "explain": "-scopy means process of examination."
+    "explain": "-scopy means process of examination. The other options are word parts with different meanings.",
+    "options": [
+     "-graphy",
+     "-scopy",
+     "-scope",
+     "-gram"
+    ],
+    "correct": 1
    },
    {
     "id": "FN-MTXA-085",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means stop or stand.",
-    "explain": "-stasis and -stat both mean stop or stand, as in hemostasis and prostate.",
-    "answers": [
-     [
-      "-stasis"
-     ],
-     [
-      "-stat"
-     ]
+    "q": "Select every suffix that means stop or stand.",
+    "explain": "-stasis and -stat both mean stop or stand, as in hemostasis and prostate. The other options are word parts with different meanings.",
+    "options": [
+     "-stasis",
+     "-stat",
+     "-stenosis",
+     "-stomy"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix"
+    "correct": [
+     0,
+     1
+    ]
    },
    {
     "id": "FN-MTXA-086",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means creation of an opening?",
-    "answer": "-stomy",
-    "accept": [],
-    "explain": "-stomy means creation of an opening."
+    "explain": "-stomy means creation of an opening. The other options are word parts with different meanings.",
+    "options": [
+     "-tomy",
+     "-ectomy",
+     "-plasty",
+     "-stomy"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXA-087",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means incision?",
-    "answer": "-tomy",
-    "accept": [],
-    "explain": "-tomy means incision, as in laparotomy."
+    "explain": "-tomy means incision, as in laparotomy. The other options are word parts with different meanings.",
+    "options": [
+     "-ectomy",
+     "-plasty",
+     "-tomy",
+     "-stomy"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-116",
@@ -2469,12 +2599,17 @@
    },
    {
     "id": "FN-MTXA-093",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means blue?",
-    "answer": "Cyan/o",
-    "accept": [],
-    "explain": "Cyan/o means blue."
+    "explain": "Cyan/o means blue. The other options are word parts with different meanings.",
+    "options": [
+     "Cyan/o",
+     "Chlor/o",
+     "Melan/o",
+     "Erythr/o"
+    ],
+    "correct": 0
    },
    {
     "id": "FN-MTXM-121",
@@ -2534,12 +2669,17 @@
    },
    {
     "id": "FN-MTXA-098",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which combining form means water?",
-    "answer": "Hydr/o",
-    "accept": [],
-    "explain": "Hydr/o means water, as in hydrosalpinx, a fallopian tube filled with watery fluid."
+    "explain": "Hydr/o means water, as in hydrosalpinx, a fallopian tube filled with watery fluid. The other options are word parts with different meanings.",
+    "options": [
+     "Py/o",
+     "Lip/o",
+     "Ur/o",
+     "Hydr/o"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXA-099",
@@ -2561,23 +2701,22 @@
    },
    {
     "id": "FN-MTXA-101",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every combining form that means fat.",
-    "answers": [
-     [
-      "Lip/o"
-     ],
-     [
-      "Lipid/o"
-     ],
-     [
-      "Steat/o"
-     ]
+    "q": "Select every combining form that means fat.",
+    "explain": "Lip/o, Lipid/o, and Steat/o all mean fat, as in lipoma and steatohepatitis. The other options are word parts with different meanings.",
+    "options": [
+     "Steat/o",
+     "Hydr/o",
+     "Py/o",
+     "Lip/o",
+     "Lipid/o"
     ],
-    "anyOrder": true,
-    "fieldLabel": "combining form",
-    "explain": "Lip/o, Lipid/o, and Steat/o all mean fat, as in lipoma and steatohepatitis."
+    "correct": [
+     3,
+     4,
+     0
+    ]
    },
    {
     "id": "FN-MTXA-102",
@@ -3112,58 +3251,50 @@
    },
    {
     "id": "FN-MTXA-106",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means pertaining to or related to.",
-    "answers": [
-     [
-      "-ac"
-     ],
-     [
-      "-al"
-     ],
-     [
-      "-ar"
-     ],
-     [
-      "-ary"
-     ],
-     [
-      "-eal"
-     ],
-     [
-      "-ic"
-     ],
-     [
-      "-ous"
-     ],
-     [
-      "-tic"
-     ]
+    "q": "Select every suffix that means pertaining to or related to.",
+    "explain": "-ac, -al, -ar, -ary, -eal, -ic, -ous, and -tic all mean pertaining to or related to, as in cardiac, parenteral and cardioesophageal. The other options are word parts with different meanings.",
+    "options": [
+     "-ar",
+     "-ary",
+     "-eal",
+     "-ic",
+     "-ous",
+     "-tic",
+     "-ism",
+     "-ac",
+     "-al"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-ac, -al, -ar, -ary, -eal, -ic, -ous, and -tic all mean pertaining to or related to, as in cardiac, parenteral and cardioesophageal."
+    "correct": [
+     7,
+     8,
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
    },
    {
     "id": "FN-MTXA-107",
-    "type": "saq",
+    "type": "multi",
     "cat": "Mixed All Lectures: SAQs & MCQs",
-    "q": "Type every suffix that means one who specializes in.",
-    "answers": [
-     [
-      "-ist"
-     ],
-     [
-      "-logist"
-     ],
-     [
-      "-ologist"
-     ]
+    "q": "Select every suffix that means one who specializes in.",
+    "explain": "-ist, -logist, and -ologist all mean one who specializes in, as in dentist, biologist and dermatologist. The other options are word parts with different meanings.",
+    "options": [
+     "-ologist",
+     "-scope",
+     "-gram",
+     "-ist",
+     "-logist"
     ],
-    "anyOrder": true,
-    "fieldLabel": "suffix",
-    "explain": "-ist, -logist, and -ologist all mean one who specializes in, as in dentist, biologist and dermatologist."
+    "correct": [
+     3,
+     4,
+     0
+    ]
    },
    {
     "id": "FN-MTXA-108",
@@ -3218,12 +3349,17 @@
    },
    {
     "id": "FN-MTXA-112",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix is a noun marker?",
-    "answer": "-e",
-    "accept": [],
-    "explain": "-e is a noun marker."
+    "explain": "-e is a noun marker. The other options are word parts with different meanings.",
+    "options": [
+     "-y",
+     "-ium",
+     "-e",
+     "-ation"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-128",
@@ -3255,21 +3391,31 @@
    },
    {
     "id": "FN-MTXA-115",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means disease?",
-    "answer": "-pathy",
-    "accept": [],
-    "explain": "-pathy means disease, as in adenopathy."
+    "explain": "-pathy means disease, as in adenopathy. The other options are word parts with different meanings.",
+    "options": [
+     "-plasia",
+     "-stasis",
+     "-scopy",
+     "-pathy"
+    ],
+    "correct": 3
    },
    {
     "id": "FN-MTXA-116",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means one who examines?",
-    "answer": "-scopist",
-    "accept": [],
-    "explain": "-scopist means one who examines, as in urinoscopist."
+    "explain": "-scopist means one who examines, as in urinoscopist. The other options are word parts with different meanings.",
+    "options": [
+     "-ist",
+     "-iatry",
+     "-scopist",
+     "-logist"
+    ],
+    "correct": 2
    },
    {
     "id": "FN-MTXM-130",
@@ -3394,12 +3540,17 @@
    },
    {
     "id": "FN-MTXA-126",
-    "type": "saq",
+    "type": "mcq",
     "cat": "Mixed All Lectures: SAQs & MCQs",
     "q": "Which suffix means narrowing?",
-    "answer": "-stenosis",
-    "accept": [],
-    "explain": "-stenosis means narrowing, as in arteriostenosis."
+    "explain": "-stenosis means narrowing, as in arteriostenosis. The other options are word parts with different meanings.",
+    "options": [
+     "-stenosis",
+     "-stasis",
+     "-stomy",
+     "-ectasis"
+    ],
+    "correct": 0
    },
    {
     "id": "FN-MTXM-138",

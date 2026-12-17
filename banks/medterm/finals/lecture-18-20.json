@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lectures 18, 19 & 20 – Nervous System",
- "formSize": 68,
+ "formSize": 70,
  "forms": [
   "A"
  ],
@@ -1398,6 +1398,34 @@
      }
     ],
     "explain": "This autonomic control center is the hypothalamus. Hypothalamas, Hypothalmus, and Hypothallamus miss that spelling. The thalamus lies directly above it. The cerebellum coordinates skeletal muscle below the occipital lobes. The medulla oblongata is the lowest brainstem level. The pia mater is the inner meningeal layer. Relay of sensory signals to the cortex is the thalamus. Coordination of the skeletal muscles is the cerebellum. Conduction through the vertebral canal is the spinal cord."
+   },
+   {
+    "id": "FN-MT1820-069",
+    "type": "mcq",
+    "cat": "MT_lec18-20",
+    "q": "What does the term ataxia mean?",
+    "options": [
+     "Loss of muscular coordination.",
+     "Difficulty understanding words.",
+     "Inability to produce speech.",
+     "Involuntary muscle contractions."
+    ],
+    "correct": 0,
+    "explain": "Ataxia is built from a-, meaning without, Tax/o, meaning order or coordination, and -ia, meaning condition, so it denotes loss of muscular coordination. Difficulty understanding words is dyslexia, inability to produce speech is aphasia, and involuntary muscle contractions describe a seizure."
+   },
+   {
+    "id": "FN-MT1820-070",
+    "type": "mcq",
+    "cat": "MT_lec18-20",
+    "q": "What are the components of the term parasomnia?",
+    "options": [
+     "P+R+S",
+     "P+CF+S",
+     "CF+R+S",
+     "R+CF+S"
+    ],
+    "correct": 0,
+    "explain": "Parasomnia is built from para-, the prefix meaning alongside of or abnormal, somn, the root meaning sleep, and -ia, the suffix meaning condition. Its components are P+R+S."
    }
   ]
  }

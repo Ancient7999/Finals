@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 25 and 26 - Male Reproductive System",
- "formSize": 50,
+ "formSize": 55,
  "forms": [
   "A"
  ],
@@ -449,13 +449,13 @@
     "cat": "MT25-26",
     "q": "What does monorchism mean?",
     "options": [
-     "The presence of a single undescended testis.",
+     "The presence of a single testis.",
      "The presence of two testes in the scrotum.",
      "Inflammation of a single testis.",
      "Surgical removal of a single testis."
     ],
     "correct": 0,
-    "explain": "Monorchism denotes the condition of having a single undescended testis. Having two testes in the scrotum is the normal state, inflammation of a testis is orchitis, and surgical removal of a testis is orchiectomy."
+    "explain": "Monorchism denotes the condition of having a single testis, built from mon-, meaning one, Orch/o, meaning testis, and -ism, meaning condition. Having two testes in the scrotum is the normal state, inflammation of a testis is orchitis, and surgical removal of a testis is orchiectomy."
    },
    {
     "id": "FN-MT2526-033",
@@ -848,7 +848,7 @@
      },
      {
       "id": "E",
-      "text": "The condition of having a single undescended testis."
+      "text": "The condition of having a single testis."
      },
      {
       "id": "F",
@@ -863,7 +863,7 @@
      "5": "E",
      "6": "F"
     },
-    "explain": "Vasovasostomy is the surgical reconnection of the vas deferens, built from Vas/o repeated with the suffix -stomy. Spermicide is an agent that kills sperm, built from Sperm/i and -cide. Orchidopexy is the surgical fixation of an undescended testis into the scrotum, built from Orchid/o (testis) and -pexy (fixation). Azoospermia is the absence of sperm in the semen. Monorchism is the condition of having a single undescended testis, built from mon- (one) and Orch/o (testis). Balanoplasty is the surgical repair of the glans penis, built from Balan/o and -plasty."
+    "explain": "Vasovasostomy is the surgical reconnection of the vas deferens, spermicide is an agent that kills sperm, and orchidopexy is the surgical fixation of an undescended testis into the scrotum. Azoospermia is the absence of sperm in the semen, monorchism is the condition of having a single testis, and balanoplasty is the surgical repair of the glans penis. The terms are built from Vas/o with -stomy, Sperm/i with -cide, Orchid/o with -pexy, mon- with Orch/o and -ism, and Balan/o with -plasty."
    },
    {
     "id": "FN-MT2526-047",
@@ -996,6 +996,73 @@
      }
     ],
     "explain": "This term is azoospermia. Azospermia, Azoosperma, and Azoospremia miss that spelling. The element a means without. zoo means animal. sperm means sperm. ia means condition."
+   },
+   {
+    "id": "FN-MT2526-051",
+    "type": "mcq",
+    "cat": "MT25-26",
+    "q": "What does balanitis mean?",
+    "options": [
+     "Inflammation of the glans penis.",
+     "Inflammation of the epididymis.",
+     "Inflammation of the prostate gland.",
+     "Inflammation of the testis."
+    ],
+    "correct": 0,
+    "explain": "Balanitis is built from Balan/o, meaning glans penis, and -itis, meaning inflammation, so it means inflammation of the glans penis. Inflammation of the epididymis is epididymitis, of the prostate gland is prostatitis, and of the testis is orchitis."
+   },
+   {
+    "id": "FN-MT2526-052",
+    "type": "saq",
+    "cat": "MT25-26",
+    "q": "What is the plural of testis?",
+    "answer": "Testes",
+    "accept": [
+     "Testes"
+    ],
+    "explain": "The plural of testis is testes. The singular testis names one male gonad, and the paired testes are the two male gonads."
+   },
+   {
+    "id": "FN-MT2526-053",
+    "type": "mcq",
+    "cat": "MT25-26",
+    "q": "What is the glans penis?",
+    "options": [
+     "The acorn-shaped end of the penis where semen is ejaculated.",
+     "The skin-covered pouch that holds the testes and epididymides.",
+     "The coiled duct on top of the testis that stores sperm.",
+     "The external region between the scrotum and the anus."
+    ],
+    "correct": 0,
+    "explain": "The glans penis is the acorn-shaped end of the penis where semen is ejaculated. The pouch that holds the testes is the scrotum, the coiled duct is the epididymis, and the region between the scrotum and anus is the perineum."
+   },
+   {
+    "id": "FN-MT2526-054",
+    "type": "mcq",
+    "cat": "MT25-26",
+    "q": "What are the components of the term orchidopexy?",
+    "options": [
+     "CF+S",
+     "P+R+S",
+     "CF+R+S",
+     "R+S"
+    ],
+    "correct": 0,
+    "explain": "Orchidopexy is built from Orchid/o, meaning testis and the combining form, and -pexy, meaning fixation and the suffix, so its components are CF+S. It means surgical fixation of an undescended testis into the scrotum."
+   },
+   {
+    "id": "FN-MT2526-055",
+    "type": "mcq",
+    "cat": "MT25-26",
+    "q": "In the term monorchism, what does mon- mean?",
+    "options": [
+     "One",
+     "Two",
+     "Without",
+     "Many"
+    ],
+    "correct": 0,
+    "explain": "The prefix mon- means one, so monorchism is the condition of having a single testis. Orch/o means testis and -ism means condition."
    }
   ]
  }

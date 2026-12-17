@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 23 and 24 - Urinary System",
- "formSize": 63,
+ "formSize": 69,
  "forms": [
   "A"
  ],
@@ -1287,6 +1287,90 @@
      }
     ],
     "explain": "The first segment after the bladder is the prostatic urethra. The middle segment is the membranous urethra. The final segment through the penis is the spongy urethra. Vestibular names a female space. Prostatik and Membranouss are spelling misses of the excluded segments."
+   },
+   {
+    "id": "FN-MT2324-064",
+    "type": "mcq",
+    "cat": "MT_lec23-24",
+    "q": "What does polydipsia mean?",
+    "options": [
+     "Excessive thirst.",
+     "Excess urine output.",
+     "Scanty urine output.",
+     "Painful urination."
+    ],
+    "correct": 0,
+    "explain": "Polydipsia is built from poly-, meaning many or excessive, Dips/o, meaning thirst, and -ia, meaning condition, so it denotes excessive thirst. Excess urine output is polyuria, scanty urine output is oliguria, and painful urination is dysuria."
+   },
+   {
+    "id": "FN-MT2324-065",
+    "type": "mcq",
+    "cat": "MT_lec23-24",
+    "q": "What does glycosuria mean?",
+    "options": [
+     "Sugar in the urine.",
+     "Protein in the urine.",
+     "Ketones in the urine.",
+     "Bacteria in the urine."
+    ],
+    "correct": 0,
+    "explain": "Glycosuria is built from Gluc/o or Glyc/o, meaning sugar, and -uria, meaning a urine condition, so it denotes sugar in the urine. It is also spelled glycouria. Protein in the urine is albuminuria, ketones in the urine is ketonuria, and bacteria in the urine is bacteriuria."
+   },
+   {
+    "id": "FN-MT2324-066",
+    "type": "mcq",
+    "cat": "MT_lec23-24",
+    "q": "What does urethralgia mean?",
+    "options": [
+     "Pain in the urethra.",
+     "Pain in the ureter.",
+     "Pain in the bladder.",
+     "Pain in the kidney."
+    ],
+    "correct": 0,
+    "explain": "Urethralgia is built from Urethr/o, meaning urethra, and -algia, meaning pain, so it denotes pain in the urethra. Urethrodynia is a synonym built with -dynia, the other suffix meaning pain."
+   },
+   {
+    "id": "FN-MT2324-067",
+    "type": "mcq",
+    "cat": "MT_lec23-24",
+    "q": "Which term means surgical repair or reconstruction of the renal pelvis?",
+    "options": [
+     "Pyeloplasty",
+     "Nephrotomy",
+     "Nephrectomy",
+     "Ureterostomy"
+    ],
+    "correct": 0,
+    "explain": "Pyeloplasty is built from Pyel/o, meaning renal pelvis, and -plasty, meaning surgical repair or reconstruction. Nephrotomy is incision into the kidney, nephrectomy is removal of a kidney, and ureterostomy is creation of an opening in the ureter."
+   },
+   {
+    "id": "FN-MT2324-068",
+    "type": "mcq",
+    "cat": "MT_lec23-24",
+    "q": "What are the components of the term nephropyelography?",
+    "options": [
+     "CF+CF+S",
+     "CF+R+S",
+     "P+R+S",
+     "R+S"
+    ],
+    "correct": 0,
+    "explain": "Nephropyelography is built from Nephr/o, meaning kidney, Pyel/o, meaning renal pelvis, and -graphy, meaning process of recording, so its components are CF+CF+S. The term denotes imaging of the kidney and its pelvis."
+   },
+   {
+    "id": "FN-MT2324-069",
+    "type": "mcq",
+    "cat": "MT_lec23-24",
+    "q": "Which statement defines antiurolithic?",
+    "options": [
+     "Pertaining to action against urinary stone formation.",
+     "Pertaining to incision of the bladder to remove kidney stones.",
+     "Pertaining to kidney inflammation from calculus formation.",
+     "Pertaining to crushing of urinary stones in the kidney."
+    ],
+    "correct": 0,
+    "explain": "Antiurolithic is built from anti-, meaning against, Ur/o, meaning urine, Lith/o, meaning stone, and -ic, meaning pertaining to, so it relates to action against urinary stone formation. Lithocystotomy is incision into the bladder to remove a stone."
    }
   ]
  }

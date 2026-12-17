@@ -589,11 +589,14 @@ html[data-pointer-input="touch"] .finals-q .multi-check-key{display:none}
    word bank fit together. The stage keeps the picture's aspect ratio, so the % positioned slots and leaders stay aligned;
    zoom (--lz) still scales the figure up inside the stage. Phones, Picture Study and Anatomy pages are not affected. */
 html:not(.finals-phone) #quizView .label-wrap>.label-stage[style*="--ar"]{width:min(100%, 52vh * var(--ar));width:min(100%, 52dvh * var(--ar));margin-inline:auto}
+.label-regions{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
+.label-region-poly{fill:transparent;stroke:transparent;stroke-width:0;vector-effect:non-scaling-stroke;transition:fill .18s ease,stroke .18s ease}
+.label-region.lit .label-region-poly{fill:rgba(var(--accent-0-rgb),.32);stroke:var(--accent-0);stroke-width:3px;filter:drop-shadow(0 0 4px rgba(var(--accent-0-rgb),.55))}
 .label-leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:0}
 .label-leader polyline,.label-leader line{fill:none;stroke:var(--accent-0);stroke-linejoin:round;stroke-width:0;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:0;transition:opacity .18s ease,stroke-width .18s ease}
 .label-leader.lit polyline,.label-leader.lit line{opacity:1;stroke-width:3px;filter:drop-shadow(0 0 3px var(--accent-0)) drop-shadow(0 0 6px rgba(var(--accent-0-rgb),.7))}
 .label-leader.lit .label-leader-dot{stroke-width:9px}
-@media (prefers-reduced-motion:reduce){.label-leader polyline,.label-leader line{transition:none}}
+@media (prefers-reduced-motion:reduce){.label-leader polyline,.label-leader line,.label-region-poly{transition:none}}
 .label-slot{position:absolute;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border-radius:6px;font-family:var(--body);font-size:clamp(9px,1.3cqw,15px);line-height:1.1;text-align:center;color:#1b2233}
 .label-slot.open{border:2px dashed rgba(var(--accent-0-rgb),.75);background:rgba(var(--accent-0-rgb),.10);cursor:pointer}
 .label-figure.picking .label-slot.open{background:rgba(var(--accent-0-rgb),.22);animation:labelPulse 1.2s ease-in-out infinite}

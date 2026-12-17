@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 27 and 28 - Female Reproductive System",
- "formSize": 59,
+ "formSize": 60,
  "forms": [
   "A"
  ],
@@ -1261,6 +1261,20 @@
      }
     ],
     "explain": "The mammary glands are two glands in the female breasts that are capable of producing milk and are regulated by the endocrine system. The lines that place them in the pelvic cavity, call them a temporary vascular organ, or call them hollow muscular ducts name the ovaries, placenta, or uterine tubes. The lines that assign ova production, a pregnancy connection, or a sperm passageway belong to other structures. The urinary, digestive, and cardiovascular systems do not regulate milk production."
+   },
+   {
+    "id": "FN-MT2728-060",
+    "type": "mcq",
+    "cat": "Lecture 27 and 28 - Female Reproductive System",
+    "q": "What are the components of the term tocophobia?",
+    "options": [
+     "CF+R+S",
+     "P+R+S",
+     "CF+CF+S",
+     "R+CF+S"
+    ],
+    "correct": 0,
+    "explain": "Tocophobia is built from Toc/o, the combining form meaning labor or birth, phob, the root meaning fear, and -ia, the suffix meaning condition, so its components are CF+R+S. The term means a morbid fear of childbirth."
    }
   ]
  }

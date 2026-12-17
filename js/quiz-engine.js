@@ -2295,18 +2295,35 @@ function labelLeadersSVG(q){
       return '<polyline points="'+pts.map(p=>p[0]+','+p[1]).join(' ')+'"/><line class="label-leader-dot" x1="'+a.x+'" y1="'+a.y+'" x2="'+a.x+'" y2="'+a.y+'"/>';
     }).join('')+'</g>').join('')+'</svg>';
 }
+function labelRegionPolys(l){
+  const r=l && l.region; if(!Array.isArray(r)) return [];
+  return r.map(p=>{
+    if(!Array.isArray(p)) return [];
+    const pts=[];
+    if(p.length && Array.isArray(p[0])) p.forEach(q=>{ if(q && isFinite(q[0]) && isFinite(q[1])) pts.push([+q[0],+q[1]]); });
+    else for(let i=0;i+1<p.length;i+=2) if(isFinite(p[i]) && isFinite(p[i+1])) pts.push([+p[i],+p[i+1]]);
+    return pts;
+  }).filter(p=>p.length>=3);
+}
+function labelRegionsSVG(q){
+  const ls=(q.labels||[]).filter(l=>labelRegionPolys(l).length);
+  if(!ls.length) return '';
+  return '<svg class="label-regions" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+ls.map(l=>
+    '<g class="label-region" data-id="'+escapeHtml(l.id)+'">'+labelRegionPolys(l).map(p=>
+      '<polygon class="label-region-poly" points="'+p.map(pt=>pt[0]+','+pt[1]).join(' ')+'"/>').join('')+'</g>').join('')+'</svg>';
+}
 function labelLight(slot){
-  document.querySelectorAll('.label-leader.lit').forEach(g=>{ if(!slot || g.dataset.id!==slot.dataset.id) g.classList.remove('lit'); });
+  document.querySelectorAll('.label-leader.lit, .label-region.lit').forEach(g=>{ if(!slot || g.dataset.id!==slot.dataset.id) g.classList.remove('lit'); });
   if(!slot) return;
   const fig=slot.closest('.label-figure'); if(!fig) return;
-  fig.querySelectorAll('.label-leader').forEach(g=>{ if(g.dataset.id===slot.dataset.id) g.classList.add('lit'); });
+  fig.querySelectorAll('.label-leader, .label-region').forEach(g=>{ if(g.dataset.id===slot.dataset.id) g.classList.add('lit'); });
 }
 function labelFigureHTML(q, a, review){
   const slots=(a&&a.slots)||{};
   const media=q.svg
     ? q.svg
     : '<img class="label-img" src="'+escapeHtml(q.image||'')+'" alt="'+escapeHtml(q.alt||'')+'" draggable="false">';
-  let h='<div class="label-figure'+(review?' in-review':'')+'">'+media+(review?'':labelLeadersSVG(q));
+  let h='<div class="label-figure'+(review?' in-review':'')+'">'+media+(review?'':labelRegionsSVG(q)+labelLeadersSVG(q));
   (q.labels||[]).forEach(l=>{
     const done=slots[l.id]!=null;
     const style='left:'+l.x+'%;top:'+l.y+'%;width:'+l.w+'%;height:'+l.h+'%';
@@ -2384,6 +2401,9 @@ function renderLabel(q, ans){
     wrap.addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse' || !labelSelectedChip || document.querySelector('.label-ghost')) { if(hov && !labelSelectedChip) setHov(null); return; } setHov(labelZoneTarget(figEl,[{x:e.clientX,y:e.clientY}],hov)); });
     wrap.addEventListener('pointerleave',()=>setHov(null));
     wrap.addEventListener('click',()=>{ setTimeout(()=>{ if(!labelSelectedChip) setHov(null); },0); });
+    // hovering a label box (open, typing or already locked) lights that label's outlined area and leader line
+    figEl.addEventListener('pointerover',e=>{ if(e.pointerType!=='mouse' || labelSelectedChip || document.querySelector('.label-ghost')) return; const s=e.target.closest && e.target.closest('.label-slot'); if(s && figEl.contains(s)) labelLight(s); });
+    figEl.addEventListener('pointerout',e=>{ if(e.pointerType!=='mouse' || labelSelectedChip) return; const s=e.target.closest && e.target.closest('.label-slot'); if(!s) return; const to=e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest('.label-slot'); if(!to || !figEl.contains(to)) labelLight(null); });
   }
   wrap.querySelectorAll('.label-slot.open').forEach(slot=>{
     slot.addEventListener('focus',()=>labelLight(slot)); slot.addEventListener('blur',()=>labelLight(null));
@@ -2399,6 +2419,8 @@ function renderLabel(q, ans){
       slot.classList.toggle('has-echo', !!echo.innerHTML);
       if(labelMatches(l, input.value)) labelLock(l, labelCanon(l, input.value), slot);
     });
+    input.addEventListener('focus',()=>labelLight(slot));
+    input.addEventListener('blur',()=>{ if(!labelSelectedChip) labelLight(null); });
     input.addEventListener('keydown',e=>{
       if(e.key!=='Enter') return;
       e.preventDefault(); e.stopPropagation();

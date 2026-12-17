@@ -1,1322 +1,5012 @@
 {
- "id": "finals-medterm-lec21-22",
- "subject": "Medical Terminology",
- "subjectId": "medical_terminology",
- "title": "Lecture 21 and 22 - Gastrointestinal System (GIT)",
- "formSize": 60,
- "forms": [
-  "A"
- ],
- "bank": {
-  "A": [
-   {
-    "id": "FN-MT2122-001",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which process breaks down food by chewing, swallowing, and mixing in digestive juices to convert some of the food into absorbable molecules?",
-    "options": [
-     "Digestion or ingestion of the food material.",
-     "Absorption or assimilation into the blood stream.",
-     "Excretion or defecation of the waste products.",
-     "Propulsion of the bolus along the muscular tube."
-    ],
-    "correct": 0,
-    "explain": "Digestion or ingestion is the process of breaking down food by chewing, swallowing, and mixing in digestive juices to convert some of the food into absorbable molecules. \"Absorption or assimilation into the blood stream\" is the passage of digestive food molecules through the walls of the intestine. \"Excretion or defecation of the waste products\" is the elimination of non-absorbable nutrients and waste. \"Propulsion of the bolus along the muscular tube\" describes movement through the esophagus, not the full breakdown process."
-   },
-   {
-    "id": "FN-MT2122-002",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which process is the passage of digestive food molecules through the walls of the intestine into the blood stream to be carried to cells of the body?",
-    "options": [
-     "Absorption or assimilation of the nutrient molecules.",
-     "Digestion or ingestion of the original food mass.",
-     "Excretion or elimination of non-absorbable material.",
-     "Mastication or chewing of the solid food pieces."
-    ],
-    "correct": 0,
-    "explain": "Absorption or assimilation is the passage of digestive food molecules through the walls of the intestine into the blood stream to be carried to cells of the body. \"Digestion or ingestion of the original food mass\" is the breaking down by chewing, swallowing, and mixing. \"Excretion or elimination of non-absorbable material\" removes waste products. \"Mastication or chewing of the solid food pieces\" is only the mechanical part of digestion in the mouth."
-   },
-   {
-    "id": "FN-MT2122-003",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "In the intestine, which pair of nutrients is taken away by the blood, while the third is taken by the lymph?",
-    "options": [
-     "Carbohydrates and proteins by blood, fats by lymph.",
-     "Carbohydrates and fats by blood, proteins by lymph.",
-     "Proteins and fats by blood, carbohydrates by lymph.",
-     "All three nutrients taken equally by the blood alone."
-    ],
-    "correct": 0,
-    "explain": "In the intestine, blood takes away the carbohydrates and proteins, and lymph takes away the fats. \"Carbohydrates and fats by blood, proteins by lymph\" assigns the wrong carrier to proteins and fats. \"Proteins and fats by blood, carbohydrates by lymph\" reverses the carriers. \"All three nutrients taken equally by the blood alone\" ignores the separate lymph pathway for fats."
-   },
-   {
-    "id": "FN-MT2122-004",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which process is the elimination of non-absorbable nutrients and waste products from the body?",
-    "options": [
-     "Excretion, defecation, or elimination of the waste.",
-     "Digestion or ingestion of the incoming food material.",
-     "Absorption or assimilation into the circulating blood.",
-     "Secretion of digestive juices into the alimentary canal."
-    ],
-    "correct": 0,
-    "explain": "Excretion, defecation, or elimination is the elimination of non-absorbable nutrients and waste products from the body. \"Digestion or ingestion of the incoming food material\" breaks food into absorbable molecules. \"Absorption or assimilation into the circulating blood\" moves molecules through the intestinal walls. \"Secretion of digestive juices into the alimentary canal\" adds enzymes and acid, not the removal of waste."
-   },
-   {
-    "id": "FN-MT2122-005",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term alimentary mean?",
-    "options": [
-     "Relating to food or nutrition or nourishment.",
-     "Relating to the blood vessels of the abdominal wall.",
-     "Relating to the nerve supply of the digestive organs.",
-     "Relating to the lymphatic drainage of the intestine."
-    ],
-    "correct": 0,
-    "explain": "Alimentary means relating to food or nutrition or nourishment. \"Relating to the blood vessels of the abdominal wall\" describes a vascular term. \"Relating to the nerve supply of the digestive organs\" describes innervation. \"Relating to the lymphatic drainage of the intestine\" describes lymph pathways, not the alimentary sense."
-   },
-   {
-    "id": "FN-MT2122-006",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which structure is the cavity that receives food for digestion?",
-    "options": [
-     "The oral cavity or the mouth.",
-     "The pharynx or the throat passage.",
-     "The esophagus or the muscular tube.",
-     "The stomach or the sac-like organ."
-    ],
-    "correct": 0,
-    "explain": "The oral cavity or the mouth is the cavity that receives food for digestion. \"The pharynx or the throat passage\" is the passageway for food traveling to the esophagus and for air to the larynx. \"The esophagus or the muscular tube\" moves the bolus from the pharynx to the stomach. \"The stomach or the sac-like organ\" chemically mixes and prepares the food received from the esophagus."
-   },
-   {
-    "id": "FN-MT2122-007",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which structure forms the roof of the mouth and is divided into hard and soft portions?",
-    "options": [
-     "The palate.",
-     "The uvula.",
-     "The tongue.",
-     "The frenulum."
-    ],
-    "correct": 0,
-    "explain": "The palate is the structure that forms the roof of the mouth and is divided into the hard and soft palate. \"The uvula\" is the small projection hanging from the back middle edge of the soft palate. \"The tongue\" is the muscular structure of the floor of the mouth. \"The frenulum\" is the band-like membrane that secures the tongue."
-   },
-   {
-    "id": "FN-MT2122-008",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which small projection hangs from the back middle edge of the soft palate?",
-    "options": [
-     "The uvula.",
-     "The palate.",
-     "The frenulum.",
-     "The gums."
-    ],
-    "correct": 0,
-    "explain": "The uvula is the small projection hanging from the back middle edge of the soft palate. \"The palate\" is the full roof of the mouth. \"The frenulum\" is the band-like membrane securing the tongue. \"The gums\" are the tissue covering the processes of the jaws."
-   },
-   {
-    "id": "FN-MT2122-009",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which muscular structure of the floor of the mouth is covered by mucous membrane and secured by a band-like membrane known as the frenulum?",
-    "options": [
-     "The tongue.",
-     "The palate.",
-     "The uvula.",
-     "The teeth."
-    ],
-    "correct": 0,
-    "explain": "The tongue is the muscular structure of the floor of the mouth covered by mucous membrane and secured by a band-like membrane known as the frenulum. \"The palate\" forms the roof of the mouth. \"The uvula\" hangs from the soft palate. \"The teeth\" are hard bony projections in the jaws for masticating food."
-   },
-   {
-    "id": "FN-MT2122-010",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which tissue covers the processes of the jaws?",
-    "options": [
-     "The gums.",
-     "The tongue.",
-     "The palate.",
-     "The frenulum."
-    ],
-    "correct": 0,
-    "explain": "The gums are the tissue covering the processes of the jaws. \"The tongue\" is the muscular structure of the floor of the mouth. \"The palate\" forms the roof of the mouth. \"The frenulum\" is the band-like membrane that secures the tongue."
-   },
-   {
-    "id": "FN-MT2122-011",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which hard bony projections in the jaws are used for masticating or chewing food?",
-    "options": [
-     "The teeth.",
-     "The gums.",
-     "The tongue.",
-     "The uvula."
-    ],
-    "correct": 0,
-    "explain": "The teeth are the hard bony projections in the jaws for masticating or chewing food. \"The gums\" are the tissue covering the processes of the jaws. \"The tongue\" is the muscular structure of the floor of the mouth. \"The uvula\" is the small projection hanging from the soft palate."
-   },
-   {
-    "id": "FN-MT2122-012",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which structure is the throat and serves as a passageway for food traveling to the esophagus and for air traveling to the larynx?",
-    "options": [
-     "The pharynx.",
-     "The esophagus.",
-     "The stomach.",
-     "The oral cavity."
-    ],
-    "correct": 0,
-    "explain": "The pharynx is the throat and the passageway for food traveling to the esophagus and for air traveling to the larynx. \"The esophagus\" is the muscular tube that moves the bolus from the pharynx to the stomach. \"The stomach\" is the sac-like organ that chemically mixes the food. \"The oral cavity\" is the cavity that receives food for digestion."
-   },
-   {
-    "id": "FN-MT2122-013",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which muscular tube moves food as a bolus from the pharynx to the stomach?",
-    "options": [
-     "The esophagus or oesophagus.",
-     "The pharynx or the throat.",
-     "The stomach or the sac.",
-     "The duodenum or the first part."
-    ],
-    "correct": 0,
-    "explain": "The esophagus or oesophagus is the muscular tube that moves food as a bolus from the pharynx to the stomach. \"The pharynx or the throat\" is the passageway before the esophagus. \"The stomach or the sac\" receives and mixes the food. \"The duodenum or the first part\" is the first segment of the small intestine after the stomach."
-   },
-   {
-    "id": "FN-MT2122-014",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which sac-like organ chemically mixes and prepares food received from the esophagus, using concentrated HCL and pepsin for protein digestion, turning it into chyme?",
-    "options": [
-     "The stomach.",
-     "The esophagus.",
-     "The pharynx.",
-     "The small intestine."
-    ],
-    "correct": 0,
-    "explain": "The stomach is the sac-like organ that chemically mixes and prepares food received from the esophagus, using concentrated HCL and pepsin for protein digestion, turning it into chyme. \"The esophagus\" moves the bolus but does not chemically digest with HCL and pepsin. \"The pharynx\" is the throat passageway. \"The small intestine\" digests food received from the stomach but is not the sac that first forms chyme."
-   },
-   {
-    "id": "FN-MT2122-015",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which opening or sphincter is the band or muscle ring from the esophagus to the stomach?",
-    "options": [
-     "The cardiac or esophagus sphincter.",
-     "The pyloric sphincter into the duodenum.",
-     "The ileocecal valve into the large intestine.",
-     "The anal sphincter at the end of the rectum."
-    ],
-    "correct": 0,
-    "explain": "The cardiac or esophagus sphincter is the opening or band or muscle ring from the esophagus to the stomach. \"The pyloric sphincter into the duodenum\" is the opening from the stomach into the duodenum. \"The ileocecal valve into the large intestine\" controls entry from the small intestine. \"The anal sphincter at the end of the rectum\" controls the anus."
-   },
-   {
-    "id": "FN-MT2122-016",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which opening is from the stomach into the duodenum?",
-    "options": [
-     "The pyloric sphincter.",
-     "The cardiac or esophagus sphincter.",
-     "The ileocecal valve.",
-     "The anal sphincter."
-    ],
-    "correct": 0,
-    "explain": "The pyloric sphincter is the opening from the stomach into the duodenum. \"The cardiac or esophagus sphincter\" is the opening from the esophagus to the stomach. \"The ileocecal valve\" is between the ileum and the cecum. \"The anal sphincter\" is at the anus."
-   },
-   {
-    "id": "FN-MT2122-017",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which smaller tubular structure digests food received from the stomach and has three parts lined with villi that absorb most of the nutrients?",
-    "options": [
-     "The small intestine.",
-     "The large intestine.",
-     "The stomach.",
-     "The esophagus."
-    ],
-    "correct": 0,
-    "explain": "The small intestine is the smaller tubular structure that digests food received from the stomach and has three parts lined with finger-like villi that absorb most of the nutrients. \"The large intestine\" receives the liquid waste, reabsorbs water, and forms feces. \"The stomach\" is the sac that forms chyme. \"The esophagus\" is the tube that delivers the bolus to the stomach."
-   },
-   {
-    "id": "FN-MT2122-018",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each part of the small intestine to the meaning of its name.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Duodenum"
-     },
-     {
-      "id": "2",
-      "text": "Jejunum"
-     },
-     {
-      "id": "3",
-      "text": "Ileum"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Twelve, the first part"
-     },
-     {
-      "id": "B",
-      "text": "Empty, the second part"
-     },
-     {
-      "id": "C",
-      "text": "To roll up or twist, the third part"
-     },
-     {
-      "id": "D",
-      "text": "Blind gut or pouch, the first large"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C"
-    },
-    "explain": "The duodenum is the first part and its name means twelve. The jejunum is the second part and its name means empty. The ileum is the third part and its name means to roll up or twist. \"Blind gut or pouch, the first large\" names the cecum, which is not a part of the small intestine."
-   },
-   {
-    "id": "FN-MT2122-019",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which larger tubular structure receives the liquid waste products of digestion, reabsorbs water and minerals, and forms and stores feces for defecation?",
-    "options": [
-     "The large intestine.",
-     "The small intestine.",
-     "The stomach.",
-     "The pharynx."
-    ],
-    "correct": 0,
-    "explain": "The large intestine is the larger tubular structure that receives the liquid waste products of digestion, reabsorbs water and minerals, and forms and stores feces for defecation. \"The small intestine\" digests and absorbs most nutrients via villi. \"The stomach\" forms chyme with HCL and pepsin. \"The pharynx\" is the throat passageway."
-   },
-   {
-    "id": "FN-MT2122-020",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which is the first part of the large intestine, also called the blind gut or pouch?",
-    "options": [
-     "The cecum.",
-     "The colon.",
-     "The rectum.",
-     "The appendix."
-    ],
-    "correct": 0,
-    "explain": "The cecum is the first part of the large intestine and is called the blind gut or pouch. \"The colon\" is the portion extending from the cecum to the rectum. \"The rectum\" is the distal end portion of the large intestine. \"The appendix\" is the worm-like projection hanging off the cecum."
-   },
-   {
-    "id": "FN-MT2122-021",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which worm-like projection of lymphatic tissue hangs off the cecum, has no digestive functions, and may help resist infection?",
-    "options": [
-     "The vermiform appendix.",
-     "The cecum pouch.",
-     "The sigmoid colon.",
-     "The ileocecal valve."
-    ],
-    "correct": 0,
-    "explain": "The vermiform appendix is the worm-like projection of lymphatic tissue hanging off the cecum with no digestive functions and may help resist infection. \"The cecum pouch\" is the first part of the large intestine itself. \"The sigmoid colon\" is a shaped portion of the colon. \"The ileocecal valve\" controls the junction between the ileum and the cecum."
-   },
-   {
-    "id": "FN-MT2122-022",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which portion of the large intestine extends from the cecum to the rectum and is identified by direction or shape?",
-    "options": [
-     "The colon.",
-     "The cecum.",
-     "The rectum.",
-     "The appendix."
-    ],
-    "correct": 0,
-    "explain": "The colon is the portion of the large intestine extending from the cecum to the rectum and is identified by direction or shape. \"The cecum\" is the first blind pouch. \"The rectum\" is the distal end portion. \"The appendix\" is the worm-like projection off the cecum."
-   },
-   {
-    "id": "FN-MT2122-023",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which is the distal or end portion of the large intestine?",
-    "options": [
-     "The rectum.",
-     "The cecum.",
-     "The colon.",
-     "The anus."
-    ],
-    "correct": 0,
-    "explain": "The rectum is the distal or end portion of the large intestine. \"The cecum\" is the first part. \"The colon\" extends from the cecum to the rectum. \"The anus\" is the opening of the rectum to the outside of the body."
-   },
-   {
-    "id": "FN-MT2122-024",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which is the opening of the rectum to the outside of the body?",
-    "options": [
-     "The anus.",
-     "The rectum.",
-     "The cecum.",
-     "The pyloric sphincter."
-    ],
-    "correct": 0,
-    "explain": "The anus is the opening of the rectum to the outside of the body. \"The rectum\" is the distal portion of the large intestine itself. \"The cecum\" is the first part of the large intestine. \"The pyloric sphincter\" is the opening from the stomach into the duodenum."
-   },
-   {
-    "id": "FN-MT2122-025",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which waste is formed by the absorption of water in the large intestine and is usually solid?",
-    "options": [
-     "Feces.",
-     "Chyme.",
-     "Bolus.",
-     "Bile juice."
-    ],
-    "correct": 0,
-    "explain": "Feces are the waste formed by the absorption of water in the large intestine and are usually solid. \"Chyme\" is the mixture prepared in the stomach. \"Bolus\" is the mass of food moved by the esophagus. \"Bile juice\" is the secretion produced by the liver."
-   },
-   {
-    "id": "FN-MT2122-026",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which process is the evacuation of feces from the rectum to the anus?",
-    "options": [
-     "Defecation.",
-     "Digestion.",
-     "Absorption.",
-     "Mastication."
-    ],
-    "correct": 0,
-    "explain": "Defecation is the evacuation of feces from the rectum to the anus. \"Digestion\" is the breaking down of food. \"Absorption\" is the passage of molecules into the blood or lymph. \"Mastication\" is chewing by the teeth."
-   },
-   {
-    "id": "FN-MT2122-027",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which membrane surrounds the entire abdominal cavity and consists of two layers, the parietal lining the abdominal wall and the visceral covering each organ?",
-    "options": [
-     "The peritoneum.",
-     "The mesentery.",
-     "The omentum.",
-     "The pleura."
-    ],
-    "correct": 0,
-    "explain": "The peritoneum is the membrane surrounding the entire abdominal cavity and consisting of two layers: the parietal lining the abdominal wall and the visceral covering each organ in the abdomen. \"The mesentery\" is a fold of peritoneum that supports the intestine. \"The omentum\" is a fold of peritoneum hanging from the stomach. \"The pleura\" is the membrane around the lungs."
-   },
-   {
-    "id": "FN-MT2122-028",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which spaces between the parietal and visceral peritoneum contain peritoneal fluid, a clear liquid?",
-    "options": [
-     "The peritoneal cavity.",
-     "The pleural cavity.",
-     "The pericardial cavity.",
-     "The cranial cavity."
-    ],
-    "correct": 0,
-    "explain": "The peritoneal cavity is the spaces between the parietal and visceral peritoneum and it contains peritoneal fluid, a clear liquid. \"The pleural cavity\" is around the lungs. \"The pericardial cavity\" is around the heart. \"The cranial cavity\" is inside the skull."
-   },
-   {
-    "id": "FN-MT2122-029",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which organ in the upper right quadrant produces bile juice that is secreted into the duodenum during digestion?",
-    "options": [
-     "The liver.",
-     "The gall bladder.",
-     "The pancreas.",
-     "The stomach."
-    ],
-    "correct": 0,
-    "explain": "The liver is the organ in the upper right quadrant that produces bile juice which is secreted into the duodenum during digestion. \"The gall bladder\" stores and concentrates the bile produced in the liver. \"The pancreas\" secretes pancreatic juice into the duodenum. \"The stomach\" mixes food with HCL and pepsin."
-   },
-   {
-    "id": "FN-MT2122-030",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which receptacle stores and concentrates the bile produced in the liver?",
-    "options": [
-     "The gall bladder.",
-     "The liver.",
-     "The pancreas.",
-     "The duodenum."
-    ],
-    "correct": 0,
-    "explain": "The gall bladder is the receptacle that stores and concentrates the bile produced in the liver. \"The liver\" produces the bile juice. \"The pancreas\" secretes pancreatic juice. \"The duodenum\" receives the bile and pancreatic juice."
-   },
-   {
-    "id": "FN-MT2122-031",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which ducts convey bile juice and include the hepatic duct from the liver, the cystic duct from the gall bladder, and the common bile duct formed by their union and secreted into the duodenum?",
-    "options": [
-     "The biliary ducts.",
-     "The pancreatic ducts.",
-     "The salivary ducts.",
-     "The lymphatic ducts."
-    ],
-    "correct": 0,
-    "explain": "The biliary ducts convey bile juice and include the hepatic duct from the liver, the cystic duct from the gall bladder, and the common bile duct formed by their union and secreted into the duodenum. \"The pancreatic ducts\" carry pancreatic juice. \"The salivary ducts\" carry saliva from the salivary glands. \"The lymphatic ducts\" carry lymph."
-   },
-   {
-    "id": "FN-MT2122-032",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "Which gland secretes pancreatic juice into the duodenum where it mixes with bile to digest food?",
-    "options": [
-     "The pancreas.",
-     "The liver.",
-     "The gall bladder.",
-     "The salivary glands."
-    ],
-    "correct": 0,
-    "explain": "The pancreas is the gland that secretes pancreatic juice into the duodenum where it mixes with bile to digest food. \"The liver\" produces bile juice. \"The gall bladder\" stores and concentrates bile. \"The salivary glands\" produce saliva that begins digestion in the mouth."
-   },
-   {
-    "id": "FN-MT2122-033",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each combining form to the structure or idea it denotes.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Or/o or Stomat/o"
-     },
-     {
-      "id": "2",
-      "text": "Cheil/o or Labi/o"
-     },
-     {
-      "id": "3",
-      "text": "Gloss/o or Lingu/o"
-     },
-     {
-      "id": "4",
-      "text": "Gingiv/o"
-     },
-     {
-      "id": "5",
-      "text": "Dent/i"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Mouth"
-     },
-     {
-      "id": "B",
-      "text": "Lips"
-     },
-     {
-      "id": "C",
-      "text": "Tongue"
-     },
-     {
-      "id": "D",
-      "text": "Gum"
-     },
-     {
-      "id": "E",
-      "text": "Teeth"
-     },
-     {
-      "id": "F",
-      "text": "Pharynx"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E"
-    },
-    "explain": "Or/o and Stomat/o mean mouth. Cheil/o and Labi/o mean lips. Gloss/o and Lingu/o mean tongue. Gingiv/o means gum. Dent/i means teeth. \"Pharynx\" is denoted by Pharyng/o, which matches none of these left items."
-   },
-   {
-    "id": "FN-MT2122-034",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each combining form to the structure or idea it denotes.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Sial/o"
-     },
-     {
-      "id": "2",
-      "text": "Emet/o"
-     },
-     {
-      "id": "3",
-      "text": "Phag/o"
-     },
-     {
-      "id": "4",
-      "text": "Pharyng/o"
-     },
-     {
-      "id": "5",
-      "text": "Gastr/o"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Saliva or salivary gland"
-     },
-     {
-      "id": "B",
-      "text": "Vomiting"
-     },
-     {
-      "id": "C",
-      "text": "Eat or swallow"
-     },
-     {
-      "id": "D",
-      "text": "Pharynx"
-     },
-     {
-      "id": "E",
-      "text": "Stomach"
-     },
-     {
-      "id": "F",
-      "text": "Liver"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E"
-    },
-    "explain": "Sial/o means saliva or salivary gland. Emet/o means vomiting. Phag/o means eat or swallow. Pharyng/o means pharynx. Gastr/o means stomach. \"Liver\" is denoted by Hepat/o, which matches none of these left items."
-   },
-   {
-    "id": "FN-MT2122-035",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each combining form to the structure or idea it denotes.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Abdomin/o or Celi/o or Lapar/o"
-     },
-     {
-      "id": "2",
-      "text": "Pylor/o"
-     },
-     {
-      "id": "3",
-      "text": "Herni/o"
-     },
-     {
-      "id": "4",
-      "text": "Hepat/o or Hepatic/o"
-     },
-     {
-      "id": "5",
-      "text": "Bil/i or Chol/e"
-     },
-     {
-      "id": "6",
-      "text": "Enter/o"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Abdomen"
-     },
-     {
-      "id": "B",
-      "text": "Pylorus"
-     },
-     {
-      "id": "C",
-      "text": "Hernia"
-     },
-     {
-      "id": "D",
-      "text": "Liver"
-     },
-     {
-      "id": "E",
-      "text": "Bile"
-     },
-     {
-      "id": "F",
-      "text": "Small intestine"
-     },
-     {
-      "id": "G",
-      "text": "Pancreas"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F"
-    },
-    "explain": "Abdomin/o, Celi/o, and Lapar/o mean abdomen. Pylor/o means pylorus. Herni/o means hernia. Hepat/o and Hepatic/o mean liver. Bil/i and Chol/e mean bile. Enter/o means small intestine. \"Pancreas\" is denoted by Pancreat/o, which matches none of these left items."
-   },
-   {
-    "id": "FN-MT2122-036",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each combining form to the structure or idea it denotes.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Steat/o"
-     },
-     {
-      "id": "2",
-      "text": "Cyst/o"
-     },
-     {
-      "id": "3",
-      "text": "Lith/o"
-     },
-     {
-      "id": "4",
-      "text": "Duoden/o"
-     },
-     {
-      "id": "5",
-      "text": "Pancreat/o"
-     },
-     {
-      "id": "6",
-      "text": "Peritone/o"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Fat"
-     },
-     {
-      "id": "B",
-      "text": "Gall bladder or sac"
-     },
-     {
-      "id": "C",
-      "text": "Stone"
-     },
-     {
-      "id": "D",
-      "text": "Duodenum"
-     },
-     {
-      "id": "E",
-      "text": "Pancreas"
-     },
-     {
-      "id": "F",
-      "text": "Peritoneum"
-     },
-     {
-      "id": "G",
-      "text": "Colon"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F"
-    },
-    "explain": "Steat/o means fat. Cyst/o means gall bladder or sac. Lith/o means stone. Duoden/o means duodenum. Pancreat/o means pancreas. Peritone/o means peritoneum. \"Colon\" is denoted by Col/o or Colon/o, which matches none of these left items."
-   },
-   {
-    "id": "FN-MT2122-037",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term stomatorrhagia mean?",
-    "options": [
-     "Excessive bleeding from the mouth.",
-     "Surgical repair of the lips.",
-     "Pain in the tongue.",
-     "Removal of the gum tissue."
-    ],
-    "correct": 0,
-    "explain": "Stomatorrhagia is built from Stomat/o, mouth, and -rrhagia, excessive flow or bleeding, so it means excessive bleeding from the mouth. \"Surgical repair of the lips\" is cheiloplasty. \"Pain in the tongue\" is glossodynia. \"Removal of the gum tissue\" is gingivectomy."
-   },
-   {
-    "id": "FN-MT2122-038",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term dysphagia mean?",
-    "options": [
-     "Difficulty in eating or swallowing.",
-     "Fear of vomiting.",
-     "Inflammation of the salivary duct.",
-     "Surgical connection of the pharynx and esophagus."
-    ],
-    "correct": 0,
-    "explain": "Dysphagia is built from dys-, difficult, Phag/o, eat or swallow, and -ia, condition, so it means difficulty in eating or swallowing. \"Fear of vomiting\" is emetophobia. \"Inflammation of the salivary duct\" is sialoductitis. \"Surgical connection of the pharynx and esophagus\" is pharyngoesophagoplasty."
-   },
-   {
-    "id": "FN-MT2122-039",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term cholelithiasis mean?",
-    "options": [
-     "Presence of stones in the bile or gall bladder.",
-     "Presence of stones in the adrenal gland or cortex.",
-     "Breakdown or dissolution of stones in the bile ducts.",
-     "Presence of fat deposits inside the gall bladder wall."
-    ],
-    "correct": 0,
-    "explain": "Cholelithiasis is built from Chol/e, bile, Lith/o, stone, and -iasis, condition, so it means presence of stones in the bile or gall bladder. \"Presence of stones in the adrenal gland or cortex\" keeps the stone sense but assigns chol/e to the adrenal cortex instead of bile. \"Breakdown or dissolution of stones in the bile ducts\" keeps the stone and bile senses but replaces the presence sense of -iasis with a dissolution sense. \"Presence of fat deposits inside the gall bladder wall\" keeps a presence sense but substitutes steat/o fat for lith/o stone."
-   },
-   {
-    "id": "FN-MT2122-040",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "In the term oromandibular, which word form is correct?",
-    "options": [
-     "CF+R+S, combining form plus root plus suffix.",
-     "CF+S, combining form plus suffix only.",
-     "R+S, root plus suffix only.",
-     "P+R+S, prefix plus root plus suffix."
-    ],
-    "correct": 0,
-    "explain": "Oromandibular is built as Or/o plus mandibular, so the word form is CF+R+S. \"CF+S, combining form plus suffix only\" describes stomatorrhagia. \"R+S, root plus suffix only\" describes gingivectomy or labia. \"P+R+S, prefix plus root plus suffix\" describes dysphagia."
-   },
-   {
-    "id": "FN-MT2122-041",
-    "type": "stepped",
-    "cat": "MT_lec21-22",
-    "group": "si-parts-drill",
-    "groupOrder": 1,
-    "q": "This is the first part of the small intestine. Answer each step, then the next part follows.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which is the correct spelling of this first part?",
-      "options": [
-       "Duodenum",
-       "Duodenom",
-       "Duodenim",
-       "Duodenem"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Which meaning belongs to the name of this part?",
-      "options": [
-       "Twelve",
-       "Empty",
-       "To roll up or twist",
-       "Blind gut"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "This first part is the duodenum. Duodenom, Duodenim, and Duodenum miss that spelling. Its name means twelve. Empty belongs to the jejunum. To roll up or twist belongs to the ileum. Blind gut belongs to the cecum."
-   },
-   {
-    "id": "FN-MT2122-042",
-    "type": "stepped",
-    "cat": "MT_lec21-22",
-    "group": "si-parts-drill",
-    "groupOrder": 2,
-    "q": "This is the second part of the small intestine. Answer each step, then the next part follows.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which is the correct spelling of this second part?",
-      "options": [
-       "Jejunum",
-       "Jejunom",
-       "Jejunim",
-       "Jejenum"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Which meaning belongs to the name of this part?",
-      "options": [
-       "Empty",
-       "Twelve",
-       "To roll up or twist",
-       "Blind gut"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "This second part is the jejunum. Jejunom, Jejunim, and Jejenum miss that spelling. Its name means empty. Twelve belongs to the duodenum. To roll up or twist belongs to the ileum. Blind gut belongs to the cecum."
-   },
-   {
-    "id": "FN-MT2122-043",
-    "type": "stepped",
-    "cat": "MT_lec21-22",
-    "group": "si-parts-drill",
-    "groupOrder": 3,
-    "q": "This is the third part of the small intestine. Answer each step, then the run ends.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which is the correct spelling of this third part?",
-      "options": [
-       "Ileum",
-       "Ilium",
-       "Ileom",
-       "Ilieum"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Which meaning belongs to the name of this part?",
-      "options": [
-       "To roll up or twist",
-       "Twelve",
-       "Empty",
-       "Blind gut"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "This third part is the ileum. Ilium, Ileom, and Ilieum miss that spelling. Its name means to roll up or twist. Twelve belongs to the duodenum. Empty belongs to the jejunum. Blind gut belongs to the cecum."
-   },
-   {
-    "id": "FN-MT2122-044",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term cholecystitis mean?",
-    "options": [
-     "Inflammation of the gall bladder.",
-     "Presence of stones in the bile.",
-     "Inflammation of the liver.",
-     "Inflammation of the pancreas."
-    ],
-    "correct": 0,
-    "explain": "Cholecystitis is built from Chol/e, bile, Cyst/o, gall bladder or sac, and -itis, inflammation, so it means inflammation of the gall bladder. \"Presence of stones in the bile\" is cholelithiasis. \"Inflammation of the liver\" is hepatitis. \"Inflammation of the pancreas\" is pancreatitis."
-   },
-   {
-    "id": "FN-MT2122-045",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term steatohepatitis mean?",
-    "options": [
-     "Inflammation of the liver associated with fat.",
-     "Inflammation of the gall bladder.",
-     "Tumor of the bile ducts.",
-     "Surgical connection involving the liver and intestine."
-    ],
-    "correct": 0,
-    "explain": "Steatohepatitis is built from Steat/o, fat, Hepat/o, liver, and -itis, inflammation, so it means inflammation of the liver associated with fat. \"Inflammation of the gall bladder\" is cholecystitis. \"Tumor of the bile ducts\" is cholangiocarcinoma. \"Surgical connection involving the liver and intestine\" is hepatocholangioenterostomy."
-   },
-   {
-    "id": "FN-MT2122-046",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each combining form to the structure or idea it denotes.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Jejun/o"
-     },
-     {
-      "id": "2",
-      "text": "Ile/o"
-     },
-     {
-      "id": "3",
-      "text": "Appendic/o"
-     },
-     {
-      "id": "4",
-      "text": "Col/o or Colon/o"
-     },
-     {
-      "id": "5",
-      "text": "Rect/o"
-     },
-     {
-      "id": "6",
-      "text": "An/o"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Jejunum"
-     },
-     {
-      "id": "B",
-      "text": "Ileum"
-     },
-     {
-      "id": "C",
-      "text": "Appendix"
-     },
-     {
-      "id": "D",
-      "text": "Colon"
-     },
-     {
-      "id": "E",
-      "text": "Rectum"
-     },
-     {
-      "id": "F",
-      "text": "Anus"
-     },
-     {
-      "id": "G",
-      "text": "Peritoneum"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F"
-    },
-    "explain": "Jejun/o means jejunum. Ile/o means ileum. Appendic/o means appendix. Col/o and Colon/o mean colon. Rect/o means rectum. An/o means anus. \"Peritoneum\" is denoted by Peritone/o, which matches none of these left items."
-   },
-   {
-    "id": "FN-MT2122-047",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term cheiloplasty mean?",
-    "options": [
-     "Surgical repair of the lips.",
-     "Excessive bleeding from the mouth.",
-     "Pain in the tongue.",
-     "Removal of gum tissue."
-    ],
-    "correct": 0,
-    "explain": "Cheiloplasty is built from Cheil/o, lips, and -plasty, surgical repair, so it means surgical repair of the lips. \"Excessive bleeding from the mouth\" is stomatorrhagia. \"Pain in the tongue\" is glossodynia. \"Removal of gum tissue\" is gingivectomy."
-   },
-   {
-    "id": "FN-MT2122-048",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term glossodynia mean?",
-    "options": [
-     "Pain in the tongue.",
-     "Surgical repair of the lips.",
-     "Inflammation of the salivary duct.",
-     "Fear of vomiting."
-    ],
-    "correct": 0,
-    "explain": "Glossodynia is built from Gloss/o, tongue, and -dynia, pain, so it means pain in the tongue. \"Surgical repair of the lips\" is cheiloplasty. \"Inflammation of the salivary duct\" is sialoductitis. \"Fear of vomiting\" is emetophobia."
-   },
-   {
-    "id": "FN-MT2122-049",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term emetophobia mean?",
-    "options": [
-     "Exaggerated fear of vomiting.",
-     "Difficulty swallowing.",
-     "Inflammation of the gall bladder.",
-     "Presence of gallstones."
-    ],
-    "correct": 0,
-    "explain": "Emetophobia is built from Emet/o, vomiting, and Phob/o or -phobia, exaggerated fear, so it means exaggerated fear of vomiting. \"Difficulty swallowing\" is dysphagia. \"Inflammation of the gall bladder\" is cholecystitis. \"Presence of gallstones\" is cholelithiasis."
-   },
-   {
-    "id": "FN-MT2122-050",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term pylorostenosis mean?",
-    "options": [
-     "Narrowing of the pylorus.",
-     "Surgical repair of a hernia.",
-     "Inflammation of the pancreas.",
-     "Surgical opening of the liver."
-    ],
-    "correct": 0,
-    "explain": "Pylorostenosis is built from Pylor/o, pylorus, and -stenosis, narrowing, so it means narrowing of the pylorus. \"Surgical repair of a hernia\" is hernioplasty. \"Inflammation of the pancreas\" is pancreatitis. \"Surgical opening of the liver\" is hepaticotomy."
-   },
-   {
-    "id": "FN-MT2122-051",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term hernioplasty mean?",
-    "options": [
-     "Surgical repair of a hernia.",
-     "Narrowing of the pylorus.",
-     "Inflammation of the liver with fat.",
-     "Hernia of the spinal cord and meninges."
-    ],
-    "correct": 0,
-    "explain": "Hernioplasty is built from Herni/o, hernia, and -plasty, surgical repair, so it means surgical repair of a hernia. \"Narrowing of the pylorus\" is pylorostenosis. \"Inflammation of the liver with fat\" is steatohepatitis. \"Hernia of the spinal cord and meninges\" is myelomeningocele, from another system."
-   },
-   {
-    "id": "FN-MT2122-052",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term biliuria mean?",
-    "options": [
-     "Bile in the urine.",
-     "Inflammation of the bile ducts.",
-     "Tumor of the bile duct.",
-     "Stone in the bile."
-    ],
-    "correct": 0,
-    "explain": "Biliuria is built from Bil/i, bile, and -uria, urine condition, so it means bile in the urine. \"Inflammation of the bile ducts\" would use cholangitis. \"Tumor of the bile duct\" is cholangiocarcinoma. \"Stone in the bile\" is cholelithiasis."
-   },
-   {
-    "id": "FN-MT2122-053",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term pancreatitis mean?",
-    "options": [
-     "Inflammation of the pancreas.",
-     "Inflammation of the gall bladder.",
-     "Inflammation of the liver.",
-     "Surgical connection of the pancreas and duodenum."
-    ],
-    "correct": 0,
-    "explain": "Pancreatitis is built from Pancreat/o, pancreas, and -itis, inflammation, so it means inflammation of the pancreas. \"Inflammation of the gall bladder\" is cholecystitis. \"Inflammation of the liver\" is hepatitis. \"Surgical connection of the pancreas and duodenum\" is pancreaticoduodenostomy."
-   },
-   {
-    "id": "FN-MT2122-054",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term appendicolith mean?",
-    "options": [
-     "A stone in the appendix.",
-     "Inflammation of the appendix.",
-     "Hernia of the appendix.",
-     "Removal of the appendix."
-    ],
-    "correct": 0,
-    "explain": "Appendicolith is built from Appendic/o, appendix, and Lith/o, stone, so it means a stone in the appendix. \"Inflammation of the appendix\" is appendicitis. \"Hernia of the appendix\" is not a standard term from the forms. \"Removal of the appendix\" is appendectomy."
-   },
-   {
-    "id": "FN-MT2122-055",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term colonorrhagia mean?",
-    "options": [
-     "Excessive bleeding from the colon.",
-     "Inflammation of the colon.",
-     "Narrowing of the colon.",
-     "Surgical repair of the colon."
-    ],
-    "correct": 0,
-    "explain": "Colonorrhagia is built from Col/o or Colon/o, colon, and -rrhagia, excessive bleeding, so it means excessive bleeding from the colon. \"Inflammation of the colon\" is colitis. \"Narrowing of the colon\" is colonostenosis. \"Surgical repair of the colon\" is colonoplasty."
-   },
-   {
-    "id": "FN-MT2122-056",
-    "type": "mcq",
-    "cat": "MT_lec21-22",
-    "q": "What does the term rectitis mean?",
-    "options": [
-     "Inflammation of the rectum.",
-     "Inflammation of the anus.",
-     "Surgical repair of the rectum.",
-     "Opening of the rectum to the outside."
-    ],
-    "correct": 0,
-    "explain": "Rectitis is built from Rect/o, rectum, and -itis, inflammation, so it means inflammation of the rectum. \"Inflammation of the anus\" is anitis. \"Surgical repair of the rectum\" is rectoplasty. \"Opening of the rectum to the outside\" describes the anus itself."
-   },
-   {
-    "id": "FN-MT2122-057",
-    "type": "matching",
-    "cat": "MT_lec21-22",
-    "q": "Match each built term to the meaning it carries.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Stomatorrhagia"
-     },
-     {
-      "id": "2",
-      "text": "Dysphagia"
-     },
-     {
-      "id": "3",
-      "text": "Cholelithiasis"
-     },
-     {
-      "id": "4",
-      "text": "Cholecystitis"
-     },
-     {
-      "id": "5",
-      "text": "Steatohepatitis"
-     },
-     {
-      "id": "6",
-      "text": "Pylorostenosis"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Excessive bleeding from the mouth"
-     },
-     {
-      "id": "B",
-      "text": "Difficulty eating or swallowing"
-     },
-     {
-      "id": "C",
-      "text": "Presence of stones in the bile"
-     },
-     {
-      "id": "D",
-      "text": "Inflammation of the gall bladder"
-     },
-     {
-      "id": "E",
-      "text": "Inflammation of the liver associated with fat"
-     },
-     {
-      "id": "F",
-      "text": "Narrowing of the pylorus"
-     },
-     {
-      "id": "G",
-      "text": "Surgical repair of the lips"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F"
-    },
-    "explain": "Stomatorrhagia means excessive bleeding from the mouth. Dysphagia means difficulty eating or swallowing. Cholelithiasis means presence of stones in the bile. Cholecystitis means inflammation of the gall bladder. Steatohepatitis means inflammation of the liver associated with fat. Pylorostenosis means narrowing of the pylorus. \"Surgical repair of the lips\" is cheiloplasty and matches none of these left terms."
-   },
-   {
-    "id": "FN-MT2122-058",
-    "type": "stepped",
-    "cat": "MT_lec21-22",
-    "group": "accessory-drill",
-    "groupOrder": 1,
-    "q": "This organ in the upper right quadrant produces bile juice secreted into the duodenum. Answer each step, then the next accessory follows.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which is the correct spelling of this organ?",
-      "options": [
-       "Liver",
-       "Livar",
-       "Liverr",
-       "Leiver"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Which combining form names this organ?",
-      "options": [
-       "Hepat/o or Hepatic/o",
-       "Chol/e or Bil/i",
-       "Pancreat/o",
-       "Cyst/o"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "This organ is the liver. Livar, Liverr, and Leiver miss that spelling. Its combining forms are Hepat/o and Hepatic/o. Chol/e and Bil/i name bile. Pancreat/o names the pancreas. Cyst/o names the gall bladder or a sac."
-   },
-   {
-    "id": "FN-MT2122-059",
-    "type": "stepped",
-    "cat": "MT_lec21-22",
-    "group": "accessory-drill",
-    "groupOrder": 2,
-    "q": "This receptacle stores and concentrates the bile produced by the liver. Answer each step, then the next accessory follows.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which is the correct spelling of this receptacle?",
-      "options": [
-       "Gall bladder",
-       "Gallblader",
-       "Gall blader",
-       "Gallbladdr"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Which combining form can name this receptacle?",
-      "options": [
-       "Cyst/o",
-       "Hepat/o",
-       "Chol/e",
-       "Lith/o"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "This receptacle is the gall bladder. Gallblader, Gall blader, and Gallblader miss that spelling. Its combining form is Cyst/o. Hepat/o names the liver. Chol/e names bile. Lith/o names stone."
-   },
-   {
-    "id": "FN-MT2122-060",
-    "type": "stepped",
-    "cat": "MT_lec21-22",
-    "group": "accessory-drill",
-    "groupOrder": 3,
-    "q": "This gland secretes pancreatic juice into the duodenum where it mixes with bile. Answer each step, then the run ends.",
-    "steps": [
-     {
-      "id": "1",
-      "prompt": "Which is the correct spelling of this gland?",
-      "options": [
-       "Pancreas",
-       "Pancras",
-       "Pancreass",
-       "Pankreas"
-      ],
-      "correct": 0
-     },
-     {
-      "id": "2",
-      "prompt": "Which combining form names this gland?",
-      "options": [
-       "Pancreat/o",
-       "Hepat/o",
-       "Cyst/o",
-       "Enter/o"
-      ],
-      "correct": 0
-     }
-    ],
-    "explain": "This gland is the pancreas. Pancras and Pancreass miss that spelling. Its combining form is Pancreat/o. Hepat/o names the liver. Cyst/o names the gall bladder. Enter/o names the small intestine."
-   }
-  ]
- }
+  "id": "finals-medterm-lec21-22",
+  "subject": "Medical Terminology",
+  "subjectId": "medical_terminology",
+  "title": "Lecture 21 and 22 - Gastrointestinal System (GIT)",
+  "formSize": 71,
+  "forms": [
+    "A"
+  ],
+  "bank": {
+    "A": [
+      {
+        "id": "FN-MT2122-001",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which process breaks down food by chewing, swallowing, and mixing in digestive juices to convert some of the food into absorbable molecules?",
+        "options": [
+          "Digestion or ingestion of the food material.",
+          "Absorption or assimilation into the blood stream.",
+          "Excretion or defecation of the waste products.",
+          "Propulsion of the bolus along the muscular tube."
+        ],
+        "correct": 0,
+        "explain": "Digestion or ingestion is the process of breaking down food by chewing, swallowing, and mixing in digestive juices to convert some of the food into absorbable molecules. \"Absorption or assimilation into the blood stream\" is the passage of digestive food molecules through the walls of the intestine. \"Excretion or defecation of the waste products\" is the elimination of non-absorbable nutrients and waste. \"Propulsion of the bolus along the muscular tube\" describes movement through the esophagus, not the full breakdown process."
+      },
+      {
+        "id": "FN-MT2122-002",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which process is the passage of digestive food molecules through the walls of the intestine into the blood stream to be carried to cells of the body?",
+        "options": [
+          "Absorption or assimilation of the nutrient molecules.",
+          "Digestion or ingestion of the original food mass.",
+          "Excretion or elimination of non-absorbable material.",
+          "Mastication or chewing of the solid food pieces."
+        ],
+        "correct": 0,
+        "explain": "Absorption or assimilation is the passage of digestive food molecules through the walls of the intestine into the blood stream to be carried to cells of the body. \"Digestion or ingestion of the original food mass\" is the breaking down by chewing, swallowing, and mixing. \"Excretion or elimination of non-absorbable material\" removes waste products. \"Mastication or chewing of the solid food pieces\" is only the mechanical part of digestion in the mouth."
+      },
+      {
+        "id": "FN-MT2122-003",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "In the intestine, which pair of nutrients is taken away by the blood, while the third is taken by the lymph?",
+        "options": [
+          "Carbohydrates and proteins by blood, fats by lymph.",
+          "Carbohydrates and fats by blood, proteins by lymph.",
+          "Proteins and fats by blood, carbohydrates by lymph.",
+          "All three nutrients taken equally by the blood alone."
+        ],
+        "correct": 0,
+        "explain": "In the intestine, blood takes away the carbohydrates and proteins, and lymph takes away the fats. \"Carbohydrates and fats by blood, proteins by lymph\" assigns the wrong carrier to proteins and fats. \"Proteins and fats by blood, carbohydrates by lymph\" reverses the carriers. \"All three nutrients taken equally by the blood alone\" ignores the separate lymph pathway for fats."
+      },
+      {
+        "id": "FN-MT2122-004",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which process is the elimination of non-absorbable nutrients and waste products from the body?",
+        "options": [
+          "Excretion, defecation, or elimination of the waste.",
+          "Digestion or ingestion of the incoming food material.",
+          "Absorption or assimilation into the circulating blood.",
+          "Secretion of digestive juices into the alimentary canal."
+        ],
+        "correct": 0,
+        "explain": "Excretion, defecation, or elimination is the elimination of non-absorbable nutrients and waste products from the body. \"Digestion or ingestion of the incoming food material\" breaks food into absorbable molecules. \"Absorption or assimilation into the circulating blood\" moves molecules through the intestinal walls. \"Secretion of digestive juices into the alimentary canal\" adds enzymes and acid, not the removal of waste."
+      },
+      {
+        "id": "FN-MT2122-005",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term alimentary mean?",
+        "options": [
+          "Relating to food or nutrition or nourishment.",
+          "Relating to the blood vessels of the abdominal wall.",
+          "Relating to the nerve supply of the digestive organs.",
+          "Relating to the lymphatic drainage of the intestine."
+        ],
+        "correct": 0,
+        "explain": "Alimentary means relating to food or nutrition or nourishment. \"Relating to the blood vessels of the abdominal wall\" describes a vascular term. \"Relating to the nerve supply of the digestive organs\" describes innervation. \"Relating to the lymphatic drainage of the intestine\" describes lymph pathways, not the alimentary sense."
+      },
+      {
+        "id": "FN-MT2122-006",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which structure is the cavity that receives food for digestion?",
+        "options": [
+          "The oral cavity or the mouth.",
+          "The pharynx or the throat passage.",
+          "The esophagus or the muscular tube.",
+          "The stomach or the sac-like organ."
+        ],
+        "correct": 0,
+        "explain": "The oral cavity or the mouth is the cavity that receives food for digestion. \"The pharynx or the throat passage\" is the passageway for food traveling to the esophagus and for air to the larynx. \"The esophagus or the muscular tube\" moves the bolus from the pharynx to the stomach. \"The stomach or the sac-like organ\" chemically mixes and prepares the food received from the esophagus."
+      },
+      {
+        "id": "FN-MT2122-007",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which structure forms the roof of the mouth and is divided into hard and soft portions?",
+        "options": [
+          "The palate.",
+          "The uvula.",
+          "The tongue.",
+          "The frenulum."
+        ],
+        "correct": 0,
+        "explain": "The palate is the structure that forms the roof of the mouth and is divided into the hard and soft palate. \"The uvula\" is the small projection hanging from the back middle edge of the soft palate. \"The tongue\" is the muscular structure of the floor of the mouth. \"The frenulum\" is the band-like membrane that secures the tongue."
+      },
+      {
+        "id": "FN-MT2122-008",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which small projection hangs from the back middle edge of the soft palate?",
+        "options": [
+          "The uvula.",
+          "The palate.",
+          "The frenulum.",
+          "The gums."
+        ],
+        "correct": 0,
+        "explain": "The uvula is the small projection hanging from the back middle edge of the soft palate. \"The palate\" is the full roof of the mouth. \"The frenulum\" is the band-like membrane securing the tongue. \"The gums\" are the tissue covering the processes of the jaws."
+      },
+      {
+        "id": "FN-MT2122-009",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which muscular structure of the floor of the mouth is covered by mucous membrane and secured by a band-like membrane known as the frenulum?",
+        "options": [
+          "The tongue.",
+          "The palate.",
+          "The uvula.",
+          "The teeth."
+        ],
+        "correct": 0,
+        "explain": "The tongue is the muscular structure of the floor of the mouth covered by mucous membrane and secured by a band-like membrane known as the frenulum. \"The palate\" forms the roof of the mouth. \"The uvula\" hangs from the soft palate. \"The teeth\" are hard bony projections in the jaws for masticating food."
+      },
+      {
+        "id": "FN-MT2122-010",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which tissue covers the processes of the jaws?",
+        "options": [
+          "The gums.",
+          "The tongue.",
+          "The palate.",
+          "The frenulum."
+        ],
+        "correct": 0,
+        "explain": "The gums are the tissue covering the processes of the jaws. \"The tongue\" is the muscular structure of the floor of the mouth. \"The palate\" forms the roof of the mouth. \"The frenulum\" is the band-like membrane that secures the tongue."
+      },
+      {
+        "id": "FN-MT2122-011",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which hard bony projections in the jaws are used for masticating or chewing food?",
+        "options": [
+          "The teeth.",
+          "The gums.",
+          "The tongue.",
+          "The uvula."
+        ],
+        "correct": 0,
+        "explain": "The teeth are the hard bony projections in the jaws for masticating or chewing food. \"The gums\" are the tissue covering the processes of the jaws. \"The tongue\" is the muscular structure of the floor of the mouth. \"The uvula\" is the small projection hanging from the soft palate."
+      },
+      {
+        "id": "FN-MT2122-012",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which structure is the throat and serves as a passageway for food traveling to the esophagus and for air traveling to the larynx?",
+        "options": [
+          "The pharynx.",
+          "The esophagus.",
+          "The stomach.",
+          "The oral cavity."
+        ],
+        "correct": 0,
+        "explain": "The pharynx is the throat and the passageway for food traveling to the esophagus and for air traveling to the larynx. \"The esophagus\" is the muscular tube that moves the bolus from the pharynx to the stomach. \"The stomach\" is the sac-like organ that chemically mixes the food. \"The oral cavity\" is the cavity that receives food for digestion."
+      },
+      {
+        "id": "FN-MT2122-013",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which muscular tube moves food as a bolus from the pharynx to the stomach?",
+        "options": [
+          "The esophagus or oesophagus.",
+          "The pharynx or the throat.",
+          "The stomach or the sac.",
+          "The duodenum or the first part."
+        ],
+        "correct": 0,
+        "explain": "The esophagus or oesophagus is the muscular tube that moves food as a bolus from the pharynx to the stomach. \"The pharynx or the throat\" is the passageway before the esophagus. \"The stomach or the sac\" receives and mixes the food. \"The duodenum or the first part\" is the first segment of the small intestine after the stomach."
+      },
+      {
+        "id": "FN-MT2122-014",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which sac-like organ chemically mixes and prepares food received from the esophagus, using concentrated HCL and pepsin for protein digestion, turning it into chyme?",
+        "options": [
+          "The stomach.",
+          "The esophagus.",
+          "The pharynx.",
+          "The small intestine."
+        ],
+        "correct": 0,
+        "explain": "The stomach is the sac-like organ that chemically mixes and prepares food received from the esophagus, using concentrated HCL and pepsin for protein digestion, turning it into chyme. \"The esophagus\" moves the bolus but does not chemically digest with HCL and pepsin. \"The pharynx\" is the throat passageway. \"The small intestine\" digests food received from the stomach but is not the sac that first forms chyme."
+      },
+      {
+        "id": "FN-MT2122-015",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which opening or sphincter is the band or muscle ring from the esophagus to the stomach?",
+        "options": [
+          "The cardiac or esophagus sphincter.",
+          "The pyloric sphincter into the duodenum.",
+          "The ileocecal valve into the large intestine.",
+          "The anal sphincter at the end of the rectum."
+        ],
+        "correct": 0,
+        "explain": "The cardiac or esophagus sphincter is the opening or band or muscle ring from the esophagus to the stomach. \"The pyloric sphincter into the duodenum\" is the opening from the stomach into the duodenum. \"The ileocecal valve into the large intestine\" controls entry from the small intestine. \"The anal sphincter at the end of the rectum\" controls the anus."
+      },
+      {
+        "id": "FN-MT2122-016",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which opening is from the stomach into the duodenum?",
+        "options": [
+          "The pyloric sphincter.",
+          "The cardiac or esophagus sphincter.",
+          "The ileocecal valve.",
+          "The anal sphincter."
+        ],
+        "correct": 0,
+        "explain": "The pyloric sphincter is the opening from the stomach into the duodenum. \"The cardiac or esophagus sphincter\" is the opening from the esophagus to the stomach. \"The ileocecal valve\" is between the ileum and the cecum. \"The anal sphincter\" is at the anus."
+      },
+      {
+        "id": "FN-MT2122-017",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which smaller tubular structure digests food received from the stomach and has three parts lined with villi that absorb most of the nutrients?",
+        "options": [
+          "The small intestine.",
+          "The large intestine.",
+          "The stomach.",
+          "The esophagus."
+        ],
+        "correct": 0,
+        "explain": "The small intestine is the smaller tubular structure that digests food received from the stomach and has three parts lined with finger-like villi that absorb most of the nutrients. \"The large intestine\" receives the liquid waste, reabsorbs water, and forms feces. \"The stomach\" is the sac that forms chyme. \"The esophagus\" is the tube that delivers the bolus to the stomach."
+      },
+      {
+        "id": "FN-MT2122-018",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each part of the small intestine to the meaning of its name.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Duodenum"
+          },
+          {
+            "id": "2",
+            "text": "Jejunum"
+          },
+          {
+            "id": "3",
+            "text": "Ileum"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Twelve, the first part"
+          },
+          {
+            "id": "B",
+            "text": "Empty, the second part"
+          },
+          {
+            "id": "C",
+            "text": "To roll up or twist, the third part"
+          },
+          {
+            "id": "D",
+            "text": "Blind gut or pouch, the first large"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C"
+        },
+        "explain": "The duodenum is the first part and its name means twelve. The jejunum is the second part and its name means empty. The ileum is the third part and its name means to roll up or twist. \"Blind gut or pouch, the first large\" names the cecum, which is not a part of the small intestine."
+      },
+      {
+        "id": "FN-MT2122-019",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which larger tubular structure receives the liquid waste products of digestion, reabsorbs water and minerals, and forms and stores feces for defecation?",
+        "options": [
+          "The large intestine.",
+          "The small intestine.",
+          "The stomach.",
+          "The pharynx."
+        ],
+        "correct": 0,
+        "explain": "The large intestine is the larger tubular structure that receives the liquid waste products of digestion, reabsorbs water and minerals, and forms and stores feces for defecation. \"The small intestine\" digests and absorbs most nutrients via villi. \"The stomach\" forms chyme with HCL and pepsin. \"The pharynx\" is the throat passageway."
+      },
+      {
+        "id": "FN-MT2122-020",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which is the first part of the large intestine, also called the blind gut or pouch?",
+        "options": [
+          "The cecum.",
+          "The colon.",
+          "The rectum.",
+          "The appendix."
+        ],
+        "correct": 0,
+        "explain": "The cecum is the first part of the large intestine and is called the blind gut or pouch. \"The colon\" is the portion extending from the cecum to the rectum. \"The rectum\" is the distal end portion of the large intestine. \"The appendix\" is the worm-like projection hanging off the cecum."
+      },
+      {
+        "id": "FN-MT2122-021",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which worm-like projection of lymphatic tissue hangs off the cecum, has no digestive functions, and may help resist infection?",
+        "options": [
+          "The vermiform appendix.",
+          "The cecum pouch.",
+          "The sigmoid colon.",
+          "The ileocecal valve."
+        ],
+        "correct": 0,
+        "explain": "The vermiform appendix is the worm-like projection of lymphatic tissue hanging off the cecum with no digestive functions and may help resist infection. \"The cecum pouch\" is the first part of the large intestine itself. \"The sigmoid colon\" is a shaped portion of the colon. \"The ileocecal valve\" controls the junction between the ileum and the cecum."
+      },
+      {
+        "id": "FN-MT2122-022",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which portion of the large intestine extends from the cecum to the rectum and is identified by direction or shape?",
+        "options": [
+          "The colon.",
+          "The cecum.",
+          "The rectum.",
+          "The appendix."
+        ],
+        "correct": 0,
+        "explain": "The colon is the portion of the large intestine extending from the cecum to the rectum and is identified by direction or shape. \"The cecum\" is the first blind pouch. \"The rectum\" is the distal end portion. \"The appendix\" is the worm-like projection off the cecum."
+      },
+      {
+        "id": "FN-MT2122-023",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which is the distal or end portion of the large intestine?",
+        "options": [
+          "The rectum.",
+          "The cecum.",
+          "The colon.",
+          "The anus."
+        ],
+        "correct": 0,
+        "explain": "The rectum is the distal or end portion of the large intestine. \"The cecum\" is the first part. \"The colon\" extends from the cecum to the rectum. \"The anus\" is the opening of the rectum to the outside of the body."
+      },
+      {
+        "id": "FN-MT2122-024",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which is the opening of the rectum to the outside of the body?",
+        "options": [
+          "The anus.",
+          "The rectum.",
+          "The cecum.",
+          "The pyloric sphincter."
+        ],
+        "correct": 0,
+        "explain": "The anus is the opening of the rectum to the outside of the body. \"The rectum\" is the distal portion of the large intestine itself. \"The cecum\" is the first part of the large intestine. \"The pyloric sphincter\" is the opening from the stomach into the duodenum."
+      },
+      {
+        "id": "FN-MT2122-025",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which waste is formed by the absorption of water in the large intestine and is usually solid?",
+        "options": [
+          "Feces.",
+          "Chyme.",
+          "Bolus.",
+          "Bile juice."
+        ],
+        "correct": 0,
+        "explain": "Feces are the waste formed by the absorption of water in the large intestine and are usually solid. \"Chyme\" is the mixture prepared in the stomach. \"Bolus\" is the mass of food moved by the esophagus. \"Bile juice\" is the secretion produced by the liver."
+      },
+      {
+        "id": "FN-MT2122-026",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which process is the evacuation of feces from the rectum to the anus?",
+        "options": [
+          "Defecation.",
+          "Digestion.",
+          "Absorption.",
+          "Mastication."
+        ],
+        "correct": 0,
+        "explain": "Defecation is the evacuation of feces from the rectum to the anus. \"Digestion\" is the breaking down of food. \"Absorption\" is the passage of molecules into the blood or lymph. \"Mastication\" is chewing by the teeth."
+      },
+      {
+        "id": "FN-MT2122-027",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which membrane surrounds the entire abdominal cavity and consists of two layers, the parietal lining the abdominal wall and the visceral covering each organ?",
+        "options": [
+          "The peritoneum.",
+          "The mesentery.",
+          "The omentum.",
+          "The pleura."
+        ],
+        "correct": 0,
+        "explain": "The peritoneum is the membrane surrounding the entire abdominal cavity and consisting of two layers: the parietal lining the abdominal wall and the visceral covering each organ in the abdomen. \"The mesentery\" is a fold of peritoneum that supports the intestine. \"The omentum\" is a fold of peritoneum hanging from the stomach. \"The pleura\" is the membrane around the lungs."
+      },
+      {
+        "id": "FN-MT2122-028",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which spaces between the parietal and visceral peritoneum contain peritoneal fluid, a clear liquid?",
+        "options": [
+          "The peritoneal cavity.",
+          "The pleural cavity.",
+          "The pericardial cavity.",
+          "The cranial cavity."
+        ],
+        "correct": 0,
+        "explain": "The peritoneal cavity is the spaces between the parietal and visceral peritoneum and it contains peritoneal fluid, a clear liquid. \"The pleural cavity\" is around the lungs. \"The pericardial cavity\" is around the heart. \"The cranial cavity\" is inside the skull."
+      },
+      {
+        "id": "FN-MT2122-029",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which organ in the upper right quadrant produces bile juice that is secreted into the duodenum during digestion?",
+        "options": [
+          "The liver.",
+          "The gall bladder.",
+          "The pancreas.",
+          "The stomach."
+        ],
+        "correct": 0,
+        "explain": "The liver is the organ in the upper right quadrant that produces bile juice which is secreted into the duodenum during digestion. \"The gall bladder\" stores and concentrates the bile produced in the liver. \"The pancreas\" secretes pancreatic juice into the duodenum. \"The stomach\" mixes food with HCL and pepsin."
+      },
+      {
+        "id": "FN-MT2122-030",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which receptacle stores and concentrates the bile produced in the liver?",
+        "options": [
+          "The gall bladder.",
+          "The liver.",
+          "The pancreas.",
+          "The duodenum."
+        ],
+        "correct": 0,
+        "explain": "The gall bladder is the receptacle that stores and concentrates the bile produced in the liver. \"The liver\" produces the bile juice. \"The pancreas\" secretes pancreatic juice. \"The duodenum\" receives the bile and pancreatic juice."
+      },
+      {
+        "id": "FN-MT2122-031",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which ducts convey bile juice and include the hepatic duct from the liver, the cystic duct from the gall bladder, and the common bile duct formed by their union and secreted into the duodenum?",
+        "options": [
+          "The biliary ducts.",
+          "The pancreatic ducts.",
+          "The salivary ducts.",
+          "The lymphatic ducts."
+        ],
+        "correct": 0,
+        "explain": "The biliary ducts convey bile juice and include the hepatic duct from the liver, the cystic duct from the gall bladder, and the common bile duct formed by their union and secreted into the duodenum. \"The pancreatic ducts\" carry pancreatic juice. \"The salivary ducts\" carry saliva from the salivary glands. \"The lymphatic ducts\" carry lymph."
+      },
+      {
+        "id": "FN-MT2122-032",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which gland secretes pancreatic juice into the duodenum where it mixes with bile to digest food?",
+        "options": [
+          "The pancreas.",
+          "The liver.",
+          "The gall bladder.",
+          "The salivary glands."
+        ],
+        "correct": 0,
+        "explain": "The pancreas is the gland that secretes pancreatic juice into the duodenum where it mixes with bile to digest food. \"The liver\" produces bile juice. \"The gall bladder\" stores and concentrates bile. \"The salivary glands\" produce saliva that begins digestion in the mouth."
+      },
+      {
+        "id": "FN-MT2122-033",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each combining form to the structure or idea it denotes.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Or/o or Stomat/o"
+          },
+          {
+            "id": "2",
+            "text": "Cheil/o or Labi/o"
+          },
+          {
+            "id": "3",
+            "text": "Gloss/o or Lingu/o"
+          },
+          {
+            "id": "4",
+            "text": "Gingiv/o"
+          },
+          {
+            "id": "5",
+            "text": "Dent/i"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Mouth"
+          },
+          {
+            "id": "B",
+            "text": "Lips"
+          },
+          {
+            "id": "C",
+            "text": "Tongue"
+          },
+          {
+            "id": "D",
+            "text": "Gum"
+          },
+          {
+            "id": "E",
+            "text": "Teeth"
+          },
+          {
+            "id": "F",
+            "text": "Pharynx"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Or/o and Stomat/o mean mouth. Cheil/o and Labi/o mean lips. Gloss/o and Lingu/o mean tongue. Gingiv/o means gum. Dent/i means teeth. \"Pharynx\" is denoted by Pharyng/o, which matches none of these left items."
+      },
+      {
+        "id": "FN-MT2122-034",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each combining form to the structure or idea it denotes.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Sial/o"
+          },
+          {
+            "id": "2",
+            "text": "Emet/o"
+          },
+          {
+            "id": "3",
+            "text": "Phag/o"
+          },
+          {
+            "id": "4",
+            "text": "Pharyng/o"
+          },
+          {
+            "id": "5",
+            "text": "Gastr/o"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Saliva or salivary gland"
+          },
+          {
+            "id": "B",
+            "text": "Vomiting"
+          },
+          {
+            "id": "C",
+            "text": "Eat or swallow"
+          },
+          {
+            "id": "D",
+            "text": "Pharynx"
+          },
+          {
+            "id": "E",
+            "text": "Stomach"
+          },
+          {
+            "id": "F",
+            "text": "Liver"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E"
+        },
+        "explain": "Sial/o means saliva or salivary gland. Emet/o means vomiting. Phag/o means eat or swallow. Pharyng/o means pharynx. Gastr/o means stomach. \"Liver\" is denoted by Hepat/o, which matches none of these left items."
+      },
+      {
+        "id": "FN-MT2122-035",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each combining form to the structure or idea it denotes.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Abdomin/o or Celi/o or Lapar/o"
+          },
+          {
+            "id": "2",
+            "text": "Pylor/o"
+          },
+          {
+            "id": "3",
+            "text": "Herni/o"
+          },
+          {
+            "id": "4",
+            "text": "Hepat/o or Hepatic/o"
+          },
+          {
+            "id": "5",
+            "text": "Bil/i or Chol/e"
+          },
+          {
+            "id": "6",
+            "text": "Enter/o"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Abdomen"
+          },
+          {
+            "id": "B",
+            "text": "Pylorus"
+          },
+          {
+            "id": "C",
+            "text": "Hernia"
+          },
+          {
+            "id": "D",
+            "text": "Liver"
+          },
+          {
+            "id": "E",
+            "text": "Bile"
+          },
+          {
+            "id": "F",
+            "text": "Small intestine"
+          },
+          {
+            "id": "G",
+            "text": "Pancreas"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Abdomin/o, Celi/o, and Lapar/o mean abdomen. Pylor/o means pylorus. Herni/o means hernia. Hepat/o and Hepatic/o mean liver. Bil/i and Chol/e mean bile. Enter/o means small intestine. \"Pancreas\" is denoted by Pancreat/o, which matches none of these left items."
+      },
+      {
+        "id": "FN-MT2122-036",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each combining form to the structure or idea it denotes.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Steat/o"
+          },
+          {
+            "id": "2",
+            "text": "Cyst/o"
+          },
+          {
+            "id": "3",
+            "text": "Lith/o"
+          },
+          {
+            "id": "4",
+            "text": "Duoden/o"
+          },
+          {
+            "id": "5",
+            "text": "Pancreat/o"
+          },
+          {
+            "id": "6",
+            "text": "Peritone/o"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Fat"
+          },
+          {
+            "id": "B",
+            "text": "Gall bladder or sac"
+          },
+          {
+            "id": "C",
+            "text": "Stone"
+          },
+          {
+            "id": "D",
+            "text": "Duodenum"
+          },
+          {
+            "id": "E",
+            "text": "Pancreas"
+          },
+          {
+            "id": "F",
+            "text": "Peritoneum"
+          },
+          {
+            "id": "G",
+            "text": "Colon"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Steat/o means fat. Cyst/o means gall bladder or sac. Lith/o means stone. Duoden/o means duodenum. Pancreat/o means pancreas. Peritone/o means peritoneum. \"Colon\" is denoted by Col/o or Colon/o, which matches none of these left items."
+      },
+      {
+        "id": "FN-MT2122-037",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term stomatorrhagia mean?",
+        "options": [
+          "Excessive bleeding from the mouth.",
+          "Surgical repair of the lips.",
+          "Pain in the tongue.",
+          "Removal of the gum tissue."
+        ],
+        "correct": 0,
+        "explain": "Stomatorrhagia is built from Stomat/o, mouth, and -rrhagia, excessive flow or bleeding, so it means excessive bleeding from the mouth. \"Surgical repair of the lips\" is cheiloplasty. \"Pain in the tongue\" is glossodynia. \"Removal of the gum tissue\" is gingivectomy."
+      },
+      {
+        "id": "FN-MT2122-038",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term dysphagia mean?",
+        "options": [
+          "Difficulty in eating or swallowing.",
+          "Fear of vomiting.",
+          "Inflammation of the salivary duct.",
+          "Surgical connection of the pharynx and esophagus."
+        ],
+        "correct": 0,
+        "explain": "Dysphagia is built from dys-, difficult, Phag/o, eat or swallow, and -ia, condition, so it means difficulty in eating or swallowing. \"Fear of vomiting\" is emetophobia. \"Inflammation of the salivary duct\" is sialoductitis. \"Surgical connection of the pharynx and esophagus\" is pharyngoesophagoplasty."
+      },
+      {
+        "id": "FN-MT2122-039",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term cholelithiasis mean?",
+        "options": [
+          "Presence of stones in the bile or gall bladder.",
+          "Presence of stones in the adrenal gland or cortex.",
+          "Breakdown or dissolution of stones in the bile ducts.",
+          "Presence of fat deposits inside the gall bladder wall."
+        ],
+        "correct": 0,
+        "explain": "Cholelithiasis is built from Chol/e, bile, Lith/o, stone, and -iasis, condition, so it means presence of stones in the bile or gall bladder. \"Presence of stones in the adrenal gland or cortex\" keeps the stone sense but assigns chol/e to the adrenal cortex instead of bile. \"Breakdown or dissolution of stones in the bile ducts\" keeps the stone and bile senses but replaces the presence sense of -iasis with a dissolution sense. \"Presence of fat deposits inside the gall bladder wall\" keeps a presence sense but substitutes steat/o fat for lith/o stone."
+      },
+      {
+        "id": "FN-MT2122-040",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "In the term oromandibular, which word form is correct?",
+        "options": [
+          "CF+R+S, combining form plus root plus suffix.",
+          "CF+S, combining form plus suffix only.",
+          "R+S, root plus suffix only.",
+          "P+R+S, prefix plus root plus suffix."
+        ],
+        "correct": 0,
+        "explain": "Oromandibular is built as Or/o plus mandibular, so the word form is CF+R+S. \"CF+S, combining form plus suffix only\" describes stomatorrhagia. \"R+S, root plus suffix only\" describes gingivectomy or labia. \"P+R+S, prefix plus root plus suffix\" describes dysphagia."
+      },
+      {
+        "id": "FN-MT2122-041",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "group": "si-parts-drill",
+        "groupOrder": 1,
+        "q": "This is the first part of the small intestine. Answer each step, then the next part follows.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the correct spelling of this first part?",
+            "options": [
+              "Duodenum",
+              "Duodenom",
+              "Duodenim",
+              "Duodenem"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which meaning belongs to the name of this part?",
+            "options": [
+              "Twelve",
+              "Empty",
+              "To roll up or twist",
+              "Blind gut"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "This first part is the duodenum. Duodenom, Duodenim, and Duodenum miss that spelling. Its name means twelve. Empty belongs to the jejunum. To roll up or twist belongs to the ileum. Blind gut belongs to the cecum."
+      },
+      {
+        "id": "FN-MT2122-042",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "group": "si-parts-drill",
+        "groupOrder": 2,
+        "q": "This is the second part of the small intestine. Answer each step, then the next part follows.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the correct spelling of this second part?",
+            "options": [
+              "Jejunum",
+              "Jejunom",
+              "Jejunim",
+              "Jejenum"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which meaning belongs to the name of this part?",
+            "options": [
+              "Empty",
+              "Twelve",
+              "To roll up or twist",
+              "Blind gut"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "This second part is the jejunum. Jejunom, Jejunim, and Jejenum miss that spelling. Its name means empty. Twelve belongs to the duodenum. To roll up or twist belongs to the ileum. Blind gut belongs to the cecum."
+      },
+      {
+        "id": "FN-MT2122-043",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "group": "si-parts-drill",
+        "groupOrder": 3,
+        "q": "This is the third part of the small intestine. Answer each step, then the run ends.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the correct spelling of this third part?",
+            "options": [
+              "Ileum",
+              "Ilium",
+              "Ileom",
+              "Ilieum"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which meaning belongs to the name of this part?",
+            "options": [
+              "To roll up or twist",
+              "Twelve",
+              "Empty",
+              "Blind gut"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "This third part is the ileum. Ilium, Ileom, and Ilieum miss that spelling. Its name means to roll up or twist. Twelve belongs to the duodenum. Empty belongs to the jejunum. Blind gut belongs to the cecum."
+      },
+      {
+        "id": "FN-MT2122-044",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term cholecystitis mean?",
+        "options": [
+          "Inflammation of the gall bladder.",
+          "Presence of stones in the bile.",
+          "Inflammation of the liver.",
+          "Inflammation of the pancreas."
+        ],
+        "correct": 0,
+        "explain": "Cholecystitis is built from Chol/e, bile, Cyst/o, gall bladder or sac, and -itis, inflammation, so it means inflammation of the gall bladder. \"Presence of stones in the bile\" is cholelithiasis. \"Inflammation of the liver\" is hepatitis. \"Inflammation of the pancreas\" is pancreatitis."
+      },
+      {
+        "id": "FN-MT2122-045",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term steatohepatitis mean?",
+        "options": [
+          "Inflammation of the liver associated with fat.",
+          "Inflammation of the gall bladder.",
+          "Tumor of the bile ducts.",
+          "Surgical connection involving the liver and intestine."
+        ],
+        "correct": 0,
+        "explain": "Steatohepatitis is built from Steat/o, fat, Hepat/o, liver, and -itis, inflammation, so it means inflammation of the liver associated with fat. \"Inflammation of the gall bladder\" is cholecystitis. \"Tumor of the bile ducts\" is cholangiocarcinoma. \"Surgical connection involving the liver and intestine\" is hepatocholangioenterostomy."
+      },
+      {
+        "id": "FN-MT2122-046",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each combining form to the structure or idea it denotes.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Jejun/o"
+          },
+          {
+            "id": "2",
+            "text": "Ile/o"
+          },
+          {
+            "id": "3",
+            "text": "Appendic/o"
+          },
+          {
+            "id": "4",
+            "text": "Col/o or Colon/o"
+          },
+          {
+            "id": "5",
+            "text": "Rect/o"
+          },
+          {
+            "id": "6",
+            "text": "An/o"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Jejunum"
+          },
+          {
+            "id": "B",
+            "text": "Ileum"
+          },
+          {
+            "id": "C",
+            "text": "Appendix"
+          },
+          {
+            "id": "D",
+            "text": "Colon"
+          },
+          {
+            "id": "E",
+            "text": "Rectum"
+          },
+          {
+            "id": "F",
+            "text": "Anus"
+          },
+          {
+            "id": "G",
+            "text": "Peritoneum"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Jejun/o means jejunum. Ile/o means ileum. Appendic/o means appendix. Col/o and Colon/o mean colon. Rect/o means rectum. An/o means anus. \"Peritoneum\" is denoted by Peritone/o, which matches none of these left items."
+      },
+      {
+        "id": "FN-MT2122-047",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term cheiloplasty mean?",
+        "options": [
+          "Surgical repair of the lips.",
+          "Excessive bleeding from the mouth.",
+          "Pain in the tongue.",
+          "Removal of gum tissue."
+        ],
+        "correct": 0,
+        "explain": "Cheiloplasty is built from Cheil/o, lips, and -plasty, surgical repair, so it means surgical repair of the lips. \"Excessive bleeding from the mouth\" is stomatorrhagia. \"Pain in the tongue\" is glossodynia. \"Removal of gum tissue\" is gingivectomy."
+      },
+      {
+        "id": "FN-MT2122-048",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term glossodynia mean?",
+        "options": [
+          "Pain in the tongue.",
+          "Surgical repair of the lips.",
+          "Inflammation of the salivary duct.",
+          "Fear of vomiting."
+        ],
+        "correct": 0,
+        "explain": "Glossodynia is built from Gloss/o, tongue, and -dynia, pain, so it means pain in the tongue. \"Surgical repair of the lips\" is cheiloplasty. \"Inflammation of the salivary duct\" is sialoductitis. \"Fear of vomiting\" is emetophobia."
+      },
+      {
+        "id": "FN-MT2122-049",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term emetophobia mean?",
+        "options": [
+          "Exaggerated fear of vomiting.",
+          "Difficulty swallowing.",
+          "Inflammation of the gall bladder.",
+          "Presence of gallstones."
+        ],
+        "correct": 0,
+        "explain": "Emetophobia is built from Emet/o, vomiting, and Phob/o or -phobia, exaggerated fear, so it means exaggerated fear of vomiting. \"Difficulty swallowing\" is dysphagia. \"Inflammation of the gall bladder\" is cholecystitis. \"Presence of gallstones\" is cholelithiasis."
+      },
+      {
+        "id": "FN-MT2122-050",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term pylorostenosis mean?",
+        "options": [
+          "Narrowing of the pylorus.",
+          "Surgical repair of a hernia.",
+          "Inflammation of the pancreas.",
+          "Surgical opening of the liver."
+        ],
+        "correct": 0,
+        "explain": "Pylorostenosis is built from Pylor/o, pylorus, and -stenosis, narrowing, so it means narrowing of the pylorus. \"Surgical repair of a hernia\" is hernioplasty. \"Inflammation of the pancreas\" is pancreatitis. \"Surgical opening of the liver\" is hepaticotomy."
+      },
+      {
+        "id": "FN-MT2122-051",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term hernioplasty mean?",
+        "options": [
+          "Surgical repair of a hernia.",
+          "Narrowing of the pylorus.",
+          "Inflammation of the liver with fat.",
+          "Hernia of the spinal cord and meninges."
+        ],
+        "correct": 0,
+        "explain": "Hernioplasty is built from Herni/o, hernia, and -plasty, surgical repair, so it means surgical repair of a hernia. \"Narrowing of the pylorus\" is pylorostenosis. \"Inflammation of the liver with fat\" is steatohepatitis. \"Hernia of the spinal cord and meninges\" is myelomeningocele, from another system."
+      },
+      {
+        "id": "FN-MT2122-052",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term biliuria mean?",
+        "options": [
+          "Bile in the urine.",
+          "Inflammation of the bile ducts.",
+          "Tumor of the bile duct.",
+          "Stone in the bile."
+        ],
+        "correct": 0,
+        "explain": "Biliuria is built from Bil/i, bile, and -uria, urine condition, so it means bile in the urine. \"Inflammation of the bile ducts\" would use cholangitis. \"Tumor of the bile duct\" is cholangiocarcinoma. \"Stone in the bile\" is cholelithiasis."
+      },
+      {
+        "id": "FN-MT2122-053",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term pancreatitis mean?",
+        "options": [
+          "Inflammation of the pancreas.",
+          "Inflammation of the gall bladder.",
+          "Inflammation of the liver.",
+          "Surgical connection of the pancreas and duodenum."
+        ],
+        "correct": 0,
+        "explain": "Pancreatitis is built from Pancreat/o, pancreas, and -itis, inflammation, so it means inflammation of the pancreas. \"Inflammation of the gall bladder\" is cholecystitis. \"Inflammation of the liver\" is hepatitis. \"Surgical connection of the pancreas and duodenum\" is pancreaticoduodenostomy."
+      },
+      {
+        "id": "FN-MT2122-054",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term appendicolith mean?",
+        "options": [
+          "A stone in the appendix.",
+          "Inflammation of the appendix.",
+          "Hernia of the appendix.",
+          "Removal of the appendix."
+        ],
+        "correct": 0,
+        "explain": "Appendicolith is built from Appendic/o, appendix, and Lith/o, stone, so it means a stone in the appendix. \"Inflammation of the appendix\" is appendicitis. \"Hernia of the appendix\" is not a standard term from the forms. \"Removal of the appendix\" is appendectomy."
+      },
+      {
+        "id": "FN-MT2122-055",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term colonorrhagia mean?",
+        "options": [
+          "Excessive bleeding from the colon.",
+          "Inflammation of the colon.",
+          "Narrowing of the colon.",
+          "Surgical repair of the colon."
+        ],
+        "correct": 0,
+        "explain": "Colonorrhagia is built from Col/o or Colon/o, colon, and -rrhagia, excessive bleeding, so it means excessive bleeding from the colon. \"Inflammation of the colon\" is colitis. \"Narrowing of the colon\" is colonostenosis. \"Surgical repair of the colon\" is colonoplasty."
+      },
+      {
+        "id": "FN-MT2122-056",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term rectitis mean?",
+        "options": [
+          "Inflammation of the rectum.",
+          "Inflammation of the anus.",
+          "Surgical repair of the rectum.",
+          "Opening of the rectum to the outside."
+        ],
+        "correct": 0,
+        "explain": "Rectitis is built from Rect/o, rectum, and -itis, inflammation, so it means inflammation of the rectum. \"Inflammation of the anus\" is anitis. \"Surgical repair of the rectum\" is rectoplasty. \"Opening of the rectum to the outside\" describes the anus itself."
+      },
+      {
+        "id": "FN-MT2122-057",
+        "type": "matching",
+        "cat": "MT_lec21-22",
+        "q": "Match each built term to the meaning it carries.",
+        "leftItems": [
+          {
+            "id": "1",
+            "text": "Stomatorrhagia"
+          },
+          {
+            "id": "2",
+            "text": "Dysphagia"
+          },
+          {
+            "id": "3",
+            "text": "Cholelithiasis"
+          },
+          {
+            "id": "4",
+            "text": "Cholecystitis"
+          },
+          {
+            "id": "5",
+            "text": "Steatohepatitis"
+          },
+          {
+            "id": "6",
+            "text": "Pylorostenosis"
+          }
+        ],
+        "rightItems": [
+          {
+            "id": "A",
+            "text": "Excessive bleeding from the mouth"
+          },
+          {
+            "id": "B",
+            "text": "Difficulty eating or swallowing"
+          },
+          {
+            "id": "C",
+            "text": "Presence of stones in the bile"
+          },
+          {
+            "id": "D",
+            "text": "Inflammation of the gall bladder"
+          },
+          {
+            "id": "E",
+            "text": "Inflammation of the liver associated with fat"
+          },
+          {
+            "id": "F",
+            "text": "Narrowing of the pylorus"
+          },
+          {
+            "id": "G",
+            "text": "Surgical repair of the lips"
+          }
+        ],
+        "correct_pairs": {
+          "1": "A",
+          "2": "B",
+          "3": "C",
+          "4": "D",
+          "5": "E",
+          "6": "F"
+        },
+        "explain": "Stomatorrhagia means excessive bleeding from the mouth. Dysphagia means difficulty eating or swallowing. Cholelithiasis means presence of stones in the bile. Cholecystitis means inflammation of the gall bladder. Steatohepatitis means inflammation of the liver associated with fat. Pylorostenosis means narrowing of the pylorus. \"Surgical repair of the lips\" is cheiloplasty and matches none of these left terms."
+      },
+      {
+        "id": "FN-MT2122-058",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "group": "accessory-drill",
+        "groupOrder": 1,
+        "q": "This organ in the upper right quadrant produces bile juice secreted into the duodenum. Answer each step, then the next accessory follows.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the correct spelling of this organ?",
+            "options": [
+              "Liver",
+              "Livar",
+              "Liverr",
+              "Leiver"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which combining form names this organ?",
+            "options": [
+              "Hepat/o or Hepatic/o",
+              "Chol/e or Bil/i",
+              "Pancreat/o",
+              "Cyst/o"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "This organ is the liver. Livar, Liverr, and Leiver miss that spelling. Its combining forms are Hepat/o and Hepatic/o. Chol/e and Bil/i name bile. Pancreat/o names the pancreas. Cyst/o names the gall bladder or a sac."
+      },
+      {
+        "id": "FN-MT2122-059",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "group": "accessory-drill",
+        "groupOrder": 2,
+        "q": "This receptacle stores and concentrates the bile produced by the liver. Answer each step, then the next accessory follows.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the correct spelling of this receptacle?",
+            "options": [
+              "Gall bladder",
+              "Gallblader",
+              "Gall blader",
+              "Gallbladdr"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which combining form can name this receptacle?",
+            "options": [
+              "Cyst/o",
+              "Hepat/o",
+              "Chol/e",
+              "Lith/o"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "This receptacle is the gall bladder. Gallblader, Gall blader, and Gallblader miss that spelling. Its combining form is Cyst/o. Hepat/o names the liver. Chol/e names bile. Lith/o names stone."
+      },
+      {
+        "id": "FN-MT2122-060",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "group": "accessory-drill",
+        "groupOrder": 3,
+        "q": "This gland secretes pancreatic juice into the duodenum where it mixes with bile. Answer each step, then the run ends.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which is the correct spelling of this gland?",
+            "options": [
+              "Pancreas",
+              "Pancras",
+              "Pancreass",
+              "Pankreas"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which combining form names this gland?",
+            "options": [
+              "Pancreat/o",
+              "Hepat/o",
+              "Cyst/o",
+              "Enter/o"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "This gland is the pancreas. Pancras and Pancreass miss that spelling. Its combining form is Pancreat/o. Hepat/o names the liver. Cyst/o names the gall bladder. Enter/o names the small intestine."
+      },
+      {
+        "id": "FN-MT2122-061",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "Which two ducts unite to form the common bile duct?",
+        "options": [
+          "The hepatic duct and the cystic duct.",
+          "The hepatic duct and the pancreatic duct.",
+          "The cystic duct and the pancreatic duct.",
+          "The hepatic duct and the duodenum."
+        ],
+        "correct": 0,
+        "explain": "The common bile duct is formed by the union of the hepatic duct from the liver and the cystic duct from the gall bladder. It then carries bile into the duodenum."
+      },
+      {
+        "id": "FN-MT2122-062",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What does the term hepatomegaly mean?",
+        "options": [
+          "Enlargement of the liver.",
+          "Inflammation of the liver.",
+          "Incision into the liver.",
+          "Tumor of the liver."
+        ],
+        "correct": 0,
+        "explain": "Hepatomegaly is built from Hepat/o, meaning liver, and -megaly, meaning enlargement, so it denotes enlargement of the liver. Inflammation of the liver is hepatitis, incision into the liver is hepaticotomy, and a liver tumor is hepatoma."
+      },
+      {
+        "id": "FN-MT2122-063",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What are the components of the term hepatomegaly?",
+        "options": [
+          "CF+S",
+          "P+R+S",
+          "CF+CF+S",
+          "R+S"
+        ],
+        "correct": 0,
+        "explain": "Hepatomegaly is built from Hepat/o, the combining form, and -megaly, the suffix, so its components are CF+S. The combining vowel is kept because the suffix begins with a consonant."
+      },
+      {
+        "id": "FN-MT2122-064",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "The liver is part of which body system?",
+        "options": [
+          "The gastrointestinal system",
+          "The urinary system",
+          "The respiratory system",
+          "The reproductive system"
+        ],
+        "correct": 0,
+        "explain": "The liver is an accessory organ of the gastrointestinal system, also called the digestive system. It produces bile that is secreted into the duodenum."
+      },
+      {
+        "id": "FN-MT2122-065",
+        "type": "mcq",
+        "cat": "MT_lec21-22",
+        "q": "What is the ring-like muscle that controls an opening or passage called?",
+        "options": [
+          "Sphincter",
+          "Villus",
+          "Chyme",
+          "Bolus"
+        ],
+        "correct": 0,
+        "explain": "A sphincter is a ring-like muscle that controls an opening or passage. Villi are finger-like projections of the small intestine, chyme is the semi-liquid food mass in the stomach, and a bolus is the food mass swallowed into the esophagus."
+      },
+      {
+        "id": "FN-MT2122-066",
+        "type": "label",
+        "cat": "MT_lec21-22",
+        "q": "Label each organ and structure of the digestive system.",
+        "image": "banks/medterm/study/lec09/digestive-tract-blank.png",
+        "alt": "Educational diagram of the abdominal organs with thirteen blank label boxes.",
+        "credit": "Mariana Ruiz, Jmarchn, via Wikimedia Commons",
+        "labels": [
+          {
+            "id": "digestive-tract-L1",
+            "answer": "Mouth",
+            "accept": [
+              "Oral Cavity"
+            ],
+            "x": 0.94,
+            "y": 11.05,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                46.0,
+                11.8,
+                45.9,
+                12.5,
+                45.5,
+                13.1,
+                45.0,
+                13.5,
+                44.3,
+                13.6,
+                43.7,
+                13.5,
+                43.1,
+                13.1,
+                42.8,
+                12.5,
+                42.6,
+                11.8,
+                42.8,
+                11.1,
+                43.1,
+                10.6,
+                43.7,
+                10.2,
+                44.3,
+                10.0,
+                45.0,
+                10.2,
+                45.5,
+                10.6,
+                45.9,
+                11.1
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L2",
+            "answer": "Liver",
+            "x": 0.94,
+            "y": 50.49,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                59.1,
+                48.8,
+                55.3,
+                47.7,
+                42.7,
+                47.4,
+                39.8,
+                48.6,
+                38.1,
+                50.3,
+                36.9,
+                53.1,
+                36.8,
+                63.4,
+                40.0,
+                57.5,
+                39.7,
+                56.2,
+                40.6,
+                55.2,
+                42.9,
+                54.9,
+                44.9,
+                53.2,
+                50.0,
+                51.1,
+                51.8,
+                54.5,
+                53.0,
+                53.3,
+                52.4,
+                50.0,
+                56.9,
+                48.6
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L3",
+            "answer": "Gallbladder",
+            "accept": [
+              "Gall Bladder"
+            ],
+            "x": 0.94,
+            "y": 58.38,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                51.2,
+                53.7,
+                50.5,
+                53.2,
+                50.7,
+                52.6,
+                49.8,
+                52.8,
+                49.8,
+                51.4,
+                49.7,
+                53.8,
+                47.9,
+                54.9,
+                45.4,
+                54.1,
+                45.0,
+                53.2,
+                44.3,
+                54.7,
+                41.1,
+                55.1,
+                39.8,
+                56.7,
+                41.1,
+                57.5,
+                43.1,
+                57.5,
+                46.6,
+                56.2,
+                47.8,
+                57.7,
+                47.9,
+                55.2,
+                50.5,
+                53.3
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L4",
+            "answer": "Duodenum",
+            "x": 0.94,
+            "y": 66.27,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                45.6,
+                62.1,
+                45.4,
+                63.1,
+                44.9,
+                63.9,
+                44.1,
+                64.4,
+                43.2,
+                64.6,
+                42.3,
+                64.4,
+                41.5,
+                63.9,
+                41.0,
+                63.1,
+                40.8,
+                62.1,
+                41.0,
+                61.2,
+                41.5,
+                60.4,
+                42.3,
+                59.8,
+                43.2,
+                59.6,
+                44.1,
+                59.8,
+                44.9,
+                60.4,
+                45.4,
+                61.2
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L5",
+            "answer": "Large Intestine",
+            "accept": [
+              "Colon"
+            ],
+            "x": 0.94,
+            "y": 77.12,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                42.0,
+                73.0,
+                41.6,
+                74.9,
+                40.6,
+                76.5,
+                39.0,
+                77.6,
+                37.2,
+                78.0,
+                35.3,
+                77.6,
+                33.8,
+                76.5,
+                32.7,
+                74.9,
+                32.4,
+                73.0,
+                32.7,
+                71.1,
+                33.8,
+                69.4,
+                35.3,
+                68.3,
+                37.2,
+                68.0,
+                39.0,
+                68.3,
+                40.6,
+                69.4,
+                41.6,
+                71.1
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L6",
+            "answer": "Appendix",
+            "accept": [
+              "Vermiform Appendix"
+            ],
+            "x": 0.94,
+            "y": 86.98,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                46.4,
+                87.8,
+                46.2,
+                88.9,
+                45.6,
+                89.8,
+                44.7,
+                90.4,
+                43.7,
+                90.6,
+                42.6,
+                90.4,
+                41.7,
+                89.8,
+                41.1,
+                88.9,
+                40.9,
+                87.8,
+                41.1,
+                86.7,
+                41.7,
+                85.7,
+                42.6,
+                85.1,
+                43.7,
+                84.9,
+                44.7,
+                85.1,
+                45.6,
+                85.7,
+                46.2,
+                86.7
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L7",
+            "answer": "Salivary Glands",
+            "accept": [
+              "Parotid Gland",
+              "Salivary Gland"
+            ],
+            "x": 81.66,
+            "y": 10.06,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                50.3,
+                12.3,
+                50.2,
+                13.0,
+                49.8,
+                13.6,
+                49.2,
+                14.0,
+                48.6,
+                14.1,
+                47.9,
+                14.0,
+                47.4,
+                13.6,
+                47.0,
+                13.0,
+                46.9,
+                12.3,
+                47.0,
+                11.6,
+                47.4,
+                11.1,
+                47.9,
+                10.7,
+                48.6,
+                10.5,
+                49.2,
+                10.7,
+                49.8,
+                11.1,
+                50.2,
+                11.6
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L8",
+            "answer": "Pharynx",
+            "accept": [
+              "Throat"
+            ],
+            "x": 81.66,
+            "y": 20.91,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                52.2,
+                17.8,
+                52.0,
+                18.6,
+                51.5,
+                19.3,
+                50.8,
+                19.8,
+                50.0,
+                20.0,
+                49.2,
+                19.8,
+                48.5,
+                19.3,
+                48.0,
+                18.6,
+                47.8,
+                17.8,
+                48.0,
+                16.9,
+                48.5,
+                16.2,
+                49.2,
+                15.7,
+                50.0,
+                15.5,
+                50.8,
+                15.7,
+                51.5,
+                16.2,
+                52.0,
+                16.9
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L9",
+            "answer": "Esophagus",
+            "accept": [
+              "Oesophagus",
+              "Gullet"
+            ],
+            "x": 81.66,
+            "y": 37.67,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                50.5,
+                18.1,
+                49.5,
+                19.7,
+                50.0,
+                26.0,
+                48.8,
+                26.7,
+                49.2,
+                32.3,
+                48.7,
+                40.5,
+                49.7,
+                47.5,
+                51.7,
+                47.6,
+                50.4,
+                32.9,
+                50.9,
+                25.2
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L10",
+            "answer": "Stomach",
+            "x": 81.66,
+            "y": 53.45,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                59.9,
+                53.2,
+                59.8,
+                54.2,
+                59.2,
+                55.0,
+                58.5,
+                55.6,
+                57.5,
+                55.7,
+                56.6,
+                55.6,
+                55.9,
+                55.0,
+                55.3,
+                54.2,
+                55.2,
+                53.2,
+                55.3,
+                52.3,
+                55.9,
+                51.5,
+                56.6,
+                50.9,
+                57.5,
+                50.8,
+                58.5,
+                50.9,
+                59.2,
+                51.5,
+                59.8,
+                52.3
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L11",
+            "answer": "Pancreas",
+            "x": 81.66,
+            "y": 63.81,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                58.8,
+                59.4,
+                58.6,
+                60.3,
+                58.1,
+                61.1,
+                57.3,
+                61.7,
+                56.4,
+                61.9,
+                55.5,
+                61.7,
+                54.7,
+                61.1,
+                54.2,
+                60.3,
+                54.0,
+                59.4,
+                54.2,
+                58.4,
+                54.7,
+                57.6,
+                55.5,
+                57.1,
+                56.4,
+                56.9,
+                57.3,
+                57.1,
+                58.1,
+                57.6,
+                58.6,
+                58.4
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L12",
+            "answer": "Small Intestine",
+            "accept": [
+              "Small Bowel"
+            ],
+            "x": 81.66,
+            "y": 80.08,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                59.7,
+                75.9,
+                59.3,
+                77.9,
+                58.3,
+                79.6,
+                56.6,
+                80.8,
+                54.7,
+                81.2,
+                52.8,
+                80.8,
+                51.2,
+                79.6,
+                50.1,
+                77.9,
+                49.7,
+                75.9,
+                50.1,
+                73.9,
+                51.2,
+                72.2,
+                52.8,
+                71.1,
+                54.7,
+                70.7,
+                56.6,
+                71.1,
+                58.3,
+                72.2,
+                59.3,
+                73.9
+              ]
+            ]
+          },
+          {
+            "id": "digestive-tract-L13",
+            "answer": "Rectum",
+            "x": 81.66,
+            "y": 90.93,
+            "w": 17.4,
+            "h": 3.55,
+            "region": [
+              [
+                52.5,
+                91.2,
+                52.3,
+                92.3,
+                51.7,
+                93.3,
+                50.8,
+                93.9,
+                49.7,
+                94.1,
+                48.7,
+                93.9,
+                47.8,
+                93.3,
+                47.2,
+                92.3,
+                47.0,
+                91.2,
+                47.2,
+                90.1,
+                47.8,
+                89.2,
+                48.7,
+                88.6,
+                49.7,
+                88.3,
+                50.8,
+                88.6,
+                51.7,
+                89.2,
+                52.3,
+                90.1
+              ]
+            ]
+          }
+        ],
+        "explain": "Food passes from the mouth through the pharynx, esophagus and stomach into the small intestine, then to the large intestine and rectum. The salivary glands, liver, gallbladder and pancreas add digestive juices, and the appendix hangs from the cecum."
+      },
+      {
+        "id": "FN-MT2122-067",
+        "type": "label",
+        "cat": "MT_lec21-22",
+        "q": "Label each blank box on the large intestine diagram.",
+        "image": "banks/medterm/study/lec21-22/large-intestine-blank.png",
+        "alt": "Diagram of the lower digestive tract with ten blank label boxes and several anatomical terms already printed.",
+        "credit": "Blausen.com staff (2014), \"Medical gallery of Blausen Medical 2014\", WikiJournal of Medicine, via Wikimedia Commons",
+        "labels": [
+          {
+            "id": "large-intestine-L1",
+            "answer": "Transverse Colon",
+            "x": 55.17,
+            "y": 10.21,
+            "w": 21.17,
+            "h": 2.6,
+            "region": [
+              [
+                70.1,
+                24.7,
+                69.8,
+                27.1,
+                68.7,
+                29.1,
+                67.1,
+                30.5,
+                65.1,
+                31.0,
+                63.2,
+                30.5,
+                61.6,
+                29.1,
+                60.5,
+                27.1,
+                60.1,
+                24.7,
+                60.5,
+                22.3,
+                61.6,
+                20.3,
+                63.2,
+                18.9,
+                65.1,
+                18.5,
+                67.1,
+                18.9,
+                68.7,
+                20.3,
+                69.8,
+                22.3
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L2",
+            "answer": "Ascending Colon",
+            "x": 26.75,
+            "y": 35.31,
+            "w": 12.0,
+            "h": 5.62,
+            "region": [
+              [
+                51.4,
+                39.4,
+                51.1,
+                41.3,
+                50.3,
+                42.9,
+                49.0,
+                44.0,
+                47.5,
+                44.4,
+                45.9,
+                44.0,
+                44.6,
+                42.9,
+                43.8,
+                41.3,
+                43.5,
+                39.4,
+                43.8,
+                37.5,
+                44.6,
+                35.9,
+                45.9,
+                34.8,
+                47.5,
+                34.4,
+                49.0,
+                34.8,
+                50.3,
+                35.9,
+                51.1,
+                37.5
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L3",
+            "answer": "Descending Colon",
+            "x": 86.5,
+            "y": 35.31,
+            "w": 13.17,
+            "h": 5.62,
+            "region": [
+              [
+                85.3,
+                20.2,
+                80.7,
+                25.7,
+                81.0,
+                48.2,
+                79.4,
+                49.6,
+                78.9,
+                55.5,
+                71.2,
+                63.1,
+                65.1,
+                65.2,
+                63.6,
+                67.9,
+                64.8,
+                70.5,
+                71.8,
+                68.0,
+                72.1,
+                65.9,
+                76.0,
+                65.6,
+                75.5,
+                63.0,
+                78.1,
+                62.1,
+                79.2,
+                58.4,
+                82.0,
+                56.7,
+                84.2,
+                50.8
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L4",
+            "answer": "Ileum",
+            "x": 27.33,
+            "y": 48.65,
+            "w": 6.33,
+            "h": 3.23,
+            "region": [
+              [
+                53.2,
+                52.3,
+                53.5,
+                53.1,
+                54.8,
+                51.9,
+                60.1,
+                54.3,
+                59.7,
+                53.6,
+                60.1,
+                52.2,
+                57.5,
+                50.4,
+                56.2,
+                50.2,
+                56.2,
+                50.8
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L5",
+            "answer": "Ileocecal Valve",
+            "accept": [
+              "Ileocaecal Valve"
+            ],
+            "x": 27.33,
+            "y": 58.02,
+            "w": 16.42,
+            "h": 3.12,
+            "region": [
+              [
+                48.7,
+                47.1,
+                48.5,
+                48.2,
+                46.6,
+                49.6,
+                45.9,
+                51.7,
+                47.4,
+                53.6,
+                49.2,
+                52.6,
+                50.5,
+                55.9,
+                51.5,
+                55.7,
+                52.0,
+                56.8,
+                52.7,
+                56.9,
+                52.7,
+                56.3,
+                51.5,
+                55.0,
+                52.8,
+                52.7,
+                53.3,
+                52.9,
+                52.8,
+                53.7,
+                53.9,
+                53.2,
+                55.5,
+                54.2,
+                55.4,
+                55.4,
+                53.2,
+                56.3,
+                54.7,
+                56.7,
+                55.0,
+                57.7,
+                53.0,
+                59.3,
+                53.5,
+                60.6,
+                55.2,
+                60.1,
+                55.9,
+                58.4,
+                55.7,
+                53.9,
+                56.3,
+                52.0,
+                53.9,
+                52.9,
+                52.9,
+                51.7,
+                52.9,
+                50.1,
+                51.8,
+                50.2,
+                50.8,
+                48.4
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L6",
+            "answer": "Cecum",
+            "accept": [
+              "Caecum"
+            ],
+            "x": 39.92,
+            "y": 66.35,
+            "w": 8.0,
+            "h": 3.12,
+            "region": [
+              [
+                52.6,
+                56.7,
+                52.5,
+                57.5,
+                52.2,
+                58.1,
+                51.6,
+                58.6,
+                51.0,
+                58.7,
+                50.4,
+                58.6,
+                49.9,
+                58.1,
+                49.6,
+                57.5,
+                49.5,
+                56.7,
+                49.6,
+                56.0,
+                49.9,
+                55.3,
+                50.4,
+                54.9,
+                51.0,
+                54.7,
+                51.6,
+                54.9,
+                52.2,
+                55.3,
+                52.5,
+                56.0
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L7",
+            "answer": "Appendix",
+            "accept": [
+              "Vermiform Appendix"
+            ],
+            "x": 48.58,
+            "y": 71.88,
+            "w": 10.67,
+            "h": 3.54,
+            "region": [
+              [
+                61.8,
+                56.3,
+                61.6,
+                57.4,
+                61.1,
+                58.3,
+                60.4,
+                58.9,
+                59.5,
+                59.1,
+                58.7,
+                58.9,
+                58.0,
+                58.3,
+                57.5,
+                57.4,
+                57.3,
+                56.3,
+                57.5,
+                55.2,
+                58.0,
+                54.3,
+                58.7,
+                53.7,
+                59.5,
+                53.5,
+                60.4,
+                53.7,
+                61.1,
+                54.3,
+                61.6,
+                55.2
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L8",
+            "answer": "Sigmoid Colon",
+            "x": 82.33,
+            "y": 71.35,
+            "w": 16.25,
+            "h": 2.6,
+            "region": [
+              [
+                83.4,
+                21.3,
+                82.6,
+                23.9,
+                81.1,
+                25.0,
+                81.5,
+                27.9,
+                80.7,
+                31.5,
+                81.2,
+                33.5,
+                80.2,
+                35.7,
+                81.0,
+                38.7,
+                80.2,
+                41.0,
+                81.2,
+                43.5,
+                80.1,
+                45.9,
+                81.1,
+                48.1,
+                79.8,
+                49.4,
+                80.2,
+                52.1,
+                78.8,
+                53.5,
+                78.9,
+                55.6,
+                77.0,
+                56.3,
+                75.8,
+                59.7,
+                74.1,
+                59.7,
+                72.1,
+                63.0,
+                69.2,
+                63.8,
+                69.1,
+                64.7,
+                70.1,
+                65.1,
+                68.1,
+                66.7,
+                65.9,
+                66.8,
+                65.5,
+                68.6,
+                66.4,
+                69.7,
+                70.9,
+                67.9,
+                72.0,
+                66.1,
+                72.7,
+                66.1,
+                72.9,
+                65.1,
+                73.7,
+                65.8,
+                75.1,
+                64.5,
+                75.8,
+                65.4,
+                75.2,
+                63.9,
+                78.3,
+                61.3,
+                79.4,
+                58.4,
+                80.4,
+                58.3,
+                83.2,
+                52.0,
+                84.2,
+                45.0,
+                83.8,
+                42.5,
+                84.3,
+                39.4,
+                83.7,
+                37.7,
+                84.7,
+                35.6,
+                83.9,
+                33.2,
+                85.2,
+                30.8,
+                84.2,
+                28.1,
+                85.1,
+                26.2,
+                84.7,
+                25.8,
+                85.1,
+                23.4,
+                83.7,
+                23.3
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L9",
+            "answer": "Rectum",
+            "x": 82.75,
+            "y": 79.38,
+            "w": 8.5,
+            "h": 3.12,
+            "region": [
+              [
+                63.0,
+                73.3,
+                62.6,
+                76.5,
+                63.5,
+                79.4,
+                63.0,
+                85.2,
+                64.1,
+                88.0,
+                65.1,
+                88.2,
+                67.1,
+                84.6,
+                67.1,
+                79.8,
+                68.0,
+                77.2,
+                67.2,
+                73.4
+              ]
+            ]
+          },
+          {
+            "id": "large-intestine-L10",
+            "answer": "Anus",
+            "x": 75.75,
+            "y": 86.56,
+            "w": 6.0,
+            "h": 3.12,
+            "region": [
+              [
+                63.2,
+                73.4,
+                62.8,
+                76.6,
+                63.8,
+                79.4,
+                63.1,
+                81.0,
+                63.1,
+                85.4,
+                64.3,
+                88.2,
+                65.1,
+                88.2,
+                66.8,
+                84.7,
+                66.9,
+                79.8,
+                68.0,
+                77.2,
+                66.9,
+                73.5
+              ]
+            ]
+          }
+        ],
+        "explain": "The ileum empties into the cecum through the ileocecal valve, and the appendix hangs from the cecum. The colon runs upward as the ascending colon, across as the transverse colon, down as the descending colon and through the S-shaped sigmoid colon to the rectum and anus."
+      },
+      {
+        "id": "FN-MT2122-068",
+        "type": "label",
+        "cat": "MT_lec21-22",
+        "q": "Label each organ and duct shown around the liver and pancreas.",
+        "image": "banks/medterm/study/lec21-22/bile-ducts-blank.png",
+        "alt": "Diagram of the upper digestive organs and their ducts with nine blank label boxes.",
+        "credit": "Pueblo.gsa.gov (original), Pixelsquid (SVG), via Wikimedia Commons",
+        "labels": [
+          {
+            "id": "bile-ducts-L1",
+            "answer": "Liver",
+            "x": 5.82,
+            "y": 7.37,
+            "w": 7.09,
+            "h": 3.81,
+            "region": [
+              [
+                39.2,
+                15.0,
+                31.3,
+                11.9,
+                28.2,
+                12.2,
+                22.5,
+                16.2,
+                18.7,
+                22.1,
+                16.7,
+                28.5,
+                15.3,
+                37.6,
+                15.7,
+                52.3,
+                16.7,
+                59.2,
+                17.5,
+                60.5,
+                18.8,
+                60.8,
+                20.1,
+                59.8,
+                25.4,
+                52.9,
+                24.7,
+                50.8,
+                25.0,
+                46.7,
+                27.2,
+                42.9,
+                35.2,
+                38.4,
+                37.4,
+                40.3,
+                40.9,
+                40.6,
+                35.6,
+                33.6,
+                32.9,
+                31.7,
+                28.8,
+                32.0,
+                24.3,
+                35.4,
+                23.9,
+                34.1,
+                28.2,
+                31.1,
+                27.8,
+                28.8,
+                29.3,
+                30.4,
+                34.0,
+                30.8,
+                33.7,
+                24.2,
+                34.6,
+                23.9,
+                34.8,
+                31.1,
+                41.5,
+                39.7,
+                42.2,
+                39.9,
+                43.7,
+                27.4,
+                41.9,
+                25.3,
+                40.4,
+                21.8
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L2",
+            "answer": "Gallbladder",
+            "accept": [
+              "Gall Bladder"
+            ],
+            "x": 3.09,
+            "y": 34.77,
+            "w": 16.73,
+            "h": 3.93,
+            "region": [
+              [
+                31.1,
+                41.5,
+                28.0,
+                43.3,
+                26.4,
+                45.4,
+                25.4,
+                49.3,
+                25.8,
+                52.2
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L3",
+            "answer": "Cystic Duct",
+            "x": 5.64,
+            "y": 64.74,
+            "w": 15.55,
+            "h": 4.91,
+            "region": [
+              [
+                29.0,
+                42.0,
+                32.0,
+                38.8,
+                35.5,
+                40.5,
+                37.5,
+                44.0,
+                40.5,
+                46.0,
+                41.5,
+                49.0,
+                38.5,
+                51.0,
+                34.0,
+                49.0,
+                30.5,
+                46.0
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L4",
+            "answer": "Common Bile Duct",
+            "accept": [
+              "Bile Duct"
+            ],
+            "x": 52.64,
+            "y": 38.7,
+            "w": 13.18,
+            "h": 8.85,
+            "region": [
+              [
+                43.0,
+                40.5,
+                41.1,
+                40.7,
+                42.0,
+                43.2,
+                41.9,
+                47.1,
+                37.9,
+                44.6,
+                37.2,
+                43.4,
+                37.0,
+                40.3,
+                36.5,
+                40.2,
+                36.8,
+                44.0,
+                33.4,
+                44.3,
+                31.4,
+                51.0,
+                28.2,
+                53.1,
+                25.5,
+                52.9,
+                27.6,
+                53.9,
+                30.4,
+                52.6,
+                32.2,
+                50.7,
+                33.9,
+                44.9,
+                36.6,
+                44.8,
+                38.1,
+                47.0,
+                40.8,
+                47.6,
+                41.9,
+                49.0,
+                42.5,
+                50.8,
+                42.4,
+                55.0,
+                43.3,
+                55.8
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L5",
+            "answer": "Pancreas",
+            "x": 75.0,
+            "y": 50.74,
+            "w": 13.0,
+            "h": 3.69,
+            "region": [
+              [
+                67.7,
+                56.5,
+                66.7,
+                55.0,
+                65.4,
+                55.0,
+                63.6,
+                59.3,
+                60.1,
+                64.3,
+                63.2,
+                62.0,
+                63.8,
+                62.7,
+                61.7,
+                64.8,
+                59.1,
+                65.9,
+                60.9,
+                67.0,
+                60.3,
+                67.9,
+                57.4,
+                66.9,
+                54.5,
+                69.4,
+                50.7,
+                71.1,
+                48.5,
+                70.2,
+                45.0,
+                71.7,
+                44.9,
+                73.7,
+                44.0,
+                71.8,
+                39.1,
+                69.1,
+                38.3,
+                74.4,
+                41.6,
+                79.3,
+                43.6,
+                80.4,
+                45.5,
+                80.1,
+                46.0,
+                77.0,
+                48.3,
+                74.0,
+                51.1,
+                73.8,
+                52.9,
+                72.0,
+                56.2,
+                70.8,
+                57.6,
+                69.5,
+                62.2,
+                68.3,
+                65.2,
+                65.7,
+                67.2,
+                61.7
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L6",
+            "answer": "Pancreatic Duct",
+            "x": 3.91,
+            "y": 83.91,
+            "w": 21.91,
+            "h": 4.05,
+            "region": [
+              [
+                43.5,
+                52.0,
+                49.0,
+                50.8,
+                57.0,
+                51.8,
+                65.0,
+                52.5,
+                69.0,
+                54.0,
+                68.5,
+                57.0,
+                64.0,
+                58.0,
+                57.0,
+                57.0,
+                49.0,
+                57.2,
+                44.0,
+                55.5
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L7",
+            "answer": "Esophagus",
+            "accept": [
+              "Oesophagus"
+            ],
+            "x": 54.64,
+            "y": 2.21,
+            "w": 17.64,
+            "h": 4.91,
+            "region": [
+              [
+                39.0,
+                0.0,
+                38.7,
+                10.3,
+                39.2,
+                14.9,
+                44.7,
+                16.1,
+                43.3,
+                5.9,
+                43.9,
+                0.0
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L8",
+            "answer": "Stomach",
+            "x": 68.82,
+            "y": 19.29,
+            "w": 14.55,
+            "h": 4.55,
+            "region": [
+              [
+                63.0,
+                22.1,
+                56.6,
+                31.7,
+                50.6,
+                37.0,
+                49.3,
+                51.5,
+                48.5,
+                54.0,
+                46.7,
+                56.1,
+                43.2,
+                56.7,
+                41.1,
+                61.5,
+                42.1,
+                63.6,
+                48.3,
+                58.8,
+                62.6,
+                56.2,
+                65.3,
+                54.9,
+                66.1,
+                53.5,
+                67.4,
+                46.9,
+                67.4,
+                40.3,
+                65.2,
+                28.0
+              ]
+            ]
+          },
+          {
+            "id": "bile-ducts-L9",
+            "answer": "Small Intestine",
+            "accept": [
+              "Duodenum"
+            ],
+            "x": 46.73,
+            "y": 91.4,
+            "w": 22.91,
+            "h": 4.67,
+            "region": [
+              [
+                30.6,
+                58.1,
+                29.0,
+                64.1,
+                29.8,
+                72.8,
+                33.5,
+                82.8,
+                38.1,
+                88.8,
+                41.2,
+                90.2,
+                45.3,
+                89.5,
+                48.6,
+                87.5,
+                55.1,
+                80.4,
+                58.6,
+                79.2,
+                61.4,
+                79.8,
+                68.0,
+                83.3,
+                75.5,
+                85.9,
+                77.6,
+                87.5,
+                79.9,
+                91.3,
+                79.9,
+                100.0,
+                85.3,
+                100.0,
+                85.4,
+                94.5,
+                84.5,
+                88.3,
+                83.3,
+                84.6,
+                80.6,
+                80.6,
+                75.5,
+                77.4,
+                67.6,
+                75.4,
+                60.1,
+                70.8,
+                57.0,
+                70.6,
+                54.5,
+                73.2,
+                50.8,
+                74.0,
+                48.7,
+                77.4,
+                45.6,
+                80.1,
+                45.6,
+                82.7,
+                44.4,
+                84.7,
+                42.8,
+                85.9,
+                40.9,
+                85.6,
+                38.5,
+                81.5,
+                38.2,
+                74.4,
+                37.2,
+                72.7,
+                36.9,
+                69.6,
+                34.8,
+                70.4,
+                34.1,
+                67.8,
+                34.8,
+                66.8,
+                36.1,
+                66.7,
+                36.7,
+                62.4,
+                37.9,
+                60.1,
+                40.8,
+                60.0,
+                42.3,
+                55.1,
+                39.5,
+                52.3,
+                36.3,
+                51.9,
+                33.8,
+                53.1
+              ]
+            ]
+          }
+        ],
+        "explain": "The liver makes bile, and the gallbladder stores it and sends it down the cystic duct. The cystic duct joins the hepatic duct to form the common bile duct, which empties into the small intestine, and the pancreas adds pancreatic juice through the pancreatic duct."
+      },
+      {
+        "id": "FN-MT2122-069",
+        "type": "label",
+        "cat": "MT_lec21-22",
+        "q": "Label each part of the digestive system shown in the diagram.",
+        "image": "banks/medterm/img/mt21-digestive-blank.png",
+        "alt": "Diagram of the digestive system from the mouth to the anus with twenty-seven blank label boxes on leader lines.",
+        "labels": [
+          {
+            "id": "dig-L1",
+            "answer": "Mouth",
+            "accept": [
+              "Oral Cavity"
+            ],
+            "x": 0.8,
+            "y": 17.8,
+            "w": 6.0,
+            "h": 1.3,
+            "anchor": {
+              "x": 41.5,
+              "y": 18.53,
+              "from": {
+                "x": 7.42,
+                "y": 18.5
+              }
+            },
+            "region": [
+              37.9,
+              19.2,
+              40.0,
+              18.3,
+              42.5,
+              17.9,
+              47.3,
+              18.4,
+              47.6,
+              19.6,
+              45.5,
+              19.6,
+              41.0,
+              19.8,
+              38.8,
+              20.5,
+              37.6,
+              20.2
+            ]
+          },
+          {
+            "id": "dig-L2",
+            "answer": "Tongue",
+            "x": 0.7,
+            "y": 20.3,
+            "w": 7.2,
+            "h": 1.7,
+            "anchor": {
+              "x": 38.33,
+              "y": 21.16,
+              "from": {
+                "x": 9.0,
+                "y": 21.2
+              }
+            },
+            "region": [
+              36.3,
+              21.2,
+              37.0,
+              20.2,
+              39.5,
+              19.5,
+              43.0,
+              19.3,
+              45.8,
+              19.8,
+              47.4,
+              20.8,
+              47.6,
+              22.0,
+              45.8,
+              23.0,
+              41.5,
+              23.4,
+              38.5,
+              23.0,
+              36.8,
+              22.2
+            ]
+          },
+          {
+            "id": "dig-L3",
+            "answer": "Salivary Glands",
+            "accept": [
+              "Salivary Gland"
+            ],
+            "x": 77.4,
+            "y": 16.3,
+            "w": 16.8,
+            "h": 1.7,
+            "region": [
+              50.9,
+              16.6,
+              49.4,
+              16.9,
+              47.8,
+              18.8,
+              47.8,
+              20.9,
+              47.3,
+              21.2,
+              47.8,
+              22.6,
+              50.2,
+              22.6,
+              52.0,
+              20.5,
+              51.7,
+              18.9,
+              52.2,
+              18.6
+            ]
+          },
+          {
+            "id": "dig-L4",
+            "answer": "Parotid Gland",
+            "accept": [
+              "Parotid"
+            ],
+            "x": 78.8,
+            "y": 18.4,
+            "w": 12.8,
+            "h": 1.7,
+            "anchor": {
+              "x": 50.67,
+              "y": 19.06,
+              "from": {
+                "x": 77.5,
+                "y": 19.06
+              }
+            },
+            "region": [
+              50.9,
+              16.6,
+              49.4,
+              16.9,
+              47.8,
+              18.8,
+              47.8,
+              20.9,
+              47.3,
+              21.2,
+              47.8,
+              22.6,
+              50.2,
+              22.6,
+              52.0,
+              20.5,
+              51.7,
+              18.9,
+              52.2,
+              18.6
+            ]
+          },
+          {
+            "id": "dig-L5",
+            "answer": "Sublingual Gland",
+            "accept": [
+              "Sublingual"
+            ],
+            "x": 78.8,
+            "y": 22.2,
+            "w": 16.2,
+            "h": 1.7,
+            "anchor": {
+              "x": 39.3,
+              "y": 23.25,
+              "from": {
+                "x": 77.5,
+                "y": 22.75
+              },
+              "via": [
+                {
+                  "x": 43.4,
+                  "y": 22.78
+                }
+              ]
+            },
+            "region": [
+              37.3,
+              22.6,
+              37.4,
+              23.1,
+              37.0,
+              23.6,
+              37.8,
+              24.4,
+              39.4,
+              24.7,
+              41.2,
+              24.6,
+              40.8,
+              24.0,
+              40.9,
+              23.5,
+              40.6,
+              23.4,
+              40.2,
+              22.7,
+              38.9,
+              23.2,
+              38.8,
+              22.8,
+              37.8,
+              23.0
+            ]
+          },
+          {
+            "id": "dig-L6",
+            "answer": "Submandibular Gland",
+            "accept": [
+              "Submandibular"
+            ],
+            "x": 78.8,
+            "y": 24.3,
+            "w": 20.6,
+            "h": 1.8,
+            "anchor": {
+              "x": 44.92,
+              "y": 25.05,
+              "from": {
+                "x": 77.5,
+                "y": 25.05
+              }
+            },
+            "region": [
+              46.4,
+              23.9,
+              45.9,
+              23.7,
+              45.4,
+              24.0,
+              41.2,
+              24.3,
+              41.2,
+              24.6,
+              42.3,
+              25.3,
+              44.7,
+              25.9,
+              45.8,
+              25.5,
+              45.9,
+              25.0,
+              46.5,
+              24.6
+            ]
+          },
+          {
+            "id": "dig-L7",
+            "answer": "Pharynx",
+            "x": 77.5,
+            "y": 32.3,
+            "w": 8.0,
+            "h": 1.7,
+            "anchor": {
+              "x": 49.8,
+              "y": 26.8,
+              "from": {
+                "x": 76.2,
+                "y": 32.6
+              },
+              "via": [
+                {
+                  "x": 64.08,
+                  "y": 32.6
+                }
+              ]
+            },
+            "region": [
+              47.5,
+              21.5,
+              49.8,
+              21.5,
+              52.6,
+              27.0,
+              51.2,
+              29.0,
+              48.2,
+              28.6,
+              47.2,
+              25.0
+            ]
+          },
+          {
+            "id": "dig-L8",
+            "answer": "Esophagus",
+            "accept": [
+              "Oesophagus"
+            ],
+            "x": 0.8,
+            "y": 42.1,
+            "w": 10.9,
+            "h": 1.7,
+            "anchor": {
+              "x": 49.33,
+              "y": 42.89,
+              "from": {
+                "x": 11.1,
+                "y": 42.89
+              }
+            },
+            "region": [
+              48.4,
+              28.5,
+              50.2,
+              28.5,
+              50.6,
+              49.5,
+              48.6,
+              49.8
+            ]
+          },
+          {
+            "id": "dig-L9",
+            "answer": "Liver",
+            "x": 0.8,
+            "y": 52.9,
+            "w": 4.6,
+            "h": 1.4,
+            "anchor": {
+              "x": 34.75,
+              "y": 53.76,
+              "from": {
+                "x": 6.2,
+                "y": 53.76
+              }
+            },
+            "region": [
+              61.3,
+              53.5,
+              56.5,
+              52.3,
+              44.1,
+              52.0,
+              40.2,
+              50.8,
+              36.9,
+              51.0,
+              33.3,
+              52.1,
+              31.2,
+              53.4,
+              31.5,
+              53.9,
+              29.8,
+              55.4,
+              29.2,
+              56.9,
+              28.7,
+              62.9,
+              29.0,
+              65.8,
+              29.9,
+              66.2,
+              29.0,
+              66.2,
+              28.9,
+              67.7,
+              30.2,
+              68.4,
+              30.1,
+              65.9,
+              34.8,
+              62.1,
+              36.2,
+              59.1,
+              43.2,
+              57.5,
+              52.8,
+              54.2,
+              56.3,
+              53.9,
+              56.6,
+              54.4,
+              51.8,
+              55.7,
+              49.9,
+              58.1,
+              46.2,
+              57.7,
+              45.4,
+              58.2,
+              45.3,
+              59.2,
+              46.4,
+              59.0,
+              45.8,
+              61.4,
+              47.2,
+              61.2,
+              48.5,
+              59.5,
+              50.7,
+              58.9,
+              54.5,
+              56.0,
+              58.5,
+              54.6,
+              61.1,
+              54.4
+            ]
+          },
+          {
+            "id": "dig-L10",
+            "answer": "Stomach",
+            "x": 77.4,
+            "y": 58.7,
+            "w": 8.6,
+            "h": 1.4,
+            "anchor": {
+              "x": 60.92,
+              "y": 59.48,
+              "from": {
+                "x": 76.17,
+                "y": 59.48
+              }
+            },
+            "region": [
+              43.6,
+              65.6,
+              44.2,
+              61.2,
+              46.8,
+              56.6,
+              51.2,
+              52.6,
+              57.5,
+              51.2,
+              62.4,
+              52.9,
+              63.8,
+              56.6,
+              62.4,
+              60.6,
+              59.8,
+              63.6,
+              54.8,
+              65.9,
+              49.4,
+              66.9,
+              45.4,
+              66.7
+            ]
+          },
+          {
+            "id": "dig-L11",
+            "answer": "Gallbladder",
+            "accept": [
+              "Gall Bladder"
+            ],
+            "x": 0.8,
+            "y": 59.7,
+            "w": 11.3,
+            "h": 1.3,
+            "anchor": {
+              "x": 37.83,
+              "y": 60.46,
+              "from": {
+                "x": 13.08,
+                "y": 60.46
+              }
+            },
+            "region": [
+              36.0,
+              59.7,
+              36.2,
+              60.8,
+              38.1,
+              61.8,
+              41.4,
+              62.2,
+              42.8,
+              62.0,
+              43.8,
+              62.1,
+              44.6,
+              61.9,
+              44.2,
+              61.9,
+              44.1,
+              61.6,
+              43.4,
+              61.6,
+              41.9,
+              61.1,
+              37.5,
+              59.2,
+              36.6,
+              59.2
+            ]
+          },
+          {
+            "id": "dig-L12",
+            "answer": "Spleen",
+            "x": 77.4,
+            "y": 61.7,
+            "w": 6.8,
+            "h": 1.7,
+            "anchor": {
+              "x": 63.0,
+              "y": 62.48,
+              "from": {
+                "x": 76.17,
+                "y": 62.48
+              }
+            },
+            "region": [
+              66.6,
+              62.4,
+              64.8,
+              62.4,
+              62.9,
+              60.4,
+              60.8,
+              63.3,
+              60.8,
+              64.4,
+              61.4,
+              65.2,
+              59.0,
+              65.6,
+              61.2,
+              65.3,
+              62.3,
+              66.0,
+              63.8,
+              66.4,
+              64.8,
+              64.7,
+              64.8,
+              62.5
+            ]
+          },
+          {
+            "id": "dig-L13",
+            "answer": "Pancreas",
+            "x": 77.5,
+            "y": 64.9,
+            "w": 9.1,
+            "h": 1.4,
+            "anchor": {
+              "x": 47.37,
+              "y": 67.0,
+              "from": {
+                "x": 76.5,
+                "y": 65.66
+              },
+              "via": [
+                {
+                  "x": 48.95,
+                  "y": 65.7
+                }
+              ]
+            },
+            "region": [
+              44.2,
+              67.1,
+              44.7,
+              67.9,
+              46.6,
+              68.0,
+              54.8,
+              67.0,
+              55.2,
+              66.6,
+              56.1,
+              66.6,
+              56.2,
+              66.2,
+              57.4,
+              65.9,
+              56.4,
+              65.9,
+              54.6,
+              66.6,
+              51.0,
+              66.8,
+              48.0,
+              66.5,
+              47.9,
+              66.2,
+              45.2,
+              65.4
+            ]
+          },
+          {
+            "id": "dig-L14",
+            "answer": "Small Intestine",
+            "accept": [
+              "Small Bowel"
+            ],
+            "x": 0.8,
+            "y": 63.2,
+            "w": 16.1,
+            "h": 1.4,
+            "region": [
+              63.9,
+              69.9,
+              60.9,
+              70.2,
+              63.5,
+              70.2,
+              63.4,
+              70.8,
+              46.9,
+              73.2,
+              36.4,
+              72.5,
+              36.2,
+              71.7,
+              34.1,
+              71.0,
+              32.6,
+              71.6,
+              32.5,
+              73.3,
+              33.2,
+              73.0,
+              34.1,
+              73.9,
+              32.9,
+              73.8,
+              34.3,
+              75.2,
+              33.5,
+              76.2,
+              35.5,
+              76.2,
+              33.5,
+              76.8,
+              35.2,
+              77.8,
+              37.5,
+              77.7,
+              36.7,
+              78.5,
+              48.4,
+              78.5,
+              47.9,
+              77.9,
+              48.9,
+              77.7,
+              48.2,
+              79.0,
+              36.0,
+              78.9,
+              36.3,
+              85.3,
+              34.5,
+              85.0,
+              37.4,
+              86.6,
+              37.7,
+              88.2,
+              36.7,
+              88.7,
+              38.8,
+              89.9,
+              37.8,
+              90.4,
+              35.4,
+              89.2,
+              33.7,
+              89.7,
+              34.6,
+              92.2,
+              39.4,
+              94.7,
+              42.7,
+              94.1,
+              44.3,
+              95.1,
+              45.4,
+              94.8,
+              44.4,
+              94.7,
+              44.9,
+              94.1,
+              52.8,
+              93.3,
+              51.2,
+              92.4,
+              52.3,
+              92.6,
+              52.7,
+              90.9,
+              55.8,
+              90.9,
+              57.2,
+              88.2,
+              53.9,
+              87.9,
+              56.8,
+              87.8,
+              56.8,
+              87.1,
+              56.1,
+              87.8,
+              56.0,
+              86.0,
+              57.1,
+              86.9,
+              58.6,
+              85.5,
+              59.4,
+              82.2,
+              61.9,
+              82.4,
+              63.7,
+              81.0,
+              63.4,
+              76.2,
+              64.8,
+              73.0
+            ]
+          },
+          {
+            "id": "dig-L15",
+            "answer": "Duodenum",
+            "x": 2.0,
+            "y": 65.3,
+            "w": 10.6,
+            "h": 1.4,
+            "anchor": {
+              "x": 42.5,
+              "y": 66.0,
+              "from": {
+                "x": 13.25,
+                "y": 66.0
+              }
+            },
+            "region": [
+              40.8,
+              64.0,
+              46.2,
+              64.0,
+              47.4,
+              66.6,
+              45.6,
+              69.8,
+              42.0,
+              70.3,
+              39.6,
+              68.4,
+              39.6,
+              65.8
+            ]
+          },
+          {
+            "id": "dig-L16",
+            "answer": "Jejunum",
+            "x": 1.9,
+            "y": 67.4,
+            "w": 8.2,
+            "h": 1.7,
+            "anchor": {
+              "x": 53.33,
+              "y": 78.77,
+              "from": {
+                "x": 11.1,
+                "y": 68.3
+              },
+              "via": [
+                {
+                  "x": 18.29,
+                  "y": 78.77
+                }
+              ]
+            },
+            "region": [
+              57.9,
+              71.4,
+              53.7,
+              72.1,
+              53.1,
+              72.5,
+              50.6,
+              72.5,
+              46.9,
+              73.2,
+              39.8,
+              72.9,
+              37.0,
+              72.2,
+              36.4,
+              72.5,
+              36.7,
+              72.0,
+              36.0,
+              71.6,
+              36.0,
+              76.2,
+              36.8,
+              76.2,
+              36.0,
+              76.6,
+              36.0,
+              77.9,
+              37.6,
+              77.7,
+              36.7,
+              78.5,
+              48.4,
+              78.5,
+              47.9,
+              78.5,
+              47.9,
+              77.9,
+              48.9,
+              77.7,
+              48.8,
+              78.9,
+              36.0,
+              78.9,
+              36.0,
+              79.9,
+              48.3,
+              79.9,
+              48.4,
+              79.6,
+              48.8,
+              79.9,
+              57.9,
+              79.9,
+              57.9,
+              76.6,
+              51.7,
+              76.5,
+              51.8,
+              76.2,
+              57.9,
+              76.2
+            ]
+          },
+          {
+            "id": "dig-L17",
+            "answer": "Ileum",
+            "x": 2.1,
+            "y": 69.6,
+            "w": 5.1,
+            "h": 1.3,
+            "anchor": {
+              "x": 38.95,
+              "y": 86.6,
+              "from": {
+                "x": 8.2,
+                "y": 70.8
+              },
+              "via": [
+                {
+                  "x": 18.66,
+                  "y": 86.6
+                }
+              ]
+            },
+            "region": [
+              35.6,
+              80.1,
+              36.3,
+              85.3,
+              35.2,
+              85.5,
+              34.5,
+              85.0,
+              37.4,
+              86.6,
+              37.7,
+              88.2,
+              36.7,
+              88.7,
+              38.8,
+              89.9,
+              37.8,
+              90.4,
+              35.3,
+              89.2,
+              33.7,
+              89.7,
+              33.5,
+              90.3,
+              34.6,
+              92.2,
+              37.4,
+              93.4,
+              37.0,
+              93.9,
+              39.4,
+              94.7,
+              42.7,
+              94.1,
+              44.3,
+              95.1,
+              45.4,
+              94.8,
+              44.4,
+              94.7,
+              44.9,
+              94.1,
+              52.8,
+              93.3,
+              53.2,
+              93.0,
+              51.2,
+              92.6,
+              51.6,
+              92.1,
+              52.3,
+              92.6,
+              52.6,
+              91.0,
+              55.0,
+              91.2,
+              56.7,
+              90.0,
+              57.2,
+              88.2,
+              53.9,
+              87.9,
+              56.8,
+              87.8,
+              56.8,
+              87.1,
+              56.8,
+              87.8,
+              56.1,
+              87.8,
+              56.0,
+              86.0,
+              57.1,
+              86.9,
+              58.6,
+              85.5,
+              59.9,
+              82.2,
+              59.9,
+              80.0
+            ]
+          },
+          {
+            "id": "dig-L18",
+            "answer": "Large Intestine",
+            "accept": [
+              "Large Bowel"
+            ],
+            "x": 77.5,
+            "y": 67.2,
+            "w": 16.3,
+            "h": 1.8,
+            "region": [
+              31.1,
+              66.6,
+              33.1,
+              67.3,
+              32.3,
+              68.3,
+              31.9,
+              67.0,
+              31.2,
+              67.7,
+              32.8,
+              69.3,
+              31.1,
+              69.3,
+              30.1,
+              67.5,
+              30.2,
+              73.7,
+              28.8,
+              83.3,
+              29.2,
+              86.0,
+              30.7,
+              88.5,
+              33.5,
+              89.4,
+              33.5,
+              90.1,
+              33.7,
+              89.4,
+              35.8,
+              89.2,
+              38.0,
+              90.8,
+              38.5,
+              90.1,
+              45.7,
+              88.7,
+              45.3,
+              88.2,
+              48.2,
+              88.2,
+              48.2,
+              88.7,
+              46.5,
+              88.7,
+              48.6,
+              88.9,
+              49.9,
+              89.9,
+              48.7,
+              90.7,
+              46.2,
+              90.3,
+              45.2,
+              91.2,
+              44.2,
+              91.1,
+              44.1,
+              90.1,
+              43.2,
+              91.7,
+              37.8,
+              93.0,
+              35.5,
+              92.5,
+              36.0,
+              93.2,
+              41.8,
+              92.2,
+              42.0,
+              93.2,
+              42.0,
+              92.1,
+              44.2,
+              91.2,
+              46.4,
+              92.6,
+              48.2,
+              92.6,
+              49.6,
+              91.2,
+              48.9,
+              91.9,
+              48.5,
+              91.2,
+              47.8,
+              92.6,
+              46.2,
+              92.5,
+              45.5,
+              91.3,
+              50.7,
+              90.1,
+              52.8,
+              91.8,
+              50.5,
+              94.0,
+              53.2,
+              94.1,
+              57.1,
+              93.2,
+              60.6,
+              91.1,
+              64.7,
+              85.8,
+              64.4,
+              82.9,
+              63.7,
+              84.8,
+              62.1,
+              84.5,
+              63.2,
+              82.2,
+              64.2,
+              82.6,
+              63.5,
+              80.5,
+              62.5,
+              82.3,
+              59.7,
+              82.2,
+              59.2,
+              80.1,
+              61.2,
+              77.4,
+              60.7,
+              77.0,
+              59.7,
+              79.1,
+              56.2,
+              80.6,
+              59.0,
+              79.9,
+              59.7,
+              82.6,
+              58.7,
+              85.5,
+              57.0,
+              86.6,
+              56.5,
+              84.0,
+              58.0,
+              82.0,
+              57.4,
+              81.4,
+              56.3,
+              84.1,
+              56.9,
+              87.8,
+              55.9,
+              88.2,
+              57.0,
+              88.2,
+              57.1,
+              89.3,
+              56.0,
+              90.7,
+              52.9,
+              91.0,
+              48.4,
+              88.7,
+              50.2,
+              82.9,
+              49.5,
+              82.9,
+              50.2,
+              84.5,
+              48.2,
+              88.2,
+              45.2,
+              88.2,
+              44.6,
+              86.3,
+              47.2,
+              86.5,
+              46.2,
+              81.6,
+              47.9,
+              80.6,
+              53.2,
+              81.4,
+              53.0,
+              84.5,
+              53.4,
+              81.4,
+              55.4,
+              80.7,
+              52.3,
+              79.9,
+              52.1,
+              75.9,
+              57.2,
+              71.5,
+              60.9,
+              71.8,
+              60.6,
+              71.0,
+              63.8,
+              70.8,
+              61.8,
+              70.0,
+              64.3,
+              70.4,
+              65.0,
+              68.4,
+              63.8,
+              69.0,
+              63.2,
+              67.1,
+              62.6,
+              67.2,
+              62.7,
+              66.6,
+              63.7,
+              67.0,
+              64.2,
+              66.4,
+              57.7,
+              65.8,
+              55.4,
+              67.0,
+              46.2,
+              68.2,
+              38.9,
+              67.3,
+              34.4,
+              65.8
+            ]
+          },
+          {
+            "id": "dig-L19",
+            "answer": "Transverse Colon",
+            "x": 78.5,
+            "y": 69.4,
+            "w": 16.6,
+            "h": 1.3,
+            "anchor": {
+              "x": 54.33,
+              "y": 70.08,
+              "from": {
+                "x": 77.5,
+                "y": 70.08
+              }
+            },
+            "region": [
+              32.0,
+              66.5,
+              33.1,
+              67.1,
+              32.0,
+              68.3,
+              32.8,
+              68.7,
+              32.8,
+              69.3,
+              32.0,
+              69.3,
+              32.0,
+              70.3,
+              33.1,
+              70.7,
+              32.0,
+              72.0,
+              32.0,
+              73.3,
+              32.3,
+              71.8,
+              33.8,
+              71.0,
+              36.6,
+              71.9,
+              36.2,
+              72.4,
+              34.8,
+              72.4,
+              35.5,
+              72.5,
+              35.1,
+              73.3,
+              38.1,
+              73.3,
+              37.0,
+              72.8,
+              36.8,
+              72.2,
+              44.9,
+              73.3,
+              47.5,
+              73.3,
+              47.6,
+              72.8,
+              48.2,
+              73.3,
+              50.4,
+              72.5,
+              52.2,
+              72.5,
+              52.2,
+              73.3,
+              53.7,
+              72.0,
+              56.2,
+              71.8,
+              56.6,
+              72.2,
+              55.6,
+              73.3,
+              57.2,
+              71.5,
+              59.7,
+              71.3,
+              60.9,
+              71.8,
+              60.6,
+              71.0,
+              63.8,
+              70.8,
+              61.9,
+              70.4,
+              61.9,
+              70.0,
+              63.7,
+              70.0,
+              63.9,
+              70.4,
+              63.9,
+              69.8,
+              62.7,
+              69.8,
+              63.9,
+              69.0,
+              63.3,
+              68.7,
+              63.2,
+              67.1,
+              62.6,
+              67.2,
+              62.7,
+              66.6,
+              63.6,
+              66.6,
+              63.7,
+              67.0,
+              63.9,
+              66.4,
+              60.6,
+              66.0,
+              61.2,
+              66.4,
+              57.4,
+              66.0,
+              55.4,
+              67.0,
+              46.2,
+              68.2,
+              38.9,
+              67.3,
+              37.2,
+              66.3,
+              34.6,
+              66.0
+            ]
+          },
+          {
+            "id": "dig-L20",
+            "answer": "Ascending Colon",
+            "x": 78.5,
+            "y": 75.5,
+            "w": 16.2,
+            "h": 1.7,
+            "anchor": {
+              "x": 31.83,
+              "y": 76.4,
+              "from": {
+                "x": 77.5,
+                "y": 76.4
+              }
+            },
+            "region": [
+              30.2,
+              71.0,
+              29.9,
+              77.8,
+              29.3,
+              78.9,
+              28.8,
+              83.2,
+              29.2,
+              86.0,
+              29.8,
+              86.1,
+              29.7,
+              85.6,
+              30.8,
+              84.6,
+              31.9,
+              84.4,
+              32.2,
+              84.7,
+              32.7,
+              84.4,
+              33.2,
+              85.2,
+              33.0,
+              86.1,
+              35.5,
+              86.1,
+              35.6,
+              85.8,
+              36.8,
+              86.1,
+              36.8,
+              85.8,
+              37.4,
+              85.6,
+              36.2,
+              85.6,
+              36.2,
+              84.9,
+              37.4,
+              84.1,
+              36.2,
+              84.6,
+              35.8,
+              83.7,
+              35.6,
+              79.9,
+              35.9,
+              78.9,
+              36.5,
+              79.1,
+              37.4,
+              83.5,
+              37.1,
+              80.3,
+              36.3,
+              78.9,
+              37.4,
+              77.8,
+              34.9,
+              77.9,
+              33.8,
+              77.3,
+              33.3,
+              76.4,
+              34.2,
+              75.4,
+              34.4,
+              73.8,
+              35.8,
+              73.1,
+              37.4,
+              73.1,
+              36.8,
+              72.5,
+              37.4,
+              72.2,
+              37.4,
+              71.3,
+              33.1,
+              71.0,
+              32.0,
+              72.0,
+              31.2,
+              72.0,
+              30.5,
+              71.4,
+              30.8,
+              71.0
+            ]
+          },
+          {
+            "id": "dig-L21",
+            "answer": "Descending Colon",
+            "x": 77.5,
+            "y": 84.5,
+            "w": 17.5,
+            "h": 1.7,
+            "anchor": {
+              "x": 63.5,
+              "y": 85.12,
+              "from": {
+                "x": 76.5,
+                "y": 85.12
+              }
+            },
+            "region": [
+              60.6,
+              77.0,
+              59.7,
+              79.1,
+              56.2,
+              80.6,
+              59.1,
+              80.0,
+              59.7,
+              82.6,
+              58.2,
+              85.9,
+              58.8,
+              85.6,
+              62.3,
+              85.9,
+              62.7,
+              85.4,
+              64.6,
+              85.9,
+              64.5,
+              83.7,
+              64.0,
+              84.1,
+              64.4,
+              82.9,
+              63.8,
+              83.3,
+              63.7,
+              84.8,
+              62.1,
+              84.5,
+              62.3,
+              83.5,
+              63.6,
+              82.6,
+              63.2,
+              82.2,
+              64.1,
+              82.1,
+              64.2,
+              82.6,
+              63.5,
+              80.5,
+              62.5,
+              82.3,
+              60.9,
+              82.6,
+              59.7,
+              82.2,
+              59.2,
+              80.1,
+              61.2,
+              77.4
+            ]
+          },
+          {
+            "id": "dig-L22",
+            "answer": "Cecum",
+            "accept": [
+              "Caecum"
+            ],
+            "x": 77.4,
+            "y": 87.3,
+            "w": 6.9,
+            "h": 1.3,
+            "anchor": {
+              "x": 34.5,
+              "y": 88.05,
+              "from": {
+                "x": 76.5,
+                "y": 88.05
+              }
+            },
+            "region": [
+              29.3,
+              85.2,
+              29.3,
+              86.4,
+              29.8,
+              86.5,
+              30.7,
+              88.5,
+              31.4,
+              89.2,
+              33.3,
+              89.3,
+              33.6,
+              89.8,
+              33.7,
+              89.4,
+              35.8,
+              89.2,
+              37.1,
+              89.8,
+              36.8,
+              88.8,
+              37.1,
+              88.3,
+              36.8,
+              85.8,
+              37.1,
+              85.6,
+              36.2,
+              85.6,
+              36.2,
+              85.2,
+              35.9,
+              85.6,
+              35.2,
+              85.6,
+              34.8,
+              85.2,
+              33.2,
+              85.2,
+              32.5,
+              86.6,
+              31.4,
+              86.5,
+              31.2,
+              86.9,
+              30.4,
+              86.9,
+              29.7,
+              85.9,
+              29.9,
+              85.2
+            ]
+          },
+          {
+            "id": "dig-L23",
+            "answer": "Sigmoid Colon",
+            "accept": [
+              "Sigmoid"
+            ],
+            "x": 77.4,
+            "y": 90.2,
+            "w": 13.8,
+            "h": 1.7,
+            "anchor": {
+              "x": 55.2,
+              "y": 91.2,
+              "from": {
+                "x": 76.6,
+                "y": 90.8
+              }
+            },
+            "region": [
+              45.0,
+              91.4,
+              46.4,
+              92.6,
+              48.2,
+              92.6,
+              49.6,
+              91.2,
+              48.9,
+              91.9,
+              48.5,
+              91.8,
+              48.5,
+              91.2,
+              48.5,
+              92.3,
+              47.8,
+              92.6,
+              46.2,
+              92.5,
+              45.5,
+              91.3,
+              46.8,
+              90.7,
+              50.2,
+              90.6,
+              50.2,
+              90.1,
+              51.0,
+              90.1,
+              52.6,
+              91.0,
+              52.8,
+              91.8,
+              51.7,
+              93.5,
+              50.5,
+              94.0,
+              54.4,
+              93.9,
+              55.2,
+              93.4,
+              57.1,
+              93.2,
+              60.6,
+              91.1,
+              60.3,
+              90.8,
+              61.9,
+              89.5,
+              61.9,
+              88.7,
+              61.0,
+              89.0,
+              60.9,
+              88.5,
+              60.3,
+              88.7,
+              59.8,
+              88.2,
+              61.9,
+              88.2,
+              61.9,
+              87.8,
+              56.9,
+              87.6,
+              55.9,
+              88.2,
+              57.0,
+              88.2,
+              57.0,
+              89.7,
+              56.0,
+              90.7,
+              54.7,
+              91.1,
+              52.9,
+              91.0,
+              50.2,
+              89.9,
+              48.4,
+              88.7,
+              48.7,
+              87.6,
+              48.2,
+              88.2,
+              45.2,
+              88.2,
+              45.0,
+              87.8,
+              45.0,
+              88.7,
+              45.7,
+              88.7,
+              45.2,
+              88.6,
+              45.3,
+              88.2,
+              48.2,
+              88.2,
+              48.2,
+              88.7,
+              46.5,
+              88.7,
+              48.6,
+              88.9,
+              49.9,
+              89.9,
+              49.6,
+              90.5,
+              48.7,
+              90.7,
+              46.2,
+              90.3,
+              46.3,
+              90.7
+            ]
+          },
+          {
+            "id": "dig-L24",
+            "answer": "Appendix",
+            "accept": [
+              "Vermiform Appendix"
+            ],
+            "x": 77.4,
+            "y": 92.7,
+            "w": 9.2,
+            "h": 1.7,
+            "anchor": {
+              "x": 37.4,
+              "y": 89.9,
+              "from": {
+                "x": 76.6,
+                "y": 93.5
+              },
+              "via": [
+                {
+                  "x": 41.0,
+                  "y": 93.5
+                }
+              ]
+            },
+            "region": [
+              34.6,
+              89.3,
+              36.4,
+              89.0,
+              38.0,
+              89.8,
+              38.2,
+              91.0,
+              36.8,
+              91.7,
+              35.0,
+              90.9
+            ]
+          },
+          {
+            "id": "dig-L25",
+            "answer": "Rectum",
+            "x": 77.5,
+            "y": 94.8,
+            "w": 7.5,
+            "h": 1.3,
+            "anchor": {
+              "x": 47.25,
+              "y": 95.36,
+              "from": {
+                "x": 76.5,
+                "y": 95.36
+              }
+            },
+            "region": [
+              44.6,
+              93.4,
+              49.8,
+              93.4,
+              49.4,
+              96.2,
+              45.0,
+              96.4
+            ]
+          },
+          {
+            "id": "dig-L26",
+            "answer": "Anal Canal",
+            "x": 77.4,
+            "y": 96.5,
+            "w": 10.2,
+            "h": 1.4,
+            "anchor": {
+              "x": 46.92,
+              "y": 97.27,
+              "from": {
+                "x": 76.5,
+                "y": 97.27
+              }
+            },
+            "region": [
+              44.8,
+              96.3,
+              49.2,
+              96.3,
+              48.8,
+              97.7,
+              45.6,
+              97.9
+            ]
+          },
+          {
+            "id": "dig-L27",
+            "answer": "Anus",
+            "x": 0.7,
+            "y": 97.5,
+            "w": 5.0,
+            "h": 1.3,
+            "anchor": {
+              "x": 46.67,
+              "y": 98.19,
+              "from": {
+                "x": 7.17,
+                "y": 98.19
+              }
+            },
+            "region": [
+              45.0,
+              97.8,
+              48.9,
+              97.8,
+              48.2,
+              99.2,
+              46.2,
+              99.4
+            ]
+          }
+        ],
+        "explain": "The tract runs from the mouth through the pharynx and esophagus to the stomach, then through the duodenum, jejunum and ileum to the cecum, the ascending, transverse, descending and sigmoid colon, the rectum and the anal canal, ending at the anus. The salivary glands open into the mouth while the liver, gallbladder and pancreas add bile and digestive enzymes. The spleen sits beside the stomach and the appendix hangs from the cecum.",
+        "credit": "OpenStax College, via Wikimedia Commons (CC BY 3.0)",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:2401_Components_of_the_Digestive_System.jpg"
+      },
+      {
+        "id": "FN-MT2122-070",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "q": "Follow food as it moves from the esophagus into the small intestine. Answer each step.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Food enters the stomach through which sphincter?",
+            "options": [
+              "Cardiac sphincter",
+              "Pyloric sphincter",
+              "Ileocecal valve",
+              "Anal sphincter"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "After the stomach, food passes through which sphincter into the small intestine?",
+            "options": [
+              "Pyloric sphincter",
+              "Cardiac sphincter",
+              "Ileocecal valve",
+              "Anal sphincter"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Which is the first part of the small intestine?",
+            "options": [
+              "Duodenum",
+              "Jejunum",
+              "Ileum",
+              "Cecum"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Which is the second part of the small intestine?",
+            "options": [
+              "Jejunum",
+              "Duodenum",
+              "Ileum",
+              "Cecum"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "5",
+            "prompt": "Which is the third part of the small intestine?",
+            "options": [
+              "Ileum",
+              "Duodenum",
+              "Jejunum",
+              "Cecum"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "6",
+            "prompt": "Through which valve does the ileum empty into the large intestine?",
+            "options": [
+              "Ileocecal valve",
+              "Pyloric sphincter",
+              "Cardiac sphincter",
+              "Anal sphincter"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "Food enters the stomach through the cardiac sphincter and leaves it through the pyloric sphincter into the duodenum. The small intestine runs duodenum, jejunum and ileum, and the ileum empties through the ileocecal valve into the cecum."
+      },
+      {
+        "id": "FN-MT2122-071",
+        "type": "stepped",
+        "cat": "MT_lec21-22",
+        "q": "Follow food from the cecum to the anus. Answer each step.",
+        "steps": [
+          {
+            "id": "1",
+            "prompt": "Which part of the colon runs upward from the cecum?",
+            "options": [
+              "Ascending colon",
+              "Transverse colon",
+              "Descending colon",
+              "Sigmoid colon"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "2",
+            "prompt": "Which part of the colon crosses the abdomen to the left side?",
+            "options": [
+              "Transverse colon",
+              "Ascending colon",
+              "Descending colon",
+              "Sigmoid colon"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "3",
+            "prompt": "Which part of the colon runs downward toward the pelvis?",
+            "options": [
+              "Descending colon",
+              "Ascending colon",
+              "Transverse colon",
+              "Sigmoid colon"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "4",
+            "prompt": "Which S-shaped part of the colon leads to the rectum?",
+            "options": [
+              "Sigmoid colon",
+              "Descending colon",
+              "Transverse colon",
+              "Ascending colon"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "5",
+            "prompt": "Which part of the large intestine stores feces before defecation?",
+            "options": [
+              "Rectum",
+              "Cecum",
+              "Sigmoid colon",
+              "Anus"
+            ],
+            "correct": 0
+          },
+          {
+            "id": "6",
+            "prompt": "Which opening of the rectum leads outside the body?",
+            "options": [
+              "Anus",
+              "Rectum",
+              "Cecum",
+              "Ileocecal valve"
+            ],
+            "correct": 0
+          }
+        ],
+        "explain": "After the cecum, the colon runs upward as the ascending colon, across as the transverse colon and down as the descending colon. The S-shaped sigmoid colon leads to the rectum, which stores feces until defecation through the anus."
+      }
+    ]
+  }
 }

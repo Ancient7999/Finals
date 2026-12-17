@@ -6,6 +6,15 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.87',
+      date: '17/12/2026',
+      changes: [
+        'Medical Terminology: added digestive system diagram questions and refinements.',
+        'Lectures 1-17: SAQs are now multiple choice, select-all or step-by-step.',
+        'Fixed monorchism answer to refer to one testis, not a single undescended testis.'
+      ]
+    },
+    {
       version: '0.86',
       date: '14/12/2026',
       changes: [
