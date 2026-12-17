@@ -303,7 +303,7 @@
               "title": "English for Medicine Unit 1: What is Medicine?",
               "bank": "banks/english/finals/efm-unit1-what-is-medicine.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "PT1 & ESE"
             },
             {

@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.92',
+      date: '18/12/2026',
+      changes: [
+        'English for Medicine Unit 1 section updates and Draft badge removed.'
+      ]
+    },
+    {
       version: '0.91',
       date: '17/12/2026',
       changes: [

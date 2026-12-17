@@ -12,7 +12,7 @@ GitHub Pages study app for **Finals** (Final Exam). Everything listed here sits 
 | Medical Physics | Chapters 1–8, Mixed cards for Chapters 1–3, 4–6 and 7–8, and Diagrams. Exam on 27 December: 90 minutes, Block 1 25 MCQs (22.5 marks, 37.5 min), Block 2 25 MCQs (22.5 marks, 37.5 min), Block 3 5 SAQs (5 marks, 15 min). |
 | Medical Terminology | Lectures 1-28, Mixed cards for all lectures, Cell Specifications and picture study. |
 | Anatomy | Bone identification, relative positions and Picture Study. |
-| English | English for Medicine Units 1, 3, 5 and 6 · Grammar Units 1-9 and 13 · Writing Skills. Grammar Unit 1, Grammar Unit 2 and Grammar Unit 9 are checked. The other eleven banks are drafts. |
+| English | English for Medicine Units 1, 3, 5 and 6 · Grammar Units 1-9 and 13 · Writing Skills. Grammar Unit 1, Grammar Unit 2, Grammar Unit 9 and English for Medicine Unit 1 are checked. The other ten banks are drafts. |
 | ITHS | Lectures 1-14. |
 | Medical Physics Practical | Device identification, Practicals 1–12, formulas and virtual devices. |
 | Medical Physics Practical (Computer-Based) | Practicals 1–12, questions and formulas. |

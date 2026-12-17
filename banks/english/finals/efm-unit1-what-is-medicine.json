@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "English for Medicine Unit 1: What is Medicine?",
- "formSize": 771,
+ "formSize": 712,
  "forms": [
   "A"
  ],
@@ -195,15 +195,15 @@
     "id": "FN-ENM1-018",
     "type": "mcq",
     "cat": "EFM Unit 1 – Definitions",
-    "q": "Not born is:",
+    "q": "Which word means not yet born?",
     "options": [
      "Unborn",
-     "Stillborn",
-     "Miscarried",
-     "Prenatal"
+     "Infant",
+     "Newborn",
+     "Toddler"
     ],
     "correct": 0,
-    "explain": "Unborn means not yet born. Stillborn means born dead, miscarried refers to pregnancy loss, and prenatal means before birth."
+    "explain": "Unborn means not yet born. An infant, a newborn and a toddler have all already been born."
    },
    {
     "id": "FN-ENM1-019",
@@ -374,46 +374,18 @@
     "explain": "Palatable means pleasant or acceptable to taste. Tasty and delicious are similar, and gustatory relates to the sense of taste."
    },
    {
-    "id": "FN-ENM1-032",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Causing harm is:",
-    "options": [
-     "Harmful",
-     "Detrimental",
-     "Damaging",
-     "Injurious"
-    ],
-    "correct": 0,
-    "explain": "Harmful means causing harm. Detrimental, damaging, and injurious are synonyms but harmful is the direct term."
-   },
-   {
-    "id": "FN-ENM1-033",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Recognize, find is:",
-    "options": [
-     "Recognize",
-     "Identify",
-     "Detect",
-     "Find"
-    ],
-    "correct": 0,
-    "explain": "Recognize means to know or identify from previous experience. Identify is to establish who or what, detect is to discover, and find is to locate."
-   },
-   {
     "id": "FN-ENM1-034",
     "type": "mcq",
     "cat": "EFM Unit 1 – Definitions",
     "q": "Adjust, change is:",
     "options": [
      "Modify",
-     "Adjust",
-     "Change",
+     "Revise",
+     "Adapt",
      "Alter"
     ],
     "correct": 0,
-    "explain": "Modify means to adjust or change. Adjust is a close synonym, change is general, and alter is to make different."
+    "explain": "Modify means to adjust or change something. Revise means to look over and correct, adapt means to fit to new conditions, and alter means to make different."
    },
    {
     "id": "FN-ENM1-035",
@@ -492,12 +464,12 @@
     "q": "Related to chemistry is:",
     "options": [
      "Chemical",
-     "Medical",
-     "Physical",
-     "Biological"
+     "Clinical",
+     "Surgical",
+     "Tropical"
     ],
     "correct": 0,
-    "explain": "Chemical relates to chemistry. Medical relates to medicine, physical relates to body or physics, and biological relates to living things."
+    "explain": "Chemical relates to chemistry. Clinical relates to the bedside, surgical relates to operations, and tropical relates to hot climates."
    },
    {
     "id": "FN-ENM1-041",
@@ -582,20 +554,6 @@
     ],
     "correct": 0,
     "explain": "Weakness is the opposite of strength. Debility, frailty, and asthenia are related medical terms for weakness."
-   },
-   {
-    "id": "FN-ENM1-047",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Opposite of being long enough, e.g. shortness of breath is:",
-    "options": [
-     "Shortness",
-     "Brevity",
-     "Insufficiency",
-     "Deficiency"
-    ],
-    "correct": 0,
-    "explain": "Shortness is the opposite of being long enough, as in shortness of breath. Brevity is shortness in speech or writing, insufficiency is not enough, and deficiency is a lack."
    },
    {
     "id": "FN-ENM1-048",
@@ -811,15 +769,15 @@
     "id": "FN-ENM1-070",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "What is the noun form of the verb 'carry' in the medical sentence 'Ten per cent of the population are thought to be carriers'?",
+    "q": "What is the noun for a person who carries a disease without showing symptoms?",
     "options": [
-     "carrier",
-     "carriage",
-     "carrying",
-     "carries"
+     "Carrier",
+     "Carriage",
+     "Carrying",
+     "Carries"
     ],
     "correct": 0,
-    "explain": "In a medical context, a 'carrier' is a person who carries a disease. 'Carriage' means transporting something."
+    "explain": "A carrier is a person who carries a disease, often without symptoms. Carriage means transporting something, carrying is the verb form, and carries is the verb itself."
    },
    {
     "id": "FN-ENM1-071",
@@ -1116,20 +1074,6 @@
     "explain": "The correct partnership is 'resist some infections'."
    },
    {
-    "id": "FN-ENM1-093",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which noun correctly partners with the verb 'prescribe'?",
-    "options": [
-     "antibiotics",
-     "a baby",
-     "the pain",
-     "an improvement"
-    ],
-    "correct": 0,
-    "explain": "The correct partnership is 'prescribe antibiotics'."
-   },
-   {
     "id": "FN-ENM1-094",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Nouns",
@@ -1212,20 +1156,6 @@
     ],
     "correct": 0,
     "explain": "The partnership is 'arrange an appointment'."
-   },
-   {
-    "id": "FN-ENM1-101",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Complete: 'She had an injection to ______ the pain in her leg.'",
-    "options": [
-     "ease",
-     "resist",
-     "detect",
-     "discontinue"
-    ],
-    "correct": 0,
-    "explain": "The partnership is 'ease the pain'."
    },
    {
     "id": "FN-ENM1-102",
@@ -1508,20 +1438,6 @@
     "explain": "The correct phrase is 'broke out in a rash'."
    },
    {
-    "id": "FN-ENM1-124",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which noun means 'a doctor's identification of a disease' rather than 'a prediction of the likely outcome'?",
-    "options": [
-     "diagnosis",
-     "prognosis",
-     "prescription",
-     "examination"
-    ],
-    "correct": 0,
-    "explain": "Diagnosis identifies the disease; prognosis predicts the outcome."
-   },
-   {
     "id": "FN-ENM1-125",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Nouns",
@@ -1595,15 +1511,15 @@
     "id": "FN-ENM1-143",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which partnership is not correct according to the study material?",
+    "q": "Which of these is not a correct collocation?",
     "options": [
-     "administer a sample",
-     "analyse a sample",
-     "arrange an appointment",
-     "prescribe antibiotics"
+     "Administer a sample",
+     "Analyse a sample",
+     "Arrange an appointment",
+     "Prescribe antibiotics"
     ],
     "correct": 0,
-    "explain": "The correct partnership is 'administer a drug', not 'administer a sample'."
+    "explain": "The collocation is 'administer a drug', not 'administer a sample'. Analyse a sample, arrange an appointment and prescribe antibiotics are all correct collocations."
    },
    {
     "id": "FN-ENM1-144",
@@ -1674,20 +1590,6 @@
     ],
     "correct": 0,
     "explain": "A biopsy is of tissue; an analysis is of X-ray photographs."
-   },
-   {
-    "id": "FN-ENM1-150",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Choose the correct pair: 'an ______ of heroin' and 'an ______ of blood sugar.'",
-    "options": [
-     "overdose; excess",
-     "excess; overdose",
-     "allergy; intake",
-     "course; rash"
-    ],
-    "correct": 0,
-    "explain": "An overdose of heroin; an excess of blood sugar."
    },
    {
     "id": "FN-ENM1-151",
@@ -2183,15 +2085,15 @@
     "id": "FN-ENM1-207",
     "type": "mcq",
     "cat": "EFM Unit 1 – Common Medical Words",
-    "q": "There is no ___ for this disease.",
+    "q": "This disease cannot be ______; it is untreatable.",
     "options": [
-     "cure",
-     "treatment",
-     "recovery",
-     "diagnosis"
+     "cured",
+     "treated",
+     "healed",
+     "eased"
     ],
     "correct": 0,
-    "explain": "cure (v) - cure (n)."
+    "explain": "The material gives 'This disease cannot be cured; it is untreatable.' Cure removes the disease. Treat, heal and ease only manage it."
    },
    {
     "id": "FN-ENM1-208",
@@ -2233,7 +2135,7 @@
      "examine"
     ],
     "correct": 0,
-    "explain": "recover (v) - recovery (n)."
+    "explain": "Recover is intransitive: the person regains health, so 'The patient will recover fully'. Cure and treat are transitive and take the disease or the patient as an object, and examine means to look at, not to get better."
    },
    {
     "id": "FN-ENM1-211",
@@ -2530,20 +2432,6 @@
     "explain": "The noun is diagnosis, not diagnose."
    },
    {
-    "id": "FN-ENM1-235",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Common Medical Words",
-    "q": "The patient was ___ to another hospital, not ___ through the air.",
-    "options": [
-     "transferred / transmitted",
-     "transmitted / transferred",
-     "transplanted / transferred",
-     "referred / transplanted"
-    ],
-    "correct": 0,
-    "explain": "Transfer a patient; transmit a disease through the air."
-   },
-   {
     "id": "FN-ENM1-236",
     "type": "mcq",
     "cat": "EFM Unit 1 – Common Medical Words",
@@ -2598,20 +2486,6 @@
     ],
     "correct": 0,
     "explain": "Recovery from an illness can be quick; further treatment may not be needed."
-   },
-   {
-    "id": "FN-ENM1-240",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Common Medical Words",
-    "q": "In the sentence 'This disease cannot be cured; it is untreatable,' what does 'untreatable' mean?",
-    "options": [
-     "cannot be treated",
-     "cannot be cured",
-     "cannot be transmitted",
-     "cannot be diagnosed"
-    ],
-    "correct": 0,
-    "explain": "The sentence contrasts cured with untreatable; untreatable means cannot be treated."
    },
    {
     "id": "FN-ENM1-241",
@@ -2712,20 +2586,6 @@
     "explain": "Prescribe collocates with medicine, tablets, exercise, drugs, medication, treatment. 'An ultrasound scan' collocates with 'Perform' and 'Interpret', not 'Prescribe'."
    },
    {
-    "id": "FN-ENM1-251",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Verbs",
-    "q": "Which word is the central concept that connects all the other terms?",
-    "options": [
-     "Surgeon",
-     "Operation",
-     "Surgery",
-     "Hospital"
-    ],
-    "correct": 2,
-    "explain": "The central word is 'surgery', and all the other terms branch out from it."
-   },
-   {
     "id": "FN-ENM1-252",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Verbs",
@@ -2810,20 +2670,6 @@
     "explain": "'Scrub up' is the action of cleaning the hands and arms thoroughly before surgery."
    },
    {
-    "id": "FN-ENM1-258",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Verbs",
-    "q": "Which of the following is not found in the 'Surgery' mind map?",
-    "options": [
-     "Scalpel",
-     "Ambulance",
-     "Patient",
-     "Surgical gloves"
-    ],
-    "correct": 2,
-    "explain": "While 'patient' is a key concept in medicine, it does not appear in the provided Surgery mind map. The mind map includes scalpel, ambulance, and surgical gloves."
-   },
-   {
     "id": "FN-ENM1-259",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Verbs",
@@ -2850,62 +2696,6 @@
     ],
     "correct": 1,
     "explain": "Heart surgery is the specific term defined as a surgical operation to remedy a condition of the heart. A 'heart surgeon' is the doctor who performs it."
-   },
-   {
-    "id": "FN-ENM1-263",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Verbs",
-    "q": "Which of the following pairs reflects a correct connection in the mind map?",
-    "options": [
-     "Surgeon -> Scalpel",
-     "Surgeon -> Incision",
-     "Surgeon -> Surgical gloves",
-     "Surgeon -> Anesthetist"
-    ],
-    "correct": 3,
-    "explain": "The mind map explicitly connects 'Surgeon' to 'Anesthetist' (both are key personnel in the surgery node). While a surgeon uses a scalpel, the mind map connects 'Scalpel' to 'Surgical instruments', not directly to 'Surgeon'."
-   },
-   {
-    "id": "FN-ENM1-264",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Verbs",
-    "q": "Which of the following connects to 'Operating theatre' in the mind map?",
-    "options": [
-     "Operating table",
-     "Surgical gloves",
-     "Scalpel",
-     "Incision"
-    ],
-    "correct": 0,
-    "explain": "The mind map shows 'Operating theatre' directly linked to 'Operating table'. Surgical gloves, scalpel, and incision are linked to other nodes (Surgical instruments, and Theatre nurse/Surgeon respectively)."
-   },
-   {
-    "id": "FN-ENM1-265",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Verbs",
-    "q": "In the mind map, 'Incision' is directly connected to which node?",
-    "options": [
-     "Scalpel",
-     "Theatre nurse",
-     "Surgeon",
-     "Surgery"
-    ],
-    "correct": 1,
-    "explain": "Looking at the mind map, 'Incision' is on a branch connected to 'Theatre nurse'. 'Scalpel' is connected to 'Surgical instruments'."
-   },
-   {
-    "id": "FN-ENM1-266",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Verbs",
-    "q": "What is the primary purpose of a mind map?",
-    "options": [
-     "To test medical knowledge",
-     "To organize vocabulary and show connections between words",
-     "To list definitions alphabetically",
-     "To practice grammar rules"
-    ],
-    "correct": 1,
-    "explain": "A mind map organises vocabulary to show the connections between words."
    },
    {
     "id": "FN-ENM1-267",
@@ -2950,29 +2740,15 @@
     "explain": "This is the correct correlation of roles. The surgeon cuts, the anesthetist numbs. The others are mix-ups of the defined roles in the mind map."
    },
    {
-    "id": "FN-ENM1-270",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Which term is described as a chair with wheels in which someone can sit and move around?",
-    "options": [
-     "stretcher",
-     "wheelchair",
-     "sling",
-     "splint"
-    ],
-    "correct": 1,
-    "explain": "A wheelchair is a wheeled chair used for mobility."
-   },
-   {
     "id": "FN-ENM1-272",
     "type": "mcq",
     "cat": "EFM Unit 1 – Definitions",
     "q": "Which term is described as an instrument used to explore inside a cavity or wound?",
     "options": [
-     "probe",
-     "drain",
-     "catheter",
-     "syringe"
+     "Probe",
+     "Drain",
+     "Catheter",
+     "Syringe"
     ],
     "correct": 0,
     "explain": "A probe is an instrument used to explore inside a cavity or wound."
@@ -2983,10 +2759,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Which term is described as a surgical instrument with handles like a pair of scissors, made in different sizes and with differently shaped ends, used for holding and pulling?",
     "options": [
-     "forceps",
-     "hook",
-     "scalpel",
-     "curette"
+     "Forceps",
+     "Hook",
+     "Scalpel",
+     "Curette"
     ],
     "correct": 0,
     "explain": "Forceps are surgical instruments with scissor-like handles used for holding and pulling."
@@ -3039,10 +2815,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Which term is described as a tube passed into the body along one of the passages in the body?",
     "options": [
-     "drain",
-     "pipette",
-     "catheter",
-     "syringe"
+     "Drain",
+     "Pipette",
+     "Catheter",
+     "Syringe"
     ],
     "correct": 2,
     "explain": "A catheter is a tube passed into the body along a passage."
@@ -3081,10 +2857,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Which term is described as a stiff support attached to a limb to prevent a broken bone from moving?",
     "options": [
-     "sling",
-     "tourniquet",
-     "splint",
-     "bandage"
+     "Sling",
+     "Tourniquet",
+     "Splint",
+     "Bandage"
     ],
     "correct": 2,
     "explain": "A splint is a stiff support attached to a limb to prevent a broken bone from moving."
@@ -3109,10 +2885,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Which instrument is used to constrict an artery and stop bleeding from a wound?",
     "options": [
-     "bandage",
-     "sling",
-     "tourniquet",
-     "splint"
+     "Bandage",
+     "Sling",
+     "Tourniquet",
+     "Splint"
     ],
     "correct": 2,
     "explain": "A tourniquet is used to constrict an artery and stop bleeding."
@@ -3165,10 +2941,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Following the -ology pattern, oncology is the study of what?",
     "options": [
-     "cancer",
-     "tissue",
-     "drugs",
-     "heart"
+     "Cancer",
+     "Tissue",
+     "Drugs",
+     "Heart"
     ],
     "correct": 0,
     "explain": "Oncology is the study of cancer."
@@ -3221,10 +2997,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Pathology studies what?",
     "options": [
-     "The structure of the body",
-     "The normal functioning of a healthy body",
+     "Structure and the overall shape of the whole healthy body",
+     "Normal functioning of a healthy, living human body at rest",
      "The abnormal functioning of a diseased or unhealthy body",
-     "The chemistry of living organisms"
+     "Chemistry of all the living organisms and of every one of their cells"
     ],
     "correct": 2,
     "explain": "Pathology studies the abnormal functioning of a diseased or unhealthy body."
@@ -3236,9 +3012,9 @@
     "q": "Pathology also studies disease in terms of what?",
     "options": [
      "Causes, effects, and treatment",
-     "Structure only",
-     "Normal function only",
-     "Drug interactions only"
+     "The structure of the organs",
+     "The normal function of the body",
+     "The interactions between drugs"
     ],
     "correct": 0,
     "explain": "Pathology studies disease, its causes, effects, and treatment."
@@ -3292,9 +3068,9 @@
     "q": "In medical English, what does scan mean?",
     "options": [
      "Providing a visual display of the internal organs and body structures",
-     "Looking quickly for specific information",
-     "Studying the causes of disease",
-     "Administering anesthesia"
+     "Looking quickly through a text for one specific piece of information",
+     "Studying the causes of a disease and how it spreads",
+     "Administering anesthesia before an operation begins"
     ],
     "correct": 0,
     "explain": "In medical English, scan means providing a visual display of internal organs and body structures."
@@ -3418,9 +3194,9 @@
     "q": "Who are physicians?",
     "options": [
      "Doctors trained and licensed to diagnose, treat, and prevent illnesses",
-     "Doctors who perform operations",
-     "Doctors who administer anesthesia",
-     "Doctors who interpret X-rays"
+     "Doctors who perform operations on patients in the operating theatre",
+     "Doctors who administer the anesthesia and then monitor the patient",
+     "Doctors who interpret the X-rays and report on what they show"
     ],
     "correct": 0,
     "explain": "Physicians are doctors trained and licensed to diagnose, treat, and prevent illnesses."
@@ -3446,9 +3222,9 @@
     "q": "What do anesthetists do?",
     "options": [
      "Administer general anesthesia to keep patients unconscious during major surgeries",
-     "Treat heart diseases",
-     "Help mothers give birth",
-     "Treat skin problems"
+     "Perform operations on the heart and blood vessels to repair valves and arteries",
+     "Help mothers give birth and monitor the mother and baby through pregnancy",
+     "Treat conditions of the skin, the hair and the nails in clinic and on the ward"
     ],
     "correct": 0,
     "explain": "Anesthetists administer general anesthesia to keep patients unconscious during major surgeries."
@@ -3460,9 +3236,9 @@
     "q": "What do obstetricians do?",
     "options": [
      "Help mothers give birth safely and monitor the mother and unborn child through pregnancy",
-     "Treat heart diseases",
-     "Interpret X-rays",
-     "Treat mental problems"
+     "Treat diseases of the heart and of the blood vessels from the clinic through to surgery",
+     "Interpret the X-ray images of the bones and the organs and report what those images show",
+     "Treat mental, emotional and behavioural problems through talking therapy and medication"
     ],
     "correct": 0,
     "explain": "Obstetricians help mothers give birth safely and monitor the mother and unborn child through pregnancy until birth."
@@ -3608,20 +3384,6 @@
     "explain": "The order is Cells -> Tissues -> Organs."
    },
    {
-    "id": "FN-ENM1-332",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "What comes immediately after organs in the hierarchy?",
-    "options": [
-     "Systems",
-     "Tissues",
-     "Cells",
-     "Human body"
-    ],
-    "correct": 0,
-    "explain": "The order is Organs -> Systems."
-   },
-   {
     "id": "FN-ENM1-333",
     "type": "mcq",
     "cat": "EFM Unit 1 – Definitions",
@@ -3648,20 +3410,6 @@
     ],
     "correct": 0,
     "explain": "Cells are smaller than tissues."
-   },
-   {
-    "id": "FN-ENM1-335",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Which level comes immediately before systems?",
-    "options": [
-     "Organs",
-     "Tissues",
-     "Cells",
-     "Human body"
-    ],
-    "correct": 0,
-    "explain": "Organs come before systems."
    },
    {
     "id": "FN-ENM1-336",
@@ -3734,20 +3482,6 @@
     "explain": "Dermatologists are doctors who treat skin problems."
    },
    {
-    "id": "FN-ENM1-341",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Diagnosing means what?",
-    "options": [
-     "Identifying disease from its symptoms and signs",
-     "Providing medical care",
-     "Preventing disease",
-     "Curing disease"
-    ],
-    "correct": 0,
-    "explain": "Diagnosing means identifying disease from its symptoms and signs."
-   },
-   {
     "id": "FN-ENM1-342",
     "type": "mcq",
     "cat": "EFM Unit 1 – Definitions",
@@ -3774,34 +3508,6 @@
     ],
     "correct": 0,
     "explain": "Treating means providing medical care."
-   },
-   {
-    "id": "FN-ENM1-344",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Prevent means what?",
-    "options": [
-     "Stop something from happening",
-     "Identify disease from symptoms",
-     "Provide medical care",
-     "Treat skin problems"
-    ],
-    "correct": 0,
-    "explain": "Prevent means to stop something from happening."
-   },
-   {
-    "id": "FN-ENM1-345",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Which is not a medical doctor?",
-    "options": [
-     "Vaccines",
-     "Dermatologists",
-     "Psychiatrists",
-     "Radiologists"
-    ],
-    "correct": 0,
-    "explain": "Vaccines are used to prevent disease; they are not doctors."
    },
    {
     "id": "FN-ENM1-346",
@@ -3838,9 +3544,9 @@
     "q": "Medicine is mainly concerned with what?",
     "options": [
      "Diagnosing, treating and preventing disease",
-     "Performing surgery only",
-     "Interpreting X-rays only",
-     "Studying tissue only"
+     "Performing surgery on the organs of the body",
+     "Interpreting X-rays of the chest and the bones",
+     "Studying tissue under the microscope"
     ],
     "correct": 0,
     "explain": "Medicine heals patients by diagnosing and treating ailments, preventing disease and disability, and providing public health services."
@@ -3866,9 +3572,9 @@
     "q": "Alzheimer's is described as what?",
     "options": [
      "A neurodegenerative disease characterized by a decline in memory",
-     "An antimicrobial substance applied to skin",
-     "An antibiotic that fights bacterial infection",
-     "A surgical blade"
+     "An antimicrobial substance that is applied to the skin to clean it",
+     "An antibiotic that fights off a bacterial infection in the body",
+     "A surgical blade that is used to make an incision in theatre"
     ],
     "correct": 0,
     "explain": "Alzheimer's is a neurodegenerative disease characterized by a decline in memory."
@@ -3880,9 +3586,9 @@
     "q": "Laser surgery is described as what?",
     "options": [
      "Using an intense beam of light to make precise cuts and remove tissue",
-     "Using a small, sharp blade for dissection",
-     "Administering a vaccine",
-     "Interpreting X-rays"
+     "Using a small, sharp blade in order to cut and to dissect the tissue",
+     "Administering a vaccine in order to prevent an infectious disease",
+     "Interpreting the X-rays of the bones and of all the internal organs"
     ],
     "correct": 0,
     "explain": "Laser surgery uses an intense beam of light to make precise cuts and remove tissue."
@@ -3908,9 +3614,9 @@
     "q": "Stagnant water is described as what?",
     "options": [
      "Water that is not flowing or moving, so pathogens can easily grow in it",
-     "Water that is clean and sterile",
-     "Water used for vaccination",
-     "Water that prevents infection"
+     "Water that has been cleaned and sterilized so that it is safe to drink",
+     "Water that is used in the preparation of a vaccine before it is injected",
+     "Water that prevents an infection from spreading when people drink it"
     ],
     "correct": 0,
     "explain": "Stagnant water is not flowing or moving, so pathogens like bacteria and viruses can easily grow in it."
@@ -3921,10 +3627,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Thyroid is described as what?",
     "options": [
-     "Glands located in the front of the neck that produce hormones regulating metabolism, energy, and nearly every bodily function",
-     "A vaccine that stimulates antibodies",
-     "A surgical blade",
-     "A type of antibiotic"
+     "Glands in the front of the neck that produce hormones regulating metabolism and energy",
+     "A vaccine given by injection that stimulates the body to make antibodies against an infection",
+     "A small surgical blade used in the operating theatre to make a cut during an operation",
+     "An antibiotic given by mouth or injection to stop a bacterial infection from spreading"
     ],
     "correct": 0,
     "explain": "Thyroid glands are located in the front of the neck and produce hormones regulating metabolism, energy, and nearly every bodily function."
@@ -3935,10 +3641,10 @@
     "cat": "EFM Unit 1 – Definitions",
     "q": "Vaccination is described as what?",
     "options": [
-     "Administering a vaccine, a weakened or dead form of a germ or a piece of it, to stimulate the immune system to produce protective antibodies without causing illness",
-     "Applying an antimicrobial substance to skin",
-     "Using a laser to remove tissue",
-     "Interpreting X-rays"
+     "Giving a vaccine so the body makes protective antibodies without causing the illness",
+     "Applying an antimicrobial substance to the skin to kill germs there and stop them growing back",
+     "Using a narrow laser beam of intense light to cut away tissue during an operation",
+     "Interpreting X-ray images of the chest and bones to see the organs inside the body"
     ],
     "correct": 0,
     "explain": "Vaccination involves administering a vaccine to stimulate protective antibodies without causing illness."
@@ -4076,9 +3782,9 @@
     "q": "What does infection mean?",
     "options": [
      "Transmission of harmful pathogens from one person to another",
-     "A drug that fights bacterial infection",
-     "Microorganisms that cause disease",
-     "Converting fats to energy"
+     "A drug that fights off a bacterial infection inside the body",
+     "The microorganisms that cause a disease to spread inside the body",
+     "The converting of fats and of food into energy for the body"
     ],
     "correct": 0,
     "explain": "Infection means transmission of harmful pathogens from one person to another."
@@ -4132,9 +3838,9 @@
     "q": "What are pathogens?",
     "options": [
      "Microorganisms that cause disease like bacteria and viruses",
-     "Drugs that fight bacterial infection",
-     "Tools used in surgery",
-     "Hormones that regulate metabolism"
+     "Drugs that fight off a bacterial infection inside the body",
+     "Tools that are used in surgery to cut and to hold tissue",
+     "Hormones that regulate the metabolism and the body energy"
     ],
     "correct": 0,
     "explain": "Pathogens are microorganisms that cause disease like bacteria and viruses."
@@ -4188,9 +3894,9 @@
     "q": "Which distinction is correct?",
     "options": [
      "Infection = transmission of harmful pathogens; Pathogens = microorganisms that cause disease",
-     "Infection = microorganisms; Pathogens = transmission of harmful pathogens",
-     "Infection = a drug; Pathogens = tools",
-     "Infection = metabolism; Pathogens = regulating"
+     "Infection = the microorganisms involved; Pathogens = the transmission of the harmful pathogens",
+     "Infection = a drug that is given; Pathogens = the tools that are used",
+     "Infection = the body metabolism; Pathogens = the regulating of the body"
     ],
     "correct": 0,
     "explain": "Infection is transmission; pathogens are the microorganisms that cause disease."
@@ -4202,9 +3908,9 @@
     "q": "Which distinction is correct?",
     "options": [
      "Antibiotic = fights bacterial infection; Antiseptic = applied to skin/living tissue to clean and prevent infection",
-     "Antibiotic = applied to skin; Antiseptic = fights bacterial infection",
-     "Antibiotic = a tool; Antiseptic = a pathogen",
-     "Antibiotic = metabolism; Antiseptic = regulating"
+     "Antibiotic = applied to the skin before a cut is made; Antiseptic = fights a bacterial infection inside the body",
+     "Antibiotic = a surgical tool that is used for cutting; Antiseptic = a pathogen that causes the infection",
+     "Antibiotic = the metabolism of food into body energy; Antiseptic = the regulating of the rate of the heartbeat"
     ],
     "correct": 0,
     "explain": "Antibiotic fights bacterial infection; antiseptic is applied to skin and living tissue."
@@ -4482,9 +4188,9 @@
     "q": "What is a 'joint'?",
     "options": [
      "A connection point between two or more bones",
-     "A transparent eye structure",
-     "An operation room",
-     "A tube for IV fluids"
+     "A transparent structure inside the eye",
+     "A room where an operation is carried out",
+     "A tube used to deliver fluids into a vein"
     ],
     "correct": 0,
     "explain": "A joint is a connection point between two or more bones."
@@ -4496,9 +4202,9 @@
     "q": "What is a 'lens'?",
     "options": [
      "A transparent, biconvex structure located behind the iris of the eye",
-     "A connection point between bones",
-     "An operation room",
-     "A drip bag"
+     "A connection point lying between two or more of the bones",
+     "An operation room in which the surgical procedures are carried out",
+     "A drip bag that delivers a measured fluid into a vein"
     ],
     "correct": 0,
     "explain": "The lens is a transparent, biconvex structure located behind the iris of the eye."
@@ -4530,20 +4236,6 @@
     ],
     "correct": 0,
     "explain": "Theatre is a synonym for operation room."
-   },
-   {
-    "id": "FN-ENM1-408",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What does 'imbalance' mean?",
-    "options": [
-     "Lack of balance",
-     "Make an incorrect diagnosis",
-     "Not clean or sanitary",
-     "Exist together"
-    ],
-    "correct": 0,
-    "explain": "Imbalance means lack of balance."
    },
    {
     "id": "FN-ENM1-409",
@@ -4602,20 +4294,6 @@
     "explain": "Miscalculate means to calculate wrongly."
    },
    {
-    "id": "FN-ENM1-413",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What does 'redo' mean?",
-    "options": [
-     "Do again",
-     "Exist together",
-     "Calculate wrongly",
-     "Not clean or sanitary"
-    ],
-    "correct": 0,
-    "explain": "Redo means to do again."
-   },
-   {
     "id": "FN-ENM1-414",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -4656,20 +4334,6 @@
     ],
     "correct": 0,
     "explain": "Coexist means exist together."
-   },
-   {
-    "id": "FN-ENM1-418",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which word means 'calculate wrongly'?",
-    "options": [
-     "Miscalculate",
-     "Misdiagnose",
-     "Coexist",
-     "Redo"
-    ],
-    "correct": 0,
-    "explain": "Miscalculate means calculate wrongly."
    },
    {
     "id": "FN-ENM1-419",
@@ -5120,20 +4784,6 @@
     "explain": "Irregular heartbeats of the unborn baby can lead to earlier delivery."
    },
    {
-    "id": "FN-ENM1-465",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "The word ______ means not yet born.",
-    "options": [
-     "Unborn",
-     "Premature",
-     "Irregular",
-     "Malfunctioning"
-    ],
-    "correct": 0,
-    "explain": "Unborn means not yet born."
-   },
-   {
     "id": "FN-ENM1-467",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -5154,9 +4804,9 @@
     "q": "Microbiology studies organisms such as ______.",
     "options": [
      "Viruses, bacteria, and fungi",
-     "Hearts and lungs",
-     "Chemical processes only",
-     "Antiseptics only"
+     "The heart and both of the lungs",
+     "The chemical processes of life",
+     "The antiseptic substances used"
     ],
     "correct": 0,
     "explain": "Microbiology studies viruses, bacteria, fungi, and similar organisms."
@@ -5218,32 +4868,18 @@
     "explain": "A cardiologist gives care to patients with heart-related illnesses."
    },
    {
-    "id": "FN-ENM1-476",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Palpitation means ______.",
-    "options": [
-     "The heart is beating fast",
-     "Difficulty in breathing",
-     "Full examination",
-     "Mental clarity"
-    ],
-    "correct": 0,
-    "explain": "Palpitation means the heart is beating fast."
-   },
-   {
     "id": "FN-ENM1-477",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Shortness of breath means ______.",
     "options": [
      "Difficulty in breathing",
-     "Fast heartbeat",
-     "Mental clarity",
-     "Heart specialist"
+     "A pain felt in the chest",
+     "Fluid collecting in the lungs",
+     "A noise heard in the throat"
     ],
     "correct": 0,
-    "explain": "Shortness of breath means difficulty in breathing."
+    "explain": "Shortness of breath means difficulty in breathing. Chest pain, fluid in the lungs and noise in the throat are different complaints."
    },
    {
     "id": "FN-ENM1-478",
@@ -5316,20 +4952,6 @@
     "explain": "Premature refers to delivery before thirty-seven weeks."
    },
    {
-    "id": "FN-ENM1-485",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Because of the ______ heartbeats of the ______ baby, they are delivered earlier.",
-    "options": [
-     "Irregular / unborn",
-     "Unborn / irregular",
-     "Malfunctioning / premature",
-     "Premature / malfunctioning"
-    ],
-    "correct": 0,
-    "explain": "Irregular heartbeats of the unborn baby can lead to earlier delivery."
-   },
-   {
     "id": "FN-ENM1-490",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -5344,20 +4966,6 @@
     "explain": "Regulate means to control the heartbeat."
    },
    {
-    "id": "FN-ENM1-495",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term is used as a preventative, not as a branch of science?",
-    "options": [
-     "Antiseptic",
-     "Biochemistry",
-     "Microbiology",
-     "Ultrasound"
-    ],
-    "correct": 0,
-    "explain": "Antiseptic prevents microorganism growth; biochemistry and microbiology are sciences."
-   },
-   {
     "id": "FN-ENM1-496",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -5370,20 +4978,6 @@
     ],
     "correct": 0,
     "explain": "Ultrasound is the diagnostic machine."
-   },
-   {
-    "id": "FN-ENM1-497",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term is the heart specialist, not a general medical doctor or practitioner?",
-    "options": [
-     "Cardiologist",
-     "Physician",
-     "Practitioner",
-     "Microbiologist"
-    ],
-    "correct": 0,
-    "explain": "Cardiologist specializes in the heart."
    },
    {
     "id": "FN-ENM1-498",
@@ -5532,9 +5126,9 @@
     "q": "After the car accident, the emergency doctor checked the patient's ______ but he was not responsive. Which term fits, and why?",
     "options": [
      "Lucidity, because it relates to responsiveness or consciousness",
-     "Palpitation, because it relates to heartbeat",
-     "Shortness, because it relates to breathing",
-     "Analysis, because it relates to examination"
+     "Palpitation, because it relates directly to the rate of the heartbeat",
+     "Shortness of breath, because it relates directly to the breathing",
+     "Analysis, because it relates directly to the physical examination"
     ],
     "correct": 0,
     "explain": "Lucidity relates to responsiveness or consciousness."
@@ -5644,9 +5238,9 @@
     "q": "Which statement matches the premature-baby information exactly?",
     "options": [
      "The baby may have a malfunctioning heart and irregular heartbeats, and irregular heartbeats can lead to earlier delivery.",
-     "The baby may have irregular heartbeats and a malfunctioning heart, but neither affects delivery.",
-     "A malfunctioning heart means the baby is unborn.",
-     "Irregular heartbeats mean the mother has diabetes."
+     "The baby may have irregular heartbeats and a malfunctioning heart, but neither of these two affects the time of the delivery.",
+     "A malfunctioning heart means only that the baby is still unborn at this stage.",
+     "Irregular heartbeats in the baby mean that the mother herself has diabetes."
     ],
     "correct": 0,
     "explain": "The baby may have a malfunctioning heart and irregular heartbeats, and irregular heartbeats can lead to earlier delivery."
@@ -5678,20 +5272,6 @@
     ],
     "correct": 0,
     "explain": "Microbiology studies microorganisms; biochemistry studies chemical processes."
-   },
-   {
-    "id": "FN-ENM1-522",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term belongs with 'disease-causing microorganisms' and which with 'heart-related illnesses'?",
-    "options": [
-     "Antiseptic / Cardiologist",
-     "Cardiologist / Antiseptic",
-     "Microbiology / Physician",
-     "Physician / Microbiology"
-    ],
-    "correct": 0,
-    "explain": "Antiseptic prevents disease-causing microorganisms; cardiologist treats heart-related illnesses."
    },
    {
     "id": "FN-ENM1-523",
@@ -5825,27 +5405,13 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "A ___ is a person who studies medicine in general.",
     "options": [
-     "physician",
-     "cardiologist",
-     "radiologist",
-     "nurse"
+     "Physician",
+     "Cardiologist",
+     "Radiologist",
+     "Nurse"
     ],
     "correct": 0,
     "explain": "A physician is a medical doctor who studies and practices medicine in general."
-   },
-   {
-    "id": "FN-ENM1-536",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A ___ is an instrument that surgeons use to make cuts.",
-    "options": [
-     "wheelchair",
-     "splint",
-     "syringe",
-     "scalpel"
-    ],
-    "correct": 3,
-    "explain": "A scalpel is a surgical cutting instrument."
    },
    {
     "id": "FN-ENM1-537",
@@ -5993,10 +5559,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "I want to study ___ so I can learn about the malfunctions of the body.",
     "options": [
-     "physiology",
-     "pathology",
-     "biochemistry",
-     "histology"
+     "Physiology",
+     "Pathology",
+     "Biochemistry",
+     "Histology"
     ],
     "correct": 1,
     "explain": "Pathology studies disease and malfunctions of the body."
@@ -6028,20 +5594,6 @@
     ],
     "correct": 0,
     "explain": "An oxygen mask delivers oxygen to help with breathing."
-   },
-   {
-    "id": "FN-ENM1-555",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "My brother was ___ to the emergency department because he had an accident.",
-    "options": [
-     "admitted",
-     "amputated",
-     "diagnosed",
-     "quarantined"
-    ],
-    "correct": 0,
-    "explain": "Admitted means officially received into hospital care."
    },
    {
     "id": "FN-ENM1-556",
@@ -6226,20 +5778,6 @@
     "explain": "Palpitation is awareness of a rapid or irregular heartbeat."
    },
    {
-    "id": "FN-ENM1-571",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What activity caused the speaker's palpitation?",
-    "options": [
-     "Running down the stairs quickly",
-     "Removing a mole",
-     "Having the flu",
-     "Using an antiseptic"
-    ],
-    "correct": 0,
-    "explain": "Palpitation was caused by quickly running down the stairs."
-   },
-   {
     "id": "FN-ENM1-572",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -6260,9 +5798,9 @@
     "q": "Which pair is correctly matched?",
     "options": [
      "Biochemistry - chemical processes in living organisms",
-     "Pharmacology - normal body functions",
-     "Histology - drugs and their actions",
-     "Anatomy - tissues under a microscope"
+     "Pharmacology - the normal functions of the healthy body",
+     "Histology - the drugs and the actions that they have",
+     "Anatomy - the tissues as seen under the microscope"
     ],
     "correct": 0,
     "explain": "Biochemistry studies chemical processes in living organisms."
@@ -6371,10 +5909,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Which sequence best reflects the diagnostic process?",
     "options": [
-     "Treatment -> diagnosis -> symptoms -> history",
+     "Initial treatment -> diagnosis -> reported symptoms -> a full medical history taken",
      "Medical history -> analyzing symptoms -> thorough examination -> accurate diagnosis",
-     "Diagnosis -> medical history -> treatment -> symptoms",
-     "Symptoms -> treatment -> diagnosis -> medical history"
+     "Early diagnosis -> medical history -> treatment -> every one of the symptoms reported",
+     "Reported symptoms -> prescribed treatment -> diagnosis -> a full medical history taken"
     ],
     "correct": 1,
     "explain": "Medical history, symptom analysis, and thorough examination help reach an accurate diagnosis."
@@ -6693,27 +6231,13 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Which option correctly distinguishes lucidity and insomnia?",
     "options": [
-     "Lucidity is inability to sleep; insomnia is clear speech.",
+     "Lucidity is the inability to sleep at night; insomnia is clear, easy speech.",
      "Lucidity is clear speech or understanding; insomnia is inability to sleep.",
-     "Both mean memory loss.",
-     "Both mean infection."
+     "Both of these two words mean a loss of memory.",
+     "Both of these two words mean an infection."
     ],
     "correct": 1,
     "explain": "Lucidity is mental clarity; insomnia is inability to sleep."
-   },
-   {
-    "id": "FN-ENM1-610",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which option correctly distinguishes irregular and abnormal as used in the material?",
-    "options": [
-     "Irregular condition in uterus; abnormal heartbeats",
-     "Irregular baby gender; abnormal heartbeats",
-     "Irregular heartbeats; abnormal condition in uterus",
-     "Irregular wound; abnormal stairs"
-    ],
-    "correct": 2,
-    "explain": "Irregular describes heartbeats; abnormal describes a condition in the uterus."
    },
    {
     "id": "FN-ENM1-611",
@@ -6786,20 +6310,6 @@
     "explain": "Irreversible means cannot be reversed or undone."
    },
    {
-    "id": "FN-ENM1-616",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A patient who attends hospital for treatment but does not remain overnight is called an:",
-    "options": [
-     "Inpatient",
-     "Outpatient",
-     "Resident",
-     "Practitioner"
-    ],
-    "correct": 1,
-    "explain": "An outpatient receives hospital or clinic treatment without staying overnight. An inpatient stays overnight, a resident is a trainee doctor, and a practitioner is a professional providing care."
-   },
-   {
     "id": "FN-ENM1-617",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -6840,20 +6350,6 @@
     ],
     "correct": 1,
     "explain": "Prevent means to stop something from happening. Diagnose identifies an illness, malfunction is a failure to operate normally, and admit means to accept a patient into hospital."
-   },
-   {
-    "id": "FN-ENM1-622",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Failure to operate in the normal or usual manner is known as a:",
-    "options": [
-     "Illness",
-     "Malfunction",
-     "Diagnose",
-     "Prevent"
-    ],
-    "correct": 1,
-    "explain": "Malfunction is a failure to operate in the normal or usual manner. Illness is a state of sickness, while diagnose and prevent are actions."
    },
    {
     "id": "FN-ENM1-624",
@@ -6945,10 +6441,10 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "Surgery is a medical specialty that uses which techniques?",
     "options": [
-     "Only manual techniques",
-     "Only instrumental techniques",
+     "Manual techniques on their own",
+     "Instrumental techniques on their own",
      "Manual and instrumental techniques",
-     "Only diagnostic techniques"
+     "Diagnostic techniques on their own"
     ],
     "correct": 2,
     "explain": "Surgery uses manual and instrumental techniques to diagnose or treat pathological conditions. Using only manual or only instrumental techniques is incomplete, and diagnostic techniques alone are too narrow."
@@ -6960,9 +6456,9 @@
     "q": "Surgery uses manual and instrumental techniques to...",
     "options": [
      "Diagnose or treat pathological conditions",
-     "Enhance appearance only",
-     "Prevent all diseases",
-     "Close wounds only"
+     "Enhance the appearance of the patient",
+     "Prevent all diseases before they begin",
+     "Close wounds left by an earlier operation"
     ],
     "correct": 0,
     "explain": "The primary purpose is to diagnose or treat pathological conditions. Enhancing appearance is only one possible goal of plastic surgery, and closing wounds is only one aspect of surgical care."
@@ -6974,9 +6470,9 @@
     "q": "A procedure is considered surgical when it involves...",
     "options": [
      "Cutting tissues or closure of a previous wound",
-     "Only emergency situations",
-     "Only plastic surgery",
-     "Only diagnosis"
+     "Emergency situations needing immediate care",
+     "Plastic surgery to change the appearance",
+     "Diagnosis of the disease before treatment"
     ],
     "correct": 0,
     "explain": "The general rule defines a procedure as surgical when it involves cutting tissues or closing a previous wound. Emergency, plastic, and diagnostic categories are specific types rather than the general rule."
@@ -6988,9 +6484,9 @@
     "q": "Which set lists criteria used to categorize surgical procedures?",
     "options": [
      "Urgency, type of procedure, body system involved, degree of invasiveness, special instrumentation",
-     "Urgency, cost, hospital size, surgeon's age, anesthesia",
-     "Type, color, length, price, location",
-     "Diagnosis, therapy, cure, appearance, emergency only"
+     "Urgency, cost, size of the hospital, surgeon's age, and type of anesthesia in use",
+     "Type, color, length, price, and location of both the hospital and the ward inside it",
+     "Diagnosis, therapy, cure, appearance, and emergency admission of the patient straight to the ward"
     ],
     "correct": 0,
     "explain": "Surgical procedures are categorized by urgency, type of procedure, body system involved, degree of invasiveness, and special instrumentation. The other sets include factors that are not part of this categorization."
@@ -7016,9 +6512,9 @@
     "q": "Emergency surgery is intended to prevent...",
     "options": [
      "Death or serious disabilities, or loss of limbs and functions",
-     "Only infection",
-     "Only pain",
-     "Only scarring"
+     "An infection spreading through the body after the operation is over",
+     "The pain felt by the patient all through the operation",
+     "The scarring of the skin left after the operation heals"
     ],
     "correct": 0,
     "explain": "Emergency surgery aims to prevent death, serious disabilities, and loss of limbs and functions. Infection, pain, and scarring may be concerns but are not the defining purpose given."
@@ -7052,34 +6548,6 @@
     "explain": "Therapeutic surgery treats a condition that has already been diagnosed. Establishing a diagnosis is exploratory, enhancing appearance is plastic, and immediate prevention of death is emergency surgery."
    },
    {
-    "id": "FN-ENM1-639",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Surgery",
-    "q": "Curative surgery is best defined as...",
-    "options": [
-     "A therapeutic procedure done to permanently remove a pathology",
-     "Any emergency surgery",
-     "Diagnostic surgery",
-     "Plastic surgery"
-    ],
-    "correct": 0,
-    "explain": "Curative surgery is a therapeutic procedure that permanently removes a pathology. Emergency surgery is defined by urgency, diagnostic surgery by diagnosis, and plastic surgery by function or appearance."
-   },
-   {
-    "id": "FN-ENM1-640",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Surgery",
-    "q": "Plastic surgery is performed to...",
-    "options": [
-     "Enhance function or appearance of a body part",
-     "Permanently remove pathology",
-     "Establish diagnosis",
-     "Prevent death"
-    ],
-    "correct": 0,
-    "explain": "Plastic surgery enhances the function or appearance of a body part. Permanently removing pathology is curative, establishing diagnosis is exploratory, and preventing death is emergency surgery."
-   },
-   {
     "id": "FN-ENM1-641",
     "type": "mcq",
     "cat": "EFM Unit 1 – Surgery",
@@ -7100,9 +6568,9 @@
     "q": "Which statement is correct about curative and therapeutic surgery?",
     "options": [
      "Curative is therapeutic, but not all therapeutic surgery is curative.",
-     "They are exactly the same.",
-     "Therapeutic is a subtype of curative.",
-     "Curative is only diagnostic."
+     "They are exactly the same thing, only described under two different names.",
+     "Therapeutic surgery is nothing more than a subtype of curative surgery.",
+     "Curative surgery is nothing more than a kind of diagnostic surgery."
     ],
     "correct": 0,
     "explain": "Curative surgery is a therapeutic procedure, but therapeutic surgery also includes procedures that do not permanently remove a pathology. Therefore, curative is a narrower category than therapeutic."
@@ -7248,9 +6716,9 @@
     "q": "A procedure that only closes a previous wound, without cutting new tissue, is...",
     "options": [
      "Still considered surgical by the general rule",
-     "Never surgical",
-     "Always emergency",
-     "Always plastic"
+     "Never considered surgical under the general rule",
+     "Always classed as emergency surgery under the rule",
+     "Always classed as plastic surgery under the rule"
     ],
     "correct": 0,
     "explain": "The general rule includes the closure of a previous wound as a surgical procedure. It does not require cutting new tissue in every case."
@@ -7261,10 +6729,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In a hospital, what is a crash cart?",
     "options": [
-     "A trolley for patients' luggage",
+     "A trolley that is used to carry the luggage of the patients on the ward",
      "An emergency cart stocked with resuscitation equipment and drugs",
-     "A cart damaged in a vehicle collision",
-     "A storage trolley for broken equipment"
+     "A cart that was damaged in a collision with another vehicle",
+     "A storage trolley that is kept aside for the broken equipment"
     ],
     "correct": 1,
     "explain": "In Medical English a crash cart is the emergency resuscitation cart kept for cardiac arrests and crises. The general-English sense of a crashed vehicle does not apply in a hospital."
@@ -7303,10 +6771,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In anatomy, what is the lens?",
     "options": [
-     "The glass element in a camera",
+     "The glass element inside a camera that focuses all of the incoming light",
      "The transparent structure in the eye that focuses light onto the retina",
-     "A disc between the vertebrae of the spine",
-     "The outer layer of the skin"
+     "A disc that sits between two of the vertebrae of the spine",
+     "The outer layer of the skin, the one that covers the whole body"
     ],
     "correct": 1,
     "explain": "Cameras and eyes both have a lens, but the anatomical lens is the transparent focusing structure behind the iris. It bends light onto the retina."
@@ -7317,9 +6785,9 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In Medical English, what is an operating theatre?",
     "options": [
-     "A hall where plays are performed",
-     "A cinema for hospital staff",
-     "A lecture hall for students",
+     "A hall where plays are performed for an audience",
+     "A cinema provided for the hospital staff",
+     "A lecture hall used for teaching the students",
      "The room where surgical operations are performed"
     ],
     "correct": 3,
@@ -7331,10 +6799,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What are valves in the heart?",
     "options": [
-     "Metal taps fitted to pipes",
+     "Metal taps that are fitted to pipes in order to control the flow",
      "Flaps that open and close to keep blood flowing in one direction",
-     "Buttons on a musical instrument",
-     "Containers for storing oxygen"
+     "Buttons on a musical instrument that are pressed to change the note",
+     "Containers that are used for storing a supply of oxygen for a patient"
     ],
     "correct": 1,
     "explain": "Heart valves control the one-way flow of blood between the chambers. The pipe and instrument senses are the general-English uses of the word."
@@ -7359,10 +6827,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "When a doctor takes a patient's history, what is collected?",
     "options": [
-     "Stories about the hospital's past",
-     "The patient's school records",
+     "Stories about the hospital's past, its old buildings and all of its closed wards",
+     "The patient's school records, exam results, class teachers and the attendance notes",
      "Information about the patient's past and present health, illnesses, and medications",
-     "A record of the patient's finances"
+     "A full record of the patient's finances, the unpaid bills and the insurance details"
     ],
     "correct": 2,
     "explain": "A medical history is the account of a patient's health over time, including illnesses, operations, and drugs. It differs from the general sense of history as past events."
@@ -7373,10 +6841,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What does it mean when a patient is admitted?",
     "options": [
-     "Confessing to a mistake",
+     "Confessing to a mistake that the patient had made",
      "Formally accepted into the hospital for care",
-     "Allowed to visit for an hour",
-     "Sent home after recovery"
+     "Allowed to visit the patient on the ward for one hour",
+     "Sent back home after making a full and complete recovery"
     ],
     "correct": 1,
     "explain": "To admit in Medical English means to accept someone as an inpatient for treatment and observation. The confessing sense is general English."
@@ -7387,9 +6855,9 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is a medical cast?",
     "options": [
-     "The group of actors in a play",
-     "A throw of a fishing line",
-     "A mold for making statues",
+     "The group of actors who are performing together in a stage play",
+     "A throw of a fishing line far out into the water",
+     "A mold that is used for shaping statues out of wet plaster",
      "A hard covering that holds a broken bone in place while it heals"
     ],
     "correct": 3,
@@ -7443,10 +6911,10 @@
     "cat": "EFM Unit 1 – Prefixes",
     "q": "The prefix mis- in misdiagnose and miscalculate means:",
     "options": [
-     "Again",
+     "Again, so the action is repeated",
      "Wrongly or incorrectly",
-     "Before",
-     "Half"
+     "Before, so the action comes first",
+     "Half, so only part is done"
     ],
     "correct": 1,
     "explain": "Mis- indicates error, so a misdiagnosis is an incorrect diagnosis and a miscalculation is a wrong calculation. It is about mistake, not repetition."
@@ -7499,10 +6967,10 @@
     "cat": "EFM Unit 1 – Suffixes",
     "q": "From the verb consult, which noun names the meeting and which names the senior specialist doctor?",
     "options": [
-     "Consultant for the meeting and consultation for the doctor",
+     "The consultant for the meeting and the consultation for the senior doctor",
      "Consultation for the meeting and consultant for the senior specialist doctor",
-     "Consulting for both meanings",
-     "Consultment for the meeting and consulter for the doctor"
+     "The word consulting, used for both of these two meanings",
+     "The consultment for the meeting and the consulter for the senior doctor"
     ],
     "correct": 1,
     "explain": "Consultation is the meeting or session, while consultant names the person, in medicine a senior specialist. The two suffixes -ation and -ant create different meanings."
@@ -7513,10 +6981,10 @@
     "cat": "EFM Unit 1 – Suffixes",
     "q": "How is the plural of the noun diagnosis formed?",
     "options": [
-     "By simply adding -s",
-     "By changing it to diagnosies",
+     "By simply adding an -s to the very end of the word",
+     "By changing the ending of the word to give diagnosies",
      "By replacing the ending -is with -es to give diagnoses",
-     "By keeping the same form"
+     "By keeping the singular form unchanged for the plural"
     ],
     "correct": 2,
     "explain": "Greek-origin nouns ending in -is take -es in the plural, so one diagnosis becomes several diagnoses. Adding -s or -ies would be incorrect."
@@ -7527,9 +6995,9 @@
     "cat": "EFM Unit 1 – Suffixes",
     "q": "Adding -tic to the root of diagnose produces diagnostic, which functions as:",
     "options": [
-     "A verb",
-     "A plural noun",
-     "An adverb",
+     "A verb naming the action of diagnosing",
+     "A plural noun naming several diagnoses",
+     "An adverb describing how a diagnosis is made",
      "An adjective relating to diagnosis"
     ],
     "correct": 3,
@@ -7541,10 +7009,10 @@
     "cat": "EFM Unit 1 – Suffixes",
     "q": "The verb immunize is related to which pair of nouns?",
     "options": [
-     "Immune and immuning",
+     "The word immune for the state and immuning for the process",
      "Immunity for the protected state and immunization for the process",
-     "Immunology and immunitive",
-     "Immuneness and immunizer"
+     "The word immunology for the study and immunitive for the process",
+     "The word immuneness for the state and immunizer for the process"
     ],
     "correct": 1,
     "explain": "Immunity is the state of being protected, while immunization is the act of making someone immune. Both nouns derive from the same family as immunize."
@@ -7620,20 +7088,6 @@
     "explain": "Mal- means bad or abnormal, so malformed describes an abnormal shape. Malfunctioning refers to faulty working instead, and malnourished to poor nutrition."
    },
    {
-    "id": "FN-ENM1-684",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "When a device or organ is not functioning or working well, we say it:",
-    "options": [
-     "Malforms",
-     "Malfunctions",
-     "Metabolizes",
-     "Monitors"
-    ],
-    "correct": 1,
-    "explain": "Malfunction combines mal- (badly) with function, describing faulty working. Malform would refer to shape rather than performance."
-   },
-   {
     "id": "FN-ENM1-687",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -7690,20 +7144,6 @@
     "explain": "An outbreak is the sudden start of widespread disease. Outpatient names a non-admitted patient, which is unrelated."
    },
    {
-    "id": "FN-ENM1-695",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which of these is a form of electromagnetic radiation rather than a sound-based technique?",
-    "options": [
-     "Ultrasound",
-     "Ultraviolet",
-     "Both are radiation",
-     "Neither is radiation"
-    ],
-    "correct": 1,
-    "explain": "Ultraviolet is electromagnetic radiation. Ultrasound uses sound waves, so despite the similar prefix it is not radiation."
-   },
-   {
     "id": "FN-ENM1-698",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -7723,10 +7163,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What does lucidity mean?",
     "options": [
-     "Loss of memory",
+     "A loss of memory for recent events and for names",
      "Clarity of expression or thought, as in clear speech",
-     "Rapid heartbeat",
-     "Skin inflammation"
+     "A rapid heartbeat that is felt in the chest",
+     "An inflammation of the skin following an infection"
     ],
     "correct": 1,
     "explain": "Lucidity is clarity, so a patient whose speech is clear and easily understood shows lucidity. It is not a memory or heart term."
@@ -7738,9 +7178,9 @@
     "q": "Histology is the branch of anatomy that deals with:",
     "options": [
      "The minute structure of tissues visible with the microscope",
-     "The normal functioning of organs",
-     "The chemical processes of cells",
-     "The behavior of patients"
+     "The normal functioning of each of the organs of the body",
+     "The chemical processes that go on deep inside all the cells",
+     "The behaviour of the patients all the way through their illness"
     ],
     "correct": 0,
     "explain": "Histology studies the microscopic structure of tissues. Physiology studies function and biochemistry studies chemical processes."
@@ -7751,10 +7191,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In medicine, what is resistance?",
     "options": [
-     "The refusal of a patient to speak",
-     "The spread of infection between patients",
+     "The refusal of a patient to speak to the doctor about the nature of the illness",
+     "The spread of an infection from one patient across to the next patient",
      "The ability of organisms such as bacteria to withstand the effect of a drug",
-     "The healing of a wound"
+     "The healing of a wound that continues until the skin over it has fully closed"
     ],
     "correct": 2,
     "explain": "Drug resistance means the pathogen no longer responds to the antibiotic. It is a property of the organism, not of patient behavior."
@@ -7779,10 +7219,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is an autopsy?",
     "options": [
-     "An operation to repair a valve",
+     "An operation carried out to repair a damaged valve in the heart",
      "An examination of a body after death to determine the cause of death",
-     "A blood test before surgery",
-     "A scan of the brain"
+     "A blood test that is taken before surgery in order to check the patient",
+     "A scan of the brain that is done to look for the cause of the illness"
     ],
     "correct": 1,
     "explain": "An autopsy is performed after death to establish the cause of death. It is an examination, not a treatment or imaging test."
@@ -7793,10 +7233,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Who is a coroner?",
     "options": [
-     "A surgeon who operates on the heart",
-     "A nurse in the emergency department",
+     "A surgeon who operates on the heart and on the blood vessels",
+     "A nurse who works in the accident and emergency department",
      "An official who investigates sudden or unexplained deaths",
-     "A pharmacist"
+     "A pharmacist who dispenses the medicines to patients on the ward"
     ],
     "correct": 2,
     "explain": "The coroner investigates deaths that are sudden, violent, or unexplained, often ordering an autopsy. The role is legal and medical, not surgical."
@@ -7807,10 +7247,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Which option best defines medicine as a field?",
     "options": [
-     "The manufacture of surgical instruments",
+     "Manufacture, supply and repair of all the surgical instruments used",
      "The science and practice of diagnosing, treating, and preventing disease",
-     "The study of ancient healing rituals",
-     "The administration of hospital finances"
+     "Study of ancient healing rituals, of old beliefs and of herbal remedies",
+     "Administration of the hospital finances, of its budgets and of the salaries"
     ],
     "correct": 1,
     "explain": "Medicine covers the diagnosis, treatment, and prevention of disease. The other options name only narrow or unrelated activities."
@@ -7821,9 +7261,9 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Physiology is the study of:",
     "options": [
-     "The shape of bones only",
-     "Disease causes only",
-     "Medical instruments",
+     "The shape, size and position of the bones in the body",
+     "The causes and the spread of disease through the organs",
+     "The instruments used to carry out an operation in theatre",
      "The normal functioning of the body's underlying structures"
     ],
     "correct": 3,
@@ -7835,10 +7275,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Radiology is the medical specialty that:",
     "options": [
-     "Studies microscopic tissues",
+     "Studies the microscopic tissues that are taken from the body",
      "Uses x-rays and other imaging to diagnose and treat disease",
-     "Treats mental disorders",
-     "Delivers babies"
+     "Treats mental, emotional and behavioural disorders in patients",
+     "Delivers the babies and then cares for the mother afterwards"
     ],
     "correct": 1,
     "explain": "Radiology is imaging-based diagnosis and treatment. Histology is microscope-based and psychiatry treats mental disorders."
@@ -7849,10 +7289,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Anatomy is best described as:",
     "options": [
-     "The study of how organs function",
+     "The study of how each of the organs of the body functions",
      "The dismembering or cutting of the body to study its structure",
-     "The study of disease spread",
-     "The study of drugs"
+     "The study of how a disease spreads through a whole population",
+     "The study of drugs and of how they act on the body"
     ],
     "correct": 1,
     "explain": "Anatomy studies body structure, classically by dissection. Physiology studies function and pharmacology studies drugs."
@@ -7863,10 +7303,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Pharmacology is the study of:",
     "options": [
-     "Surgical techniques",
-     "Heart rhythms",
+     "Surgical techniques and how they are performed",
+     "Heart rhythms and how they are recorded",
      "Drugs and their uses, effects, and actions",
-     "Skin diseases"
+     "Skin diseases and how they are recognised"
     ],
     "correct": 2,
     "explain": "Pharmacology covers drugs and how they act on the body. Pathology covers disease causes instead."
@@ -7919,10 +7359,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is a vaccine?",
     "options": [
-     "A drug that cures an existing infection",
-     "A painkiller used in surgery",
+     "A drug that cures an infection which the patient is already suffering from",
+     "A painkiller given during surgery in order to stop the patient feeling any pain",
      "A preparation that stimulates the immune system to prevent an infectious disease",
-     "A fluid given to replace blood"
+     "A fluid given into a vein in order to replace the blood the patient has lost"
     ],
     "correct": 2,
     "explain": "Vaccines prevent disease by training immunity before exposure. Antibiotics treat existing bacterial infections instead."
@@ -7947,9 +7387,9 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "A psychiatrist is a doctor who treats:",
     "options": [
-     "Broken bones",
-     "Eye diseases",
-     "Lung infections",
+     "Broken bones and other injuries to the joints",
+     "Diseases of the eye and of the eyelids",
+     "Infections of the lungs and of the airways",
      "Mental, emotional, and behavioral disorders"
     ],
     "correct": 3,
@@ -7961,10 +7401,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "To diagnose means:",
     "options": [
-     "To give a drug",
+     "To give a drug without first naming the illness from its signs",
      "To identify the nature of an illness by examining the signs and symptoms",
-     "To perform an operation",
-     "To discharge a patient"
+     "To perform an operation on the affected part without naming the illness",
+     "To discharge a patient once the illness has been named from its signs"
     ],
     "correct": 1,
     "explain": "Diagnosis names the illness from its signs and symptoms. Treatment follows only after the diagnosis is made."
@@ -7989,41 +7429,13 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "To treat a patient means:",
     "options": [
-     "To examine only, without acting",
+     "To examine the patient and nothing more, without giving any care",
      "To give medical care to manage or cure an illness or injury",
-     "To bill the patient",
-     "To move the patient to another ward"
+     "To bill the patient for all of the care that was already given",
+     "To move the patient out of one ward and into another ward"
     ],
     "correct": 1,
     "explain": "Treatment is the care given for an illness or injury, from drugs to surgery. Examination alone gathers information without treating."
-   },
-   {
-    "id": "FN-ENM1-727",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Alzheimer's disease is:",
-    "options": [
-     "A bacterial infection of the brain",
-     "A sleep disorder",
-     "A thyroid condition",
-     "A progressive neurodegenerative disease causing memory loss and cognitive decline"
-    ],
-    "correct": 3,
-    "explain": "Alzheimer's progressively destroys nerve cells, leading to memory and thinking decline. It is degenerative, not infectious or hormonal."
-   },
-   {
-    "id": "FN-ENM1-728",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Laser surgery is a type of surgery that:",
-    "options": [
-     "Uses only manual techniques",
-     "Uses a narrow, intense beam of light to cut or remove tissue",
-     "Uses no instruments at all",
-     "Uses sound waves to wash wounds"
-    ],
-    "correct": 1,
-    "explain": "A laser beam cuts precisely and can seal tissue as it cuts. Traditional surgery relies on scalpels and manual instruments instead."
    },
    {
     "id": "FN-ENM1-729",
@@ -8031,10 +7443,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "The thyroid gland mainly:",
     "options": [
-     "Filters the blood",
-     "Stores urine",
+     "Filters the blood and removes the waste products from it",
+     "Stores the urine until the body is ready to pass it out",
      "Produces hormones that regulate metabolism and energy",
-     "Pumps blood"
+     "Pumps the blood around the whole body through the vessels"
     ],
     "correct": 2,
     "explain": "Thyroid hormones control the body's metabolic rate and energy use. The kidney filters blood and the heart pumps it."
@@ -8045,10 +7457,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Penicillin is:",
     "options": [
-     "A hormone",
+     "A hormone that regulates metabolism and energy",
      "An antibiotic used against bacterial infections",
-     "A local anesthetic",
-     "A vaccine"
+     "A local anesthetic that numbs one part of the body",
+     "A vaccine that prevents an infectious disease"
     ],
     "correct": 1,
     "explain": "Penicillin kills or stops bacteria and was the first widely used antibiotic. It is not a hormone, anesthetic, or vaccine."
@@ -8059,10 +7471,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Why is stagnant water a health hazard?",
     "options": [
-     "Because it is too cold",
+     "Because it is far too cold for people to be able to drink it safely",
      "Because it does not flow, allowing mosquitoes and pathogens to breed",
-     "Because it contains too much oxygen",
-     "Because it is always sterile"
+     "Because it contains far too much oxygen for any fish to live in it",
+     "Because it is always sterile and it is completely free of all germs"
     ],
     "correct": 1,
     "explain": "Stagnant means not flowing or moving, and still water breeds disease vectors and microbes. Flowing water does not accumulate them in the same way."
@@ -8073,10 +7485,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Vaccination is:",
     "options": [
-     "The surgical removal of a gland",
+     "The surgical removal of a gland that has already become diseased",
      "The administration of a vaccine to produce immunity to a disease",
-     "The purification of blood",
-     "The examination of tissues"
+     "The purification of donated blood before it is transfused",
+     "The examination of removed tissues under a light microscope"
     ],
     "correct": 1,
     "explain": "Vaccination is the act of giving a vaccine; the immunity that follows is the result. It is prevention, not surgery or purification."
@@ -8087,10 +7499,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In biology, the functions of an organ are:",
     "options": [
-     "Its physical shape only",
-     "Its position in the body only",
+     "Its physical shape and its appearance",
+     "Its position in the body and nowhere else",
      "The normal jobs or activities it performs",
-     "Its name in Latin"
+     "Its name in Latin and in no other language"
     ],
     "correct": 2,
     "explain": "Function refers to what a structure does, as opposed to its anatomy, which is its structure. The heart's function is pumping blood."
@@ -8101,10 +7513,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is treatment?",
     "options": [
-     "The first meeting with a consultant",
+     "The first meeting held between a patient and a consultant",
      "Medical care given to a patient for an illness or injury",
-     "A written order for medicine",
-     "A scan of internal organs"
+     "A written order for a medicine to be given to the patient",
+     "A scan that shows all the organs inside the body"
     ],
     "correct": 1,
     "explain": "Treatment is the care itself, from drugs to surgery. A prescription is the written order and a scan is an examination."
@@ -8115,10 +7527,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Symptoms are:",
     "options": [
-     "Instruments used in surgery",
-     "Types of anesthesia",
+     "The instruments used in surgery to cut and to hold the tissue",
+     "The types of anesthesia that are given before an operation",
      "Changes felt or reported by the patient that indicate a disease",
-     "Hospital departments"
+     "The hospital departments in which the patients are treated"
     ],
     "correct": 2,
     "explain": "Symptoms such as pain or fatigue are reported by the patient and signal illness. Signs are what the clinician observes or measures."
@@ -8143,10 +7555,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Metabolism is:",
     "options": [
-     "The surgical removal of tissue",
-     "The spread of disease",
+     "The surgical removal of diseased tissue from deep inside the body during an operation",
+     "The spread of an infectious disease from one person directly on to another person",
      "The chemical processes in the body that convert food into energy and maintain life",
-     "The healing of bone"
+     "The healing of a broken bone that continues until it is back to its full strength"
     ],
     "correct": 2,
     "explain": "Metabolism covers all life-sustaining chemical reactions, and thyroid hormones regulate its speed. It is not a surgical or infectious process."
@@ -8157,10 +7569,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In medicine, instruments are:",
     "options": [
-     "Hospital documents",
+     "Hospital documents used to record a procedure and its measurements",
      "Tools or devices used to perform medical procedures and measurements",
-     "Types of drugs",
-     "Body organs"
+     "Types of drugs given to a patient during a procedure",
+     "Body organs examined during a procedure or a measurement"
     ],
     "correct": 1,
     "explain": "Surgical instruments such as scalpels, forceps, and probes are the tools of procedures and examination. They are devices, not drugs or papers."
@@ -8171,27 +7583,13 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "An infection is:",
     "options": [
-     "A surgical cut",
+     "A surgical cut that is made through the skin during the course of an operation",
      "An illness caused when harmful microorganisms enter the body and multiply",
-     "A type of scan",
-     "A hereditary condition"
+     "A scan that shows both the organs and all of the bones inside the body",
+     "A hereditary condition that is passed down from a parent to a child"
     ],
     "correct": 1,
     "explain": "Infection follows invasion and multiplication of pathogens. It is acquired, not inherited like a hereditary condition."
-   },
-   {
-    "id": "FN-ENM1-742",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A neurodegenerative disease is one that:",
-    "options": [
-     "Rapidly regenerates nerves",
-     "Affects only the skin",
-     "Progressively damages and destroys nerve cells",
-     "Is caused by poor diet alone"
-    ],
-    "correct": 2,
-    "explain": "Neuro- means nerves and degenerative means progressive loss, so these diseases destroy nerve cells over time. Alzheimer's is a classic example."
    },
    {
     "id": "FN-ENM1-743",
@@ -8199,10 +7597,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "A scalpel is:",
     "options": [
-     "A clamp for blood vessels",
-     "A tube for draining fluid",
+     "A clamp that is used to close off a blood vessel",
+     "A tube that is passed in to drain the fluid from the body",
      "A small, sharp surgical knife used to make incisions",
-     "A mirror for the mouth"
+     "A small mirror that is used to look inside the mouth"
     ],
     "correct": 2,
     "explain": "The scalpel is the cutting knife of surgery. Forceps clamp and hold, while drains remove fluid."
@@ -8227,10 +7625,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "To administer a drug means:",
     "options": [
-     "To write the order for it",
-     "To manufacture it",
+     "To write the order for it on a prescription for the patient",
+     "To manufacture it in a laboratory before it reaches the ward",
      "To give it to the patient, for example by injection or by mouth",
-     "To test it in a laboratory"
+     "To test it in a laboratory before it is given to any patient"
     ],
     "correct": 2,
     "explain": "Administration is the physical act of giving the drug. Prescribing is the written authorization, usually by the doctor."
@@ -8269,10 +7667,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Recovery is:",
     "options": [
-     "The first day of symptoms",
+     "First day on which any of the symptoms appear",
      "The return to normal health after an illness or operation",
-     "The operation itself",
-     "The diagnosis stage"
+     "Operation itself, just as it is carried out in theatre",
+     "Stage at which the diagnosis of the illness is finally made"
     ],
     "correct": 1,
     "explain": "Recovery follows treatment and marks the return to normal health. The verb form is recover."
@@ -8283,10 +7681,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "A clinical examination is:",
     "options": [
-     "A written test for students",
+     "A written test of the student's knowledge of the patient's condition",
      "A careful inspection and assessment of the patient's body and condition",
-     "A billing procedure",
-     "A type of surgery"
+     "A billing procedure that records the cost of the patient's care",
+     "A type of surgery carried out on the patient's body in theatre"
     ],
     "correct": 1,
     "explain": "Examination gathers signs through looking, touching, and listening to the patient. It is assessment, not treatment or paperwork."
@@ -8297,10 +7695,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "To operate means:",
     "options": [
-     "To run a machine only",
+     "To run a machine or a device",
      "To perform a surgical operation",
-     "To prescribe medicine",
-     "To take a patient's history"
+     "To prescribe a medicine for a patient",
+     "To take down a patient's medical history"
     ],
     "correct": 1,
     "explain": "In medicine operate refers to carrying out surgery, and the noun is operation. Running machines is the general-English sense."
@@ -8311,10 +7709,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Tissue is:",
     "options": [
-     "A single cell",
-     "A whole organ system",
+     "A single cell that carries out one job entirely on its own",
+     "A whole organ system, such as the digestive system of the body",
      "A group of similar cells that together form part of the body",
-     "A synthetic bandage"
+     "A synthetic bandage that is used to cover and to protect a wound"
     ],
     "correct": 2,
     "explain": "Tissues are groups of similar cells with a shared function, and histology studies them. A single cell is a lower level of organization."
@@ -8353,10 +7751,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Damage in a medical context is:",
     "options": [
-     "Healing of a wound",
+     "The healing of a wound over time",
      "Harm or injury to tissue or organs",
-     "A surgical tool",
-     "A diagnostic test"
+     "A surgical tool used in theatre",
+     "A diagnostic test for the illness"
     ],
     "correct": 1,
     "explain": "Damage is the harm itself, while healing is the process that repairs it. The two are opposite stages."
@@ -8390,29 +7788,15 @@
     "explain": "Conscious means awake and aware of surroundings. Unconscious is the opposite state and numb refers only to sensation."
    },
    {
-    "id": "FN-ENM1-758",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A patient who is unable to feel sensation in an area is described as:",
-    "options": [
-     "Conscious",
-     "Restless",
-     "Unable to feel sensation, that is numb",
-     "Feverish"
-    ],
-    "correct": 2,
-    "explain": "Numbness is loss of sensation, often produced by local anesthesia. It is different from being unconscious, since awareness remains."
-   },
-   {
     "id": "FN-ENM1-759",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "An anesthetic is:",
     "options": [
-     "A drug that prevents infection",
+     "A drug that prevents an infection from spreading",
      "A medicine or medical procedure used to prevent pain",
-     "A substance that cleans the skin",
-     "A vaccine"
+     "A substance that cleans the skin before an operation",
+     "A vaccine given to prevent an infectious disease"
     ],
     "correct": 1,
     "explain": "Anesthetics block pain during procedures. Antiseptics prevent infection and vaccines prevent disease, which are different roles."
@@ -8437,10 +7821,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Monitoring a patient means:",
     "options": [
-     "Discharging the patient",
+     "Discharging the patient from the hospital so that they can go home",
      "Careful, continuous observation of the patient's condition",
-     "Prescribing long-term drugs",
-     "Performing a biopsy"
+     "Prescribing drugs for the patient to go on taking over the long term",
+     "Performing a biopsy in order to take a piece of tissue for testing"
     ],
     "correct": 1,
     "explain": "Monitoring tracks vital signs and condition over time to detect change. It is observation, not treatment or discharge."
@@ -8507,27 +7891,13 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "Surgery is carried out using which two kinds of techniques?",
     "options": [
-     "Chemical and electrical only",
+     "Chemical techniques and electrical techniques",
      "Manual techniques and instrumental techniques",
-     "Reading and writing",
-     "Skimming and scanning"
+     "Reading techniques and writing techniques",
+     "Skimming techniques and scanning techniques"
     ],
     "correct": 1,
     "explain": "Manual techniques use the surgeon's hands, while instrumental techniques use tools such as scalpels and forceps. Both together define surgical practice."
-   },
-   {
-    "id": "FN-ENM1-768",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Surgery",
-    "q": "Curative surgery aims to:",
-    "options": [
-     "Relieve symptoms without curing",
-     "Diagnose an unknown condition",
-     "Remove the disease completely and cure the patient",
-     "Prevent future injury only"
-    ],
-    "correct": 2,
-    "explain": "Curative surgery intends a cure, for example removing a tumor entirely. Palliative care only relieves symptoms without curing."
    },
    {
     "id": "FN-ENM1-769",
@@ -8535,10 +7905,10 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "Emergency surgery is performed:",
     "options": [
-     "At a date chosen by the patient",
+     "At a later date that is chosen by the patient",
      "Immediately, to prevent death or serious harm",
-     "Only for cosmetic reasons",
-     "After years of waiting"
+     "For cosmetic reasons, to change the appearance",
+     "After several years spent waiting on the waiting list"
     ],
     "correct": 1,
     "explain": "Emergency operations cannot wait because delay threatens life or limb. Elective operations can be scheduled at convenience."
@@ -8549,10 +7919,10 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "Plastic surgery is also known as:",
     "options": [
-     "Emergency surgery",
+     "Emergency surgery done without delay",
      "Cosmetic or reconstructive surgery",
-     "Curative surgery",
-     "Diagnostic surgery"
+     "Curative surgery that removes the disease",
+     "Diagnostic surgery done to find the cause"
     ],
     "correct": 1,
     "explain": "Plastic surgery restores or alters body appearance and function, and cosmetic is its common synonym. It is not defined by urgency or diagnosis."
@@ -8577,10 +7947,10 @@
     "cat": "EFM Unit 1 – General Vocabulary",
     "q": "Skimming a text means:",
     "options": [
-     "Searching rapidly for one specific date or name",
+     "Searching rapidly for one specific date, for one name or for one number hidden in the text",
      "Reading rapidly for the general idea, using headings, titles, and first and last sentences",
-     "Reading every word slowly",
-     "Translating the text"
+     "Reading every single word slowly and carefully all the way from the first line to the last line",
+     "Translating the whole of the text, word by word, into a completely different language"
     ],
     "correct": 1,
     "explain": "Skimming gives the overview from headings, summaries, and key sentences. Scanning, not skimming, hunts for one specific detail."
@@ -8591,10 +7961,10 @@
     "cat": "EFM Unit 1 – General Vocabulary",
     "q": "Scanning a text means:",
     "options": [
-     "Reading for the general idea",
+     "Reading through the whole text in order to catch the general idea",
      "Moving the eyes rapidly to locate a specific piece of information",
-     "Memorizing the whole text",
-     "Checking grammar"
+     "Memorizing the whole of the text, word for word",
+     "Checking the grammar of every single sentence in the text"
     ],
     "correct": 1,
     "explain": "Scanning targets details such as numbers or names without reading everything. In Medical English a scan is instead an imaging test, a separate sense."
@@ -8619,10 +7989,10 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "What does laser surgery require from the surgical team?",
     "options": [
-     "No extra training at all",
-     "Fewer precautions than traditional surgery",
+     "No extra training at all, beyond ordinary basic surgical training",
+     "Fewer safety precautions than are taken in a traditional open operation",
      "Specialized training and strict safety precautions with the beam",
-     "Only general language skills"
+     "General language skills on their own, and no clinical training at all"
     ],
     "correct": 2,
     "explain": "The intense beam can damage tissue and eyes, so teams need special training and precautions. It is not safer to operate without preparation."
@@ -8633,10 +8003,10 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "One limitation of laser surgery is that:",
     "options": [
-     "It always bleeds more",
+     "It always bleeds more heavily and it leaves a larger scar than open surgery",
      "It is not suitable for every operation and needs expensive equipment and training",
-     "It cannot be used on skin",
-     "It requires no precautions"
+     "It cannot be used anywhere on the skin and it leaves a wide, open wound",
+     "It needs no extra training whatsoever and it needs no safety precautions at all"
     ],
     "correct": 1,
     "explain": "Despite its advantages, laser surgery has limitations of cost, availability, and suitability, so traditional methods remain necessary. It does not bleed more by nature."
@@ -8647,10 +8017,10 @@
     "cat": "EFM Unit 1 – Surgery",
     "q": "Why is the laser beam described as precise?",
     "options": [
-     "It cuts everything in the room",
+     "It cuts everything in the room, including the surrounding tissue",
      "It can target a very small area without cutting surrounding tissue",
-     "It is slow and wide",
-     "It works only on bone"
+     "It is slow and wide, so it damages the surrounding tissue",
+     "It works on bone and cannot be used on soft tissue"
     ],
     "correct": 1,
     "explain": "Precision means exact targeting, and the narrow beam spares healthy tissue around the target. Wide or indiscriminate cutting would be imprecise."
@@ -8661,10 +8031,10 @@
     "cat": "EFM Unit 1 – Alzheimer's Disease",
     "q": "An early sign of Alzheimer's disease, often mistaken for normal aging, is:",
     "options": [
-     "Complete paralysis",
+     "Complete paralysis of the arms and the legs",
      "Memory lapses, especially for recent events",
-     "Sudden blindness",
-     "High fever"
+     "Sudden blindness in one or both eyes",
+     "A high fever lasting for several days"
     ],
     "correct": 1,
     "explain": "The early stage shows mild memory lapses for recent events. Severe physical signs such as paralysis appear only in later stages."
@@ -8689,10 +8059,10 @@
     "cat": "EFM Unit 1 – Alzheimer's Disease",
     "q": "In the middle stages of Alzheimer's, patients often:",
     "options": [
-     "Recover full memory",
+     "Recover a full and clear memory of familiar people and of familiar places",
      "Fail to recognize familiar people and places and show personality changes",
-     "Regain all independence",
-     "Show no symptoms at all"
+     "Regain all of their independence and then return to a normal daily life",
+     "Show no symptoms at all during any of the middle stages of the disease"
     ],
     "correct": 1,
     "explain": "The middle stage brings recognition problems and personality change beyond simple memory lapses. Recovery of memory does not occur in this disease."
@@ -8717,10 +8087,10 @@
     "cat": "EFM Unit 1 – Alzheimer's Disease",
     "q": "In the final stage of Alzheimer's, patients may become catatonic, which involves:",
     "options": [
-     "Excessive talking and movement",
-     "Rapid weight gain",
+     "Excessive talking, constant movement and restlessness throughout the day",
+     "A rapid gain in weight with no change at all in the appetite",
      "Rigid muscles, unresponsiveness, and inability to swallow or sit unaided",
-     "Improved lucidity"
+     "Improved lucidity, with clear speech and with easy understanding"
     ],
     "correct": 2,
     "explain": "The end stage destroys motor and speech function, leaving patients rigid, unresponsive, and unable to swallow. Lucidity does not return at this stage."
@@ -8745,27 +8115,13 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "A hormone is:",
     "options": [
-     "A surgical instrument",
+     "A surgical instrument that is used to cut or to hold tissue in theatre",
      "A chemical messenger secreted by a gland to regulate body functions",
-     "A type of scan",
-     "A wound dressing"
+     "A type of scan that shows each of the organs inside the body",
+     "A wound dressing that is placed over a cut to keep the cut clean"
     ],
     "correct": 1,
     "explain": "Glands secrete hormones into the blood to regulate functions such as metabolism. Thyroid hormones are a key example."
-   },
-   {
-    "id": "FN-ENM1-790",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Hypothyroidism is a condition in which the thyroid gland:",
-    "options": [
-     "Produces too much hormone",
-     "Produces too little hormone, slowing metabolism",
-     "Produces insulin",
-     "Is removed by laser"
-    ],
-    "correct": 1,
-    "explain": "Hypo- means under, so hypothyroidism slows metabolism. Hyperthyroidism is the overactive opposite, and insulin comes from the pancreas."
    },
    {
     "id": "FN-ENM1-791",
@@ -8773,10 +8129,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "Hyperthyroidism is a condition in which the thyroid gland:",
     "options": [
-     "Produces too little hormone",
+     "Produces too little hormone, slowing the metabolism",
      "Produces too much hormone, speeding up metabolism",
-     "Stops receiving blood",
-     "Becomes a muscle"
+     "Stops receiving blood through its own vessels",
+     "Becomes a muscle and can no longer make hormone"
     ],
     "correct": 1,
     "explain": "Hyper- means over, so hyperthyroidism speeds metabolism, often with weight loss and rapid heartbeat. The hypo- form is the underactive opposite."
@@ -8914,12 +8270,12 @@
     "q": "The doctor ______ an ______ for me after confirming the infection was bacterial.",
     "options": [
      "Prescribed / antibiotic",
-     "Caught / antibiotic",
-     "Burped / antibiotic",
-     "Resisted / antibiotic"
+     "Recorded / antibiotic",
+     "Arranged / antibiotic",
+     "Detected / antibiotic"
     ],
     "correct": 0,
-    "explain": "Prescribe an antibiotic is the partnership, meaning the doctor authorized the antibiotic for the patient. Antibiotics are not caught, burped, or resisted by doctors."
+    "explain": "The collocation is 'prescribe an antibiotic': the doctor authorizes it in writing. A doctor records results, arranges an appointment and detects a change, not an antibiotic."
    },
    {
     "id": "FN-ENM1-803",
@@ -8998,9 +8354,9 @@
     "q": "What is the function of a syringe?",
     "options": [
      "Injecting or withdrawing fluids",
-     "Transporting patients",
-     "Immobilizing bones",
-     "Viewing small objects"
+     "Transporting patients who cannot walk",
+     "Immobilizing a fractured bone",
+     "Viewing small objects closely"
     ],
     "correct": 0,
     "explain": "A syringe pushes fluid in or draws it out, usually with a needle. Transport and immobilization belong to stretchers and splints."
@@ -9026,9 +8382,9 @@
     "q": "What is the function of a curette?",
     "options": [
      "Scraping or removing tissue from a body cavity",
-     "Listening to lungs",
-     "Giving injections",
-     "Supporting an arm"
+     "Listening to the lungs and the heart",
+     "Giving injections into a muscle or a vein",
+     "Supporting an injured arm while the bone heals"
     ],
     "correct": 0,
     "explain": "A curette has a scoop or scraping edge for removing growths or collecting tissue. Injections use syringes and arm support uses slings."
@@ -9039,10 +8395,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is the function of a pipette?",
     "options": [
-     "Carrying injured patients",
+     "Carrying injured patients from the scene to the ward",
      "Measuring and transferring very small volumes of liquid",
-     "Opening the mouth",
-     "Draining the bladder"
+     "Opening the mouth so the throat can be examined",
+     "Draining the bladder of urine through a tube"
     ],
     "correct": 1,
     "explain": "Pipettes dispense precise tiny liquid volumes in laboratory work. Bladder drainage uses a catheter and patient carrying uses a stretcher."
@@ -9054,9 +8410,9 @@
     "q": "What is the function of a tourniquet?",
     "options": [
      "Constricting a limb to control severe bleeding",
-     "Viewing tissues",
-     "Warming patients",
-     "Closing incisions"
+     "Viewing tissues inside a cavity during an operation",
+     "Warming patients who have lost heat after an operation",
+     "Closing incisions with stitches at the end of surgery"
     ],
     "correct": 0,
     "explain": "A tourniquet applies pressure around a limb to stop life-threatening bleeding or make veins stand out. It does not view or warm tissue."
@@ -9067,10 +8423,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is the function of a surgical hook?",
     "options": [
-     "Measuring pressure",
+     "Measuring the pressure of the blood in an artery",
      "Lifting and retracting tissue with its curved tip",
-     "Giving vaccines",
-     "Dressing wounds"
+     "Giving vaccines by injection to prevent disease",
+     "Dressing wounds to keep them clean while they heal"
     ],
     "correct": 1,
     "explain": "The curved tip of a hook lifts and retracts tissue to expose the operative field. Vaccines are given by syringe and wounds are covered by dressings."
@@ -9090,29 +8446,15 @@
     "explain": "A drain lets fluid leave a wound or cavity so it can heal. Adding fluid would be irrigation or flushing, the opposite direction."
    },
    {
-    "id": "FN-ENM1-815",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What is the function of a gag in a medical setting?",
-    "options": [
-     "Stopping bleeding",
-     "Holding the mouth open during procedures",
-     "Supporting the neck",
-     "Measuring temperature"
-    ],
-    "correct": 1,
-    "explain": "A mouth gag keeps the jaws apart so the clinician can access the oral cavity. It has no role in bleeding control or measurement."
-   },
-   {
     "id": "FN-ENM1-816",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is a catheter?",
     "options": [
      "A tube inserted into a body passage to drain fluid such as urine",
-     "A knife for incisions",
-     "A bandage for the head",
-     "A chair for patients"
+     "A knife that is used to make an incision right through the skin",
+     "A bandage that is wrapped around the head in order to cover a wound",
+     "A chair that is used to move a patient who is unable to walk"
     ],
     "correct": 0,
     "explain": "A catheter is a hollow tube placed into a passage, commonly the bladder, to drain fluid. Incisions use scalpels, not catheters."
@@ -9123,10 +8465,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is the function of a bandage?",
     "options": [
-     "Cutting tissue",
+     "Cutting through the tissue to open the skin for an operation",
      "Wrapping and protecting a wound or holding a dressing in place",
-     "Listening to sounds",
-     "Injecting drugs"
+     "Listening to the sounds inside the chest and inside the abdomen",
+     "Injecting drugs through the skin and into the body"
     ],
     "correct": 1,
     "explain": "A bandage wraps and secures, protecting the wound and keeping the dressing in place. It does not cut, listen, or inject."
@@ -9151,41 +8493,13 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "What is the function of a stretcher?",
     "options": [
-     "Supporting a fracture",
+     "Supporting a fractured bone while it heals",
      "Transporting an injured person lying down",
-     "Viewing small objects",
-     "Holding the mouth open"
+     "Viewing small objects through a lens",
+     "Holding the mouth open for examination"
     ],
     "correct": 1,
     "explain": "A stretcher moves ill or injured patients horizontally and safely. Fracture support is the splint's role."
-   },
-   {
-    "id": "FN-ENM1-820",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What is the function of a splint?",
-    "options": [
-     "Immobilizing and supporting a fractured bone or joint",
-     "Injecting anesthesia",
-     "Measuring oxygen",
-     "Cleaning skin"
-    ],
-    "correct": 0,
-    "explain": "A splint stabilizes a fracture or injured joint to prevent further damage while healing. It does not inject, measure, or clean."
-   },
-   {
-    "id": "FN-ENM1-821",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What is the function of a wheelchair?",
-    "options": [
-     "Performing surgery",
-     "Transporting a patient who cannot walk",
-     "Sterilizing instruments",
-     "Examining the eye"
-    ],
-    "correct": 1,
-    "explain": "A wheelchair transports seated patients who cannot walk unaided. It is mobility equipment, not a surgical or sterilizing device."
    },
    {
     "id": "FN-ENM1-822",
@@ -9194,9 +8508,9 @@
     "q": "What is the function of a probe?",
     "options": [
      "Exploring the depth or direction of a wound",
-     "Cutting skin",
-     "Warming fluids",
-     "Closing wounds"
+     "Cutting through the skin to open a wound",
+     "Warming fluids before they are given to a patient",
+     "Closing wounds with stitches after an operation"
     ],
     "correct": 0,
     "explain": "A probe gently investigates the depth or direction of a wound or cavity. Cutting uses scalpels and closing uses sutures."
@@ -9207,10 +8521,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In the phrases an infectious disease and an infected wound, the words infectious and infected are:",
     "options": [
-     "Nouns",
-     "Adverbs",
+     "Nouns naming the disease and the wound",
+     "Adverbs describing how the disease spreads",
      "Adjectives formed from the verb infect",
-     "Prefixes"
+     "Prefixes added to the front of each word"
     ],
     "correct": 2,
     "explain": "The endings -ious and -ed form adjectives from the verb infect, while infection is the noun. They describe the noun that follows."
@@ -9272,20 +8586,6 @@
     "explain": "The suffix -able means able to be, so preventable diseases can be avoided, for example by vaccination. Impossible to stop would be unpreventable."
    },
    {
-    "id": "FN-ENM1-829",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Treatable and untreatable are opposites: a treatable disease is one that:",
-    "options": [
-     "Cannot be treated at all",
-     "Can be helped or cured by treatment",
-     "Needs no treatment",
-     "Is always fatal"
-    ],
-    "correct": 1,
-    "explain": "Treatable conditions respond to treatment, while the prefix un- in untreatable negates that possibility. Needing no treatment is a different idea."
-   },
-   {
     "id": "FN-ENM1-830",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -9314,29 +8614,15 @@
     "explain": "Admit becomes admission as the noun, while admitted is the adjective or participle. The noun names the event of entering hospital care."
    },
    {
-    "id": "FN-ENM1-832",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "The noun from shorten, as in ______ of breath, is:",
-    "options": [
-     "Shortness",
-     "Weakness",
-     "Swelling",
-     "Soreness"
-    ],
-    "correct": 0,
-    "explain": "Shortness of breath uses the noun shortness, meaning not enough length or depth of breathing. Shortly is an adverb of time, not this noun."
-   },
-   {
     "id": "FN-ENM1-833",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In the word family signify, significance, significant, the core root meaning is:",
     "options": [
-     "Silence",
+     "Silence, as in the absence of any sound",
      "Sign, as in a mark or indication",
-     "Sight",
-     "Size"
+     "Sight, as in the ability to see",
+     "Size, as in how large something is"
     ],
     "correct": 1,
     "explain": "Significance means importance or meaning, from the root sign, and significant symptoms are meaningful indications of disease. The root is unrelated to silence or sight."
@@ -9389,10 +8675,10 @@
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "In the phrase operating theatre, the word operating functions as:",
     "options": [
-     "A noun",
+     "A noun naming the place where the work is done",
      "An adjective formed from the verb operate",
-     "An adverb",
-     "A prefix"
+     "An adverb describing how the work is carried out",
+     "A prefix added to the front of the main word"
     ],
     "correct": 1,
     "explain": "Operating describes the theatre's purpose, so it works as an adjective here. Operation is the noun and operative a separate form."
@@ -9412,29 +8698,15 @@
     "explain": "Tasteful describes something full of or showing good taste, while tasteless is its opposite. Tasting and tasted are verb forms, not this adjective."
    },
    {
-    "id": "FN-ENM1-840",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "To modify means:",
-    "options": [
-     "To reject",
-     "To adjust or change",
-     "To rename",
-     "To remove"
-    ],
-    "correct": 1,
-    "explain": "Modify means to adjust or change something, such as modifying a treatment plan. It does not mean to reject or remove it."
-   },
-   {
     "id": "FN-ENM1-841",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
     "q": "A mechanism is:",
     "options": [
      "A process, technique, or system for achieving a result",
-     "A type of wound",
-     "A hospital ward",
-     "A drug form"
+     "A type of wound that is made during a surgical operation",
+     "A hospital ward in which the patients stay overnight",
+     "A form of a drug, such as a tablet or an injection"
     ],
     "correct": 0,
     "explain": "Mechanism names the process or system by which a result is achieved, such as the mechanism of a drug. It is not a place or a wound."
@@ -9452,20 +8724,6 @@
     ],
     "correct": 0,
     "explain": "An organism is any living being, from a bacterium to a human. The other options name non-living hospital items."
-   },
-   {
-    "id": "FN-ENM1-845",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "To regulate means:",
-    "options": [
-     "To reject",
-     "To make regular or control, as in regulating a heartbeat",
-     "To rename",
-     "To remove"
-    ],
-    "correct": 1,
-    "explain": "Regulate means to bring under control or make regular, such as hormones regulating metabolism. It is not about rejecting or removing."
    },
    {
     "id": "FN-ENM1-847",
@@ -9516,9 +8774,9 @@
     "q": "A palpitation is:",
     "options": [
      "An abnormally rapid or irregular beating of the heart",
-     "A skin rash",
-     "A bone fracture",
-     "A stage of sleep"
+     "A skin rash that spreads across the chest and the arms",
+     "A bone fracture that is caused by a fall or by a blow",
+     "A stage of sleep in which the whole body rests deeply"
     ],
     "correct": 0,
     "explain": "Palpitations are felt as rapid, pounding, or irregular heartbeats. They are cardiac symptoms, not skin, bone, or sleep events."
@@ -9606,20 +8864,6 @@
     ],
     "correct": 0,
     "explain": "A cardiologist specializes in heart conditions. A radiologist specializes in imaging, and a physician is a general medical doctor."
-   },
-   {
-    "id": "FN-ENM1-870",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which branch of science is the study of tissues?",
-    "options": [
-     "Anatomy",
-     "Histology",
-     "Physiology",
-     "Pathology"
-    ],
-    "correct": 1,
-    "explain": "Histology is the study of tissues. Anatomy is body structure, physiology is normal functions, and pathology is disease."
    },
    {
     "id": "FN-ENM1-871",
@@ -9726,9 +8970,9 @@
     "q": "Who is a carer in a healthcare context?",
     "options": [
      "A person who looks after a patient",
-     "A heart surgeon",
-     "An anesthetist",
-     "A radiologist"
+     "A surgeon who operates on the heart",
+     "An anesthetist who gives the anesthetic",
+     "A radiologist who reads the X-ray images"
     ],
     "correct": 0,
     "explain": "A carer is an individual who provides support and looks after the daily needs of a patient or vulnerable person."
@@ -9768,26 +9012,12 @@
     "q": "What does the word specific mean in a medical context?",
     "options": [
      "Particular, exact, or clearly defined",
-     "General or broad",
-     "Fatal or deadly",
-     "Directed outward"
+     "General or broad, covering many things at once",
+     "Fatal or deadly, ending in the death of the patient",
+     "Directed outward, away from the centre of the body"
     ],
     "correct": 0,
     "explain": "Specific refers to something that is clearly defined, particular, or uniquely applicable to a certain condition or pathogen."
-   },
-   {
-    "id": "FN-ENM1-884",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What does it mean to replace a body part or tissue?",
-    "options": [
-     "To put something back or substitute it with another",
-     "To remove it completely without substitution",
-     "To examine it with a scan",
-     "To render the patient unconscious"
-    ],
-    "correct": 0,
-    "explain": "To replace means to restore or substitute a missing or damaged part, such as with an implant or transplant."
    },
    {
     "id": "FN-ENM1-885",
@@ -9838,9 +9068,9 @@
     "q": "What is a medical sample?",
     "options": [
      "A small amount of tissue or fluid taken for testing",
-     "A large internal organ",
-     "A type of anesthetic agent",
-     "A designated hospital room"
+     "A large internal organ, such as the liver or the kidney",
+     "A type of anesthetic agent that is given before the surgery",
+     "A designated hospital room that is set aside for the tests"
     ],
     "correct": 0,
     "explain": "A sample is a small portion of blood, tissue, or fluid extracted from a patient to represent the whole for laboratory analysis."
@@ -9908,9 +9138,9 @@
     "q": "What is the primary role of an anesthetist?",
     "options": [
      "Administering anesthesia and monitoring the patient during surgery",
-     "Performing cardiovascular operations",
-     "Scrubbing in to assist the surgeon directly",
-     "Interpreting post-operative X-rays"
+     "Performing cardiovascular operations on the heart and the vessels",
+     "Scrubbing in so as to assist the surgeon directly at the operating table",
+     "Interpreting the X-rays that are taken straight after the operation"
     ],
     "correct": 0,
     "explain": "An anesthetist is a medical specialist responsible for administering anesthetic agents and managing the patient's vital functions during procedures."
@@ -9964,9 +9194,9 @@
     "q": "What is the difference between an operating table and an operating room?",
     "options": [
      "The table is the furniture where the patient lies; the room is the entire surgical environment",
-     "The table stores instruments; the room is where patients wait",
-     "The table is a type of anesthetic; the room is a nursing station",
-     "They are interchangeable terms for the same surgical equipment"
+     "The table stores all the instruments; the room is the place where patients wait before theatre",
+     "The table is a type of anesthetic; the room is the nursing station that stands beside the theatre",
+     "They are interchangeable terms used for one and the same piece of surgical equipment"
     ],
     "correct": 0,
     "explain": "The operating table is the specialized bed used during the procedure, while the operating room (or theatre) is the physical facility where the surgery takes place."
@@ -10020,9 +9250,9 @@
     "q": "What is the difference between healing and curing?",
     "options": [
      "Healing is the body's physical recovery process; curing is the elimination of a disease",
-     "Healing requires surgery; curing only requires medication",
-     "Healing implies a fatal outcome; curing implies a chronic condition",
-     "They are exact synonyms with no difference in medical contexts"
+     "Healing always requires surgery; curing requires medication and nothing more",
+     "Healing implies a fatal outcome for the patient; curing implies a chronic, lasting condition",
+     "They are exact synonyms and there is no difference between them anywhere in medicine"
     ],
     "correct": 0,
     "explain": "Healing refers to the physiological repair of tissues, while curing means completely eradicating the underlying disease or condition."
@@ -10034,9 +9264,9 @@
     "q": "How do hygiene and antiseptics differ?",
     "options": [
      "Hygiene involves general cleanliness practices; an antiseptic is a substance that kills microorganisms",
-     "Hygiene is a pharmaceutical drug; an antiseptic is a type of infectious disease",
-     "Hygiene is a surgical procedure; an antiseptic is a nursing role",
-     "They are identical concepts used interchangeably in medicine"
+     "Hygiene is a kind of pharmaceutical drug; an antiseptic is a type of infectious disease affecting the skin.",
+     "Hygiene is a type of surgical procedure; an antiseptic is one of the nursing roles carried out on a ward.",
+     "They are identical concepts in practice, and the two words are used interchangeably throughout medicine today."
     ],
     "correct": 0,
     "explain": "Hygiene encompasses practices that maintain health and prevent disease, whereas an antiseptic is a chemical agent applied to living tissue to reduce infection."
@@ -10174,9 +9404,9 @@
     "q": "What is a drip in a clinical setting?",
     "options": [
      "An intravenous device used to administer fluids or medication",
-     "A type of superficial skin wound",
-     "A specialized surgical cutting instrument",
-     "An imaging technique for soft tissues"
+     "A type of superficial wound found on the surface of the skin",
+     "A specialized instrument that is used for cutting during surgery",
+     "An imaging technique that is used to view the soft tissues"
     ],
     "correct": 0,
     "explain": "A drip, or IV infusion, continuously delivers liquid medications, nutrients, or blood products directly into a patient's vein."
@@ -10258,9 +9488,9 @@
     "q": "What is the primary difference between an inpatient and an outpatient?",
     "options": [
      "An inpatient is admitted to stay overnight; an outpatient receives care without an overnight stay",
-     "An inpatient is not admitted; an outpatient requires overnight hospitalization",
-     "Both require mandatory overnight admission for observation",
-     "Both terms refer to surgical instruments used in the theatre"
+     "An inpatient is not admitted to the hospital at all; an outpatient requires overnight hospitalization",
+     "Both of them require a mandatory overnight admission to the ward for observation",
+     "Both of these terms refer to surgical instruments used in the operating theatre"
     ],
     "correct": 0,
     "explain": "Inpatients are formally admitted to the hospital for at least one night, whereas outpatients receive treatments or consultations and return home the same day."
@@ -10286,9 +9516,9 @@
     "q": "What is the difference between an epidemic and an outbreak?",
     "options": [
      "An epidemic is a widespread occurrence of a disease; an outbreak is a sudden, localized increase",
-     "An epidemic is a sudden start; an outbreak is always a global pandemic",
-     "They are exact opposites in epidemiological terms",
-     "An epidemic refers to a surgical complication; an outbreak refers to a skin rash"
+     "An epidemic is only a sudden start; an outbreak, by contrast, is always a global pandemic.",
+     "They are the exact opposites of one another in every epidemiological sense in which either term is used.",
+     "An epidemic refers to a complication of surgery; an outbreak refers to a rash on the skin."
     ],
     "correct": 0,
     "explain": "An outbreak is a sudden rise in cases that may be localized, whereas an epidemic describes a disease affecting a large number of people across a wider region."
@@ -10356,9 +9586,9 @@
     "q": "What is a tumor?",
     "options": [
      "An abnormal mass of tissue that forms when cells grow and divide more than they should",
-     "A normal, healthy grouping of similar cells",
-     "A single, functioning biological unit",
-     "A vital internal organ"
+     "A normal and healthy grouping of similar cells, all of them working together in one place",
+     "A single, functioning biological unit, and one that carries out only one single job",
+     "A vital internal organ of the body, and one that the body cannot survive without"
     ],
     "correct": 0,
     "explain": "A tumor, or neoplasm, is an abnormal proliferation of cells that can be benign or malignant, forming a distinct mass in the body."
@@ -10546,20 +9776,6 @@
     "explain": "A psychiatrist is a medical doctor who specializes in mental health, including the diagnosis and pharmacological treatment of psychiatric conditions."
    },
    {
-    "id": "FN-ENM1-946",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which of the following is an instrument rather than a specialist doctor?",
-    "options": [
-     "Stethoscope",
-     "Cardiologist",
-     "Radiologist",
-     "Oncologist"
-    ],
-    "correct": 0,
-    "explain": "A stethoscope is an acoustic device used for auscultation, whereas the other options are all medical specialists."
-   },
-   {
     "id": "FN-ENM1-948",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -10586,34 +9802,6 @@
     ],
     "correct": 0,
     "explain": "A tumor is a physical mass or growth, whereas tremors, insomnia, and fatigue are symptoms experienced or reported by the patient."
-   },
-   {
-    "id": "FN-ENM1-950",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which of the following is a medical tool rather than a biological structure?",
-    "options": [
-     "Scalpel",
-     "Tissue",
-     "Cell",
-     "Organ"
-    ],
-    "correct": 0,
-    "explain": "A scalpel is a manufactured surgical instrument, while tissues, cells, and organs are natural biological structures of the body."
-   },
-   {
-    "id": "FN-ENM1-951",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which of the following is a physical device rather than a branch of medical science?",
-    "options": [
-     "Thermometer",
-     "Histology",
-     "Cytology",
-     "Oncology"
-    ],
-    "correct": 0,
-    "explain": "A thermometer is an instrument for measuring temperature, whereas histology, cytology, and oncology are specialized fields of medical study."
    },
    {
     "id": "FN-ENM1-952",
@@ -10656,20 +9844,6 @@
     ],
     "correct": 0,
     "explain": "A sling is a fabric bandage that suspends the forearm across the chest to restrict movement and promote healing of upper limb injuries."
-   },
-   {
-    "id": "FN-ENM1-959",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which instrument is used to keep a patient's mouth securely open during oral or dental procedures?",
-    "options": [
-     "Gag",
-     "Stretcher",
-     "Wheelchair",
-     "Tourniquet"
-    ],
-    "correct": 0,
-    "explain": "A mouth gag holds the jaws apart, providing the surgeon or dentist with clear access to the oral cavity."
    },
    {
     "id": "FN-ENM1-960",
