@@ -6,6 +6,14 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.88',
+      date: '17/12/2026',
+      changes: [
+        'Updates to Theoretical Medical Physics content.',
+        'Medical Terminology: the Endocrine Glands diagram was moved to its own section.'
+      ]
+    },
+    {
       version: '0.87',
       date: '17/12/2026',
       changes: [

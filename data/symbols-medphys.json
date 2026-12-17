@@ -120,7 +120,7 @@
   }
  },
  "chapters": {
-  "content/medphys/pt1/chapter-1.md": {
+  "content/medphys/finals/chapter-1.md": {
    "symbols": {
     "F": {
      "n": "force",
@@ -200,7 +200,7 @@
     }
    ]
   },
-  "content/medphys/pt1/chapter-2.md": {
+  "content/medphys/finals/chapter-2.md": {
    "symbols": {
     "P_atm": {
      "n": "atmospheric pressure",
@@ -295,84 +295,6 @@
     {
      "t": "underwater weighing",
      "d": "Fat is less dense than muscle and bone. Weighing a person in air and under water gives the buoyant force, then body density and body fat."
-    }
-   ]
-  },
-  "content/medphys/pt1/chapter-3.md": {
-   "symbols": {
-    "Q": [
-     {
-      "n": "flow rate: mass flow in kg/s or volume flow in m³/s",
-      "when": "mass or volume|both use|can mean"
-     },
-     {
-      "n": "mass flow rate",
-      "u": "kg/s",
-      "when": "[Mm]ass flow|ṁ|kg/s|ρ\\s*A\\s*v"
-     },
-     {
-      "n": "volume flow rate",
-      "u": "m³/s",
-      "when": "[Vv]olume|m³/s|Q\\s*=\\s*A\\s*v"
-     },
-     {
-      "n": "volume flow rate",
-      "u": "m³/s"
-     }
-    ],
-    "ṁ": {
-     "n": "mass flow rate",
-     "u": "kg/s"
-    },
-    "ℓ": {
-     "n": "distance the fluid moves in time t",
-     "u": "m"
-    },
-    "ρ₁": {
-     "n": "density at section 1",
-     "u": "kg/m³"
-    },
-    "ρ₂": {
-     "n": "density at section 2",
-     "u": "kg/m³"
-    },
-    "A": {
-     "n": "cross-sectional area",
-     "u": "m²"
-    },
-    "V": {
-     "n": "volume",
-     "u": "m³"
-    },
-    "m": {
-     "n": "mass",
-     "u": "kg"
-    }
-   },
-   "terms": [
-    {
-     "t": "Healthy artery",
-     "d": "Blood flows in smooth parallel layers, laminar flow, fastest in the centre of the vessel."
-    },
-    {
-     "t": "Narrowed artery",
-     "d": "Continuity, A₁v₁ = A₂v₂: the smaller area makes the blood flow faster there, and the flow often becomes turbulent."
-    },
-    {
-     "t": "stenosis",
-     "d": "A narrowed segment of an artery. By continuity, A₁v₁ = A₂v₂, the smaller area makes the blood flow faster there, and the flow often becomes turbulent."
-    },
-    {
-     "t": "Diseased heart valve",
-     "d": "Blood forced through a narrowed or damaged valve flows fast and becomes turbulent. The turbulence makes the sound heard as a murmur."
-    },
-    {
-     "t": "murmur",
-     "d": "A sound heard with a stethoscope. It is made by turbulent blood flow, for example through a narrowed or damaged valve."
-    },
-    {
-     "t": "tissue perfusion",
-     "d": "The blood supply reaching the tissue. Turbulence wastes energy in sideways motion, so less blood reaches the tissue."
     }
    ]
   },
@@ -549,6 +471,30 @@
     "Q": {
      "n": "volume flow rate",
      "u": "m³/s"
+    },
+    "ṁ": {
+     "n": "mass flow rate",
+     "u": "kg/s"
+    },
+    "ℓ": {
+     "n": "distance the fluid moves in time t",
+     "u": "m"
+    },
+    "ρ₁": {
+     "n": "density at section 1",
+     "u": "kg/m³"
+    },
+    "ρ₂": {
+     "n": "density at section 2",
+     "u": "kg/m³"
+    },
+    "V": {
+     "n": "volume",
+     "u": "m³"
+    },
+    "m": {
+     "n": "mass",
+     "u": "kg"
     }
    },
    "terms": [
@@ -632,6 +578,30 @@
     {
      "t": "Doppler ultrasound",
      "d": "Ultrasound reflected from moving red blood cells comes back at a shifted frequency. The shift gives the speed and direction of blood flow."
+    },
+    {
+     "t": "Healthy artery",
+     "d": "Blood flows in smooth parallel layers, laminar flow, fastest in the centre of the vessel."
+    },
+    {
+     "t": "Narrowed artery",
+     "d": "Continuity, A₁v₁ = A₂v₂: the smaller area makes the blood flow faster there, and the flow often becomes turbulent."
+    },
+    {
+     "t": "stenosis",
+     "d": "A narrowed segment of an artery. By continuity, A₁v₁ = A₂v₂, the smaller area makes the blood flow faster there, and the flow often becomes turbulent."
+    },
+    {
+     "t": "Diseased heart valve",
+     "d": "Blood forced through a narrowed or damaged valve flows fast and becomes turbulent. The turbulence makes the sound heard as a murmur."
+    },
+    {
+     "t": "murmur",
+     "d": "A sound heard with a stethoscope. It is made by turbulent blood flow, for example through a narrowed or damaged valve."
+    },
+    {
+     "t": "tissue perfusion",
+     "d": "The blood supply reaching the tissue. Turbulence wastes energy in sideways motion, so less blood reaches the tissue."
     }
    ]
   },
@@ -822,7 +792,7 @@
     }
    ]
   },
-  "content/medphys/oif/chapter-6.md": {
+  "content/medphys/finals/chapter-6.md": {
    "symbols": {
     "f": {
      "n": "focal length of the combination",
@@ -936,7 +906,7 @@
     }
    ]
   },
-  "content/medphys/oif/chapter-7.md": {
+  "content/medphys/finals/chapter-7.md": {
    "symbols": {
     "E": {
      "n": "photon energy",
@@ -1081,7 +1051,7 @@
     }
    ]
   },
-  "content/medphys/oif/chapter-8.md": {
+  "content/medphys/finals/chapter-8.md": {
    "symbols": {
     "Q": {
      "n": "charge",

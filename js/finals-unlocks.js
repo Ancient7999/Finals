@@ -166,7 +166,7 @@
             var ids = single ? ['name'] : img.labels.map(function (l) { return l.id; });
             var vars = {};
             (img.variants || []).forEach(function (v) { if (v && v.id) vars[v.id] = v.pos && typeof v.pos === 'object' ? ids.filter(function (id) { return v.pos[id]; }) : ids; });
-            map[ch.lecture + '/' + img.id] = { ids: ids, vars: vars };
+            map[img.progressKey || (ch.lecture + '/' + img.id)] = { ids: ids, vars: vars };
           }); });
         }, function () {}));
       });

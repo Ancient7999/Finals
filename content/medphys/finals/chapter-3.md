@@ -252,7 +252,7 @@ Lecture notes sometimes list “changes in viscosity” among the factors linked
 
 ---
 
-## 2. Bernoulli's equation & its medical applications
+## 8. Bernoulli's equation & its medical applications
 
 <div class="optics-diagram" role="img" aria-label="Bernoulli along a rising pipe: pressure, kinetic and potential energy per volume add to the same total">
 <svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;max-width:640px;margin:0.6rem auto">
@@ -427,7 +427,7 @@ The narrowed part has **faster** blood and **lower** pressure.
 
 ---
 
-## 3. Viscosity
+## 9. Viscosity
 
 <div class="optics-diagram" role="img" aria-label="Viscosity: a force F drags the top plate at speed v over a fluid layer of thickness y; layers move slower near the fixed plate">
 <svg viewBox="0 0 640 236" xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;max-width:640px;margin:0.6rem auto">
@@ -528,7 +528,7 @@ F = (1.0 × 10⁻³ × 0.5 × 0.2) / (1.0 × 10⁻³) = 0.1 N
 
 ---
 
-## 4. Poiseuille's law & its medical applications
+## 10. Poiseuille's law & its medical applications
 
 <div class="optics-diagram" role="img" aria-label="Poiseuille flow through a tube of radius R and length L, and how halving R cuts the flow to one sixteenth">
 <svg viewBox="0 0 640 274" xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;max-width:640px;margin:0.6rem auto">
@@ -638,7 +638,7 @@ A vessel only 20 % narrower carries just **41 %** of the flow.
 
 ---
 
-## 5. Applications of Bernoulli and Poiseuille: TIA
+## 11. Applications of Bernoulli and Poiseuille: TIA
 
 ### Transient Ischemic Attack (TIA)
 
@@ -663,7 +663,7 @@ The blood flow is **weak** and the pressure is **low**, so not enough blood **re
 
 ---
 
-## 6. Laplace's law — tension in vessel walls
+## 12. Laplace's law — tension in vessel walls
 
 ### What it describes
 
@@ -725,7 +725,7 @@ If the bulging wall also becomes **half as thick**, the wall stress rises **3 ×
 
 ---
 
-## 7. Reynolds number
+## 13. Reynolds number
 
 The Reynolds number, **Re**, tells you the **type of flow** in a vessel or tube: smooth **streamline or laminar** flow in parallel layers, or **turbulent** flow with swirls and eddies. Example: the type of blood flow in an artery.
 
@@ -760,7 +760,7 @@ Re below 2000 → laminar flow
 | Larger vessel **diameter** | |
 | Higher fluid **density** | |
 
-> **Note:** the "unsteady" range of 1000–2000 overlaps the "laminar" range below 2000. Many textbooks put the unsteady, or transition, range just **above** 2000, at about 2000–3000. The safe rule to remember is: **below 2000 laminar, above 2000 turbulent**.
+> **Note:** the unsteady range sits inside the laminar one, since 1000–2000 is also below 2000. Read it as a rough boundary region rather than a third, separate type: **below 2000 laminar, above 2000 turbulent**, and between 1000 and 2000 the flow may be unsteady.
 
 <div class="optics-diagram" role="img" aria-label="Reynolds number scale: below 2000 laminar, above 2000 turbulent">
 <svg viewBox="0 0 640 208" xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;max-width:640px;margin:0.6rem auto">
@@ -780,7 +780,7 @@ Re < 2000 → **laminar**. If the speed doubles (for example through a narrowing
 
 ---
 
-## 8. Surface tension & its medical applications
+## 14. Surface tension & its medical applications
 
 <div class="optics-diagram" role="img" aria-label="Pulmonary surfactant lowers surface tension so alveoli stay open; without it high surface tension collapses them">
 <svg viewBox="0 0 640 298" xmlns="http://www.w3.org/2000/svg" width="100%" style="height:auto;display:block;max-width:640px;margin:0.6rem auto">
@@ -1071,7 +1071,7 @@ Surfactant cuts the pressure needed to keep the alveolus open to about a **third
 
 ---
 
-## 9. Clinical / medical links
+## 15. Clinical / medical links
 
 ### Summary of clinical applications
 
@@ -1099,7 +1099,7 @@ Surfactant cuts the pressure needed to keep the alveolus open to about a **third
 
 ---
 
-## 10. Formula sheet — Chapter 3 continued
+## 16. Formula sheet — Chapter 3 continued
 
 ```
 Bernoulli: P + ½ρv² + ρgh = constant          ← energy per volume stays the same

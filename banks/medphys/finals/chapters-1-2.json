@@ -3,7 +3,7 @@
  "subject": "Medical Physics",
  "subjectId": "medphys",
  "title": "Chapters 1–2 (Periodic Test 1)",
- "formSize": 164,
+ "formSize": 218,
  "forms": [
   "A"
  ],
@@ -13,14 +13,16 @@
    "title": "Chapter 1: Matter and Mechanical Properties",
    "cats": [
     "Chapter 1: Matter and Mechanical Properties"
-   ]
+   ],
+   "typed": true
   },
   {
    "id": "ch1-stress",
    "title": "Chapter 1: Stress, Strain & Young's Modulus",
    "cats": [
     "Chapter 1: Stress, Strain & Young's Modulus"
-   ]
+   ],
+   "typed": true
   },
   {
    "id": "ch2",
@@ -34,7 +36,18 @@
     "Chapter 2: Barometer",
     "Chapter 2: Open Tube Manometer",
     "Chapter 2: Buoyancy and Archimedes' Principle"
-   ]
+   ],
+   "typed": true
+  },
+  {
+   "id": "mixed-ch1-3",
+   "title": "Mixed Chapters (Chapters 1–3)",
+   "cats": [
+    "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "Mixed Chapters (Chapters 1–3): Linking and Short Answers"
+   ],
+   "draft": false,
+   "typed": true
   }
  ],
  "bank": {
@@ -3066,6 +3079,1293 @@
     ],
     "correct": 2,
     "explain": "Gauge pressure = ρgΔh = 1000 × 9.8 × 0.40 = 3920 Pa. Absolute pressure = \\(P_{\\mathrm{atm}}\\) + \\(P_{\\mathrm{gauge}}\\) = 1.013 × 10⁵ + 3920 = 1.0522 × 10⁵ Pa ≈ 1.052 × 10⁵ Pa. 3.92 × 10³ Pa is the gauge pressure alone; 9.74 × 10⁴ Pa subtracts gauge from atm; 1.405 × 10⁵ Pa treats the column as 4 m rather than 0.40 m."
+   },
+   {
+    "id": "FN-MPX36-001",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each principle to the phenomenon it explains.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Bernoulli's principle"
+     },
+     {
+      "id": "2",
+      "text": "Continuity equation"
+     },
+     {
+      "id": "3",
+      "text": "Poiseuille's law"
+     },
+     {
+      "id": "4",
+      "text": "Reynolds number"
+     },
+     {
+      "id": "5",
+      "text": "Doppler effect"
+     },
+     {
+      "id": "6",
+      "text": "Surface tension"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Faster flow drops the pressure"
+     },
+     {
+      "id": "B",
+      "text": "Narrower lumen speeds the stream"
+     },
+     {
+      "id": "C",
+      "text": "Fourth-power radius governs flow"
+     },
+     {
+      "id": "D",
+      "text": "Swirling flow produces a murmur"
+     },
+     {
+      "id": "E",
+      "text": "Frequency shift tracks moving blood"
+     },
+     {
+      "id": "F",
+      "text": "Cohesive pull contracts a liquid skin"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Bernoulli lowers pressure as flow speeds up. Continuity speeds flow in a narrower lumen. Poiseuille makes radius dominant. Reynolds flags swirling murmurs. Doppler tracks moving blood. Surface tension contracts the surface.",
+    "lawPanel": [
+     "bernoulli",
+     "continuity",
+     "poiseuille",
+     "reynolds",
+     "doppler",
+     "surfaceTension"
+    ],
+    "lessons": [
+     "bernoulli",
+     "continuity",
+     "poiseuille",
+     "reynolds",
+     "doppler",
+     "surfaceTension"
+    ]
+   },
+   {
+    "id": "FN-MPX36-005",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which equation sums pressure, kinetic, and potential energy per volume as constant?",
+    "answer": "Bernoulli's Equation",
+    "accept": [
+     "Bernoulli",
+     "Bernoulli equation",
+     "Bernoulli's equation",
+     "Bernoullis",
+     "Bernoullis equation",
+     "Bernoulli's Principle",
+     "Bernoulli principle",
+     "Bernoulli Principle",
+     "Bernoulli's Law",
+     "Bernoulli law"
+    ],
+    "explain": "Bernoulli's Equation is P + ½ρv² + ρgh = constant for ideal steady flow.",
+    "lawPanel": "bernoulli",
+    "lessons": [
+     "bernoulli"
+    ]
+   },
+   {
+    "id": "FN-MPX36-006",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which law makes tube flow proportional to radius to the fourth power?",
+    "answer": "Poiseuille's Law",
+    "accept": [
+     "Poiseuille",
+     "Poiseuille law",
+     "Poiseuille's law",
+     "Poiseuilles",
+     "Poiseuilles law",
+     "Poiseuille's Principle",
+     "Poiseuille principle",
+     "Poiseuille Principle"
+    ],
+    "explain": "Poiseuille's Law is Q = πr⁴ΔP / 8ηL, so radius dominates flow.",
+    "lawPanel": "poiseuille",
+    "lessons": [
+     "poiseuille"
+    ]
+   },
+   {
+    "id": "FN-MPX36-007",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which law gives cylindrical wall tension as pressure times radius?",
+    "answer": "Laplace's Law",
+    "accept": [
+     "Laplace",
+     "Laplace law",
+     "Laplace's law",
+     "Laplaces",
+     "Laplaces law",
+     "Laplace's Principle",
+     "Laplace principle",
+     "Laplace Principle"
+    ],
+    "explain": "Laplace's Law for a thin cylinder is T = P r, with stress σ = P r / t.",
+    "lawPanel": "laplace",
+    "lessons": [
+     "laplace"
+    ]
+   },
+   {
+    "id": "FN-MPX36-008",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which dimensionless number compares inertial force to viscous force?",
+    "answer": "Reynolds Number",
+    "accept": [
+     "Reynolds",
+     "Reynolds number",
+     "Re"
+    ],
+    "explain": "Reynolds Number is Re = ρvD / η, predicting laminar or turbulent flow.",
+    "lawPanel": "reynolds",
+    "lessons": [
+     "reynolds"
+    ]
+   },
+   {
+    "id": "FN-MPX36-009",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which equation states A₁v₁ = A₂v₂ for constant density?",
+    "answer": "Continuity Equation",
+    "accept": [
+     "Continuity",
+     "continuity equation",
+     "Continuity equation",
+     "Equation of continuity",
+     "Equation of Continuity"
+    ],
+    "explain": "The Continuity Equation conserves flow rate when density is constant.",
+    "lawPanel": "continuity",
+    "lessons": [
+     "continuity"
+    ]
+   },
+   {
+    "id": "FN-MPX36-015",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which property makes a liquid surface act like a stretched membrane?",
+    "answer": "Surface tension",
+    "accept": [
+     "surface tension",
+     "γ"
+    ],
+    "explain": "Surface tension is force per length from cohesive forces, T = F / L.",
+    "lawPanel": "surfaceTension",
+    "lessons": [
+     "surfaceTension"
+    ]
+   },
+   {
+    "id": "FN-MPX36-016",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which property is a fluid's resistance to flow from internal friction?",
+    "answer": "Viscosity",
+    "accept": [
+     "viscosity",
+     "η"
+    ],
+    "explain": "Viscosity η is resistance to shear between adjacent layers, in pascal-seconds.",
+    "lawPanel": "viscosity",
+    "lessons": [
+     "viscosity"
+    ]
+   },
+   {
+    "id": "FN-MPX36-018",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Bernoulli's Principle has two named medical applications. Type one at each step.",
+    "explain": "A Venturi Mask uses Bernoulli's Principle for controlled oxygen. Doppler Echocardiography applies the same pressure-velocity idea to assess heart valves.",
+    "steps": [
+     {
+      "id": "1",
+      "type": "saq",
+      "prompt": "Type the device that uses Bernoulli's Principle to deliver controlled oxygen.",
+      "answer": "Venturi Mask",
+      "accept": [
+       "Venturi mask",
+       "Venturi's mask",
+       "venturi mask",
+       "venturi's mask"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "saq",
+      "prompt": "Given the Venturi Mask, type the imaging technique that uses Bernoulli-derived pressure gradients to assess heart valves.",
+      "answer": "Doppler Echocardiography",
+      "accept": [
+       "Doppler echocardiography",
+       "Doppler ultrasound",
+       "ultrasound",
+       "Echocardiography",
+       "echocardiography",
+       "Echocardiogram",
+       "echocardiogram"
+      ]
+     }
+    ],
+    "lawPanel": "bernoulli",
+    "lessons": [
+     "bernoulli",
+     "doppler"
+    ]
+   },
+   {
+    "id": "FN-MPX36-019",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Poiseuille's Law has two named medical applications. Type one at each step.",
+    "explain": "IV infusion design follows the radius-flow relation. Polycythemia raises viscosity, which lowers flow under the same law.",
+    "steps": [
+     {
+      "id": "1",
+      "type": "saq",
+      "prompt": "Type the drip delivery system whose design follows the radius-flow relation in Poiseuille's Law.",
+      "answer": "IV infusion",
+      "accept": [
+       "Intravenous infusion",
+       "IV infusion systems"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "saq",
+      "prompt": "Given IV infusion, type the blood condition where raised red-cell viscosity lowers flow under Poiseuille's Law.",
+      "answer": "Polycythemia",
+      "accept": []
+     }
+    ],
+    "lawPanel": "poiseuille",
+    "lessons": [
+     "poiseuille",
+     "viscosity"
+    ]
+   },
+   {
+    "id": "FN-MPX36-023",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Water and mercury in a clean glass capillary tube: match each property to the correct comparison.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Cohesion compared with adhesion to glass"
+     },
+     {
+      "id": "2",
+      "text": "Surface tension"
+     },
+     {
+      "id": "3",
+      "text": "Wetting of glass"
+     },
+     {
+      "id": "4",
+      "text": "Meniscus shape"
+     },
+     {
+      "id": "5",
+      "text": "Level in a capillary tube"
+     },
+     {
+      "id": "6",
+      "text": "Contact angle with glass"
+     },
+     {
+      "id": "7",
+      "text": "Density"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Water: adhesion is stronger; mercury: cohesion is stronger"
+     },
+     {
+      "id": "B",
+      "text": "Much higher for mercury than for water"
+     },
+     {
+      "id": "C",
+      "text": "Water wets it; mercury does not"
+     },
+     {
+      "id": "D",
+      "text": "Water concave; mercury convex"
+     },
+     {
+      "id": "E",
+      "text": "Water rises; mercury falls below the outside level"
+     },
+     {
+      "id": "F",
+      "text": "Water below 90°; mercury above 90°"
+     },
+     {
+      "id": "G",
+      "text": "Mercury is much denser than water"
+     },
+     {
+      "id": "H",
+      "text": "The same for both liquids"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F",
+     "7": "G"
+    },
+    "explain": "Wetting depends on the balance between cohesion and adhesion to glass, not on surface tension alone: for water adhesion wins, so it wets clean glass with a contact angle below 90°, curves into a concave meniscus and rises; for mercury cohesion wins, so it does not wet glass, its contact angle is above 90°, its meniscus is convex and cos θ < 0 in h = 2γ cos θ / (ρ g r) makes it fall. Mercury's strong cohesion also gives it a much higher surface tension, and it is far denser than water.",
+    "lawPanel": "surfaceTension",
+    "lessons": [
+     "surfaceTension"
+    ]
+   },
+   {
+    "id": "FN-MPX36-025",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each quantity, in the stated unit system, to its unit.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "SI unit of dynamic viscosity"
+     },
+     {
+      "id": "2",
+      "text": "SI unit of surface tension"
+     },
+     {
+      "id": "3",
+      "text": "SI unit of pressure"
+     },
+     {
+      "id": "4",
+      "text": "SI unit of force"
+     },
+     {
+      "id": "5",
+      "text": "SI unit of density"
+     },
+     {
+      "id": "6",
+      "text": "SI unit of volume flow rate"
+     },
+     {
+      "id": "7",
+      "text": "SI unit of mass flow rate"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Pa·s"
+     },
+     {
+      "id": "B",
+      "text": "N/m"
+     },
+     {
+      "id": "C",
+      "text": "Pa (N/m²)"
+     },
+     {
+      "id": "D",
+      "text": "N (kg·m/s²)"
+     },
+     {
+      "id": "E",
+      "text": "kg/m³"
+     },
+     {
+      "id": "F",
+      "text": "m³/s"
+     },
+     {
+      "id": "G",
+      "text": "kg/s"
+     },
+     {
+      "id": "H",
+      "text": "kg·m/s"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F",
+     "7": "G"
+    },
+    "explain": "Each SI unit follows from the defining formula. Dynamic viscosity η is shear stress divided by velocity gradient, so it is pressure times time, Pa·s (= N·s/m² = kg·m⁻¹·s⁻¹). Surface tension is force per unit length, T = F/L, so N/m (= J/m²), while pressure is force per unit area, P = F/A, so the pascal, Pa = N/m². Force itself, F = ma, is the newton, N = kg·m/s², and density, ρ = m/V, is kg/m³. Volume flow rate, written here \\(Q_V = A v\\) (area times speed), is m³/s, and mass flow rate Q = ρAv, mass per time, is kg/s, so the two flow rates differ by the density factor; check the unit to tell which flow rate is meant. kg·m/s is momentum, not any of these.",
+    "lessons": [
+     "units"
+    ]
+   },
+   {
+    "id": "FN-MPX36-026",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each quantity, in the stated unit system, to its unit.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "CGS unit of dynamic viscosity"
+     },
+     {
+      "id": "2",
+      "text": "CGS unit of surface tension"
+     },
+     {
+      "id": "3",
+      "text": "CGS unit of force"
+     },
+     {
+      "id": "4",
+      "text": "CGS unit of pressure"
+     },
+     {
+      "id": "5",
+      "text": "CGS unit of density"
+     },
+     {
+      "id": "6",
+      "text": "CGS unit of volume flow rate"
+     },
+     {
+      "id": "7",
+      "text": "CGS unit of mass flow rate"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "poise (P)"
+     },
+     {
+      "id": "B",
+      "text": "dyne/cm"
+     },
+     {
+      "id": "C",
+      "text": "dyne (g·cm/s²)"
+     },
+     {
+      "id": "D",
+      "text": "dyne/cm²"
+     },
+     {
+      "id": "E",
+      "text": "g/cm³"
+     },
+     {
+      "id": "F",
+      "text": "cm³/s"
+     },
+     {
+      "id": "G",
+      "text": "g/s"
+     },
+     {
+      "id": "H",
+      "text": "stokes (St)"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F",
+     "7": "G"
+    },
+    "explain": "CGS units are built from the centimetre, gram and second. The dyne is the force that gives 1 g an acceleration of 1 cm/s², so 1 dyne = 1 g·cm/s² = 10⁻⁵ N. Dynamic viscosity is measured in poise, 1 P = 1 g·cm⁻¹·s⁻¹ = 1 dyne·s/cm² = 0.1 Pa·s; the stokes (1 St = 1 cm²/s) is instead the unit of kinematic viscosity, ν = η/ρ, so it is not the answer for dynamic viscosity. Surface tension is force per length, dyne/cm (= 10⁻³ N/m), while pressure is force per area, dyne/cm² (= 0.1 Pa). Density is g/cm³ (1 g/cm³ = 1000 kg/m³; water is about 1 g/cm³), volume flow rate is cm³/s (= 10⁻⁶ m³/s) and mass flow rate is g/s (= 10⁻³ kg/s).",
+    "lessons": [
+     "units"
+    ]
+   },
+   {
+    "id": "FN-MPX13-001",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which modulus is the ratio of longitudinal stress to longitudinal strain?",
+    "answer": "Young's modulus",
+    "accept": [
+     "Young modulus",
+     "Youngs modulus",
+     "Young's Modulus",
+     "Y"
+    ],
+    "explain": "Young's modulus is Y = (F/A) / (ΔL/L₀), used for stretching or compression along the length. The shear modulus uses a sideways shift and the bulk modulus a change of volume."
+   },
+   {
+    "id": "FN-MPX13-002",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which modulus is the ratio of shear stress to shear strain?",
+    "answer": "Shear modulus",
+    "accept": [
+     "modulus of rigidity",
+     "Modulus of rigidity",
+     "rigidity modulus",
+     "G"
+    ],
+    "explain": "The shear modulus, also called the modulus of rigidity, is G = (F/A) / (Δx/L), where the force is parallel to the face it acts on."
+   },
+   {
+    "id": "FN-MPX13-003",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which modulus is the ratio of volume stress to volume strain?",
+    "answer": "Bulk modulus",
+    "accept": [
+     "bulk modulus",
+     "B"
+    ],
+    "explain": "The bulk modulus is B = (F/A) / (ΔV/V). It describes how a material resists a change in volume when pressure is applied from all sides."
+   },
+   {
+    "id": "FN-MPX13-004",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "What is the name of the force per unit area?",
+    "answer": "Stress",
+    "accept": [
+     "stress"
+    ],
+    "explain": "Stress = F / A. Strain is the resulting fractional change in size and has no unit, so the two are not interchangeable."
+   },
+   {
+    "id": "FN-MPX13-005",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "What is the name of the ratio of a material's density to the density of water?",
+    "answer": "Specific gravity",
+    "accept": [
+     "specific gravity",
+     "relative density",
+     "Relative density"
+    ],
+    "explain": "Specific gravity, or relative density, is ρ / ρ_water. It has no unit, because it is a ratio of two densities."
+   },
+   {
+    "id": "FN-MPX13-006",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which principle says that pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid?",
+    "answer": "Pascal's principle",
+    "accept": [
+     "Pascal's Principle",
+     "Pascal principle",
+     "Pascal's law",
+     "Pascals principle",
+     "Pascal"
+    ],
+    "explain": "Pascal's principle is the basis of hydraulic machines: F₁/A₁ = F₂/A₂, so a small force on a small piston lifts a large load on a large piston."
+   },
+   {
+    "id": "FN-MPX13-007",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which principle says that the buoyant force on a body equals the weight of the fluid it displaces?",
+    "answer": "Archimedes' principle",
+    "accept": [
+     "Archimedes principle",
+     "Archimedes",
+     "Archimedes' Principle",
+     "Archimede's principle"
+    ],
+    "explain": "The buoyant force is F_B = ρ_fluid × V × g, the weight of the displaced fluid. A body floats when this force balances its weight."
+   },
+   {
+    "id": "FN-MPX13-008",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "Which instrument measures atmospheric pressure using a column of mercury?",
+    "answer": "Barometer",
+    "accept": [
+     "barometer",
+     "mercury barometer",
+     "Mercury barometer"
+    ],
+    "explain": "A mercury barometer balances the weight of a mercury column against atmospheric pressure. Standard atmospheric pressure supports a column about 760 mm high."
+   },
+   {
+    "id": "FN-MPX13-009",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each quantity to the formula that defines it.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Young's modulus"
+     },
+     {
+      "id": "2",
+      "text": "Shear modulus"
+     },
+     {
+      "id": "3",
+      "text": "Bulk modulus"
+     },
+     {
+      "id": "4",
+      "text": "Density"
+     },
+     {
+      "id": "5",
+      "text": "Specific gravity"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "(F/A) / (ΔL/L₀)"
+     },
+     {
+      "id": "B",
+      "text": "(F/A) / (Δx/L)"
+     },
+     {
+      "id": "C",
+      "text": "(F/A) / (ΔV/V)"
+     },
+     {
+      "id": "D",
+      "text": "m / V"
+     },
+     {
+      "id": "E",
+      "text": "ρ / ρ_water"
+     },
+     {
+      "id": "F",
+      "text": "F × A"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Each modulus is a stress divided by its own kind of strain: change of length, sideways shift, or change of volume. Density is mass per volume and specific gravity compares a density with that of water. F × A is not a quantity used here."
+   },
+   {
+    "id": "FN-MPX13-010",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each pressure statement to the relation it describes.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Pressure from a force on an area"
+     },
+     {
+      "id": "2",
+      "text": "Gauge pressure at a depth h"
+     },
+     {
+      "id": "3",
+      "text": "Absolute pressure at that depth"
+     },
+     {
+      "id": "4",
+      "text": "Standard atmospheric pressure"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "P = F / A"
+     },
+     {
+      "id": "B",
+      "text": "P_G = ρ g h"
+     },
+     {
+      "id": "C",
+      "text": "P_abs = P_atm + ρ g h"
+     },
+     {
+      "id": "D",
+      "text": "1.013 × 10⁵ Pa"
+     },
+     {
+      "id": "E",
+      "text": "P = ρ g / h"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Pressure is force per area. The extra pressure at depth h is ρgh, and the absolute pressure adds atmospheric pressure on top of it. Standard atmospheric pressure is 1.013 × 10⁵ Pa, about 760 mmHg."
+   },
+   {
+    "id": "FN-MPX13-011",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each flow relation to what it says.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Equation of continuity"
+     },
+     {
+      "id": "2",
+      "text": "Mass flow rate"
+     },
+     {
+      "id": "3",
+      "text": "Bernoulli's equation"
+     },
+     {
+      "id": "4",
+      "text": "Poiseuille's law"
+     },
+     {
+      "id": "5",
+      "text": "Reynolds number"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "A₁v₁ = A₂v₂ for a constant density"
+     },
+     {
+      "id": "B",
+      "text": "ρ A v"
+     },
+     {
+      "id": "C",
+      "text": "P + ½ρv² + ρgh stays constant"
+     },
+     {
+      "id": "D",
+      "text": "Q = πr⁴ΔP / (8ηL)"
+     },
+     {
+      "id": "E",
+      "text": "ρ v D / η"
+     },
+     {
+      "id": "F",
+      "text": "T = P r"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Continuity keeps volume flow constant, so a narrower tube means faster flow. Bernoulli keeps the sum of pressure and the two energy terms constant. Poiseuille gives the flow through a tube, and the Reynolds number decides whether that flow is smooth or swirling. T = Pr is Laplace's law for a cylindrical wall."
+   },
+   {
+    "id": "FN-MPX13-012",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "Match each surface or wall relation to the shape it belongs to.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Surface tension"
+     },
+     {
+      "id": "2",
+      "text": "Pressure across a spherical surface"
+     },
+     {
+      "id": "3",
+      "text": "Wall tension of a cylinder"
+     },
+     {
+      "id": "4",
+      "text": "Stress in a vessel wall"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "T = F / L"
+     },
+     {
+      "id": "B",
+      "text": "P = 2T / r"
+     },
+     {
+      "id": "C",
+      "text": "T = P r"
+     },
+     {
+      "id": "D",
+      "text": "σ = P R / t"
+     },
+     {
+      "id": "E",
+      "text": "P = T / r"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Surface tension is force per length of the surface. A spherical surface such as an alveolus needs the factor 2, giving P = 2T/r, while a cylindrical vessel wall gives T = Pr. Dividing by the wall thickness turns that tension into wall stress."
+   },
+   {
+    "id": "FN-MPX13-013",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "An artery narrows. Two relations describe what happens to the blood. Type one answer at each step.",
+    "explain": "The continuity equation, A₁v₁ = A₂v₂, makes the blood speed up where the lumen narrows. Bernoulli's equation then lowers the pressure where the speed is higher, which is the idea behind a murmur and behind the Venturi mask.",
+    "steps": [
+     {
+      "id": "1",
+      "type": "saq",
+      "prompt": "Type the equation that says the blood speeds up where the cross-section gets smaller.",
+      "answer": "Continuity equation",
+      "accept": [
+       "Equation of continuity",
+       "continuity",
+       "Continuity"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "saq",
+      "prompt": "Given the continuity equation, type the equation that says the pressure falls where the blood moves faster.",
+      "answer": "Bernoulli's equation",
+      "accept": [
+       "Bernoulli",
+       "Bernoulli equation",
+       "Bernoulli's Equation",
+       "Bernoulli's principle",
+       "Bernoulli principle"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "FN-MPX13-014",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 1–3): Linking and Short Answers",
+    "q": "A small force lifts a heavy patient on a hydraulic chair. Two relations explain it. Type one answer at each step.",
+    "explain": "Pascal's principle transmits the applied pressure unchanged through the enclosed fluid, so F₁/A₁ = F₂/A₂ and the larger piston gives the larger force. The pressure itself is still P = F/A at each piston.",
+    "steps": [
+     {
+      "id": "1",
+      "type": "saq",
+      "prompt": "Type the principle that says pressure applied to an enclosed fluid reaches every part of it undiminished.",
+      "answer": "Pascal's principle",
+      "accept": [
+       "Pascal's Principle",
+       "Pascal principle",
+       "Pascal's law",
+       "Pascal"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "saq",
+      "prompt": "Given Pascal's principle, type the relation between the two forces and the two piston areas.",
+      "answer": "F₁/A₁ = F₂/A₂",
+      "accept": [
+       "F1/A1 = F2/A2",
+       "F₁ / A₁ = F₂ / A₂",
+       "F1/A1=F2/A2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "FN-MPX13-015",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 1–3): Cross-Chapter",
+    "q": "A steel ball is lowered into water. Choose what happens at each step.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The water pushes up on the ball with a force equal to:",
+      "options": [
+       "The weight of the water the ball displaces",
+       "The weight of the ball itself",
+       "The weight of all the water in the container",
+       "The pressure at the surface of the water"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "The ball sinks. Compared with the upward force from the water, the ball's weight is:",
+      "options": [
+       "Greater",
+       "Smaller",
+       "Equal",
+       "Zero, because steel has no weight in water"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "The ball's weight minus the upward force from the water is called its:",
+      "options": [
+       "Apparent weight",
+       "Gauge pressure",
+       "Specific gravity",
+       "Viscous drag"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Archimedes' principle gives an upward force equal to the weight of the displaced fluid. The ball sinks because its own weight is greater than that force, and the difference is the apparent weight read by a spring balance."
+   },
+   {
+    "id": "FN-MP1A-050",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "What is a property called when it can be measured and is written as a number times a unit?",
+    "answer": "Physical quantity",
+    "accept": [
+     "A physical quantity",
+     "physical quantities"
+    ],
+    "explain": "A physical quantity describes the state of a system and always has both parts: a numerical value and a unit. A bare number, or a unit on its own, is not a quantity."
+   },
+   {
+    "id": "FN-MP1A-051",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "What name is given to a quantity that cannot be defined in terms of other quantities?",
+    "answer": "Base quantity",
+    "accept": [
+     "Fundamental quantity",
+     "base quantities",
+     "fundamental quantities",
+     "A base quantity",
+     "A fundamental quantity"
+    ],
+    "explain": "Length, mass, time, temperature, current, luminous intensity and amount of substance are the base, or fundamental, quantities. A derived quantity, such as speed or force, is built from them by multiplying or dividing."
+   },
+   {
+    "id": "FN-MP1A-052",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "What is the SI base unit of mass?",
+    "answer": "Kilogram",
+    "accept": [
+     "kg",
+     "The kilogram"
+    ],
+    "explain": "The seven SI base units are the metre, kilogram, second, kelvin, ampere, candela and mole. The gram is the mass unit of the CGS system, a thousand times smaller."
+   },
+   {
+    "id": "FN-MP1A-053",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "Which state of matter keeps both a fixed shape and a fixed volume?",
+    "answer": "Solid",
+    "accept": [
+     "The solid state",
+     "solids"
+    ],
+    "explain": "A solid keeps its own shape and its own volume. A liquid keeps its volume but takes the shape of its container, and a gas has neither a fixed shape nor a fixed volume."
+   },
+   {
+    "id": "FN-MP1A-054",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "What is the change called when a liquid becomes a gas?",
+    "answer": "Vaporization",
+    "accept": [
+     "Vaporisation",
+     "evaporation",
+     "boiling"
+    ],
+    "explain": "Vaporization takes a liquid to a gas, and condensation is the reverse. Melting takes a solid to a liquid, and freezing is the reverse of that."
+   },
+   {
+    "id": "FN-MP1A-055",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "What is the ability of a material to regain its original shape once the force on it is removed?",
+    "answer": "Elasticity",
+    "accept": [
+     "Elastic behaviour"
+    ],
+    "explain": "Elasticity means the original shape returns and the mechanical properties are unchanged. Plasticity is the opposite: the deformation stays after the force is gone."
+   },
+   {
+    "id": "FN-MP1A-056",
+    "type": "saq",
+    "cat": "Chapter 1: Matter and Mechanical Properties",
+    "q": "What is the ability of a material to be drawn out into thin wires?",
+    "answer": "Ductility",
+    "accept": [],
+    "explain": "Ductility is drawing into wires, while malleability is hammering or rolling into sheets. Bone is strong and elastic within limits, but it is neither ductile nor malleable."
+   },
+   {
+    "id": "FN-MP1B-050",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "What is the name for force per unit area?",
+    "answer": "Stress",
+    "accept": [],
+    "explain": "Stress = F / A, so its unit is the pascal, N/m². Strain is the fractional change in size that the stress produces, and strain has no unit."
+   },
+   {
+    "id": "FN-MP1B-051",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "What is the name for the fractional change in size that a stress produces?",
+    "answer": "Strain",
+    "accept": [],
+    "explain": "Strain compares the change with the original size, as in ΔL/L₀, so it is a pure number with no unit. Stress is the force per area that causes it."
+   },
+   {
+    "id": "FN-MP1B-052",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "Which law says that, within the elastic limit, stress is proportional to strain?",
+    "answer": "Hooke's law",
+    "accept": [
+     "Hooke's Law",
+     "Hookes law",
+     "Hooke law",
+     "Hooke's principle"
+    ],
+    "explain": "Within the elastic limit, doubling the stress doubles the strain and the object returns to its shape when unloaded. Past that limit the deformation is permanent, and at the breaking point the material fails."
+   },
+   {
+    "id": "FN-MP1B-053",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "What is the ratio of stress to strain called?",
+    "answer": "Modulus of elasticity",
+    "accept": [
+     "Elastic modulus",
+     "modulus",
+     "The modulus of elasticity"
+    ],
+    "explain": "Modulus = stress / strain. A larger modulus means a stiffer material, because more stress is needed for the same strain."
+   },
+   {
+    "id": "FN-MP1B-054",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "Which modulus is longitudinal stress divided by longitudinal strain?",
+    "answer": "Young's modulus",
+    "accept": [
+     "Young modulus",
+     "Youngs modulus",
+     "Young's Modulus",
+     "Y"
+    ],
+    "explain": "Young's modulus is Y = (F/A) / (ΔL/L₀), for stretching or compressing along the length. The shear modulus uses a sideways shift and the bulk modulus a change of volume."
+   },
+   {
+    "id": "FN-MP1B-055",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "Which modulus is shear stress divided by shear strain?",
+    "answer": "Shear modulus",
+    "accept": [
+     "Modulus of rigidity",
+     "modulus of rigidity",
+     "rigidity modulus",
+     "G"
+    ],
+    "explain": "The shear modulus, also called the modulus of rigidity, is G = (F/A) / (Δx/L), where the force lies parallel to the face it acts on."
+   },
+   {
+    "id": "FN-MP1B-056",
+    "type": "saq",
+    "cat": "Chapter 1: Stress, Strain & Young's Modulus",
+    "q": "Which modulus is hydraulic stress divided by volume strain?",
+    "answer": "Bulk modulus",
+    "accept": [
+     "B"
+    ],
+    "explain": "The bulk modulus is B = (F/A) / (ΔV/V). It measures how a material resists a change of volume when pressure acts on it from all sides."
+   },
+   {
+    "id": "FN-MP2-072",
+    "type": "saq",
+    "cat": "Chapter 2: Density",
+    "q": "What is mass per unit volume called?",
+    "answer": "Density",
+    "accept": [],
+    "explain": "Density is ρ = m / V, in kg/m³. Specific gravity divides that density by the density of water, so it has no unit."
+   },
+   {
+    "id": "FN-MP2-073",
+    "type": "saq",
+    "cat": "Chapter 2: Density",
+    "q": "What is the ratio of a substance's density to the density of water called?",
+    "answer": "Specific gravity",
+    "accept": [
+     "Relative density",
+     "relative density"
+    ],
+    "explain": "Specific gravity = ρ / ρ_water. Being a ratio of two densities it has no unit, and for water it equals 1."
+   },
+   {
+    "id": "FN-MP2-074",
+    "type": "saq",
+    "cat": "Chapter 2: Pressure in Fluids",
+    "q": "What is force per unit area called?",
+    "answer": "Pressure",
+    "accept": [],
+    "explain": "Pressure is P = F / A, measured in pascals, where 1 Pa = 1 N/m². In a fluid it acts equally in every direction and grows with depth."
+   },
+   {
+    "id": "FN-MP2-075",
+    "type": "saq",
+    "cat": "Chapter 2: Atmospheric Pressure",
+    "q": "What is the pressure exerted by the air of the atmosphere called?",
+    "answer": "Atmospheric pressure",
+    "accept": [
+     "Atmosphere pressure"
+    ],
+    "explain": "Standard atmospheric pressure is 1.013 × 10⁵ Pa, which supports a mercury column about 760 mm high. Gauge pressure is measured on top of it, not instead of it."
+   },
+   {
+    "id": "FN-MP2-076",
+    "type": "saq",
+    "cat": "Chapter 2: Gauge Pressure",
+    "q": "What is the name for pressure measured relative to the atmosphere?",
+    "answer": "Gauge pressure",
+    "accept": [],
+    "explain": "Gauge pressure is the extra pressure above the atmosphere, P_G = ρgh at a depth h. Absolute pressure adds the atmosphere back: P_abs = P_atm + P_gauge."
+   },
+   {
+    "id": "FN-MP2-077",
+    "type": "saq",
+    "cat": "Chapter 2: Gauge Pressure",
+    "q": "What is the name for pressure that includes atmospheric pressure?",
+    "answer": "Absolute pressure",
+    "accept": [],
+    "explain": "Absolute pressure is atmosphere plus gauge pressure. When a gauge reads zero, the absolute pressure is simply atmospheric pressure."
+   },
+   {
+    "id": "FN-MP2-078",
+    "type": "saq",
+    "cat": "Chapter 2: Barometer",
+    "q": "Which instrument measures atmospheric pressure with a column of liquid?",
+    "answer": "Barometer",
+    "accept": [
+     "Mercury barometer",
+     "Torricelli's barometer",
+     "Torricelli barometer"
+    ],
+    "explain": "Torricelli's barometer balances the weight of a liquid column against the atmosphere. Mercury is used because it is about 13.6 times denser than water, so the column is about 0.76 m instead of more than 10 m."
+   },
+   {
+    "id": "FN-MP2-079",
+    "type": "saq",
+    "cat": "Chapter 2: Open Tube Manometer",
+    "q": "Which instrument measures the pressure of a gas in a container with a U-shaped tube of liquid?",
+    "answer": "Open-tube manometer",
+    "accept": [
+     "Open tube manometer",
+     "manometer",
+     "U-tube manometer"
+    ],
+    "explain": "One limb of the U-tube connects to the gas and the other is open to the air, so the height difference gives the gauge pressure as ρgΔh."
+   },
+   {
+    "id": "FN-MP2-080",
+    "type": "saq",
+    "cat": "Chapter 2: Pascal's Principle",
+    "q": "Which principle says that pressure applied to an enclosed fluid is transmitted undiminished to every part of it?",
+    "answer": "Pascal's principle",
+    "accept": [
+     "Pascal's Principle",
+     "Pascal principle",
+     "Pascal's law",
+     "Pascals principle",
+     "Pascal"
+    ],
+    "explain": "Pascal's principle gives F₁/A₁ = F₂/A₂, so a small force on a small piston lifts a large load on a large one. Hydraulic lifts and the dentist's chair work this way."
+   },
+   {
+    "id": "FN-MP2-081",
+    "type": "saq",
+    "cat": "Chapter 2: Buoyancy and Archimedes' Principle",
+    "q": "What is the upward force on an object immersed in a fluid called?",
+    "answer": "Buoyant force",
+    "accept": [
+     "Buoyancy",
+     "upthrust",
+     "Upthrust"
+    ],
+    "explain": "The buoyant force exists because pressure is higher on the bottom of the object than on the top. By Archimedes' principle it equals the weight of the fluid displaced, \\(F_{B}\\)."
+   },
+   {
+    "id": "FN-MP2-082",
+    "type": "saq",
+    "cat": "Chapter 2: Buoyancy and Archimedes' Principle",
+    "q": "Which principle says the upward force on an immersed object equals the weight of the fluid it displaces?",
+    "answer": "Archimedes' principle",
+    "accept": [
+     "Archimedes principle",
+     "Archimedes",
+     "Archimedes' Principle"
+    ],
+    "explain": "\\(F_{B}\\) = ρ_fluid × V_displaced × g. The object rises if this exceeds its weight, sinks if it falls short, and floats when the two are equal."
+   },
+   {
+    "id": "FN-MP2-083",
+    "type": "saq",
+    "cat": "Chapter 2: Buoyancy and Archimedes' Principle",
+    "q": "What is the actual weight of an object minus the upward force of the fluid called?",
+    "answer": "Apparent weight",
+    "accept": [],
+    "explain": "Apparent weight = actual weight − \\(F_{B}\\), which is why a submerged object feels lighter. It is what a scale reads while the object is in the fluid."
    }
   ]
  }

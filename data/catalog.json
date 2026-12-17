@@ -83,10 +83,6 @@
           },
           "study": {
             "title": "Study notes · Medical Physics Practical",
-            "pdf": {
-              "href": "assets/Medical_Physics_Lab_Workbook_Solved.pdf",
-              "label": "Solved Lab Workbook (PDF)"
-            },
             "chapters": [
               {
                 "id": "p01",
@@ -193,10 +189,6 @@
           },
           "study": {
             "title": "Study notes · Medical Physics Practical",
-            "pdf": {
-              "href": "assets/Medical_Physics_Lab_Workbook_Solved.pdf",
-              "label": "Solved Lab Workbook (PDF)"
-            },
             "chapters": [
               {
                 "id": "p01",
@@ -639,14 +631,14 @@
           "title": "Medical Physics",
           "subtitle": "Chapters 1–8",
           "locked": false,
-          "draft": true,
+          "draft": false,
           "comingSoon": false,
           "week": "Week 16-18",
           "formulas": {
             "gen": "FinalsFormulaGen",
             "key": "medphys/finals",
             "title": "Formulas · Finals",
-            "scope": "Chapters 1–8 · Chapters 7–8 draft",
+            "scope": "Chapters 1–8", "note": "Three blocks, 90 minutes: Block 1 is 25 MCQs worth 22.5 marks in 37.5 minutes, Block 2 is 25 MCQs worth 22.5 marks in 37.5 minutes, and Block 3 is 5 SAQs worth 5 marks in 15 minutes.",
             "draft": false
           },
           "study": {
@@ -716,6 +708,7 @@
             "ch1-stress",
             "ch2",
             "ch3",
+            "mixed-ch1-3",
             "ch4",
             "ch5",
             "ch6",
@@ -723,7 +716,7 @@
             "diagrams",
             "ch7",
             "ch8",
-            "mixed-ch7"
+            "mixed-ch7-8"
           ]
         },
         {
@@ -731,7 +724,7 @@
           "title": "Medical Terminology",
           "subtitle": "Lectures 1-28",
           "locked": false,
-          "draft": true,
+          "draft": false,
           "week": "Week 16-18",
           "comingSoon": false,
           "study": {
@@ -864,7 +857,7 @@
               "title": "Lectures 18, 19 & 20 – Nervous System",
               "bank": "banks/medterm/finals/lecture-18-20.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -872,7 +865,7 @@
               "title": "Lectures 21 & 22 – Gastrointestinal System (GIT)",
               "bank": "banks/medterm/finals/lecture-21-22.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -880,7 +873,7 @@
               "title": "Lectures 23 & 24 – Urinary System",
               "bank": "banks/medterm/finals/lecture-23-24.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -888,7 +881,7 @@
               "title": "Lectures 25 & 26 – Male Reproductive System",
               "bank": "banks/medterm/finals/lecture-25-26.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -896,7 +889,7 @@
               "title": "Lectures 27 & 28 – Female Reproductive System",
               "bank": "banks/medterm/finals/lecture-27-28.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {

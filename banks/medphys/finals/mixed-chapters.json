@@ -3,19 +3,19 @@
  "subject": "Medical Physics",
  "subjectId": "medphys",
  "title": "Mixed Chapters",
- "formSize": 8,
+ "formSize": 17,
  "forms": [
   "A"
  ],
  "cards": [
   {
-   "id": "mixed-ch7",
-   "title": "Mixed Chapters (Chapter 7)",
+   "id": "mixed-ch7-8",
+   "title": "Mixed Chapters (Chapters 7–8)",
    "cats": [
-    "Mixed Chapters (Chapter 7): Cross-Chapter",
-    "Mixed Chapters (Chapter 7): Linking and Short Answers"
+    "Mixed Chapters (Chapters 7–8): Cross-Chapter",
+    "Mixed Chapters (Chapters 7–8): Linking and Short Answers"
    ],
-   "draft": true
+   "draft": false
   }
  ],
  "bank": {
@@ -23,7 +23,7 @@
    {
     "id": "FN-MPX7-001",
     "type": "matching",
-    "cat": "Mixed Chapters (Chapter 7): Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
     "q": "Match each principle to the medical technology that relies on it.",
     "leftItems": [
      {
@@ -81,7 +81,7 @@
    {
     "id": "FN-MPX7-002",
     "type": "matching",
-    "cat": "Mixed Chapters (Chapter 7): Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
     "q": "Match each physical quantity to its SI unit.",
     "leftItems": [
      {
@@ -152,7 +152,7 @@
    {
     "id": "FN-MPX7-003",
     "type": "matching",
-    "cat": "Mixed Chapters (Chapter 7): Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
     "q": "Match each formula to what it calculates.",
     "leftItems": [
      {
@@ -223,7 +223,7 @@
    {
     "id": "FN-MPX7-004",
     "type": "matching",
-    "cat": "Mixed Chapters (Chapter 7): Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
     "q": "Match each wave category to its examples.",
     "leftItems": [
      {
@@ -267,7 +267,7 @@
    {
     "id": "FN-MPX7-005",
     "type": "saq",
-    "cat": "Mixed Chapters (Chapter 7): Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
     "q": "Which named relation gives a moving particle the wavelength h over mv?",
     "answer": "de Broglie wavelength",
     "accept": [
@@ -284,7 +284,7 @@
    {
     "id": "FN-MPX7-006",
     "type": "saq",
-    "cat": "Mixed Chapters (Chapter 7): Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
     "q": "In hf = Kmax + φ, which term is the minimum ejection energy?",
     "answer": "Work function",
     "accept": [
@@ -297,7 +297,7 @@
    {
     "id": "FN-MPX7-007",
     "type": "saq",
-    "cat": "Mixed Chapters (Chapter 7): Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
     "q": "Which term means the smallest discrete amount of a quantized quantity?",
     "answer": "Quantum",
     "accept": [
@@ -308,7 +308,7 @@
    {
     "id": "FN-MPX7-008",
     "type": "stepped",
-    "cat": "Mixed Chapters (Chapter 7): Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
     "q": "Ionizing radiation has two named medical applications. Type one at each step.",
     "explain": "Radiation therapy destroys cancer cells with ionizing radiation. Dosimetry measures the dose absorbed by living tissue in medicine.",
     "steps": [
@@ -329,6 +329,287 @@
       ]
      }
     ]
+   },
+   {
+    "id": "FN-MPX78-009",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
+    "q": "Which law gives the force between two point charges as kQ₁Q₂/r²?",
+    "answer": "Coulomb's law",
+    "accept": [
+     "Coulomb's Law",
+     "Coulomb law",
+     "Coulombs law",
+     "Coulomb"
+    ],
+    "explain": "Coulomb's law is F = k Q₁ Q₂ / r², with k = 9 × 10⁹ N·m²/C² in air. The force is attractive for unlike charges and repulsive for like charges."
+   },
+   {
+    "id": "FN-MPX78-010",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
+    "q": "Which law says that, at constant temperature, the current through a conductor is proportional to the potential difference across it?",
+    "answer": "Ohm's law",
+    "accept": [
+     "Ohm's Law",
+     "Ohms law",
+     "Ohm law",
+     "Ohm"
+    ],
+    "explain": "Ohm's law is V = I R, so a graph of V against I is a straight line through the origin for an ohmic conductor kept at one temperature."
+   },
+   {
+    "id": "FN-MPX78-011",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
+    "q": "What is the name of the material property that stays the same when a wire is cut shorter or drawn thinner?",
+    "answer": "Resistivity",
+    "accept": [
+     "resistivity",
+     "specific resistance"
+    ],
+    "explain": "Resistivity ρ appears in R = ρ L / A. Resistance changes with length and area, but resistivity depends only on the material and its temperature."
+   },
+   {
+    "id": "FN-MPX78-012",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
+    "q": "Which relation gives a moving particle a wavelength of h/mv?",
+    "answer": "de Broglie hypothesis",
+    "accept": [
+     "de Broglie",
+     "de Broglie's hypothesis",
+     "de Broglie relation",
+     "de Broglie wavelength",
+     "matter wave"
+    ],
+    "explain": "The de Broglie hypothesis assigns every moving particle a wavelength λ = h / (m v), so faster or heavier particles have shorter wavelengths."
+   },
+   {
+    "id": "FN-MPX78-013",
+    "type": "saq",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
+    "q": "What is the name of the time in which half of a radioactive sample decays?",
+    "answer": "Half-life",
+    "accept": [
+     "half life",
+     "T½",
+     "T1/2"
+    ],
+    "explain": "After one half-life the activity and the number of nuclei left both fall to half. It is related to the decay constant by λ = 0.693 / T½."
+   },
+   {
+    "id": "FN-MPX78-014",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
+    "q": "Match each relation to the quantity it gives.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "F = k Q₁ Q₂ / r²"
+     },
+     {
+      "id": "2",
+      "text": "V = W / q"
+     },
+     {
+      "id": "3",
+      "text": "V = I R"
+     },
+     {
+      "id": "4",
+      "text": "R = ρ L / A"
+     },
+     {
+      "id": "5",
+      "text": "λ = h / (m v)"
+     },
+     {
+      "id": "6",
+      "text": "N = N₀ / 2ⁿ"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Force between two point charges"
+     },
+     {
+      "id": "B",
+      "text": "Electric potential"
+     },
+     {
+      "id": "C",
+      "text": "Potential difference across a resistor"
+     },
+     {
+      "id": "D",
+      "text": "Resistance of a wire"
+     },
+     {
+      "id": "E",
+      "text": "Wavelength of a moving particle"
+     },
+     {
+      "id": "F",
+      "text": "Nuclei left after n half-lives"
+     },
+     {
+      "id": "G",
+      "text": "Absorbed dose"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Coulomb's law gives the force, V = W/q the potential, and V = IR Ohm's law. R = ρL/A separates the wire's size from the material's resistivity. λ = h/mv is the de Broglie wavelength, and dividing by 2ⁿ leaves the nuclei after n half-lives. Absorbed dose is energy deposited per mass."
+   },
+   {
+    "id": "FN-MPX78-015",
+    "type": "matching",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
+    "q": "Match each quantity to its SI unit.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Electric charge"
+     },
+     {
+      "id": "2",
+      "text": "Electric potential"
+     },
+     {
+      "id": "3",
+      "text": "Resistance"
+     },
+     {
+      "id": "4",
+      "text": "Magnetic field"
+     },
+     {
+      "id": "5",
+      "text": "Activity of a source"
+     },
+     {
+      "id": "6",
+      "text": "Absorbed dose"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "coulomb"
+     },
+     {
+      "id": "B",
+      "text": "volt"
+     },
+     {
+      "id": "C",
+      "text": "ohm"
+     },
+     {
+      "id": "D",
+      "text": "tesla"
+     },
+     {
+      "id": "E",
+      "text": "becquerel"
+     },
+     {
+      "id": "F",
+      "text": "gray"
+     },
+     {
+      "id": "G",
+      "text": "newton"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "F"
+    },
+    "explain": "Charge is the coulomb, potential the volt (1 V = 1 J/C) and resistance the ohm (1 Ω = 1 V/A). Magnetic field is the tesla, equal to 1 N/(A·m). Activity counts decays per second in becquerels, and absorbed dose is energy per mass in grays. The newton is force."
+   },
+   {
+    "id": "FN-MPX78-016",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 7–8): Linking and Short Answers",
+    "q": "A neuron fires. Two potentials describe it. Type one answer at each step.",
+    "explain": "At rest the inside of the neuron is negative, about -70 mV: the resting potential. A strong enough stimulus opens sodium channels, sodium rushes in and the inside swings positive: the action potential.",
+    "steps": [
+     {
+      "id": "1",
+      "type": "saq",
+      "prompt": "Type the name of the potential across the membrane while the neuron is waiting, about -70 mV inside.",
+      "answer": "Resting potential",
+      "accept": [
+       "resting potential",
+       "resting membrane potential"
+      ]
+     },
+     {
+      "id": "2",
+      "type": "saq",
+      "prompt": "Given the resting potential, type the name of the brief reversal that travels along the axon when the neuron fires.",
+      "answer": "Action potential",
+      "accept": [
+       "action potential",
+       "nerve impulse"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "FN-MPX78-017",
+    "type": "stepped",
+    "cat": "Mixed Chapters (Chapters 7–8): Cross-Chapter",
+    "q": "A radioactive source is used in imaging, and the same patient later has an MRI. Choose the answer at each step.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The source emits radiation that can knock electrons out of atoms. That radiation is described as:",
+      "options": [
+       "Ionizing",
+       "Non-ionizing",
+       "Coherent",
+       "Monochromatic"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "The imaging that follows uses a strong magnetic field and radio waves instead of that radiation. It is:",
+      "options": [
+       "MRI",
+       "A CT scan",
+       "A PET scan",
+       "Fluoroscopy"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Compared with the radioactive source, the MRI scan:",
+      "options": [
+       "Deposits no ionizing radiation in the patient",
+       "Uses a higher absorbed dose",
+       "Needs a radioactive tracer",
+       "Measures activity in becquerels"
+      ],
+      "correct": 0
+     }
+    ],
+    "explain": "Radioactive decay produces ionizing radiation, which deposits energy in tissue and is measured as absorbed dose. MRI aligns hydrogen nuclei with a strong magnetic field and reads the radio signals they give off, so it images soft tissue without ionizing radiation."
    }
   ]
  }

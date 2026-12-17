@@ -110,7 +110,8 @@
   const caseVariants = t => { const w = String(t).split(' '); let out = [w[0]]; for (let k = 1; k < w.length; k++) { const lo = w[k].charAt(0).toLowerCase() + w[k].slice(1), up = w[k].charAt(0).toUpperCase() + w[k].slice(1); out = out.flatMap(p => lo === up ? [p + ' ' + up] : [p + ' ' + up, p + ' ' + lo]); } return out.slice(0, 32); };
   const titleCase = t => String(t).replace(/(^|[\s-])([a-z])/g, (m, a, b) => a + b.toUpperCase());
   const labelsOf = img => isSingle(img) ? [{ id: 'name', answer: img.answer, accept: img.accept || [] }] : img.labels;
-  const keyOf = (ch, img) => ch.lecture + '/' + img.id;
+  /* progressKey keeps a picture's saved answers when it moves to another chapter */
+  const keyOf = (ch, img) => img.progressKey || (ch.lecture + '/' + img.id);
 function storeKey(key, img) {
   if (img && img.variants) {
     const v = variantState(key, img).v;
@@ -129,17 +130,18 @@ function storeKey(key, img) {
 
   /* —— totals —— */
   function lectureOf(id) { return ((MAT && MAT.lectures) || []).find(l => l.id === id) || {}; }
-  const counted = img => !img.extra;
+  /* an extra picture counts only in a chapter that is itself non-exam content */
+  const counted = (ch, img) => ch.extra || !img.extra;
   function chapterTotals(ch) {
     let n = 0, k = 0, pics = 0;
-    ch.images.forEach(img => { if (!counted(img)) return; pics++; n += labelsOf(img).length; k += solvedCount(keyOf(ch, img), img); });
+    ch.images.forEach(img => { if (!counted(ch, img)) return; pics++; n += labelsOf(img).length; k += solvedCount(keyOf(ch, img), img); });
     return { n, k, pics };
   }
   function chapterMeta(ch) { const t = chapterTotals(ch); return t.pics + ' picture' + (t.pics === 1 ? '' : 's') + ' · ' + t.k + ' / ' + t.n + ' solved'; }
   function updateSummary() {
     if (!DATA) return;
     let n = 0, k = 0;
-    DATA.chapters.filter(ch => !ch.hidden).forEach(ch => { const t = chapterTotals(ch); n += t.n; k += t.k; });
+    DATA.chapters.filter(ch => !ch.hidden && !ch.extra).forEach(ch => { const t = chapterTotals(ch); n += t.n; k += t.k; });
     const el = document.getElementById('studySummary');
     if (el) { el.hidden = false; el.innerHTML = '<span class="ss-label">Progress</span><span class="ss-track"><span class="ss-fill" style="width:' + (n ? Math.round(k / n * 100) : 0) + '%"></span></span><span class="ss-count">' + k + ' / ' + n + ' labels solved</span>'; }
     document.querySelectorAll('#chapterList .chapter-card').forEach(card => {
@@ -820,7 +822,7 @@ function storeKey(key, img) {
     const md = body.querySelector('.md') || body;
     md.className = 'md simg-chapter';
     const singles = ch.images.filter(isSingle), normal = ch.images.filter(i => !isSingle(i));
-    const ordered = normal.filter(counted).concat(normal.filter(i => !counted(i)));
+    const ordered = normal.filter(i => counted(ch, i)).concat(normal.filter(i => !counted(ch, i)));
     let idx = '<nav class="simg-index" aria-label="Pictures in this chapter">';
     ordered.forEach(img => { idx += '<button type="button" class="simg-index-chip' + (img.extra ? ' extra' : '') + '" data-img="' + esc(img.id) + '"><span class="sic-name">' + esc(img.title) + (img.extra ? ' (extra)' : '') + '</span><span class="sic-count"></span></button>'; });
     if (singles.length) idx += '<button type="button" class="simg-index-chip" data-img="__bones"><span class="sic-name">Bone Anatomy</span><span class="sic-count"></span></button>';

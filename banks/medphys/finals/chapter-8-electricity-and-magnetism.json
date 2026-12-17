@@ -3,7 +3,7 @@
  "subject": "Medical Physics",
  "subjectId": "medphys",
  "title": "Chapter 8: Electricity and Magnetism",
- "formSize": 58,
+ "formSize": 96,
  "forms": [
   "A"
  ],
@@ -80,6 +80,20 @@
     "explain": "Using Q = n e, substitute n = 1 × 10⁹ and e = 1.602 × 10⁻¹⁹ C. Then Q = 1 × 10⁹ × 1.602 × 10⁻¹⁹ = 1.602 × 10⁻¹⁰ C. Because electrons are removed, the body is left with a net positive charge of this magnitude. The other options place the decimal in the wrong position."
    },
    {
+    "id": "FN-MP8-059",
+    "type": "mcq",
+    "cat": "Chapter 8: Static Electricity",
+    "q": "Three million electrons are transferred to a body. What charge does the body acquire? Take e = 1.602 × 10⁻¹⁹ C.",
+    "options": [
+     "-4.81 × 10⁻¹³ C",
+     "+4.81 × 10⁻¹³ C",
+     "-4.81 × 10⁻¹² C",
+     "-4.81 × 10⁻¹⁴ C"
+    ],
+    "correct": 0,
+    "explain": "Electrons carry a negative charge, so adding them makes the body negative. With Q = n e, n = 3 × 10⁶ and e = 1.602 × 10⁻¹⁹ C, Q = 3 × 10⁶ × 1.602 × 10⁻¹⁹ = 4.81 × 10⁻¹³ C, so the charge acquired is -4.81 × 10⁻¹³ C. The positive value would fit electrons removed, and the other two shift the decimal."
+   },
+   {
     "id": "FN-MP8-006",
     "type": "mcq",
     "cat": "Chapter 8: Coulomb's Law",
@@ -134,6 +148,34 @@
     ],
     "correct": 0,
     "explain": "Using F = k Q₁Q₂ / r², substitute Q₁ = 3 × 10⁻⁶ C, Q₂ = 6 × 10⁻⁶ C, and r = 0.5 m. Then F = 9 × 10⁹ × (3 × 10⁻⁶ × 6 × 10⁻⁶) / (0.5)² = 9 × 10⁹ × 18 × 10⁻¹² / 0.25 = 162 × 10⁻³ / 0.25 = 0.648 N. The other options shift the decimal by one or two positions."
+   },
+   {
+    "id": "FN-MP8-060",
+    "type": "mcq",
+    "cat": "Chapter 8: Coulomb's Law",
+    "q": "Two point charges of +2 μC and -5 μC are placed 30 cm apart in air. What is the magnitude of the electrostatic force between them? Take k = 9 × 10⁹ N·m²/C².",
+    "options": [
+     "1 N",
+     "0.1 N",
+     "10 N",
+     "0.3 N"
+    ],
+    "correct": 0,
+    "explain": "Using F = k |Q₁ Q₂| / r² with Q₁ = 2 × 10⁻⁶ C, Q₂ = 5 × 10⁻⁶ C and r = 0.3 m, F = 9 × 10⁹ × (10 × 10⁻¹²) / 0.09 = 0.09 / 0.09 = 1 N. The opposite signs make the force attractive, but the magnitude is 1 N. 0.1 N and 10 N shift the decimal, and 0.3 N uses the separation itself as the force."
+   },
+   {
+    "id": "FN-MP8-061",
+    "type": "mcq",
+    "cat": "Chapter 8: Coulomb's Law",
+    "q": "Two point charges of +4 μC and +9 μC repel each other with a force of 3.6 N in air. How far apart are they? Take k = 9 × 10⁹ N·m²/C².",
+    "options": [
+     "0.3 m",
+     "0.09 m",
+     "0.6 m",
+     "3 m"
+    ],
+    "correct": 0,
+    "explain": "Rearranging F = k Q₁ Q₂ / r² gives r² = k Q₁ Q₂ / F. With Q₁ = 4 × 10⁻⁶ C and Q₂ = 9 × 10⁻⁶ C, r² = 9 × 10⁹ × 36 × 10⁻¹² / 3.6 = 0.324 / 3.6 = 0.09, so r = 0.3 m. 0.09 m is r² left unrooted, 0.6 m doubles the distance, and 3 m moves the decimal."
    },
    {
     "id": "FN-MP8-010",
@@ -276,6 +318,34 @@
     "explain": "Using V = W / q, rearrange to W = q V. Substituting q = 2 × 10⁻³ C and V = 10 V gives W = 2 × 10⁻³ × 10 = 2 × 10⁻² J. The other options place the decimal one or two positions away from the correct value."
    },
    {
+    "id": "FN-MP8-062",
+    "type": "mcq",
+    "cat": "Chapter 8: Electric Potential",
+    "q": "A charge of 5 × 10⁻³ C is moved through a potential difference of 12 V. How much work is required?",
+    "options": [
+     "6.0 × 10⁻² J",
+     "6.0 × 10⁻³ J",
+     "4.2 × 10⁻⁴ J",
+     "60 J"
+    ],
+    "correct": 0,
+    "explain": "From V = W / q, W = q V = 5 × 10⁻³ × 12 = 6.0 × 10⁻² J. 6.0 × 10⁻³ J drops the 12, 4.2 × 10⁻⁴ J divides the charge by the voltage, and 60 J treats the charge as 5 C."
+   },
+   {
+    "id": "FN-MP8-063",
+    "type": "mcq",
+    "cat": "Chapter 8: Electric Potential",
+    "q": "A potential difference of 20 V exists between two points. What charge requires 0.08 J of work to move it between them?",
+    "options": [
+     "4.0 × 10⁻³ C",
+     "1.6 C",
+     "4.0 × 10⁻² C",
+     "0.25 C"
+    ],
+    "correct": 0,
+    "explain": "From V = W / q, q = W / V = 0.08 / 20 = 4.0 × 10⁻³ C. 1.6 C multiplies the work by the voltage, 4.0 × 10⁻² C divides by 2 instead of 20, and 0.25 C divides the voltage by the work."
+   },
+   {
     "id": "FN-MP8-020",
     "type": "mcq",
     "cat": "Chapter 8: Electric Potential",
@@ -318,6 +388,20 @@
     "explain": "Electric current is the rate of flow of charge through a conductor, expressed as I = Q / T. If an amount of charge Q passes through a cross-section in time T, then the current is that charge divided by that time. The total charge is not the rate, the potential difference is the voltage, and the resistance is the opposition to current."
    },
    {
+    "id": "FN-MP8-064",
+    "type": "mcq",
+    "cat": "Chapter 8: Electric Current",
+    "q": "A charge of 18 C passes a point in a conductor in 6 s. What is the average current?",
+    "options": [
+     "3 A",
+     "108 A",
+     "0.33 A",
+     "24 A"
+    ],
+    "correct": 0,
+    "explain": "Current is charge per time, I = Q / t = 18 / 6 = 3 A. 108 A multiplies the two numbers, 0.33 A divides them the wrong way round, and 24 A adds them."
+   },
+   {
     "id": "FN-MP8-023",
     "type": "mcq",
     "cat": "Chapter 8: Electric Current",
@@ -358,6 +442,34 @@
     ],
     "correct": 0,
     "explain": "Using V = I R, rearrange to R = V / I. Substituting V = 5 V and I = 2 × 10⁻³ A gives R = 5 / (2 × 10⁻³) = 2500 Ω. The other options shift the decimal by one or two positions."
+   },
+   {
+    "id": "FN-MP8-065",
+    "type": "mcq",
+    "cat": "Chapter 8: Ohm's Law",
+    "q": "A current of 4 mA flows through a resistor connected to a 12 V battery. What is the resistance?",
+    "options": [
+     "3000 Ω",
+     "300 Ω",
+     "48 Ω",
+     "0.33 Ω"
+    ],
+    "correct": 0,
+    "explain": "From V = I R, R = V / I. With I = 4 × 10⁻³ A, R = 12 / (4 × 10⁻³) = 3000 Ω. 300 Ω reads the current as 40 mA, 48 Ω multiplies voltage by current in milliamperes, and 0.33 Ω divides the current by the voltage."
+   },
+   {
+    "id": "FN-MP8-066",
+    "type": "mcq",
+    "cat": "Chapter 8: Ohm's Law",
+    "q": "A 220 Ω resistor is connected across an 11 V supply. What current flows through it?",
+    "options": [
+     "0.05 A",
+     "0.5 A",
+     "20 A",
+     "2420 A"
+    ],
+    "correct": 0,
+    "explain": "From V = I R, I = V / R = 11 / 220 = 0.05 A, which is 50 mA. 0.5 A moves the decimal, 20 A divides the resistance by the voltage, and 2420 A multiplies the two numbers."
    },
    {
     "id": "FN-MP8-026",
@@ -416,6 +528,20 @@
     "explain": "The resistivity has SI unit ohm-meter, Ω·m, because it comes from rearranging R = ρ L / A to ρ = R A / L. The resistance is in ohms, the area in square meters, and the length in meters, so the unit becomes Ω·m²/m = Ω·m. The ohm is the unit of resistance, not resistivity."
    },
    {
+    "id": "FN-MP8-067",
+    "type": "mcq",
+    "cat": "Chapter 8: Resistance and Resistivity",
+    "q": "The length of a wire is doubled while its cross-sectional area and its material stay the same. What happens to its resistance?",
+    "options": [
+     "It doubles",
+     "It stays the same",
+     "It is halved",
+     "It becomes four times as large"
+    ],
+    "correct": 0,
+    "explain": "R = ρ L / A, and ρ and A are unchanged, so resistance is proportional to length and doubles with it. Halving would follow if the area doubled, and a factor of four would need the length doubled and the area halved together."
+   },
+   {
     "id": "FN-MP8-030",
     "type": "mcq",
     "cat": "Chapter 8: Resistance and Resistivity",
@@ -442,6 +568,34 @@
     ],
     "correct": 0,
     "explain": "Rearranging R = ρ L / A gives ρ = R A / L. Substituting R = 30 Ω, A = 5 × 10⁻⁶ m², and L = 20 m gives ρ = 30 × 5 × 10⁻⁶ / 20 = 150 × 10⁻⁶ / 20 = 7.5 × 10⁻⁶ Ω·m. The other options shift the decimal by one or two positions."
+   },
+   {
+    "id": "FN-MP8-068",
+    "type": "mcq",
+    "cat": "Chapter 8: Resistance and Resistivity",
+    "q": "A wire is 10 m long, has a cross-sectional area of 2 × 10⁻⁶ m² and a resistivity of 4 × 10⁻⁷ Ω·m. What is its resistance?",
+    "options": [
+     "2 Ω",
+     "0.5 Ω",
+     "20 Ω",
+     "8 × 10⁻¹³ Ω"
+    ],
+    "correct": 0,
+    "explain": "R = ρ L / A = (4 × 10⁻⁷ × 10) / (2 × 10⁻⁶) = 4 × 10⁻⁶ / 2 × 10⁻⁶ = 2 Ω. 0.5 Ω swaps length and area in the ratio, 20 Ω drops a power of ten, and 8 × 10⁻¹³ Ω multiplies ρ, L and A together."
+   },
+   {
+    "id": "FN-MP8-069",
+    "type": "mcq",
+    "cat": "Chapter 8: Resistance and Resistivity",
+    "q": "A wire of length 5 m and cross-sectional area 2 × 10⁻⁶ m² has a resistance of 10 Ω. What is its resistivity?",
+    "options": [
+     "4 × 10⁻⁶ Ω·m",
+     "4 × 10⁻⁵ Ω·m",
+     "2.5 × 10⁻⁵ Ω·m",
+     "1 × 10⁻⁵ Ω·m"
+    ],
+    "correct": 0,
+    "explain": "Rearranging R = ρ L / A gives ρ = R A / L = 10 × 2 × 10⁻⁶ / 5 = 4 × 10⁻⁶ Ω·m. 4 × 10⁻⁵ Ω·m shifts the decimal, 2.5 × 10⁻⁵ Ω·m divides the area by the resistance, and 1 × 10⁻⁵ Ω·m multiplies length and area and then divides by the resistance."
    },
    {
     "id": "FN-MP8-032",
@@ -512,6 +666,34 @@
     ],
     "correct": 1,
     "explain": "Current density is current per unit area, so its unit is the ampere per square meter, A/m². The ampere alone is the unit of current, not current density. The other units divide by length, volume, or charge and do not match the definition J = I / A."
+   },
+   {
+    "id": "FN-MP8-070",
+    "type": "mcq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "Which part of a neuron primarily receives signals from other neurons?",
+    "options": [
+     "Dendrites",
+     "Axon",
+     "Myelin sheath",
+     "Nodes of Ranvier"
+    ],
+    "correct": 0,
+    "explain": "Signals are received by the dendrites, carried along the axon and passed on at the synapse. The myelin sheath and the nodes of Ranvier belong to the axon, where they speed the signal up rather than receive it."
+   },
+   {
+    "id": "FN-MP8-071",
+    "type": "mcq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "Along which part of a neuron are action potentials propagated?",
+    "options": [
+     "The axon",
+     "The dendrites only",
+     "The nucleus",
+     "The synapse only"
+    ],
+    "correct": 0,
+    "explain": "The action potential travels along the axon, jumping from node to node where the axon is myelinated. Dendrites receive the incoming signals, and the synapse is the junction where the signal is handed to the next cell."
    },
    {
     "id": "FN-MP8-037",
@@ -666,6 +848,20 @@
     ],
     "correct": 1,
     "explain": "The magnetic force is always perpendicular to both the velocity of the charged particle and the magnetic field, because the force is the vector cross product F = q v × B. This perpendicularity is what causes a charged particle to move in a circular or helical path in a uniform magnetic field. The other options place the force parallel to at least one of the two vectors, which contradicts the cross-product definition."
+   },
+   {
+    "id": "FN-MP8-072",
+    "type": "mcq",
+    "cat": "Chapter 8: Magnetism",
+    "q": "Which of the following is the SI unit of magnetic field B, written in terms of other units?",
+    "options": [
+     "N/(A·m)",
+     "A/m²",
+     "J/C",
+     "N/C"
+    ],
+    "correct": 0,
+    "explain": "From F = q v B, the tesla works out as 1 T = 1 N/(A·m). A/m² is current density, J/C is the volt, and N/C is the unit of electric field."
    },
    {
     "id": "FN-MP8-048",
@@ -956,6 +1152,294 @@
      }
     ],
     "explain": "Chemical gated channels open when a neurotransmitter binds. Mechanical gated channels open when the membrane is stretched or deformed. Voltage gated channels open when the membrane voltage changes. The other lines assign the wrong stimulus to that channel type."
+   },
+   {
+    "id": "FN-MP8-073",
+    "type": "saq",
+    "cat": "Chapter 8: Static Electricity",
+    "q": "What is the SI unit of electric charge?",
+    "answer": "Coulomb",
+    "accept": [
+     "C",
+     "The coulomb"
+    ],
+    "explain": "The coulomb, C, is the SI unit of charge. Small charges are usually given in microcoulombs, where 1 μC = 10⁻⁶ C."
+   },
+   {
+    "id": "FN-MP8-074",
+    "type": "saq",
+    "cat": "Chapter 8: Static Electricity",
+    "q": "What is it called when every charge is a whole number times the charge on one electron?",
+    "answer": "Quantization of charge",
+    "accept": [
+     "Quantisation of charge",
+     "charge quantization",
+     "quantized charge",
+     "Charge is quantized"
+    ],
+    "explain": "Charge is quantized: Q = n e, with e = 1.602 × 10⁻¹⁹ C and n a whole number. No charge smaller than one electron charge occurs on its own."
+   },
+   {
+    "id": "FN-MP8-075",
+    "type": "saq",
+    "cat": "Chapter 8: Coulomb's Law",
+    "q": "Which law gives the force between two point charges as proportional to the product of the charges and inversely proportional to the square of their separation?",
+    "answer": "Coulomb's law",
+    "accept": [
+     "Coulomb's Law",
+     "Coulomb law",
+     "Coulombs law",
+     "Coulomb"
+    ],
+    "explain": "Coulomb's law is F = k Q₁ Q₂ / r², with k = 9 × 10⁹ N·m²/C² in air. The force attracts unlike charges and repels like charges."
+   },
+   {
+    "id": "FN-MP8-076",
+    "type": "saq",
+    "cat": "Chapter 8: Electric Field",
+    "q": "What is the force per unit charge at a point in space called?",
+    "answer": "Electric field",
+    "accept": [
+     "Electric field strength",
+     "E"
+    ],
+    "explain": "The electric field is E = F / q, measured in N/C. A positive charge is pushed along the field and a negative charge against it."
+   },
+   {
+    "id": "FN-MP8-077",
+    "type": "saq",
+    "cat": "Chapter 8: Electric Potential",
+    "q": "What is the work done per unit charge in moving a charge between two points called?",
+    "answer": "Electric potential",
+    "accept": [
+     "Potential",
+     "potential difference",
+     "voltage"
+    ],
+    "explain": "Electric potential is V = W / q, and one volt is one joule per coulomb. The danger of a high voltage comes from the charge and energy it can drive, not from the number of volts alone."
+   },
+   {
+    "id": "FN-MP8-078",
+    "type": "saq",
+    "cat": "Chapter 8: Electric Potential",
+    "q": "What is the SI unit of electric potential?",
+    "answer": "Volt",
+    "accept": [
+     "V",
+     "The volt"
+    ],
+    "explain": "One volt equals one joule per coulomb. The newton per coulomb is the unit of electric field, not of potential."
+   },
+   {
+    "id": "FN-MP8-079",
+    "type": "saq",
+    "cat": "Chapter 8: Electric Current",
+    "q": "What is the rate of flow of charge called?",
+    "answer": "Electric current",
+    "accept": [
+     "Current"
+    ],
+    "explain": "Current is I = Q / t, charge passing a point per unit time. Its SI unit is the ampere, and one ampere is one coulomb per second."
+   },
+   {
+    "id": "FN-MP8-080",
+    "type": "saq",
+    "cat": "Chapter 8: Electric Current",
+    "q": "What is the SI unit of electric current?",
+    "answer": "Ampere",
+    "accept": [
+     "A",
+     "The ampere",
+     "amp"
+    ],
+    "explain": "The ampere is the SI base unit of current. One ampere means one coulomb of charge passing a point each second."
+   },
+   {
+    "id": "FN-MP8-081",
+    "type": "saq",
+    "cat": "Chapter 8: Ohm's Law",
+    "q": "Which law says that, at constant temperature, the current through a conductor is proportional to the potential difference across it?",
+    "answer": "Ohm's law",
+    "accept": [
+     "Ohm's Law",
+     "Ohms law",
+     "Ohm law",
+     "Ohm"
+    ],
+    "explain": "Ohm's law is written V = I R. A graph of potential difference against current is then a straight line through the origin, provided the temperature does not change."
+   },
+   {
+    "id": "FN-MP8-082",
+    "type": "saq",
+    "cat": "Chapter 8: Ohm's Law",
+    "q": "What is the SI unit of electrical resistance?",
+    "answer": "Ohm",
+    "accept": [
+     "Ω",
+     "The ohm"
+    ],
+    "explain": "Resistance uses the ohm, and 1 Ω = 1 V/A. Resistivity, which belongs to the material rather than the object, uses the ohm-metre."
+   },
+   {
+    "id": "FN-MP8-083",
+    "type": "saq",
+    "cat": "Chapter 8: Resistance and Resistivity",
+    "q": "What is the name of the material property in R = ρL/A that does not change when the wire is cut shorter or drawn thinner?",
+    "answer": "Resistivity",
+    "accept": [
+     "specific resistance"
+    ],
+    "explain": "Resistivity ρ depends on the material and its temperature, not on the object's size or shape. Resistance changes with length and cross-section; resistivity does not."
+   },
+   {
+    "id": "FN-MP8-084",
+    "type": "saq",
+    "cat": "Chapter 8: Resistance and Resistivity",
+    "q": "What is the SI unit of resistivity?",
+    "answer": "Ohm-metre",
+    "accept": [
+     "ohm metre",
+     "Ω·m",
+     "ohm-meter",
+     "Ω m"
+    ],
+    "explain": "Resistivity is measured in ohm-metres. The ohm on its own is the unit of resistance, which still depends on the length and area of the piece."
+   },
+   {
+    "id": "FN-MP8-085",
+    "type": "saq",
+    "cat": "Chapter 8: Current Density",
+    "q": "What is current per unit cross-sectional area called?",
+    "answer": "Current density",
+    "accept": [
+     "J"
+    ],
+    "explain": "Current density is J = I / A, in A/m². In a uniform conductor it is the same everywhere and is linked to the electric field by J = σE."
+   },
+   {
+    "id": "FN-MP8-086",
+    "type": "saq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "Which part of a neuron receives signals from other neurons?",
+    "answer": "Dendrites",
+    "accept": [
+     "Dendrite",
+     "The dendrites"
+    ],
+    "explain": "Signals arrive at the dendrites, travel along the axon and are passed on at the synapse. The myelin sheath wraps the axon and speeds that travel up."
+   },
+   {
+    "id": "FN-MP8-087",
+    "type": "saq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "Along which part of a neuron does the action potential travel?",
+    "answer": "Axon",
+    "accept": [
+     "The axon"
+    ],
+    "explain": "The action potential is propagated along the axon, jumping from one node of Ranvier to the next where the axon is myelinated. Dendrites receive the signal rather than carry it."
+   },
+   {
+    "id": "FN-MP8-088",
+    "type": "saq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "What is the potential across the membrane of a resting neuron called?",
+    "answer": "Resting potential",
+    "accept": [
+     "Resting membrane potential"
+    ],
+    "explain": "The resting potential is about −70 mV, inside negative, set up by the ion concentration gradients and the membrane's selective permeability. A value near −75 mV is also quoted."
+   },
+   {
+    "id": "FN-MP8-089",
+    "type": "saq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "What is the brief reversal of membrane potential that travels along the axon called?",
+    "answer": "Action potential",
+    "accept": [
+     "Nerve impulse",
+     "The action potential"
+    ],
+    "explain": "During the action potential sodium channels open, sodium rushes in and the inside swings to about +30 mV. It then falls back as sodium channels close and potassium leaves."
+   },
+   {
+    "id": "FN-MP8-090",
+    "type": "saq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "What is the phase called when the membrane potential falls below the resting value?",
+    "answer": "Hyperpolarization",
+    "accept": [
+     "Hyperpolarisation",
+     "after-hyperpolarization"
+    ],
+    "explain": "Potassium channels close slowly, so extra potassium leaves and the potential dips below −70 mV before recovering. This follows repolarization."
+   },
+   {
+    "id": "FN-MP8-091",
+    "type": "saq",
+    "cat": "Chapter 8: Nerve Conduction",
+    "q": "What is the short time called during which a fired neuron cannot respond normally to a new stimulus?",
+    "answer": "Refractory period",
+    "accept": [
+     "The refractory period"
+    ],
+    "explain": "In the absolute refractory period no stimulus can fire the cell, and in the relative period only a much stronger one can. It follows the action potential."
+   },
+   {
+    "id": "FN-MP8-092",
+    "type": "saq",
+    "cat": "Chapter 8: Magnetism",
+    "q": "What is the SI unit of magnetic field?",
+    "answer": "Tesla",
+    "accept": [
+     "T",
+     "The tesla"
+    ],
+    "explain": "The tesla comes from the force on a moving charge: 1 T = 1 N/(A·m). One tesla equals 10⁴ gauss."
+   },
+   {
+    "id": "FN-MP8-093",
+    "type": "saq",
+    "cat": "Chapter 8: Magnetism",
+    "q": "What is the non-SI unit of magnetic field, with 10⁴ of them in one tesla?",
+    "answer": "Gauss",
+    "accept": [
+     "G",
+     "The gauss"
+    ],
+    "explain": "The gauss is the older unit: 1 T = 10⁴ G. MRI field strengths are quoted in teslas, typically 1.5 T to 3 T."
+   },
+   {
+    "id": "FN-MP8-094",
+    "type": "saq",
+    "cat": "Chapter 8: MRI",
+    "q": "Which imaging method lines up hydrogen nuclei with a strong magnetic field and reads the radio signals they give off?",
+    "answer": "MRI",
+    "accept": [
+     "Magnetic resonance imaging",
+     "Magnetic Resonance Imaging"
+    ],
+    "explain": "MRI uses a field of about 1.5 T to 3 T and radio waves, and it deposits no ionizing radiation. CT and PET rely on ionizing radiation instead."
+   },
+   {
+    "id": "FN-MP8-095",
+    "type": "saq",
+    "cat": "Chapter 8: Biomagnetism",
+    "q": "What is the name for the weak magnetic fields produced by the electrical activity of the body's organs?",
+    "answer": "Biomagnetism",
+    "accept": [],
+    "explain": "Biomagnetism covers those weak fields. Magnetoencephalography measures the brain's and magnetocardiography the heart's."
+   },
+   {
+    "id": "FN-MP8-096",
+    "type": "saq",
+    "cat": "Chapter 8: Biomagnetism",
+    "q": "Which technique measures the magnetic field produced by the brain?",
+    "answer": "Magnetoencephalography",
+    "accept": [
+     "MEG"
+    ],
+    "explain": "Magnetoencephalography, MEG, records the brain's magnetic field, while magnetocardiography, MCG, records the heart's. Both are far weaker than the fields used in MRI."
    }
   ]
  },
@@ -978,7 +1462,8 @@
     "Chapter 8: Biomagnetism",
     "Chapter 8: Electricity Formulas"
    ],
-   "draft": true
+   "draft": false,
+   "typed": true
   }
  ]
 }

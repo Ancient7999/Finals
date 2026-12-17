@@ -3,7 +3,7 @@
  "subject": "Medical Physics",
  "subjectId": "medphys",
  "title": "Finals",
- "formSize": 436,
+ "formSize": 435,
  "forms": [
   "A"
  ],
@@ -21,7 +21,8 @@
     "Chapter 3: Surface Tension",
     "Chapter 3: Clinical Applications"
    ],
-   "draft": false
+   "draft": false,
+   "typed": true
   },
   {
    "id": "ch4",
@@ -61,10 +62,10 @@
   },
   {
    "id": "mixed",
-   "title": "Mixed Chapters",
+   "title": "Mixed Chapters (Chapters 4–6)",
    "cats": [
-    "Mixed Chapters: Cross-Chapter",
-    "Mixed Chapters: Linking and Short Answers"
+    "Mixed Chapters (Chapters 4–6): Cross-Chapter",
+    "Mixed Chapters (Chapters 4–6): Linking and Short Answers"
    ],
    "draft": false,
    "typed": true
@@ -4654,6 +4655,34 @@
     "explain": "Rearranging P = 1 / f gives f = 1 / P. Substituting P = -5 D gives f = 1 / (-5) = -0.20 m. The negative sign confirms the lens is diverging. The line '-5.00 m' repeats the power as the focal length, '-0.05 m' divides 0.25 by 5, and '-20.0 m' multiplies instead of dividing."
    },
    {
+    "id": "FN-MP5-116",
+    "type": "mcq",
+    "cat": "Chapter 5: Thin Lenses",
+    "q": "What is the power of a convex lens of focal length 25 cm?",
+    "options": [
+     "+4 D",
+     "+25 D",
+     "+0.25 D",
+     "-4 D"
+    ],
+    "correct": 0,
+    "explain": "Power is P = 1 / f with f in metres, so 25 cm = 0.25 m and P = 1 / 0.25 = +4 D. The positive sign is for the converging lens. +25 D treats the centimetre value as metres, +0.25 D uses the focal length itself as the power, and -4 D gives the right magnitude to a diverging lens."
+   },
+   {
+    "id": "FN-MP5-117",
+    "type": "mcq",
+    "cat": "Chapter 5: Thin Lenses",
+    "q": "A concave lens has a power of -2.5 D. What is its focal length?",
+    "options": [
+     "-40 cm",
+     "-25 cm",
+     "+40 cm",
+     "+25 cm"
+    ],
+    "correct": 0,
+    "explain": "Rearranging P = 1 / f gives f = 1 / P = 1 / (-2.5) = -0.40 m = -40 cm. The negative sign shows the lens is diverging. -25 cm confuses the power with a focal length, and the positive values belong to a converging lens of the same strength."
+   },
+   {
     "id": "FN-MP5-039",
     "type": "mcq",
     "cat": "Chapter 5: Thin Lenses",
@@ -4694,6 +4723,34 @@
     ],
     "correct": 0,
     "explain": "The thin lens equation is 1 / dₒ + 1 / dᵢ = 1 / f, the same form as the mirror equation. The line '1 / dₒ - 1 / dᵢ = 1 / f' uses subtraction instead of addition. The line '1 / dₒ + 1 / dᵢ = f' places the focal length outside the reciprocal. The line '1 / dₒ × 1 / dᵢ = 1 / f' multiplies the reciprocals instead of adding them."
+   },
+   {
+    "id": "FN-MP5-118",
+    "type": "mcq",
+    "cat": "Chapter 5: Thin Lenses",
+    "q": "An object is placed 30 cm in front of a convex lens of focal length 15 cm. What is the image distance?",
+    "options": [
+     "30 cm",
+     "15 cm",
+     "45 cm",
+     "10 cm"
+    ],
+    "correct": 0,
+    "explain": "The thin lens equation is 1 / dₒ + 1 / dᵢ = 1 / f. With dₒ = 30 cm and f = 15 cm, 1 / dᵢ = 1 / 15 - 1 / 30 = 1 / 30, so dᵢ = 30 cm, a real image on the far side. 15 cm repeats the focal length, 45 cm adds the two distances, and 10 cm is what the difference gives the wrong way round."
+   },
+   {
+    "id": "FN-MP5-119",
+    "type": "mcq",
+    "cat": "Chapter 5: Thin Lenses",
+    "q": "An object is placed 20 cm in front of a convex lens and the image is formed 30 cm from the lens. What is the focal length of the lens?",
+    "options": [
+     "12 cm",
+     "25 cm",
+     "10 cm",
+     "50 cm"
+    ],
+    "correct": 0,
+    "explain": "From 1 / f = 1 / dₒ + 1 / dᵢ, with dₒ = 20 cm and dᵢ = 30 cm, 1 / f = 1 / 20 + 1 / 30 = 5 / 60, so f = 12 cm. 25 cm is the average of the two distances, 10 cm is their difference, and 50 cm is their sum."
    },
    {
     "id": "FN-MP5-042",
@@ -5068,6 +5125,34 @@
     ],
     "correct": 0,
     "explain": "The sign convention used with the thin-lens equation takes a real image (rays actually converge) as positive image distance, and that image lies on the opposite side of the lens from the object. A virtual image (rays only appear to diverge from a point on the object side) has a negative image distance. The remaining lines reverse the side or the real/virtual classification."
+   },
+   {
+    "id": "FN-MP5-120",
+    "type": "mcq",
+    "cat": "Chapter 5: Combination of Lenses",
+    "q": "Two thin lenses of powers +5 D and -2 D are placed in contact. What is the power of the combination?",
+    "options": [
+     "+3 D",
+     "+7 D",
+     "-3 D",
+     "-7 D"
+    ],
+    "correct": 0,
+    "explain": "Lenses in contact add their powers: P = P₁ + P₂ = +5 + (-2) = +3 D, so the combination still converges. +7 D adds the magnitudes, and the negative values swap which lens is the stronger one."
+   },
+   {
+    "id": "FN-MP5-121",
+    "type": "mcq",
+    "cat": "Chapter 5: Combination of Lenses",
+    "q": "Two convex lenses of focal lengths 20 cm and 30 cm are placed 5 cm apart. What is the focal length of the combination?",
+    "options": [
+     "13.3 cm",
+     "12 cm",
+     "10.9 cm",
+     "50 cm"
+    ],
+    "correct": 0,
+    "explain": "For lenses a distance r apart, 1 / f = 1 / f₁ + 1 / f₂ - r / (f₁ f₂). With f₁ = 20 cm, f₂ = 30 cm and r = 5 cm, 1 / f = 1 / 20 + 1 / 30 - 5 / 600 = 5 / 60 - 1 / 120 = 9 / 120, so f = 13.3 cm. 12 cm is the answer for the lenses in contact, 10.9 cm comes from adding the separation term instead of subtracting it, and 50 cm adds the two focal lengths."
    },
    {
     "id": "FN-MP5-057",
@@ -7630,92 +7715,9 @@
     ]
    },
    {
-    "id": "FN-MPX36-001",
-    "type": "matching",
-    "cat": "Mixed Chapters: Cross-Chapter",
-    "q": "Match each principle to the phenomenon it explains.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Bernoulli's principle"
-     },
-     {
-      "id": "2",
-      "text": "Continuity equation"
-     },
-     {
-      "id": "3",
-      "text": "Poiseuille's law"
-     },
-     {
-      "id": "4",
-      "text": "Reynolds number"
-     },
-     {
-      "id": "5",
-      "text": "Doppler effect"
-     },
-     {
-      "id": "6",
-      "text": "Surface tension"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Faster flow drops the pressure"
-     },
-     {
-      "id": "B",
-      "text": "Narrower lumen speeds the stream"
-     },
-     {
-      "id": "C",
-      "text": "Fourth-power radius governs flow"
-     },
-     {
-      "id": "D",
-      "text": "Swirling flow produces a murmur"
-     },
-     {
-      "id": "E",
-      "text": "Frequency shift tracks moving blood"
-     },
-     {
-      "id": "F",
-      "text": "Cohesive pull contracts a liquid skin"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F"
-    },
-    "explain": "Bernoulli lowers pressure as flow speeds up. Continuity speeds flow in a narrower lumen. Poiseuille makes radius dominant. Reynolds flags swirling murmurs. Doppler tracks moving blood. Surface tension contracts the surface.",
-    "lawPanel": [
-     "bernoulli",
-     "continuity",
-     "poiseuille",
-     "reynolds",
-     "doppler",
-     "surfaceTension"
-    ],
-    "lessons": [
-     "bernoulli",
-     "continuity",
-     "poiseuille",
-     "reynolds",
-     "doppler",
-     "surfaceTension"
-    ]
-   },
-   {
     "id": "FN-MPX36-002",
     "type": "matching",
-    "cat": "Mixed Chapters: Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 4–6): Cross-Chapter",
     "q": "Match each principle to the medical technology that relies on it.",
     "leftItems": [
      {
@@ -7755,51 +7757,33 @@
    {
     "id": "FN-MPX36-003",
     "type": "matching",
-    "cat": "Mixed Chapters: Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 4–6): Cross-Chapter",
     "q": "Match each physical quantity to its SI unit.",
     "leftItems": [
      {
       "id": "1",
-      "text": "Viscosity"
-     },
-     {
-      "id": "2",
-      "text": "Surface tension"
-     },
-     {
-      "id": "3",
       "text": "Lens power"
      }
     ],
     "rightItems": [
      {
       "id": "A",
-      "text": "pascal-second"
-     },
-     {
-      "id": "B",
-      "text": "newton per metre"
-     },
-     {
-      "id": "C",
       "text": "dioptre"
      },
      {
-      "id": "D",
+      "id": "B",
       "text": "joule"
      }
     ],
     "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C"
+     "1": "A"
     },
-    "explain": "Viscosity is pascal-second, surface tension newton per metre, and lens power dioptre. Joule is energy."
+    "explain": "Lens power is measured in dioptres, where 1 D = 1 m⁻¹. The joule is the unit of energy."
    },
    {
     "id": "FN-MPX36-004",
     "type": "matching",
-    "cat": "Mixed Chapters: Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 4–6): Cross-Chapter",
     "q": "Match each formula to what it calculates.",
     "leftItems": [
      {
@@ -7809,10 +7793,6 @@
      {
       "id": "2",
       "text": "P = 1/f"
-     },
-     {
-      "id": "3",
-      "text": "Q = πr⁴ΔP/8ηL"
      }
     ],
     "rightItems": [
@@ -7826,128 +7806,19 @@
      },
      {
       "id": "C",
-      "text": "Viscous tube flow"
-     },
-     {
-      "id": "D",
       "text": "Wave speed"
      }
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "B",
-     "3": "C"
+     "2": "B"
     },
-    "explain": "n = c/v is the refractive index, P = 1/f lens power, and the r⁴ form is viscous tube flow. Wave speed is v = λf."
-   },
-   {
-    "id": "FN-MPX36-005",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which equation sums pressure, kinetic, and potential energy per volume as constant?",
-    "answer": "Bernoulli's Equation",
-    "accept": [
-     "Bernoulli",
-     "Bernoulli equation",
-     "Bernoulli's equation",
-     "Bernoullis",
-     "Bernoullis equation",
-     "Bernoulli's Principle",
-     "Bernoulli principle",
-     "Bernoulli Principle",
-     "Bernoulli's Law",
-     "Bernoulli law"
-    ],
-    "explain": "Bernoulli's Equation is P + ½ρv² + ρgh = constant for ideal steady flow.",
-    "lawPanel": "bernoulli",
-    "lessons": [
-     "bernoulli"
-    ]
-   },
-   {
-    "id": "FN-MPX36-006",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which law makes tube flow proportional to radius to the fourth power?",
-    "answer": "Poiseuille's Law",
-    "accept": [
-     "Poiseuille",
-     "Poiseuille law",
-     "Poiseuille's law",
-     "Poiseuilles",
-     "Poiseuilles law",
-     "Poiseuille's Principle",
-     "Poiseuille principle",
-     "Poiseuille Principle"
-    ],
-    "explain": "Poiseuille's Law is Q = πr⁴ΔP / 8ηL, so radius dominates flow.",
-    "lawPanel": "poiseuille",
-    "lessons": [
-     "poiseuille"
-    ]
-   },
-   {
-    "id": "FN-MPX36-007",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which law gives cylindrical wall tension as pressure times radius?",
-    "answer": "Laplace's Law",
-    "accept": [
-     "Laplace",
-     "Laplace law",
-     "Laplace's law",
-     "Laplaces",
-     "Laplaces law",
-     "Laplace's Principle",
-     "Laplace principle",
-     "Laplace Principle"
-    ],
-    "explain": "Laplace's Law for a thin cylinder is T = P r, with stress σ = P r / t.",
-    "lawPanel": "laplace",
-    "lessons": [
-     "laplace"
-    ]
-   },
-   {
-    "id": "FN-MPX36-008",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which dimensionless number compares inertial force to viscous force?",
-    "answer": "Reynolds Number",
-    "accept": [
-     "Reynolds",
-     "Reynolds number",
-     "Re"
-    ],
-    "explain": "Reynolds Number is Re = ρvD / η, predicting laminar or turbulent flow.",
-    "lawPanel": "reynolds",
-    "lessons": [
-     "reynolds"
-    ]
-   },
-   {
-    "id": "FN-MPX36-009",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which equation states A₁v₁ = A₂v₂ for constant density?",
-    "answer": "Continuity Equation",
-    "accept": [
-     "Continuity",
-     "continuity equation",
-     "Continuity equation",
-     "Equation of continuity",
-     "Equation of Continuity"
-    ],
-    "explain": "The Continuity Equation conserves flow rate when density is constant.",
-    "lawPanel": "continuity",
-    "lessons": [
-     "continuity"
-    ]
+    "explain": "n = c/v is the refractive index and P = 1/f is lens power. Wave speed is v = λf."
    },
    {
     "id": "FN-MPX36-010",
     "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "Which law relates n₁ sin θ₁ to n₂ sin θ₂?",
     "answer": "Snell's Law",
     "accept": [
@@ -7969,7 +7840,7 @@
    {
     "id": "FN-MPX36-011",
     "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "Which effect traps light when incidence exceeds the critical angle?",
     "answer": "Total internal reflection",
     "accept": [
@@ -7986,7 +7857,7 @@
    {
     "id": "FN-MPX36-012",
     "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "Which effect changes observed frequency due to relative motion?",
     "answer": "Doppler Effect",
     "accept": [
@@ -8005,7 +7876,7 @@
    {
     "id": "FN-MPX36-013",
     "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "What is the name of the quantity defined as the speed of light in vacuum divided by its speed in a medium?",
     "answer": "Index of refraction",
     "accept": [
@@ -8023,7 +7894,7 @@
    {
     "id": "FN-MPX36-014",
     "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "What is the name of the angle of incidence in the denser medium for which the refracted ray, passing into the less optically dense medium, travels at 90° to the normal?",
     "answer": "Critical angle",
     "accept": [
@@ -8037,41 +7908,9 @@
     ]
    },
    {
-    "id": "FN-MPX36-015",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which property makes a liquid surface act like a stretched membrane?",
-    "answer": "Surface tension",
-    "accept": [
-     "surface tension",
-     "γ"
-    ],
-    "explain": "Surface tension is force per length from cohesive forces, T = F / L.",
-    "lawPanel": "surfaceTension",
-    "lessons": [
-     "surfaceTension"
-    ]
-   },
-   {
-    "id": "FN-MPX36-016",
-    "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Which property is a fluid's resistance to flow from internal friction?",
-    "answer": "Viscosity",
-    "accept": [
-     "viscosity",
-     "η"
-    ],
-    "explain": "Viscosity η is resistance to shear between adjacent layers, in pascal-seconds.",
-    "lawPanel": "viscosity",
-    "lessons": [
-     "viscosity"
-    ]
-   },
-   {
     "id": "FN-MPX36-017",
     "type": "saq",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "Which quantity is the inverse of focal length in metres?",
     "answer": "Lens power",
     "accept": [
@@ -8083,81 +7922,9 @@
     "explain": "Lens power P = 1 / f, measured in dioptres, positive for convex and negative for concave."
    },
    {
-    "id": "FN-MPX36-018",
-    "type": "stepped",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Bernoulli's Principle has two named medical applications. Type one at each step.",
-    "explain": "A Venturi Mask uses Bernoulli's Principle for controlled oxygen. Doppler Echocardiography applies the same pressure-velocity idea to assess heart valves.",
-    "steps": [
-     {
-      "id": "1",
-      "type": "saq",
-      "prompt": "Type the device that uses Bernoulli's Principle to deliver controlled oxygen.",
-      "answer": "Venturi Mask",
-      "accept": [
-       "Venturi mask",
-       "Venturi's mask",
-       "venturi mask",
-       "venturi's mask"
-      ]
-     },
-     {
-      "id": "2",
-      "type": "saq",
-      "prompt": "Given the Venturi Mask, type the imaging technique that uses Bernoulli-derived pressure gradients to assess heart valves.",
-      "answer": "Doppler Echocardiography",
-      "accept": [
-       "Doppler echocardiography",
-       "Doppler ultrasound",
-       "ultrasound",
-       "Echocardiography",
-       "echocardiography",
-       "Echocardiogram",
-       "echocardiogram"
-      ]
-     }
-    ],
-    "lawPanel": "bernoulli",
-    "lessons": [
-     "bernoulli",
-     "doppler"
-    ]
-   },
-   {
-    "id": "FN-MPX36-019",
-    "type": "stepped",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Poiseuille's Law has two named medical applications. Type one at each step.",
-    "explain": "IV infusion design follows the radius-flow relation. Polycythemia raises viscosity, which lowers flow under the same law.",
-    "steps": [
-     {
-      "id": "1",
-      "type": "saq",
-      "prompt": "Type the drip delivery system whose design follows the radius-flow relation in Poiseuille's Law.",
-      "answer": "IV infusion",
-      "accept": [
-       "Intravenous infusion",
-       "IV infusion systems"
-      ]
-     },
-     {
-      "id": "2",
-      "type": "saq",
-      "prompt": "Given IV infusion, type the blood condition where raised red-cell viscosity lowers flow under Poiseuille's Law.",
-      "answer": "Polycythemia",
-      "accept": []
-     }
-    ],
-    "lawPanel": "poiseuille",
-    "lessons": [
-     "poiseuille",
-     "viscosity"
-    ]
-   },
-   {
     "id": "FN-MPX36-020",
     "type": "stepped",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "The Doppler Effect has two named medical uses. Type one at each step.",
     "explain": "Doppler Echocardiography assesses heart valves via the Doppler Effect. Deep vein thrombosis, or DVT, is a leg-vein clot disorder detected using the Doppler Effect.",
     "steps": [
@@ -8197,7 +7964,7 @@
    {
     "id": "FN-MPX36-021",
     "type": "stepped",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "Thin-lens optics has two named medical instruments. Type one at each step.",
     "explain": "A simple magnifier is one convex lens for skin and dental views. A compound microscope stacks two convex lenses for blood-cell and histopathology work.",
     "steps": [
@@ -8222,7 +7989,7 @@
    {
     "id": "FN-MPX36-022",
     "type": "stepped",
-    "cat": "Mixed Chapters: Linking and Short Answers",
+    "cat": "Mixed Chapters (Chapters 4–6): Linking and Short Answers",
     "q": "Lasers have two named medical applications. Type one at each step.",
     "explain": "Microsurgery uses a laser as a bloodless knife. LASIK, or laser-assisted in situ keratomileusis, reshapes the cornea with a laser to correct myopia and hyperopia.",
     "steps": [
@@ -8250,93 +8017,9 @@
     ]
    },
    {
-    "id": "FN-MPX36-023",
-    "type": "matching",
-    "cat": "Mixed Chapters: Linking and Short Answers",
-    "q": "Water and mercury in a clean glass capillary tube: match each property to the correct comparison.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "Cohesion compared with adhesion to glass"
-     },
-     {
-      "id": "2",
-      "text": "Surface tension"
-     },
-     {
-      "id": "3",
-      "text": "Wetting of glass"
-     },
-     {
-      "id": "4",
-      "text": "Meniscus shape"
-     },
-     {
-      "id": "5",
-      "text": "Level in a capillary tube"
-     },
-     {
-      "id": "6",
-      "text": "Contact angle with glass"
-     },
-     {
-      "id": "7",
-      "text": "Density"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Water: adhesion is stronger; mercury: cohesion is stronger"
-     },
-     {
-      "id": "B",
-      "text": "Much higher for mercury than for water"
-     },
-     {
-      "id": "C",
-      "text": "Water wets it; mercury does not"
-     },
-     {
-      "id": "D",
-      "text": "Water concave; mercury convex"
-     },
-     {
-      "id": "E",
-      "text": "Water rises; mercury falls below the outside level"
-     },
-     {
-      "id": "F",
-      "text": "Water below 90°; mercury above 90°"
-     },
-     {
-      "id": "G",
-      "text": "Mercury is much denser than water"
-     },
-     {
-      "id": "H",
-      "text": "The same for both liquids"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G"
-    },
-    "explain": "Wetting depends on the balance between cohesion and adhesion to glass, not on surface tension alone: for water adhesion wins, so it wets clean glass with a contact angle below 90°, curves into a concave meniscus and rises; for mercury cohesion wins, so it does not wet glass, its contact angle is above 90°, its meniscus is convex and cos θ < 0 in h = 2γ cos θ / (ρ g r) makes it fall. Mercury's strong cohesion also gives it a much higher surface tension, and it is far denser than water.",
-    "lawPanel": "surfaceTension",
-    "lessons": [
-     "surfaceTension"
-    ]
-   },
-   {
     "id": "FN-MPX36-024",
     "type": "stepped",
-    "cat": "Mixed Chapters: Cross-Chapter",
+    "cat": "Mixed Chapters (Chapters 4–6): Cross-Chapter",
     "q": "Spherical mirrors (Chapter 5) and thin lenses in air (Chapter 6) can be paired by what they do to a beam of parallel rays. Choose the answer at each step.",
     "steps": [
      {
@@ -8402,170 +8085,77 @@
     ]
    },
    {
-    "id": "FN-MPX36-025",
-    "type": "matching",
-    "cat": "Mixed Chapters: Cross-Chapter",
-    "q": "Match each quantity, in the stated unit system, to its unit.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "SI unit of dynamic viscosity"
-     },
-     {
-      "id": "2",
-      "text": "SI unit of surface tension"
-     },
-     {
-      "id": "3",
-      "text": "SI unit of pressure"
-     },
-     {
-      "id": "4",
-      "text": "SI unit of force"
-     },
-     {
-      "id": "5",
-      "text": "SI unit of density"
-     },
-     {
-      "id": "6",
-      "text": "SI unit of volume flow rate"
-     },
-     {
-      "id": "7",
-      "text": "SI unit of mass flow rate"
-     }
+    "id": "FN-MP3-115",
+    "type": "saq",
+    "cat": "Chapter 3: Mass Flow Rate and Equation of Continuity",
+    "q": "What are the two types of fluid flow called? Give both.",
+    "answer": "Streamline and turbulent",
+    "accept": [
+     "Laminar and turbulent",
+     "streamline and turbulent flow",
+     "laminar and turbulent flow"
     ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "Pa·s"
-     },
-     {
-      "id": "B",
-      "text": "N/m"
-     },
-     {
-      "id": "C",
-      "text": "Pa (N/m²)"
-     },
-     {
-      "id": "D",
-      "text": "N (kg·m/s²)"
-     },
-     {
-      "id": "E",
-      "text": "kg/m³"
-     },
-     {
-      "id": "F",
-      "text": "m³/s"
-     },
-     {
-      "id": "G",
-      "text": "kg/s"
-     },
-     {
-      "id": "H",
-      "text": "kg·m/s"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G"
-    },
-    "explain": "Each SI unit follows from the defining formula. Dynamic viscosity η is shear stress divided by velocity gradient, so it is pressure times time, Pa·s (= N·s/m² = kg·m⁻¹·s⁻¹). Surface tension is force per unit length, T = F/L, so N/m (= J/m²), while pressure is force per unit area, P = F/A, so the pascal, Pa = N/m². Force itself, F = ma, is the newton, N = kg·m/s², and density, ρ = m/V, is kg/m³. Volume flow rate, written here \\(Q_V = A v\\) (area times speed), is m³/s, and mass flow rate Q = ρAv, mass per time, is kg/s, so the two flow rates differ by the density factor; check the unit to tell which flow rate is meant. kg·m/s is momentum, not any of these.",
-    "lessons": [
-     "units"
-    ]
+    "explain": "Streamline flow, also called laminar, is smooth and moves in parallel layers. Turbulent flow swirls, forms eddies, wastes energy and can produce murmurs."
    },
    {
-    "id": "FN-MPX36-026",
-    "type": "matching",
-    "cat": "Mixed Chapters: Cross-Chapter",
-    "q": "Match each quantity, in the stated unit system, to its unit.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "CGS unit of dynamic viscosity"
-     },
-     {
-      "id": "2",
-      "text": "CGS unit of surface tension"
-     },
-     {
-      "id": "3",
-      "text": "CGS unit of force"
-     },
-     {
-      "id": "4",
-      "text": "CGS unit of pressure"
-     },
-     {
-      "id": "5",
-      "text": "CGS unit of density"
-     },
-     {
-      "id": "6",
-      "text": "CGS unit of volume flow rate"
-     },
-     {
-      "id": "7",
-      "text": "CGS unit of mass flow rate"
-     }
+    "id": "FN-MP3-116",
+    "type": "saq",
+    "cat": "Chapter 3: Mass Flow Rate and Equation of Continuity",
+    "q": "What is the other name for streamline flow?",
+    "answer": "Laminar flow",
+    "accept": [
+     "Laminar",
+     "laminar flow"
     ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "poise (P)"
-     },
-     {
-      "id": "B",
-      "text": "dyne/cm"
-     },
-     {
-      "id": "C",
-      "text": "dyne (g·cm/s²)"
-     },
-     {
-      "id": "D",
-      "text": "dyne/cm²"
-     },
-     {
-      "id": "E",
-      "text": "g/cm³"
-     },
-     {
-      "id": "F",
-      "text": "cm³/s"
-     },
-     {
-      "id": "G",
-      "text": "g/s"
-     },
-     {
-      "id": "H",
-      "text": "stokes (St)"
-     }
+    "explain": "Streamline and laminar name the same smooth, orderly flow in parallel layers, fastest at the centre of a vessel. It is the normal flow in a healthy artery."
+   },
+   {
+    "id": "FN-MP3-117",
+    "type": "saq",
+    "cat": "Chapter 3: Mass Flow Rate and Equation of Continuity",
+    "q": "What is the mass of fluid passing a point per unit time called?",
+    "answer": "Mass flow rate",
+    "accept": [
+     "Mass flow"
     ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G"
-    },
-    "explain": "CGS units are built from the centimetre, gram and second. The dyne is the force that gives 1 g an acceleration of 1 cm/s², so 1 dyne = 1 g·cm/s² = 10⁻⁵ N. Dynamic viscosity is measured in poise, 1 P = 1 g·cm⁻¹·s⁻¹ = 1 dyne·s/cm² = 0.1 Pa·s; the stokes (1 St = 1 cm²/s) is instead the unit of kinematic viscosity, ν = η/ρ, so it is not the answer for dynamic viscosity. Surface tension is force per length, dyne/cm (= 10⁻³ N/m), while pressure is force per area, dyne/cm² (= 0.1 Pa). Density is g/cm³ (1 g/cm³ = 1000 kg/m³; water is about 1 g/cm³), volume flow rate is cm³/s (= 10⁻⁶ m³/s) and mass flow rate is g/s (= 10⁻³ kg/s).",
-    "lessons": [
-     "units"
-    ]
+    "explain": "Mass flow rate = ρ A v, in kg/s. It may also be written Q, so the unit tells it apart from volume flow rate, which is A v in m³/s."
+   },
+   {
+    "id": "FN-MP3-118",
+    "type": "saq",
+    "cat": "Chapter 3: Mass Flow Rate and Equation of Continuity",
+    "q": "What is the volume of fluid passing a point per unit time called?",
+    "answer": "Volume flow rate",
+    "accept": [
+     "Volume flow"
+    ],
+    "explain": "Volume flow rate is Q = A v, in m³/s, with no density in it. Mass flow rate is ρ A v, so the two differ by the factor ρ."
+   },
+   {
+    "id": "FN-MP3-119",
+    "type": "saq",
+    "cat": "Chapter 3: Mass Flow Rate and Equation of Continuity",
+    "q": "Which equation says that A₁v₁ = A₂v₂ when the density stays constant?",
+    "answer": "Equation of continuity",
+    "accept": [
+     "Continuity equation",
+     "continuity",
+     "Continuity",
+     "The equation of continuity"
+    ],
+    "explain": "The equation of continuity follows from a constant volume flow rate, so where the cross-section narrows the fluid speeds up. That is why blood moves faster through a stenosis."
+   },
+   {
+    "id": "FN-MP3-120",
+    "type": "saq",
+    "cat": "Chapter 3: Mass Flow Rate and Equation of Continuity",
+    "q": "A narrowed stretch of an artery is given what name?",
+    "answer": "Stenosis",
+    "accept": [
+     "A stenosis",
+     "arterial stenosis"
+    ],
+    "explain": "At a stenosis the cross-section is smaller, so continuity makes the blood faster there, and the flow often turns turbulent. Healthy arteries carry laminar flow."
    }
   ]
  },

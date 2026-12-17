@@ -1,7 +1,6 @@
 /**
  * Unlimited formula practice generators for Medical Physics Finals.
- * Scope: Chapters 3–6 (generators carried over from the PT2 site, unchanged)
- * and Chapter 7 (Atomic and Nuclear Physics, draft).
+ * Scope: Chapters 1–8 (Chapter 3 is one set, continuity included).
  * Same architecture as the PT2 generator:
  * FORMULA_METADATA + QUESTION_GENERATORS + variants, exposed as window.FinalsFormulaGen.
  */

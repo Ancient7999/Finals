@@ -58,7 +58,13 @@
     "mat": "medphys-finals",
     "title": "Medical Physics",
     "start": "2026-12-27T13:15:00+03:00",
-    "end": "2026-12-27T15:00:00+03:00"
+    "end": "2026-12-27T14:45:00+03:00",
+    "short": "3 blocks · 90 minutes",
+    "notes": [
+      "Block 1: 25 MCQs, 22.5 marks, 37.5 minutes",
+      "Block 2: 25 MCQs, 22.5 marks, 37.5 minutes",
+      "Block 3: 5 SAQs, 5 marks, 15 minutes"
+    ]
   },
   {
     "mat": "medterm-finals",
