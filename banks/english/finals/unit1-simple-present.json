@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Grammar Unit 1: Simple Present",
- "formSize": 234,
+ "formSize": 191,
  "forms": [
   "A"
  ],
@@ -198,9 +198,9 @@
     "q": "What is the contraction of 'I am'?",
     "options": [
      "I'm",
-     "I're",
-     "I's",
-     "I'am"
+     "I'd",
+     "I've",
+     "I'll"
     ],
     "correct": 0,
     "explain": "The contraction of 'I am' is 'I'm'."
@@ -211,10 +211,10 @@
     "cat": "Unit 1 – Simple Present (Set 1)",
     "q": "What is the contraction of 'You are'?",
     "options": [
-     "You'm",
+     "You'd",
      "You're",
-     "You's",
-     "Your"
+     "You've",
+     "You'll"
     ],
     "correct": 1,
     "explain": "The contraction of 'You are' is 'You're'."
@@ -225,10 +225,10 @@
     "cat": "Unit 1 – Simple Present (Set 1)",
     "q": "What is the contraction of 'He is'?",
     "options": [
-     "He'm",
-     "He're",
+     "He'd",
+     "He'll",
      "He's",
-     "He'is"
+     "He'd've"
     ],
     "correct": 2,
     "explain": "The contraction of 'He is' is 'He's'."
@@ -310,9 +310,7 @@
     "q": "Aysha (isn't – doesn't) a teacher.",
     "options": [
      "isn't",
-     "doesn't",
-     "don't",
-     "aren't"
+     "doesn't"
     ],
     "correct": 0,
     "explain": "With a noun complement (a teacher), we use the verb 'to be': 'Aysha isn't a teacher.'"
@@ -410,7 +408,7 @@
      "study",
      "studies",
      "studying",
-     "studied"
+     "studys"
     ],
     "correct": 1,
     "explain": "Consonant + y → change y to i and add -es."
@@ -472,81 +470,6 @@
     "explain": "Subject 'you' uses do."
    },
    {
-    "id": "FN-ENU1SP-137",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 2)",
-    "q": "What time does she get up?",
-    "options": [
-     "She goes to bed at 10:00.",
-     "She walks to school.",
-     "She gets up at 7:00.",
-     "No, she doesn't.",
-     "She does her homework."
-    ],
-    "correct": 2,
-    "explain": "The question asks what time she gets up, so the matching answer is 'She gets up at 7:00.'"
-   },
-   {
-    "id": "FN-ENU1SP-138",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 2)",
-    "q": "How does she go to school?",
-    "options": [
-     "She goes to bed at 10:00.",
-     "She walks to school.",
-     "She gets up at 7:00.",
-     "No, she doesn't.",
-     "She does her homework."
-    ],
-    "correct": 1,
-    "explain": "The question asks how she goes to school, so the matching answer is 'She walks to school.'"
-   },
-   {
-    "id": "FN-ENU1SP-139",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 2)",
-    "q": "Does she have breakfast every day?",
-    "options": [
-     "She goes to bed at 10:00.",
-     "She walks to school.",
-     "She gets up at 7:00.",
-     "No, she doesn't.",
-     "She does her homework."
-    ],
-    "correct": 3,
-    "explain": "The question asks whether she has breakfast every day, so the matching short answer is 'No, she doesn't.'"
-   },
-   {
-    "id": "FN-ENU1SP-140",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 2)",
-    "q": "What does she do in the afternoon?",
-    "options": [
-     "She goes to bed at 10:00.",
-     "She walks to school.",
-     "She gets up at 7:00.",
-     "No, she doesn't.",
-     "She does her homework."
-    ],
-    "correct": 4,
-    "explain": "The question asks what she does in the afternoon, so the matching answer is 'She does her homework.'"
-   },
-   {
-    "id": "FN-ENU1SP-141",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 2)",
-    "q": "When does she go to bed?",
-    "options": [
-     "She goes to bed at 10:00.",
-     "She walks to school.",
-     "She gets up at 7:00.",
-     "No, she doesn't.",
-     "She does her homework."
-    ],
-    "correct": 0,
-    "explain": "The question asks when she goes to bed, so the matching answer is 'She goes to bed at 10:00.'"
-   },
-   {
     "id": "FN-ENU1SP-142",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 2)",
@@ -564,7 +487,7 @@
     "id": "FN-ENU1SP-146",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 2)",
-    "q": "The news ______ (be) interesting every day. (Note: 'news' is singular)",
+    "q": "The news ______ (be) interesting every day. (Note: 'news' is always singular)",
     "options": [
      "are",
      "is",
@@ -881,34 +804,6 @@
     ],
     "correct": 0,
     "explain": "Question with you uses Do + base verb do."
-   },
-   {
-    "id": "FN-ENU1SP-208",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 3)",
-    "q": "___ her mother work in the bank?",
-    "options": [
-     "Do",
-     "Does",
-     "Don't",
-     "Doesn't"
-    ],
-    "correct": 1,
-    "explain": "Question with her mother (third-person singular) uses Does + base verb work."
-   },
-   {
-    "id": "FN-ENU1SP-211",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 3)",
-    "q": "___ your teacher speak German?",
-    "options": [
-     "Do",
-     "Does",
-     "Don't",
-     "Doesn't"
-    ],
-    "correct": 1,
-    "explain": "Your teacher is third-person singular, so question uses Does + base verb speak."
    },
    {
     "id": "FN-ENU1SP-212",
@@ -1317,20 +1212,6 @@
     "explain": "you = second person → don't, never doesn't."
    },
    {
-    "id": "FN-ENU1SP-282",
-    "type": "mcq",
-    "cat": "Unit 1 – Negative Forms",
-    "q": "Fill both blanks: \"He ___ not a teacher, and he ___ not teach math.\"",
-    "options": [
-     "doesn't / isn't",
-     "isn't / doesn't",
-     "don't / isn't",
-     "isn't / don't"
-    ],
-    "correct": 1,
-    "explain": "'be' negates itself (isn't a teacher); action verbs need do-support (doesn't teach)."
-   },
-   {
     "id": "FN-ENU1SP-283",
     "type": "mcq",
     "cat": "Unit 1 – Negative Forms",
@@ -1370,7 +1251,7 @@
      "Neither is correct"
     ],
     "correct": 1,
-    "explain": "The rule applied to 'have': has → have after doesn't. The One -S Law applies here too."
+    "explain": "The rule applied to 'have': has → have after doesn't. The third-person -s rule applies here too."
    },
    {
     "id": "FN-ENU1SP-290",
@@ -1446,7 +1327,7 @@
     "id": "FN-ENU1SP-303",
     "type": "mcq",
     "cat": "Unit 1 – Negative Forms",
-    "q": "\"She ___ not like fish.\" (fill one word; 'not' is already written)",
+    "q": "She ___ not like fish.",
     "options": [
      "doesn't",
      "does",
@@ -1460,7 +1341,7 @@
     "id": "FN-ENU1SP-304",
     "type": "mcq",
     "cat": "Unit 1 – Negative Forms",
-    "q": "\"They ___ not work here.\" (fill one word; 'not' is already written)",
+    "q": "They ___ not work here.",
     "options": [
      "don't",
      "do",
@@ -1527,24 +1408,10 @@
     "explain": "The first has wrong agreement + double -s; the second has wrong agreement; the third has double -s. The fourth satisfies both rules at once."
    },
    {
-    "id": "FN-ENU1SP-314",
-    "type": "mcq",
-    "cat": "Unit 1 – Negative Forms",
-    "q": "Which sentence correctly says that both of your parents are non-smokers?",
-    "options": [
-     "Neither of my parents don't smoke.",
-     "Neither of my parents doesn't smoke.",
-     "Neither of my parents smokes.",
-     "Both A and B are correct."
-    ],
-    "correct": 2,
-    "explain": "'Neither' already contains a negative — adding don't/doesn't creates a double negative, so the verb stays affirmative."
-   },
-   {
     "id": "FN-ENU1SP-318",
     "type": "mcq",
     "cat": "Unit 1 – Negative Forms",
-    "q": "Which transformation breaks the One -S Law?",
+    "q": "Which transformation breaks the third-person -s rule?",
     "options": [
      "She works here → She doesn't work here",
      "It works → It doesn't work",
@@ -1552,7 +1419,7 @@
      "They work → They don't work"
     ],
     "correct": 2,
-    "explain": "The third option leaves -s on the main verb and also puts it on the auxiliary — two -s markers in one clause, which English forbids."
+    "explain": "The third option leaves -s on the main verb and also puts it on the auxiliary — two -s markers in one clause. A simple-present clause takes only one."
    },
    {
     "id": "FN-ENU1SP-320",
@@ -1625,20 +1492,6 @@
     "explain": "'This person' is third-person singular, equivalent to he/she/it, so it takes 'Does'."
    },
    {
-    "id": "FN-ENU1SP-325",
-    "type": "mcq",
-    "cat": "Unit 1 – Yes/No Questions",
-    "q": "In the question 'Do you speak English?', what happens to the main verb 'speak' when 'Do' is added?",
-    "options": [
-     "Yes, it becomes 'speaks'.",
-     "No, it remains in its base form.",
-     "Yes, it becomes 'speaking'.",
-     "It depends on whether 'you' is formal or informal."
-    ],
-    "correct": 1,
-    "explain": "The main verb stays in base form; the auxiliary carries the grammatical information."
-   },
-   {
     "id": "FN-ENU1SP-326",
     "type": "mcq",
     "cat": "Unit 1 – Yes/No Questions",
@@ -1704,19 +1557,6 @@
     ],
     "correct": 0,
     "explain": "What asks for identity or thing, and 'a butterfly' is a thing. Where asks about location, and Who asks about a person."
-   },
-   {
-    "id": "FN-ENU1SP-334",
-    "type": "mcq",
-    "cat": "Unit 1 – Wh- Questions",
-    "q": "(A) ... is your best friend? (B) Sofia is my best friend.",
-    "options": [
-     "What",
-     "Who",
-     "Why"
-    ],
-    "correct": 1,
-    "explain": "Who asks about a person, and 'Sofia' is a person. What asks for identity, and Why asks for a reason."
    },
    {
     "id": "FN-ENU1SP-335",
@@ -1810,45 +1650,6 @@
     "explain": "How are you asks about health or state, and 'I'm fine' is a state. Who asks about identity, and Where asks about location."
    },
    {
-    "id": "FN-ENU1SP-344",
-    "type": "mcq",
-    "cat": "Unit 1 – Wh- Questions",
-    "q": "(A) ___ do you live, in a house or an apartment? (B) I live in an apartment.",
-    "options": [
-     "How",
-     "Where",
-     "Who"
-    ],
-    "correct": 1,
-    "explain": "Where asks about place, and the answer gives a type of dwelling. How would ask about manner or lifestyle, and Who asks about a person."
-   },
-   {
-    "id": "FN-ENU1SP-345",
-    "type": "mcq",
-    "cat": "Unit 1 – Wh- Questions",
-    "q": "(A) ___ old is your sister? (B) She is nineteen.",
-    "options": [
-     "Why",
-     "What",
-     "How"
-    ],
-    "correct": 2,
-    "explain": "How old is the correct phrase for asking age. Why asks for a reason, and What old is not grammatical."
-   },
-   {
-    "id": "FN-ENU1SP-346",
-    "type": "mcq",
-    "cat": "Unit 1 – Wh- Questions",
-    "q": "(A) ___ is that in the garden? (B) It's a butterfly.",
-    "options": [
-     "What",
-     "Where",
-     "Who"
-    ],
-    "correct": 0,
-    "explain": "What asks for identity, and the answer identifies the thing. Where asks about location, and Who asks about a person."
-   },
-   {
     "id": "FN-ENU1SP-352",
     "type": "mcq",
     "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
@@ -1882,7 +1683,7 @@
     "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
     "q": "'I always study after class' follows which pattern?",
     "options": [
-     "Subject + BE + Adverb",
+     "Subject + be + Adverb",
      "Subject + Adverb + Main Verb",
      "Adverb + Subject + Main Verb",
      "Main Verb + Subject + Adverb"
@@ -1897,12 +1698,12 @@
     "q": "'He is always happy' follows which pattern?",
     "options": [
      "Subject + Adverb + Main Verb",
-     "Subject + BE + Adverb",
-     "BE + Subject + Adverb",
-     "Adverb + BE + Subject"
+     "Subject + be + Adverb",
+     "be + Subject + Adverb",
+     "Adverb + be + Subject"
     ],
     "correct": 1,
-    "explain": "With BE, the adverb comes after BE."
+    "explain": "With be, the adverb comes after be."
    },
    {
     "id": "FN-ENU1SP-356",
@@ -1968,7 +1769,7 @@
     "options": [
      "correct",
      "incorrect",
-     "correct only with BE",
+     "correct only with be",
      "correct only in questions"
     ],
     "correct": 1,
@@ -2115,20 +1916,6 @@
     "explain": "'Technology' is singular, so 'doesn't hurt'."
    },
    {
-    "id": "FN-ENU1SP-388",
-    "type": "mcq",
-    "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
-    "q": "Which frequency expression means 'every day'?",
-    "options": [
-     "once a week",
-     "every day",
-     "twice a week",
-     "never"
-    ],
-    "correct": 1,
-    "explain": "'Every day' means daily."
-   },
-   {
     "id": "FN-ENU1SP-394",
     "type": "mcq",
     "cat": "Unit 1 – Adverbs of Frequency (Set 1)",
@@ -2185,20 +1972,6 @@
     "explain": "Often/Frequently is about 70%; Sometimes is 50%; Usually is 90%; Never is 0%."
    },
    {
-    "id": "FN-ENU1SP-446",
-    "type": "mcq",
-    "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
-    "q": "Which adverb corresponds exactly to the 50% frequency mark?",
-    "options": [
-     "Often",
-     "Sometimes",
-     "Occasionally",
-     "Normally"
-    ],
-    "correct": 1,
-    "explain": "Sometimes is the adverb used for approximately 50% frequency."
-   },
-   {
     "id": "FN-ENU1SP-447",
     "type": "mcq",
     "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
@@ -2218,8 +1991,8 @@
     "cat": "Unit 1 – Adverbs of Frequency (Set 2)",
     "q": "In the sentence structure 'Subject + be + Adverb', where does the adverb go?",
     "options": [
-     "Before the verb 'BE'",
-     "After the verb 'BE'",
+     "Before the verb 'be'",
+     "After the verb 'be'",
      "At the very end of the sentence only",
      "It can float anywhere"
     ],
@@ -2314,7 +2087,7 @@
     "id": "FN-ENU1SP-459",
     "type": "mcq",
     "cat": "Unit 1 – Time Clauses",
-    "q": "Which sentence means pajamas happen before bed?",
+    "q": "Which sentence means Maha puts on her pajamas before she goes to bed?",
     "options": [
      "Maha wears her pajamas before she goes to bed.",
      "Maha wears her pajamas after she goes to bed.",
@@ -2322,13 +2095,13 @@
      "When Maha wears pajamas, she goes to bed."
     ],
     "correct": 0,
-    "explain": "Before introduces the second event, so pajamas happen first."
+    "explain": "Before introduces the second event, so she puts on her pajamas first."
    },
    {
     "id": "FN-ENU1SP-460",
     "type": "mcq",
     "cat": "Unit 1 – Time Clauses",
-    "q": "Which sentence means teeth brushing happens after dinner?",
+    "q": "Which sentence means Maha brushes her teeth after she eats dinner?",
     "options": [
      "Maha brushes her teeth after she eats her dinner.",
      "Maha brushes her teeth before she eats her dinner.",
@@ -2336,7 +2109,7 @@
      "When Maha brushes her teeth, she eats dinner."
     ],
     "correct": 0,
-    "explain": "After introduces the first event, so dinner happens first."
+    "explain": "After introduces the first event, so dinner comes first."
    },
    {
     "id": "FN-ENU1SP-461",
@@ -2647,346 +2420,10 @@
     "explain": "A map site is for driving directions."
    },
    {
-    "id": "FN-ENU1SP-530",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt asks about owning an animal?",
-    "options": [
-     "has a pet",
-     "has allergies",
-     "has a celebrity autograph",
-     "has the same eye color as you do"
-    ],
-    "correct": 0,
-    "explain": "'Has a pet' asks about owning an animal."
-   },
-   {
-    "id": "FN-ENU1SP-532",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt asks about medical sensitivities?",
-    "options": [
-     "has allergies",
-     "has a pet",
-     "has a celebrity autograph",
-     "has the same eye color as you do"
-    ],
-    "correct": 0,
-    "explain": "'Has allergies' asks about medical sensitivities."
-   },
-   {
-    "id": "FN-ENU1SP-534",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt mentions eating a specific food weekly?",
-    "options": [
-     "eats burger every week",
-     "drinks coffee every morning",
-     "wakes up early",
-     "wears socks to bed"
-    ],
-    "correct": 0,
-    "explain": "'Eats burger every week' mentions eating a specific food weekly."
-   },
-   {
-    "id": "FN-ENU1SP-535",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt identifies someone by handedness?",
-    "options": [
-     "is a lefty (left handed)",
-     "has the same eye color as you do",
-     "wears socks to bed",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Is a lefty (left handed)' identifies someone by handedness."
-   },
-   {
-    "id": "FN-ENU1SP-537",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt asks about a film genre preference?",
-    "options": [
-     "likes horror movies",
-     "likes math",
-     "likes very spicy food",
-     "doesn't like pizza"
-    ],
-    "correct": 0,
-    "explain": "'Likes horror movies' asks about a film genre preference."
-   },
-   {
-    "id": "FN-ENU1SP-538",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt describes a morning beverage habit?",
-    "options": [
-     "drinks coffee every morning",
-     "wakes up early",
-     "eats burger every week",
-     "wears socks to bed"
-    ],
-    "correct": 0,
-    "explain": "'Drinks coffee every morning' describes a morning beverage habit."
-   },
-   {
-    "id": "FN-ENU1SP-539",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt involves a famous person's signature?",
-    "options": [
-     "has a celebrity autograph",
-     "has a pet",
-     "has allergies",
-     "has the same eye color as you do"
-    ],
-    "correct": 0,
-    "explain": "'Has a celebrity autograph' involves a famous person's signature."
-   },
-   {
-    "id": "FN-ENU1SP-540",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt is about multilingual ability?",
-    "options": [
-     "speaks more than two languages",
-     "likes math",
-     "wants to be a surgeon",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Speaks more than two languages' is about multilingual ability."
-   },
-   {
-    "id": "FN-ENU1SP-541",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt says someone does not enjoy sugary treats?",
-    "options": [
-     "doesn't like sweets",
-     "doesn't like pizza",
-     "does not like broccoli",
-     "is a vegetarian"
-    ],
-    "correct": 0,
-    "explain": "'Doesn't like sweets' says someone does not enjoy sugary treats."
-   },
-   {
-    "id": "FN-ENU1SP-542",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt describes a person who does not eat meat?",
-    "options": [
-     "is a vegetarian",
-     "doesn't like sweets",
-     "does not like broccoli",
-     "doesn't like pizza"
-    ],
-    "correct": 0,
-    "explain": "'Is a vegetarian' describes a person who does not eat meat."
-   },
-   {
-    "id": "FN-ENU1SP-545",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt describes a bedtime clothing habit?",
-    "options": [
-     "wears socks to bed",
-     "wakes up early",
-     "drinks coffee every morning",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Wears socks to bed' describes a bedtime clothing habit."
-   },
-   {
-    "id": "FN-ENU1SP-546",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt begins with the relative pronoun 'who'?",
-    "options": [
-     "who is afraid of spiders",
-     "has a pet",
-     "likes horror movies",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Who is afraid of spiders' begins with the relative pronoun 'who'."
-   },
-   {
-    "id": "FN-ENU1SP-548",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt asks about a school subject preference?",
-    "options": [
-     "likes math",
-     "likes horror movies",
-     "likes very spicy food",
-     "speaks more than two languages"
-    ],
-    "correct": 0,
-    "explain": "'Likes math' asks about a school subject preference."
-   },
-   {
-    "id": "FN-ENU1SP-555",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt is most easily confused with 'speaks more than two languages'?",
-    "options": [
-     "likes math",
-     "wants to be a surgeon",
-     "can't swim",
-     "wakes up early"
-    ],
-    "correct": 2,
-    "explain": "Both 'speaks more than two languages' and 'can't swim' describe an ability or inability."
-   },
-   {
-    "id": "FN-ENU1SP-562",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt does not use a negative contraction?",
-    "options": [
-     "does not like broccoli",
-     "doesn't like pizza",
-     "doesn't like sweets",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Does not like broccoli' uses 'does not' instead of the contraction 'doesn't'."
-   },
-   {
-    "id": "FN-ENU1SP-564",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt includes a parenthetical explanation?",
-    "options": [
-     "is a lefty (left handed)",
-     "has a pet",
-     "likes math",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Is a lefty (left handed)' includes the parenthetical explanation 'left handed'."
-   },
-   {
-    "id": "FN-ENU1SP-565",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt mentions a number greater than one?",
-    "options": [
-     "speaks more than two languages",
-     "has a pet",
-     "likes math",
-     "wakes up early"
-    ],
-    "correct": 0,
-    "explain": "'Speaks more than two languages' contains the number word 'two'."
-   },
-   {
-    "id": "FN-ENU1SP-567",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt mentions a meal-related frequency?",
-    "options": [
-     "eats burger every week",
-     "drinks coffee every morning",
-     "wakes up early",
-     "wears socks to bed"
-    ],
-    "correct": 0,
-    "explain": "'Eats burger every week' includes the frequency 'every week'."
-   },
-   {
-    "id": "FN-ENU1SP-568",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt mentions a drink-related frequency?",
-    "options": [
-     "drinks coffee every morning",
-     "eats burger every week",
-     "wakes up early",
-     "wears socks to bed"
-    ],
-    "correct": 0,
-    "explain": "'Drinks coffee every morning' includes the frequency 'every morning'."
-   },
-   {
-    "id": "FN-ENU1SP-570",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which pair is correctly matched to food or diet?",
-    "options": [
-     "doesn't like pizza and is a vegetarian",
-     "has a pet and has allergies",
-     "likes math and can't swim",
-     "wakes up early and wears socks to bed"
-    ],
-    "correct": 0,
-    "explain": "Both 'doesn't like pizza' and 'is a vegetarian' are related to food or diet."
-   },
-   {
-    "id": "FN-ENU1SP-572",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which pair is correctly matched to morning routine?",
-    "options": [
-     "drinks coffee every morning and wakes up early",
-     "wears socks to bed and can't swim",
-     "has a celebrity autograph and speaks more than two languages",
-     "likes very spicy food and doesn't like sweets"
-    ],
-    "correct": 0,
-    "explain": "Both 'drinks coffee every morning' and 'wakes up early' are morning routines."
-   },
-   {
-    "id": "FN-ENU1SP-574",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which pair is correctly matched to possession?",
-    "options": [
-     "has a pet and has a celebrity autograph",
-     "has allergies and is a lefty (left handed)",
-     "likes horror movies and likes math",
-     "drinks coffee every morning and wears socks to bed"
-    ],
-    "correct": 0,
-    "explain": "Both 'has a pet' and 'has a celebrity autograph' describe something the person has."
-   },
-   {
-    "id": "FN-ENU1SP-576",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt is the only fear-related one?",
-    "options": [
-     "who is afraid of spiders",
-     "likes horror movies",
-     "has allergies",
-     "can't swim"
-    ],
-    "correct": 0,
-    "explain": "'Who is afraid of spiders' describes a fear; liking horror movies is a genre preference, not necessarily a fear."
-   },
-   {
-    "id": "FN-ENU1SP-578",
-    "type": "mcq",
-    "cat": "Unit 1 – Who Questions",
-    "q": "Which prompt is the only one that mentions a hand?",
-    "options": [
-     "is a lefty (left handed)",
-     "has the same eye color as you do",
-     "can't swim",
-     "likes math"
-    ],
-    "correct": 0,
-    "explain": "'Is a lefty (left handed)' mentions the hand through the parenthetical phrase 'left handed'."
-   },
-   {
     "id": "FN-ENU1SP-580",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Fernanda and I ___ from Guatemala.",
+    "q": "Lucia and I ___ from Guatemala.",
     "options": [
      "am",
      "is",
@@ -2994,7 +2431,7 @@
      "be"
     ],
     "correct": 2,
-    "explain": "The compound subject 'Fernanda and I' is plural, so use 'are'."
+    "explain": "The compound subject 'Lucia and I' is plural, so use 'are'."
    },
    {
     "id": "FN-ENU1SP-581",
@@ -3028,7 +2465,7 @@
     "id": "FN-ENU1SP-591",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "As a result, Fernanda rarely ___ them.",
+    "q": "As a result, Lucia rarely ___ them.",
     "options": [
      "sees",
      "see",
@@ -3036,35 +2473,21 @@
      "is see"
     ],
     "correct": 0,
-    "explain": "Fernanda is third-person singular, so use 'sees'."
+    "explain": "Lucia is third-person singular, so use 'sees'."
    },
    {
-    "id": "FN-ENU1SP-592",
+    "id": "FN-ENU1SP-632",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "I rarely ___ my parents, either.",
+    "q": "Lucia rarely drinks coffee. Which sentence agrees with that negative statement?",
     "options": [
-     "see",
-     "sees",
-     "seeing",
-     "am see"
+     "I rarely drink coffee, either.",
+     "I rarely drink coffee, too.",
+     "I rarely drink coffee, so.",
+     "I rarely drink coffee, also."
     ],
     "correct": 0,
-    "explain": "With 'I', use the base verb 'see'."
-   },
-   {
-    "id": "FN-ENU1SP-595",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "I rarely see my parents, ___.",
-    "options": [
-     "either",
-     "too",
-     "also",
-     "so"
-    ],
-    "correct": 0,
-    "explain": "'Either' is used to agree with a negative statement."
+    "explain": "Either agrees with a negative statement. Too, so, and also do not fit here."
    },
    {
     "id": "FN-ENU1SP-603",
@@ -3126,26 +2549,26 @@
     "id": "FN-ENU1SP-620",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Which subject takes 'is'?",
+    "q": "Which subject completes the sentence correctly: ___ is from Guatemala.",
     "options": [
-     "Fernanda",
-     "Fernanda and I",
-     "Fernanda's parents",
+     "Elena",
+     "Mateo and I",
+     "Hana's parents",
      "our two children"
     ],
     "correct": 0,
-    "explain": "Fernanda is singular."
+    "explain": "Elena is singular."
    },
    {
     "id": "FN-ENU1SP-621",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Which subject takes 'spends'?",
+    "q": "Which subject completes the sentence correctly: ___ spends a lot of time online.",
     "options": [
      "My family",
      "My family and friends",
      "Ana and Claudia",
-     "Fernanda and I"
+     "Sofia and I"
     ],
     "correct": 0,
     "explain": "My family is singular here."
@@ -3154,7 +2577,7 @@
     "id": "FN-ENU1SP-622",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Which subject takes 'isn't'?",
+    "q": "Which subject completes the sentence correctly: ___ isn't online today.",
     "options": [
      "My best friend Ana",
      "Ana and her sister Claudia",
@@ -3168,10 +2591,10 @@
     "id": "FN-ENU1SP-623",
     "type": "mcq",
     "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Which subject takes 'aren't'?",
+    "q": "Which subject completes the sentence correctly: ___ aren't online today.",
     "options": [
-     "Fernanda's parents",
-     "Fernanda",
+     "Karim's parents",
+     "Noor",
      "My family",
      "Technology"
     ],
@@ -3233,34 +2656,6 @@
     ],
     "correct": 0,
     "explain": "The correct spelling is 'online' (one word)."
-   },
-   {
-    "id": "FN-ENU1SP-629",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Which is plural?",
-    "options": [
-     "families",
-     "family",
-     "child",
-     "parent"
-    ],
-    "correct": 0,
-    "explain": "Families is the plural form."
-   },
-   {
-    "id": "FN-ENU1SP-630",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Which is plural?",
-    "options": [
-     "friends",
-     "friend",
-     "parent",
-     "child"
-    ],
-    "correct": 0,
-    "explain": "Friends is the plural form."
    },
    {
     "id": "FN-ENU1SP-631",

@@ -6,6 +6,16 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.90',
+      date: '17/12/2026',
+      changes: [
+        'Grammar Unit 1: removed questions with more than one correct answer, repeated questions, and questions that did not test grammar. 234 \u2192 191.',
+        'Grammar Unit 1: fixed questions whose wording made the grammar unclear.',
+        'Grammar Unit 9: removed questions from the wrong subject and repeated questions. 120 \u2192 118.',
+        'The other English banks are marked Draft until they are checked.'
+      ]
+    },
+    {
       version: '0.89',
       date: '17/12/2026',
       changes: [
