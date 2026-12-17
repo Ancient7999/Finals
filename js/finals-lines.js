@@ -57,10 +57,11 @@
   function colorsOf(id) { if (id === 'theme') return themeColors(); for (var i = 0; i < PRESETS.length; i++) if (PRESETS[i].id === id) return PRESETS[i].c.slice(); return themeColors(); }
   function idx() { return Math.max(0, parseInt(ls(IDX) || '0', 10) || 0); }
   var API = {
-    on: function () { return unlocked() && !!cur().on; },
+    on: function () { return !!cur().on; },
     peek: function () { var c = colorsOf(cur().palette); return c[idx() % c.length]; },
     advance: function () { ls(IDX, String(idx() + 1)); },
-    palettes: PRESETS, colors: colorsOf
+    palettes: PRESETS, colors: colorsOf, current: cur,
+    choose: function (id) { var c = cur(); c.palette = id; c.on = true; save(c); ls(IDX, '0'); }
   };
   global.FinalsLines = API;
 

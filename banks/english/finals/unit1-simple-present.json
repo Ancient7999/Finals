@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Grammar Unit 1: Simple Present",
- "formSize": 237,
+ "formSize": 234,
  "forms": [
   "A"
  ],
@@ -3065,48 +3065,6 @@
     ],
     "correct": 0,
     "explain": "'Either' is used to agree with a negative statement."
-   },
-   {
-    "id": "FN-ENU1SP-597",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "My friend Mark ___ for clothes online.",
-    "options": [
-     "shops",
-     "shop",
-     "shopping",
-     "is shop"
-    ],
-    "correct": 0,
-    "explain": "Mark is third-person singular, so use 'shops'."
-   },
-   {
-    "id": "FN-ENU1SP-599",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "My family ___ a lot of time online.",
-    "options": [
-     "spends",
-     "spend",
-     "spending",
-     "is spend"
-    ],
-    "correct": 0,
-    "explain": "'My family' is treated as a singular unit here, so use 'spends'."
-   },
-   {
-    "id": "FN-ENU1SP-601",
-    "type": "mcq",
-    "cat": "Unit 1 – Simple Present (Set 6)",
-    "q": "Technology ___ my relationships.",
-    "options": [
-     "doesn't hurt",
-     "don't hurt",
-     "isn't hurt",
-     "not hurts"
-    ],
-    "correct": 0,
-    "explain": "Technology is singular, so use 'doesn't' + base verb 'hurt'."
    },
    {
     "id": "FN-ENU1SP-603",

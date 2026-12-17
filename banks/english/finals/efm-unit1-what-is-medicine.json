@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "English for Medicine Unit 1: What is Medicine?",
- "formSize": 815,
+ "formSize": 771,
  "forms": [
   "A"
  ],
@@ -1158,20 +1158,6 @@
     "explain": "The partnership is 'prescribe antibiotics'."
    },
    {
-    "id": "FN-ENM1-096",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Complete: 'As soon as the patient reported severe side-effects, the doctor ______ the treatment.'",
-    "options": [
-     "discontinued",
-     "arranged",
-     "burped",
-     "caught"
-    ],
-    "correct": 0,
-    "explain": "The partnership is 'discontinue the treatment'."
-   },
-   {
     "id": "FN-ENM1-097",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Nouns",
@@ -1550,20 +1536,6 @@
     "explain": "A carrier can transmit a disease."
    },
    {
-    "id": "FN-ENM1-127",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which sentence uses the noun form correctly?",
-    "options": [
-     "The lab made an analysis of the blood sample.",
-     "The lab made an analyse of the blood sample.",
-     "The lab made an analytical of the blood sample.",
-     "The lab made an analyst of the blood sample."
-    ],
-    "correct": 0,
-    "explain": "Analysis is the noun; analyse is the verb."
-   },
-   {
     "id": "FN-ENM1-128",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Nouns",
@@ -1576,34 +1548,6 @@
     ],
     "correct": 0,
     "explain": "Analysis becomes analyses in the plural."
-   },
-   {
-    "id": "FN-ENM1-129",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which is the correct noun form of 'paralyse'?",
-    "options": [
-     "paralysis",
-     "paralyse",
-     "paralysed",
-     "paralysing"
-    ],
-    "correct": 0,
-    "explain": "Paralysis is the noun."
-   },
-   {
-    "id": "FN-ENM1-131",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which is the correct noun form of 'degenerate'?",
-    "options": [
-     "degeneration",
-     "degenerate",
-     "degenerative",
-     "degenerated"
-    ],
-    "correct": 0,
-    "explain": "Degeneration is the noun."
    },
    {
     "id": "FN-ENM1-138",
@@ -1688,20 +1632,6 @@
     ],
     "correct": 0,
     "explain": "The partnership is 'discontinue the treatment'."
-   },
-   {
-    "id": "FN-ENM1-146",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which noun pairs with 'resist'?",
-    "options": [
-     "some infections",
-     "a sample",
-     "a baby",
-     "an appointment"
-    ],
-    "correct": 0,
-    "explain": "The partnership is 'resist some infections'."
    },
    {
     "id": "FN-ENM1-147",
@@ -1828,20 +1758,6 @@
     ],
     "correct": 0,
     "explain": "Vaccination against diseases; broke out in a rash."
-   },
-   {
-    "id": "FN-ENM1-156",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Nouns",
-    "q": "Which is the correct noun form of 'carry' in 'Ten per cent of the population are thought to be ______'?",
-    "options": [
-     "carriers",
-     "carriages",
-     "carrying",
-     "carries"
-    ],
-    "correct": 0,
-    "explain": "Carriers are people who can transmit disease."
    },
    {
     "id": "FN-ENM1-159",
@@ -2440,20 +2356,6 @@
      "analysis",
      "analyze",
      "analyzes",
-     "analyzing"
-    ],
-    "correct": 0,
-    "explain": "analyze (v) - analysis (n)."
-   },
-   {
-    "id": "FN-ENM1-220",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Common Medical Words",
-    "q": "The lab technician ___ blood samples every morning.",
-    "options": [
-     "analyzes",
-     "analysis",
-     "analyze",
      "analyzing"
     ],
     "correct": 0,
@@ -3200,20 +3102,6 @@
     ],
     "correct": 1,
     "explain": "A thermometer is an instrument for measuring temperature."
-   },
-   {
-    "id": "FN-ENM1-288",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "Which instrument is used to explore inside a wound or cavity?",
-    "options": [
-     "probe",
-     "drain",
-     "catheter",
-     "syringe"
-    ],
-    "correct": 0,
-    "explain": "A probe is used to explore inside a cavity or wound."
    },
    {
     "id": "FN-ENM1-289",
@@ -4140,20 +4028,6 @@
     "explain": "Neurodegenerative means progressive nerve damage; degenerative diseases get worse over time."
    },
    {
-    "id": "FN-ENM1-363",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Definitions",
-    "q": "What does neurodegenerative mean?",
-    "options": [
-     "Progressive nerve damage",
-     "Having a particular feature",
-     "Decrease or worsening",
-     "Material or matter"
-    ],
-    "correct": 0,
-    "explain": "Neurodegenerative means progressive nerve damage."
-   },
-   {
     "id": "FN-ENM1-364",
     "type": "mcq",
     "cat": "EFM Unit 1 – Definitions",
@@ -4362,20 +4236,6 @@
     ],
     "correct": 0,
     "explain": "Administer means to give medication; instruments means tools."
-   },
-   {
-    "id": "FN-ENM1-379",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Laser Surgery",
-    "q": "What does laser surgery use to make precise cuts and remove tissue?",
-    "options": [
-     "An intense beam of light",
-     "A small sharp blade",
-     "A flexible tube",
-     "A high-frequency sound wave"
-    ],
-    "correct": 0,
-    "explain": "Laser surgery uses an intense beam of light to make precise cuts and remove tissue."
    },
    {
     "id": "FN-ENM1-380",
@@ -4672,20 +4532,6 @@
     "explain": "Theatre is a synonym for operation room."
    },
    {
-    "id": "FN-ENM1-406",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term is most associated with 'connection point between two or more bones'?",
-    "options": [
-     "Joint",
-     "Lens",
-     "Theatre",
-     "Drip"
-    ],
-    "correct": 0,
-    "explain": "A joint is the connection point between two or more bones."
-   },
-   {
     "id": "FN-ENM1-408",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -4782,20 +4628,6 @@
     ],
     "correct": 0,
     "explain": "Imbalance means lack of balance."
-   },
-   {
-    "id": "FN-ENM1-415",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which word means 'make an incorrect diagnosis'?",
-    "options": [
-     "Misdiagnose",
-     "Miscalculate",
-     "Imbalance",
-     "Redo"
-    ],
-    "correct": 0,
-    "explain": "Misdiagnose means make an incorrect diagnosis."
    },
    {
     "id": "FN-ENM1-416",
@@ -5020,34 +4852,6 @@
     ],
     "correct": 0,
     "explain": "Drip refers to IV therapy, where fluids enter the vein."
-   },
-   {
-    "id": "FN-ENM1-440",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term is most associated with 'transparent, biconvex structure behind iris'?",
-    "options": [
-     "Lens",
-     "Joint",
-     "Theatre",
-     "Cannula"
-    ],
-    "correct": 0,
-    "explain": "Lens is the eye structure."
-   },
-   {
-    "id": "FN-ENM1-441",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term is most associated with 'operation room'?",
-    "options": [
-     "Theatre",
-     "Joint",
-     "Lens",
-     "Drip"
-    ],
-    "correct": 0,
-    "explain": "Theatre means operation room (OR)."
    },
    {
     "id": "FN-ENM1-442",
@@ -5512,20 +5316,6 @@
     "explain": "Premature refers to delivery before thirty-seven weeks."
    },
    {
-    "id": "FN-ENM1-483",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "The baby has a ______ heart, which means the heart is not working normally.",
-    "options": [
-     "Malfunctioning",
-     "Irregular",
-     "Premature",
-     "Unborn"
-    ],
-    "correct": 0,
-    "explain": "A malfunctioning heart is not working normally."
-   },
-   {
     "id": "FN-ENM1-485",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -5552,48 +5342,6 @@
     ],
     "correct": 0,
     "explain": "Regulate means to control the heartbeat."
-   },
-   {
-    "id": "FN-ENM1-492",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Scientists have ______ed the cause to be a new type of influenza virus.",
-    "options": [
-     "Identified",
-     "Analyzed",
-     "Regulated",
-     "Specialized"
-    ],
-    "correct": 0,
-    "explain": "Identify means to recognize or determine the cause."
-   },
-   {
-    "id": "FN-ENM1-493",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "The virus is particularly ______ because it has ______ effects on the body.",
-    "options": [
-     "Harmful / physiological",
-     "Physiological / harmful",
-     "Harmful / harmful",
-     "Physiological / physiological"
-    ],
-    "correct": 0,
-    "explain": "The virus is harmful because it has physiological effects."
-   },
-   {
-    "id": "FN-ENM1-494",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "The lungs are responsible for the ______ of breathing.",
-    "options": [
-     "Mechanism",
-     "Analysis",
-     "Palpitation",
-     "Lucidity"
-    ],
-    "correct": 0,
-    "explain": "Mechanism refers to the process or system of breathing."
    },
    {
     "id": "FN-ENM1-495",
@@ -5804,20 +5552,6 @@
     ],
     "correct": 0,
     "explain": "Palpitation is fast heartbeat; shortness of breath is difficulty breathing."
-   },
-   {
-    "id": "FN-ENM1-511",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "In order to ______ his heartbeat, the doctor had to perform a full ______. Which pair is correct?",
-    "options": [
-     "Regulate / analysis",
-     "Analysis / regulate",
-     "Identify / mechanism",
-     "Specialize / physician"
-    ],
-    "correct": 0,
-    "explain": "The doctor regulates the heartbeat and performs a full analysis."
    },
    {
     "id": "FN-ENM1-512",
@@ -7858,20 +7592,6 @@
     "explain": "The prefix dis- can indicate lack or removal, so disability is a lack of ability. Immunity and resistance instead describe protection against disease."
    },
    {
-    "id": "FN-ENM1-680",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What is an implant?",
-    "options": [
-     "A surface wound",
-     "A type of x-ray",
-     "A hospital bed",
-     "A thing implanted or inserted into something else, such as body tissue"
-    ],
-    "correct": 3,
-    "explain": "An implant is any material placed inside the body, such as a joint implant or a tissue graft. It is inserted rather than applied externally."
-   },
-   {
     "id": "FN-ENM1-681",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -7914,20 +7634,6 @@
     "explain": "Malfunction combines mal- (badly) with function, describing faulty working. Malform would refer to shape rather than performance."
    },
    {
-    "id": "FN-ENM1-685",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A patient who has no or insufficient voluntary control over urination or defecation is described as:",
-    "options": [
-     "Unconscious",
-     "Immune",
-     "Irregular",
-     "Incontinent"
-    ],
-    "correct": 3,
-    "explain": "Incontinent is the clinical adjective for loss of bladder or bowel control. Unconscious means not awake, which is a different state."
-   },
-   {
     "id": "FN-ENM1-687",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -7940,20 +7646,6 @@
     ],
     "correct": 1,
     "explain": "The prefix ir- negates regular, so irregular heartbeats lack a steady rhythm. Irreversible means cannot be undone, a different idea."
-   },
-   {
-    "id": "FN-ENM1-689",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What does premature mean?",
-    "options": [
-     "Occurring after the expected time",
-     "Occurring before the proper time",
-     "Not born at all",
-     "Fully developed"
-    ],
-    "correct": 1,
-    "explain": "Pre- means before, so premature describes something happening before the proper time, such as a premature birth. Unborn means not born at all."
    },
    {
     "id": "FN-ENM1-690",
@@ -8024,20 +7716,6 @@
     ],
     "correct": 3,
     "explain": "Transfer is simple movement from one place to another. Transplant places an organ into a body and transmission is the spread of disease."
-   },
-   {
-    "id": "FN-ENM1-702",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which adjective means working or operating in a proper way?",
-    "options": [
-     "Fatal",
-     "Functional",
-     "Flexible",
-     "Familiar"
-    ],
-    "correct": 1,
-    "explain": "Functional describes something that works properly. Its opposite situation is malfunctioning, when something fails to work well."
    },
    {
     "id": "FN-ENM1-704",
@@ -8194,20 +7872,6 @@
     "explain": "Pharmacology covers drugs and how they act on the body. Pathology covers disease causes instead."
    },
    {
-    "id": "FN-ENM1-716",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Biochemistry is:",
-    "options": [
-     "The study of very small organisms",
-     "The study of tissues",
-     "The study of radiation",
-     "The study of chemical processes of living organisms"
-    ],
-    "correct": 3,
-    "explain": "Biochemistry combines biology and chemistry to study the chemical processes of life. Microbiology studies small organisms instead."
-   },
-   {
     "id": "FN-ENM1-717",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -8220,20 +7884,6 @@
     ],
     "correct": 2,
     "explain": "Patho- refers to disease, so pathology examines how and why disease develops. Physiology studies normal function."
-   },
-   {
-    "id": "FN-ENM1-718",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "In Medical English, what is a scan?",
-    "options": [
-     "A quick reading technique for finding words",
-     "An imaging procedure that produces a picture of internal organs or tissues",
-     "A surgical cut",
-     "A type of bandage"
-    ],
-    "correct": 1,
-    "explain": "In medicine a scan is an imaging examination such as an ultrasound or CT. The reading sense of scan is a separate general-English skill."
    },
    {
     "id": "FN-ENM1-719",
@@ -8432,20 +8082,6 @@
     "explain": "Vaccination is the act of giving a vaccine; the immunity that follows is the result. It is prevention, not surgery or purification."
    },
    {
-    "id": "FN-ENM1-733",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Insomnia is:",
-    "options": [
-     "Sleeping excessively for days",
-     "Stopping breathing during sleep",
-     "A habitual inability to sleep or stay asleep",
-     "Falling asleep suddenly while walking"
-    ],
-    "correct": 2,
-    "explain": "Insomnia is difficulty initiating or maintaining sleep. The other options describe different sleep disorders."
-   },
-   {
     "id": "FN-ENM1-734",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -8500,20 +8136,6 @@
     ],
     "correct": 1,
     "explain": "The prefix ab- marks departure from the norm, so abnormal results differ from the expected normal range. Regular and typical describe the norm itself."
-   },
-   {
-    "id": "FN-ENM1-738",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Pathogens are:",
-    "options": [
-     "Cells that repair tissue",
-     "Microorganisms such as bacteria and viruses that cause disease",
-     "Surgical tools",
-     "Painkillers"
-    ],
-    "correct": 1,
-    "explain": "Pathogens produce infection when they enter the body. White blood cells fight them rather than cause disease."
    },
    {
     "id": "FN-ENM1-739",
@@ -8754,20 +8376,6 @@
     "explain": "Healing restores health to damaged tissue. Cutting open is incision, the opposite of closing and healing."
    },
    {
-    "id": "FN-ENM1-756",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "To recover means:",
-    "options": [
-     "To relapse into illness",
-     "To return to normal health after an illness or operation",
-     "To transmit a disease",
-     "To operate again"
-    ],
-    "correct": 1,
-    "explain": "Recover is the verb of recovery, marking the return to normal health. Relapse is the opposite movement back into illness."
-   },
-   {
     "id": "FN-ENM1-757",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -8906,20 +8514,6 @@
     ],
     "correct": 1,
     "explain": "Manual techniques use the surgeon's hands, while instrumental techniques use tools such as scalpels and forceps. Both together define surgical practice."
-   },
-   {
-    "id": "FN-ENM1-767",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Surgery",
-    "q": "Therapeutic surgery is performed to:",
-    "options": [
-     "Only look inside without treating",
-     "Treat a diagnosed condition",
-     "Improve appearance only",
-     "Replace anesthesia"
-    ],
-    "correct": 1,
-    "explain": "Therapeutic means treating, so this surgery acts on a known condition. Diagnostic surgery would only investigate, and cosmetic surgery alters appearance."
    },
    {
     "id": "FN-ENM1-768",
@@ -9146,62 +8740,6 @@
     "explain": "Progressive means gradually worsening, and each stage of Alzheimer's adds greater decline. It does not improve or resolve on its own."
    },
    {
-    "id": "FN-ENM1-785",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Insomnia",
-    "q": "What is the difference between acute and chronic insomnia?",
-    "options": [
-     "Acute affects only children",
-     "Acute is short-term, often after stress or jet lag, while chronic persists over a long period",
-     "Chronic lasts one night",
-     "Acute requires surgery"
-    ],
-    "correct": 1,
-    "explain": "Acute episodes are brief and situational, while chronic insomnia is long-lasting and frequent. Neither form is treated with surgery."
-   },
-   {
-    "id": "FN-ENM1-786",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Insomnia",
-    "q": "Which pattern indicates chronic insomnia?",
-    "options": [
-     "Three hours of sleep for three nights",
-     "Waking three times in one night",
-     "Sleep difficulty at least three nights a week for at least three months",
-     "Three bad nights in one year"
-    ],
-    "correct": 2,
-    "explain": "The 3x3 rule, three nights a week for three months, marks chronic insomnia. Shorter or rarer patterns remain acute."
-   },
-   {
-    "id": "FN-ENM1-787",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Insomnia",
-    "q": "Which group lists common causes of insomnia?",
-    "options": [
-     "Vaccination, dialysis, and sutures",
-     "Jet lag, caffeine, stress, and anxiety",
-     "Histology, anatomy, and physiology",
-     "Scalpels, forceps, and hooks"
-    ],
-    "correct": 1,
-    "explain": "Travel, stimulants, and worry disrupt sleep onset and maintenance. The other groups name unrelated medical items and fields."
-   },
-   {
-    "id": "FN-ENM1-788",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Insomnia",
-    "q": "If you lie in bed restless and unable to sleep, the recommended response is:",
-    "options": [
-     "Stay in bed and worry",
-     "Drink coffee in bed",
-     "Get up and do a quiet, relaxing activity until sleepy",
-     "Watch bright screens all night"
-    ],
-    "correct": 2,
-    "explain": "Leaving the bed breaks the link between bed and wakefulness, easing restlessness. Caffeine and bright screens worsen insomnia."
-   },
-   {
     "id": "FN-ENM1-789",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -9382,20 +8920,6 @@
     ],
     "correct": 0,
     "explain": "Prescribe an antibiotic is the partnership, meaning the doctor authorized the antibiotic for the patient. Antibiotics are not caught, burped, or resisted by doctors."
-   },
-   {
-    "id": "FN-ENM1-802",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which term means relating to genes or heredity?",
-    "options": [
-     "Congenital",
-     "Genetic",
-     "Contagious",
-     "Surgical"
-    ],
-    "correct": 1,
-    "explain": "Genetic covers anything relating to genes or heredity. Congenital means present at birth and contagious means spread by contact, which are different ideas."
    },
    {
     "id": "FN-ENM1-803",
@@ -9930,20 +9454,6 @@
     "explain": "An organism is any living being, from a bacterium to a human. The other options name non-living hospital items."
    },
    {
-    "id": "FN-ENM1-844",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Someone who takes care of another person, such as an elderly relative, is a:",
-    "options": [
-     "Carrier",
-     "Carer",
-     "Cure",
-     "Curette"
-    ],
-    "correct": 1,
-    "explain": "A carer provides daily care for another person. A carrier transmits disease, and a curette is a surgical scraping tool."
-   },
-   {
     "id": "FN-ENM1-845",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -10000,20 +9510,6 @@
     "explain": "Hospitalize means to admit someone for inpatient care. Discharge is the opposite movement, sending the patient home."
    },
    {
-    "id": "FN-ENM1-850",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What is immunity?",
-    "options": [
-     "The ability of an organism to resist a particular infection or toxin by the action of specific antibodies or sensitized white blood cells",
-     "The spread of disease between patients",
-     "A surgical procedure on glands",
-     "A type of imaging scan"
-    ],
-    "correct": 0,
-    "explain": "Immunity is the protected state produced by antibodies and white blood cells. It is defense, not spread, surgery, or imaging."
-   },
-   {
     "id": "FN-ENM1-851",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -10026,20 +9522,6 @@
     ],
     "correct": 0,
     "explain": "Palpitations are felt as rapid, pounding, or irregular heartbeats. They are cardiac symptoms, not skin, bone, or sleep events."
-   },
-   {
-    "id": "FN-ENM1-852",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A pediatrician is:",
-    "options": [
-     "A doctor specialized in treating children and adolescents",
-     "A heart surgeon",
-     "A skin specialist",
-     "A radiation specialist"
-    ],
-    "correct": 0,
-    "explain": "Pediatrics covers children and adolescents. Heart surgery, skin, and radiation belong to cardiology, dermatology, and radiology."
    },
    {
     "id": "FN-ENM1-854",
@@ -10112,20 +9594,6 @@
     "explain": "Hormonal imbalance can cause fat storage and weight gain. Improvement means getting better, transmission means passing on, and analysis means examination."
    },
    {
-    "id": "FN-ENM1-863",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "A doctor asked for a general ___ to prevent pain, but it was rejected because removing a mole is not complex.",
-    "options": [
-     "anesthetic",
-     "antiseptic",
-     "anti-inflammatory",
-     "incision"
-    ],
-    "correct": 0,
-    "explain": "An anesthetic prevents pain. Antiseptic prevents infection, anti-inflammatory reduces inflammation, and incision is a cut."
-   },
-   {
     "id": "FN-ENM1-866",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -10138,20 +9606,6 @@
     ],
     "correct": 0,
     "explain": "A cardiologist specializes in heart conditions. A radiologist specializes in imaging, and a physician is a general medical doctor."
-   },
-   {
-    "id": "FN-ENM1-869",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which surgical instrument has a curved tip and is used to lift and retract tissue?",
-    "options": [
-     "Hook",
-     "Scalpel",
-     "Syringe",
-     "Stethoscope"
-    ],
-    "correct": 0,
-    "explain": "A surgical hook can lift and retract tissue. A scalpel makes cuts, a syringe injects or withdraws fluid, and a stethoscope listens to heartbeats."
    },
    {
     "id": "FN-ENM1-870",
@@ -10180,20 +9634,6 @@
     ],
     "correct": 2,
     "explain": "A syringe is used to inject or withdraw fluids. A scalpel cuts, a stethoscope listens, and a thermometer measures temperature."
-   },
-   {
-    "id": "FN-ENM1-872",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which branch of science studies the structure of the body?",
-    "options": [
-     "Anatomy",
-     "Histology",
-     "Biochemistry",
-     "Pharmacology"
-    ],
-    "correct": 0,
-    "explain": "Anatomy studies body structure. Histology studies tissues, biochemistry studies chemical processes, and pharmacology studies drugs."
    },
    {
     "id": "FN-ENM1-873",
@@ -10250,20 +9690,6 @@
     ],
     "correct": 1,
     "explain": "Rejection occurs when the immune system recognizes a transplanted organ as foreign and attacks it."
-   },
-   {
-    "id": "FN-ENM1-877",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "What is immunity?",
-    "options": [
-     "The ability to resist infection",
-     "The inability to sleep",
-     "A type of surgery",
-     "A surgical instrument"
-    ],
-    "correct": 0,
-    "explain": "Immunity is the body's natural or acquired ability to resist a particular disease or infection."
    },
    {
     "id": "FN-ENM1-878",
@@ -11036,20 +10462,6 @@
     "explain": "Catatonia is a neuropsychiatric syndrome characterized by a marked decrease in reactivity to the environment, often presenting as rigid immobility or excessive, purposeless movement."
    },
    {
-    "id": "FN-ENM1-935",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Why is stagnant water considered a public health hazard?",
-    "options": [
-     "It provides a breeding ground for disease-carrying organisms",
-     "It is the primary source of hospital sanitation",
-     "It is used to sterilize surgical equipment",
-     "It promotes rapid healing of open wounds"
-    ],
-    "correct": 0,
-    "explain": "Stagnant water lacks flow and oxygen, creating an ideal environment for mosquitoes and pathogenic micro-organisms to multiply and spread disease."
-   },
-   {
     "id": "FN-ENM1-937",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -11218,20 +10630,6 @@
     "explain": "An inpatient is a person admitted to a hospital for care, while physicians, surgeons, and anesthetists are licensed medical professionals."
    },
    {
-    "id": "FN-ENM1-953",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which optical instrument is used to magnify and view very small objects, such as cells?",
-    "options": [
-     "Microscope",
-     "Scalpel",
-     "Stethoscope",
-     "Syringe"
-    ],
-    "correct": 0,
-    "explain": "A microscope uses lenses to magnify microscopic structures that are invisible to the naked eye."
-   },
-   {
     "id": "FN-ENM1-955",
     "type": "mcq",
     "cat": "EFM Unit 1 – Medical Vocabulary",
@@ -11384,20 +10782,6 @@
     ],
     "correct": 0,
     "explain": "Forceps act like specialized tweezers or tongs, providing a firm grip on tissues, sutures, or foreign bodies during surgery."
-   },
-   {
-    "id": "FN-ENM1-970",
-    "type": "mcq",
-    "cat": "EFM Unit 1 – Medical Vocabulary",
-    "q": "Which spoon-shaped surgical instrument is used for scraping or removing tissue from a body cavity?",
-    "options": [
-     "Curette",
-     "Bandage",
-     "Microscope",
-     "Scalpel"
-    ],
-    "correct": 0,
-    "explain": "A curette has a scoop or scraping edge used to remove growths, clear debris, or collect tissue samples from internal surfaces."
    },
    {
     "id": "FN-ENM1-971",

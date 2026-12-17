@@ -30,7 +30,7 @@
     { key: 'look:b', icon: '\uD83C\uDF08', label: 'Multicolour Accents', title: 'New setting unlocked', desc: 'Every question solved', cls: 'finals-lb-open', ok: function (t) { return t.all; } }
   ];
   var UNLOCKS = [], FEATURES = [];
-  /* Medical Physics special track: quiz bank medphys/finals + Formulas practice both count.
+  /* Background track: every solved question counts, in any subject.
      Thresholds unlock site-wide backgrounds (Settings → Backgrounds). */
   var MEDPHYS_BANK = 'medphys/finals';
   var MEDPHYS_COUNT = 'finals_medphys_solves_v1';
@@ -62,17 +62,17 @@
   ];
   var MEDPHYS_FEATURES = [
     { key: 'bg:bubbles', at: 5, icon: '\uD83E\uDEE7', emoji: '\uD83E\uDEE7', label: 'Bubble background', title: 'New background unlocked',
-      desc: '5 Medical Physics questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-bubbles-open', bg: 'bubbles',
+      desc: '5 questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-bubbles-open', bg: 'bubbles',
       quote: { text: 'In all things of nature there is something of the marvelous.', author: 'Aristotle' },
       restQuote: { text: 'Adopt the pace of nature: her secret is patience.', author: 'Ralph Waldo Emerson' } },
     { key: 'bg:particles', at: 50, icon: '\u2728', emoji: '\u2728', label: 'Orbit background', title: 'New background unlocked',
-      desc: '50 Medical Physics questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-particles-open', bg: 'particles',
+      desc: '50 questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-particles-open', bg: 'particles',
       quote: { text: 'Dwell on the beauty of life. Watch the stars, and see yourself running with them.', author: 'Marcus Aurelius' },
       restQuote: { text: 'The night is more alive and more richly colored than the day.', author: 'Vincent van Gogh' } }
   ];
   MEDPHYS_SKINS.forEach(function (u) {
     u.w = { week: 'medphys', done: 'Medical Physics' };
-    u.desc = u.at + ' Medical Physics questions solved \u00b7 Settings \u2192 Backgrounds';
+    u.desc = u.at + ' questions solved \u00b7 Settings \u2192 Backgrounds';
     u.bgKey = 'bg:skin:' + u.bg;
     UNLOCKS.push(u);
   });
@@ -279,28 +279,26 @@
     try { fp = parseInt(lsGet('fp_count:' + MEDPHYS_BANK) || '0', 10) || 0; } catch (e) {}
     lsSet(MEDPHYS_COUNT, JSON.stringify({ base: distinct + fp, ev: 0, since: Date.now() }));
   }
+  /* Any solved question counts. The old Medical Physics ledger is left unused. */
   function medphysBump() {
-    var c = medphysState(); if (!c) return;
-    c.ev = (c.ev | 0) + 1;
-    lsSet(MEDPHYS_COUNT, JSON.stringify(c));
+    var c = counter(); if (!c) return;
+    c.ev = c.ev || {}; c.ev.bg = (c.ev.bg | 0) + 1;
+    lsSet(COUNT, JSON.stringify(c));
   }
   function medphysCount() {
-    var c = medphysState();
-    return c ? (c.base | 0) + (c.ev | 0) : 0;
+    var c = counter();
+    return c ? (c.base.total | 0) + evSum(c) : tally().n;
   }
   // Formulas practice correct answer (formula-practice.js)
   function formulaSolved(key) {
-    if (!READY) return;
-    if (!(key === MEDPHYS_BANK || (key && key.indexOf(MEDPHYS_BANK + '/') === 0))) return;
+    if (!READY || !key) return;
     medphysBump();
     check(false);
   }
 
   // one question solved in a run (quiz-engine.js), repeats included
   function questionSolved(bk, id) {
-    // medphys bump is done per solved step in quiz-engine onQuestionSolved
-    // (covers both normal questions and every step of a stepped question,
-    // and any medphys/finals bank).
+    // the background tally is bumped per solved step in quiz-engine onQuestionSolved
     if (!READY || !known[bk] || !known[bk][id]) return;
     var w = weekOfBank(bk); if (w) bump(w.week);
   }

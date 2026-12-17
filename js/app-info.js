@@ -6,6 +6,17 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.89',
+      date: '17/12/2026',
+      changes: [
+        'English: removed questions that were in the wrong unit, and removed repeated questions.',
+        'Quiz settings: the timer, quotes and emojis are shown again until you choose to hide them. Basic theme starts off.',
+        'Backgrounds now unlock from questions in any subject, not only Medical Physics.',
+        'Linking questions: click the pencil to choose the line colours. The emoji burst plays unless you hide it.',
+        'Short answers: an eye icon on the question lists every accepted answer.'
+      ]
+    },
+    {
       version: '0.88',
       date: '17/12/2026',
       changes: [

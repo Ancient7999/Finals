@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Grammar Unit 9: Pronouns",
- "formSize": 120,
+ "formSize": 118,
  "forms": [
   "A"
  ],
@@ -167,7 +167,7 @@
     "id": "FN-ENU9PRON-048",
     "type": "mcq",
     "cat": "Unit 9 – Pronouns (Set 1)",
-    "q": "'Susie saw that Susie did not fit in with Susie's new friends.' Which pronoun replaces 'Susie's'?",
+    "q": "'Nora saw that Nora did not fit in with Nora's new class.' Which pronoun replaces 'Nora's'?",
     "options": [
      "she",
      "her",
@@ -175,7 +175,7 @@
      "him"
     ],
     "correct": 1,
-    "explain": "The possessive sits directly before the noun 'friends', so it becomes 'her new friends'. 'She' can never come before a noun, and 'hers' never comes directly before a noun."
+    "explain": "The possessive sits directly before the noun 'class', so it becomes 'her new class'. 'She' can never come before a noun, and 'hers' never comes directly before a noun."
    },
    {
     "id": "FN-ENU9PRON-058",
@@ -209,7 +209,7 @@
     "id": "FN-ENU9PRON-066",
     "type": "mcq",
     "cat": "Unit 9 – Pronouns (Set 1)",
-    "q": "Improve: 'Susie decided that Susie was not going to allow Susie to behave in such a ridiculous way.'",
+    "q": "Improve: 'Lina decided that Lina was not going to allow Lina to behave in such a ridiculous way.'",
     "options": [
      "She decided that she was not going to allow herself to behave in such a ridiculous way.",
      "She decided that she was not going to allow her to behave in such a ridiculous way.",
@@ -217,7 +217,7 @@
      "She decided that she was not going to allow hers to behave in such a ridiculous way."
     ],
     "correct": 0,
-    "explain": "When the subject and object are the same person ('Susie... allow Susie'), English uses the REFLEXIVE pronoun 'herself'."
+    "explain": "When the subject and object are the same person ('Lina... allow Lina'), English uses the reflexive pronoun 'herself'."
    },
    {
     "id": "FN-ENU9PRON-068",
@@ -791,15 +791,15 @@
     "id": "FN-ENU9PRON-220",
     "type": "mcq",
     "cat": "Unit 9 – Reflexive Pronouns",
-    "q": "The cat cleaned _____.",
+    "q": "Which pronoun can fill 'The cat cleaned _____.'?",
     "options": [
-     "himself",
-     "herself",
-     "itself",
-     "All of the above could be correct depending on context"
+     "Himself, herself, or itself",
+     "Themselves, for one animal",
+     "Yourself, the speaker's form",
+     "Ourselves, a missing subject"
     ],
-    "correct": 3,
-    "explain": "Animals can take 'itself' or gendered forms if the sex is known."
+    "correct": 0,
+    "explain": "A cat takes itself, or himself or herself when its sex is known. Themselves, yourself, and ourselves do not match a single cat."
    },
    {
     "id": "FN-ENU9PRON-223",
@@ -1010,48 +1010,6 @@
     ],
     "correct": 1,
     "explain": "In The mayor himself opened the bridge, himself emphasizes that the mayor personally did it. The mayor did not receive the action of opening the bridge."
-   },
-   {
-    "id": "FN-ENU9PRON-281",
-    "type": "mcq",
-    "cat": "Unit 9 – Pronouns (Set 4)",
-    "q": "In which stage of cellular respiration is the most ATP produced?",
-    "options": [
-     "Glycolysis",
-     "Krebs cycle",
-     "Electron transport chain",
-     "Fermentation"
-    ],
-    "correct": 2,
-    "explain": "The ETC produces ~26-28 ATP via oxidative phosphorylation, far more than glycolysis (2) or the Krebs cycle (2)."
-   },
-   {
-    "id": "FN-ENU9PRON-282",
-    "type": "mcq",
-    "cat": "Unit 9 – Pronouns (Set 4)",
-    "q": "Which statement about the Krebs cycle is true?",
-    "options": [
-     "It takes place in the cytoplasm",
-     "It uses oxygen as a direct reactant",
-     "It releases carbon dioxide",
-     "It produces the majority of the cell's ATP"
-    ],
-    "correct": 2,
-    "explain": "Classic trap: oxygen is the TERMINAL electron acceptor in the ETC, not a Krebs cycle reactant. The cycle occurs in the mitochondrial matrix and yields only 2 ATP directly."
-   },
-   {
-    "id": "FN-ENU9PRON-283",
-    "type": "mcq",
-    "cat": "Unit 9 – Pronouns (Set 4)",
-    "q": "A toxin makes the inner mitochondrial membrane freely permeable to H⁺ ions. Which effect appears first?",
-    "options": [
-     "NADH production stops",
-     "Glycolysis rate immediately doubles",
-     "The proton gradient collapses, halting ATP synthase",
-     "The Krebs cycle speeds up to compensate"
-    ],
-    "correct": 2,
-    "explain": "Requires linking two facts: chemiosmosis depends on the H⁺ gradient, and the gradient exists only because the membrane is normally impermeable. NADH production and glycolysis continue (briefly) without the gradient."
    },
    {
     "id": "FN-ENU9PRON-298",
@@ -1423,32 +1381,46 @@
     "explain": "These show ownership and stand alone."
    },
    {
-    "id": "FN-ENU9PRON-386",
+    "id": "FN-ENU9PRON-388",
     "type": "mcq",
     "cat": "Unit 9 – Pronouns (Set 5)",
-    "q": "Which list gives the five incorrect pronouns in order of appearance?",
+    "q": "Which sentence uses pronouns correctly?",
     "options": [
-     "Her, he, it, his, your",
-     "He, him, its, him, yours",
-     "She, him, it, his, your",
-     "Her, him, its, his, yours"
+     "He complained of severe chest pain.",
+     "Her complained of severe chest pain.",
+     "Him complained of severe chest pain.",
+     "His complained of severe chest pain."
     ],
     "correct": 0,
-    "explain": "The incorrect pronouns are Her, he, it, his, and your."
+    "explain": "The pronoun is the subject of 'complained', so it takes the subject form 'He'. 'Her', 'him', and 'his' cannot be the subject of a verb."
    },
    {
-    "id": "FN-ENU9PRON-387",
+    "id": "FN-ENU9PRON-389",
     "type": "mcq",
     "cat": "Unit 9 – Pronouns (Set 5)",
-    "q": "Which list gives the correct replacements in order?",
+    "q": "Which sentence uses pronouns correctly?",
     "options": [
-     "He, him, its, him, yours",
-     "Her, he, it, his, your",
-     "He, his, it, him, your",
-     "She, him, its, him, yours"
+     "The nurse administered aspirin to him.",
+     "The nurse administered aspirin to he.",
+     "The nurse administered aspirin to his.",
+     "The nurse administered aspirin to himself."
     ],
     "correct": 0,
-    "explain": "Her becomes He; he becomes him; it becomes its; his becomes him; your becomes yours."
+    "explain": "'To' is a preposition, so the pronoun after it is an object: 'to him'. 'He' is a subject form, and 'his' shows possession."
+   },
+   {
+    "id": "FN-ENU9PRON-390",
+    "type": "mcq",
+    "cat": "Unit 9 – Pronouns (Set 5)",
+    "q": "Which sentence uses pronouns correctly?",
+    "options": [
+     "The pain decreased in its intensity.",
+     "The pain decreased in it intensity.",
+     "The pain decreased in it's intensity.",
+     "The pain decreased in its' intensity."
+    ],
+    "correct": 0,
+    "explain": "'Its' shows possession and comes before the noun 'intensity'. 'It' cannot come before a noun, and 'it's' means 'it is'."
    },
    {
     "id": "FN-ENU9PRON-400",

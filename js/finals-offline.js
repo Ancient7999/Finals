@@ -172,9 +172,8 @@
     { id: 'finalsHideAchievements', key: 'finals_hide_achievements', cls: 'finals-hide-achievements' }
   ];
   function get(k) { try { return localStorage.getItem(k) === '1'; } catch (e) { return false; } }
-  /* Timer box switches and the Basic theme are ON until the user turns them off: no saved value means on, and
-     an explicit '0' (switch turned off) is kept across reloads. */
-  function pref(k) { try { return localStorage.getItem(k) !== '0'; } catch (e) { return true; } }
+  /* Timer box switches are off until the user turns one on. A saved '1' stays on and a saved '0' stays off. */
+  function pref(k) { try { return localStorage.getItem(k) === '1'; } catch (e) { return false; } }
   function set(k, on) { try { localStorage.setItem(k, on ? '1' : '0'); } catch (e) {} }
   var root = document.documentElement;
   /* Drop the leftover timed-lock flag. Settings → Accent Color has Lock accent and (once the 🔒 emoji is
@@ -194,10 +193,10 @@
     var lk = JSON.parse(localStorage.getItem('finals_look_v1') || '{}') || {};
     if (gotU['look:a'] && (lk.fx || lk.e) && !root.classList.contains('finals-basic')) root.classList.add('finals-fx');
     if (gotU['look:b'] && lk.mc && lk.mc.on) root.classList.add('finals-mc', 'finals-mc-' + (lk.mc.mode || 'gradient')); } catch (e) {}
-  /* Basic theme (Settings → Theme, saved as finals_basic_theme; on by default, '0' once turned off): a plainer, lighter page. The accent
+  /* Basic theme (Settings → Theme, saved as finals_basic_theme; off until chosen, '1' once turned on): a plainer, lighter page. The accent
      colour still works; the custom cursor and the heavy effects are off while it is on (css/finals-site.css). */
   var BASIC = 'finals_basic_theme';
-  function basicOn() { try { return global.localStorage.getItem(BASIC) !== '0'; } catch (e) { return true; } }
+  function basicOn() { try { return global.localStorage.getItem(BASIC) === '1'; } catch (e) { return false; } }
   function cursorPref() { try { var c = global.localStorage.getItem('finals_custom_cursor'); return !(c === '0' || c === 'false' || c === 'off'); } catch (e) { return true; } }
   function applyBasic() {
     var on = basicOn();

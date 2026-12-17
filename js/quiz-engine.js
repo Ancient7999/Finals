@@ -1790,6 +1790,34 @@ function saqSymbolBar(symbols, input){
   });
   return bar;
 }
+/* Accepted answers for a short-answer question: one group per blank, every accepted spelling. */
+function saqAnswerGroups(q){
+  if(isSaqMulti(q)) return q.answers.map((_,k)=>{
+    const alts=saqBlankAlts(q,k).map(saqNorm).filter(Boolean);
+    return {label:q.fieldLabel?String(q.fieldLabel):saqBlankContext(q,k), answers:[...new Set(alts)]};
+  }).filter(g=>g.answers.length);
+  const alts=saqAccepts(q).map(saqNorm).filter(Boolean);
+  return alts.length?[{label:'', answers:[...new Set(alts)]}]:[];
+}
+const SAQ_ANS_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>';
+function mountSaqAnswers(qText, q){
+  const groups=saqAnswerGroups(q); if(!groups.length) return;
+  qText.classList.add('has-saq-answers');
+  const btn=document.createElement('button'); btn.type='button'; btn.className='saq-answers-btn';
+  btn.setAttribute('aria-label','Accepted answers'); btn.setAttribute('aria-expanded','false'); btn.title='Accepted answers';
+  btn.innerHTML=SAQ_ANS_SVG;
+  const pop=document.createElement('div'); pop.className='saq-answers-pop'; pop.hidden=true;
+  pop.innerHTML=groups.map(g=>'<div class="saq-answers-group">'+(g.label?'<span class="saq-answers-label">'+escapeHtml(g.label)+'</span>':'')+'<ul>'+g.answers.map(a=>'<li>'+escapeHtml(a)+'</li>').join('')+'</ul></div>').join('');
+  function open(on){ pop.hidden=!on; btn.setAttribute('aria-expanded', on?'true':'false'); }
+  const hold=e=>e.preventDefault();
+  btn.addEventListener('pointerdown', hold); btn.addEventListener('mousedown', hold);
+  btn.addEventListener('pointerenter', ()=>open(true));
+  btn.addEventListener('pointerleave', e=>{ if(!pop.contains(e.relatedTarget)) open(false); });
+  pop.addEventListener('pointerleave', e=>{ if(e.relatedTarget!==btn) open(false); });
+  btn.addEventListener('focus', ()=>open(true));
+  btn.addEventListener('blur', ()=>open(false));
+  qText.append(btn, pop);
+}
 function renderSaq(q, ans){
   if(isSaqMulti(q)) return renderSaqMulti(q, ans);
   const opts=document.getElementById('options');
@@ -3171,7 +3199,7 @@ addEventListener('scroll',relayoutWires,true);
 addEventListener('resize',relayoutWires);
 function celebrateLink(x,y){
   const hideBurstEl=document.getElementById('prefHideLinkBurst');
-  const hideBurst=!!(hideBurstEl && hideBurstEl.checked); // Quiz settings → Hide linking emoji burst (on by default)
+  const hideBurst=!!(hideBurstEl && hideBurstEl.checked); // Quiz settings → Hide linking emoji burst (off until chosen)
   const bits=['😊','😄','🤩','🥳','🌸','🌺','🌼','🌷','💮','✨','🌻','💐'];
   for(let i=0;i<16;i++){
     const el=document.createElement('span'); el.className='float-bit'; el.textContent=bits[i%bits.length];
@@ -3236,6 +3264,38 @@ function clearRandomMatchDrawings(q){
   answers[current]=ans;
   renderQuestion();
   saveRunState();
+}
+/* Drawing Lines palette, opened from the pencil icon on the linking question. */
+function mountLinePalette(icon){
+  const L=window.FinalsLines; if(!L || !L.palettes) return;
+  icon.classList.add('question-link-lines');
+  icon.setAttribute('role','button'); icon.setAttribute('tabindex','0');
+  icon.setAttribute('aria-label','Drawing line colours'); icon.setAttribute('aria-expanded','false'); icon.title='Drawing line colours';
+  icon.removeAttribute('aria-hidden');
+  const pop=document.createElement('div'); pop.className='match-lines-pop'; pop.setAttribute('role','menu'); pop.hidden=true;
+  function swatches(id){ return L.colors(id).map(c=>'<span class="finals-ln-sw" style="background:'+c+'"></span>').join(''); }
+  function paint(){
+    const cur=L.current?L.current():{palette:'theme'};
+    pop.querySelectorAll('.finals-ln-pal').forEach(b=>b.setAttribute('aria-pressed', b.dataset.pal===cur.palette?'true':'false'));
+  }
+  pop.innerHTML='<button type="button" class="match-lines-x" aria-label="Close">\u00d7</button>'+L.palettes.map(x=>'<button type="button" class="finals-ln-pal" data-pal="'+x.id+'" role="menuitemradio" aria-pressed="false"><span class="finals-ln-name">'+x.name+(x.hint?'<span class="finals-ln-hint">'+x.hint+'</span>':'')+'</span><span class="finals-ln-sws">'+swatches(x.id)+'</span></button>').join('');
+  pop.addEventListener('click', e=>{
+    if(e.target.closest('.match-lines-x')){ e.preventDefault(); e.stopPropagation(); open(false); return; }
+    const b=e.target.closest('.finals-ln-pal'); if(!b) return;
+    e.preventDefault(); e.stopPropagation();
+    if(L.choose) L.choose(b.dataset.pal); else { try{ const p=JSON.parse(localStorage.getItem('finals_lines_v1')||'{}'); p.palette=b.dataset.pal; p.on=true; localStorage.setItem('finals_lines_v1', JSON.stringify(p)); localStorage.setItem('finals_lines_idx_v1','0'); }catch(err){} }
+    paint();
+  });
+  function place(){
+    const r=icon.getBoundingClientRect();
+    pop.style.left=Math.max(8, r.left+window.scrollX)+'px'; pop.style.top=(r.bottom+window.scrollY+8)+'px';
+  }
+  pop.addEventListener('wheel', e=>{ const d=pop.scrollHeight-pop.clientHeight; if(d<=0){ e.preventDefault(); return; } if((e.deltaY<0&&pop.scrollTop<=0)||(e.deltaY>0&&pop.scrollTop>=d-1)) e.preventDefault(); }, {passive:false});
+  function open(on){ pop.hidden=!on; icon.setAttribute('aria-expanded', on?'true':'false'); if(on){ paint(); place(); } }
+  icon.addEventListener('click', e=>{ e.preventDefault(); e.stopPropagation(); open(pop.hidden); });
+  icon.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(pop.hidden); } else if(e.key==='Escape') open(false); });
+  document.addEventListener('pointerdown', e=>{ if(pop.hidden || e.target===icon || icon.contains(e.target) || pop.contains(e.target)) return; setTimeout(()=>open(false), 0); }, true);
+  document.body.appendChild(pop); paint();
 }
 function renderMatching(q, ans){
   const opts=document.getElementById('options');
@@ -4010,6 +4070,7 @@ function renderQuestion(){
     copy.className='question-link-copy';
     applyUnderline(copy, q.q);
     qText.append(icon,copy);
+    mountLinePalette(icon);
   }else if(isStep(q)){
     if(q.image) qText.insertAdjacentHTML('beforeend', stepFigureHTML(q,false));
     const stem=document.createElement('div'); stem.className='step-stem'; applyUnderline(stem, q.q||'');
@@ -4022,6 +4083,7 @@ function renderQuestion(){
   }else{
     applyUnderline(qText, isMulti(q)?multiStem(q.q):q.q);
   }
+  if(isSaq(q)) mountSaqAnswers(qText, q);
   if(Array.isArray(q.badges) && q.badges.length){
     const qb=document.createElement('div'); qb.className='q-badges card-badges';
     qb.innerHTML=q.badges.map(b=>noteBadgeHTML(b)).join('');
@@ -4924,12 +4986,9 @@ function onQuestionSolved(q) {
   } else {
     markSolved(q);
   }
-  // Every solved step (and every normal question) counts toward Medical Physics
-  // background unlocks when the active bank is under medphys/finals.
+  // Every solved step (and every normal question), in any bank, counts toward
+  // the background unlocks.
   try {
-    var bk = bankId();
-    if (bk && (bk === 'medphys/finals' || bk.indexOf('medphys/finals/') === 0)) {
-      if (window.FinalsUnlocks && FinalsUnlocks.medphysBump) FinalsUnlocks.medphysBump();
-    }
+    if (window.FinalsUnlocks && FinalsUnlocks.medphysBump) FinalsUnlocks.medphysBump();
   } catch (e) {}
 }
