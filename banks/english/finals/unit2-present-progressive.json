@@ -16,9 +16,9 @@
     "q": "What cognitive benefit is associated with practicing calm thoughts?",
     "options": [
      "It is good for memory retention",
-     "It improves dental hygiene",
-     "It increases jogging speed",
-     "It improves driving skills"
+     "It is good for sharper eyesight",
+     "It is good for quicker reflexes",
+     "It is good for a stronger voice"
     ],
     "correct": 0,
     "explain": "Reducing stress through calm thoughts lowers cortisol levels, which protects the hippocampus and supports healthy memory function."
@@ -58,9 +58,9 @@
     "q": "The present progressive tense is primarily used to describe actions that are:",
     "options": [
      "in progress now or around the present time",
-     "always true or factual",
-     "finished in the distant past",
-     "strictly future plans only"
+     "always true as a general scientific fact",
+     "finished long ago in the distant past",
+     "planned only for some later future time"
     ],
     "correct": 0,
     "explain": "The present progressive tense describes actions that are currently happening or temporary situations occurring around the present moment."
@@ -73,8 +73,8 @@
     "options": [
      "She is thinking beautiful calm thoughts.",
      "Chemicals in blueberries improve your brain.",
-     "Many scientists think so.",
-     "Exercise helps the brain."
+     "Many scientists think this research is useful.",
+     "Regular exercise helps the ageing brain."
     ],
     "correct": 0,
     "explain": "The sentence uses the auxiliary verb 'is' followed by the present participle 'thinking', which is the standard structure for the present progressive."
@@ -100,9 +100,9 @@
     "q": "Which sentence best describes a general truth using the simple present tense?",
     "options": [
      "Exercise helps the brain, not just the body.",
-     "Anthony is jogging in the park.",
-     "She is brushing her teeth.",
-     "They are improving their brains."
+     "Anthony is jogging around the park today.",
+     "She is brushing her teeth before breakfast.",
+     "They are improving their brains this month."
     ],
     "correct": 0,
     "explain": "General truths and scientific facts are expressed using the simple present tense, as seen with the verb 'helps'."
@@ -181,7 +181,7 @@
     "id": "FN-ENU2PP-030",
     "type": "mcq",
     "cat": "Unit 2 – Present Progressive (Set 1)",
-    "q": "Which auxiliary verb correctly completes the sentence: 'He, She, It ___ thinking.'",
+    "q": "Which auxiliary verb correctly completes each sentence: 'He ___ thinking.' / 'She ___ thinking.' / 'It ___ thinking.'",
     "options": [
      "is",
      "am",
@@ -531,7 +531,7 @@
     "id": "FN-ENU2PP-123",
     "type": "mcq",
     "cat": "Unit 2 – Mixed Practice",
-    "q": "___ at night?",
+    "q": "__________ at night?",
     "options": [
      "Do you ever dream",
      "Are you ever dreaming",
@@ -575,10 +575,10 @@
     "cat": "Unit 2 – Mixed Practice",
     "q": "Which of the following phrases functions as a dependent time clause?",
     "options": [
-     "I study well",
+     "I study well at night",
      "Before I take an exam",
-     "She cooks dinner",
-     "It rains heavily"
+     "She cooks dinner at six",
+     "It rains heavily in June"
     ],
     "correct": 1,
     "explain": "\"Before I take an exam\" contains a subordinating conjunction and a subject-verb pair, but it cannot stand alone as a complete sentence, making it a dependent clause."
@@ -657,15 +657,18 @@
     "id": "FN-ENU2PP-158",
     "type": "mcq",
     "cat": "Unit 2 – Mixed Practice",
-    "q": "Which time expression is correctly paired with the Present Simple tense?",
+    "q": "Which sentence uses a time expression with the Present Simple?",
     "options": [
-     "'Every day' -> Present Continuous",
-     "'At the moment' -> Present Simple",
-     "'Three times a month' -> Present Simple",
-     "'Still' -> Present Simple"
+     "She reviews her notes three times a month.",
+     "She is reviewing her notes at this moment.",
+     "She is reviewing her notes right this minute.",
+     "She is still reviewing her notes this week."
     ],
-    "correct": 2,
-    "explain": "'Three times a month' indicates a repeated frequency or habit, which correctly pairs with the Present Simple tense."
+    "correct": 0,
+    "explain": "'Three times a month' marks a repeated habit, so the verb stays in the Present Simple. 'At the moment', 'right now', and 'still' mark an action in progress, so those sentences use the Present Continuous."
+
+
+
    },
    {
     "id": "FN-ENU2PP-162",
@@ -674,9 +677,9 @@
     "q": "Which group of frequency adverbs is typically used with the Present Simple tense?",
     "options": [
      "Always, often, generally, sometimes, never",
-     "Now, right now, still",
-     "Once, twice, three times",
-     "In the morning, afternoon, night only"
+     "Now, right now, still, at the moment, today",
+     "Once, twice, three times, daily, weekly",
+     "Morning, afternoon, evening, night, noon"
     ],
     "correct": 0,
     "explain": "Adverbs of frequency such as always, often, generally, sometimes, and never are standard markers for habits and routines in the Present Simple tense."
@@ -699,15 +702,16 @@
     "id": "FN-ENU2PP-169",
     "type": "mcq",
     "cat": "Unit 2 – Stative Verbs",
-    "q": "I ___ a new phone.",
+    "q": "The notice says the clinic ___ more nurses.",
     "options": [
-     "am needing",
+     "is needing",
      "needs",
      "need",
-     "am need"
+     "is need"
     ],
-    "correct": 2,
-    "explain": "'Need' expresses necessity and is a stative verb, so it remains in the simple present tense."
+    "correct": 1,
+    "explain": "'Need' expresses necessity and is a stative verb, so it stays in the simple present. The singular subject 'the clinic' takes 'needs', not the continuous form."
+
    },
    {
     "id": "FN-ENU2PP-175",
@@ -741,7 +745,7 @@
     "id": "FN-ENU2PP-179",
     "type": "mcq",
     "cat": "Unit 2 – Stative Verbs",
-    "q": "___ in Paris?",
+    "q": "___ in Tokyo?",
     "options": [
      "Do they live",
      "Are they living",
@@ -783,7 +787,7 @@
     "id": "FN-ENU2PP-187",
     "type": "mcq",
     "cat": "Unit 2 – Stative Verbs",
-    "q": "He ___ his job.",
+    "q": "He ___ anatomy.",
     "options": [
      "is loving",
      "love",
@@ -897,13 +901,14 @@
     "cat": "Unit 2 – Stative Verbs",
     "q": "What is the difference between 'He is silly' and 'He is being silly'?",
     "options": [
-     "There is no difference between the two sentences.",
-     "The second sentence is grammatically incorrect.",
-     "The first sentence is grammatically incorrect.",
+     "The first describes his behaviour at the moment; the second describes the same behaviour.",
+     "The first describes his behaviour at the moment; the second is grammatically incorrect.",
+     "The first sentence is grammatically incorrect; the second describes his character.",
      "The first describes his character; the second describes his behaviour at the moment."
     ],
     "correct": 3,
-    "explain": "The simple present 'is' states a permanent character trait, whereas the continuous 'is being' marks temporary behavior that may not reflect his true nature."
+    "explain": "'He is silly' states a permanent character trait, while 'He is being silly' marks temporary behaviour. The other options reverse that contrast or call one of the two grammatical sentences incorrect."
+
    },
    {
     "id": "FN-ENU2PP-222",
@@ -923,12 +928,12 @@
     "id": "FN-ENU2PP-223",
     "type": "mcq",
     "cat": "Unit 2 – Stative Verbs",
-    "q": "In the sentence 'I am seeing Ana tonight', the verb 'see' means:",
+    "q": "In the sentence 'I am seeing the tutor tonight', the verb 'see' means:",
     "options": [
-     "understand",
-     "meet or have a date with someone",
-     "watch something carefully",
-     "have the ability to see"
+     "understand a difficult idea",
+     "meet someone by arrangement",
+     "watch something very carefully",
+     "have the physical ability to see"
     ],
     "correct": 1,
     "explain": "In this context, 'see' is used dynamically to mean meeting or visiting someone, which allows it to take the continuous form for a future arrangement."
@@ -953,13 +958,14 @@
     "cat": "Unit 2 – Stative Verbs",
     "q": "Which statement is true regarding stative verbs in informal English?",
     "options": [
-     "Stative verbs are never used in the continuous in any variety of English.",
-     "'I'm loving it' is the only correct way to express enjoyment.",
-     "'Love' is a dynamic verb.",
-     "In informal and advertising English, 'I'm loving it' is sometimes heard for emphasis, although 'love' is traditionally stative."
+     "In formal and informal English, 'I'm loving it' is never heard, because a stative verb never takes the continuous.",
+     "In informal and advertising English, 'I'm loving it' is the only correct way to express enjoyment of something.",
+     "In informal and advertising English, 'love' is a dynamic verb, so the simple present 'I love it' is not correct.",
+     "In informal and advertising English, 'I'm loving it' is sometimes heard, although 'love' is traditionally stative."
     ],
     "correct": 3,
-    "explain": "While traditional grammar rules dictate that 'love' is a stative verb and should remain in the simple present, modern informal English and advertising frequently use the continuous form for emphasis."
+    "explain": "'Love' is traditionally stative, so 'I love it' is the usual form. Informal and advertising English sometimes uses 'I'm loving it' in the continuous for emphasis."
+
    },
    {
     "id": "FN-ENU2PP-228",
@@ -1009,10 +1015,10 @@
     "cat": "Unit 2 – Stative Verbs",
     "q": "Both questions are correct: 'Where do you live?' and 'Where are you living these days?' Why?",
     "options": [
-     "Because 'live' is always a stative verb.",
+     "Because 'live' is always stative (simple present) and a temporary stay still takes the simple present.",
      "Because 'live' can express a permanent home (simple present) or a temporary residence (present continuous).",
-     "Because 'live' is always a dynamic verb.",
-     "Because one of the two questions contains a mistake."
+     "Because 'live' is always dynamic (present continuous) and a permanent home takes the present continuous.",
+     "Because one question contains a mistake (simple present) and only the temporary residence form is correct."
     ],
     "correct": 1,
     "explain": "The verb 'live' is versatile: the simple present denotes a settled, permanent home, while the present continuous describes a temporary stay."

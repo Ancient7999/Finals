@@ -295,7 +295,7 @@
               "title": "Grammar Unit 2: Present Progressive",
               "bank": "banks/english/finals/unit2-present-progressive.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "PT1 & ESE"
             },
             {

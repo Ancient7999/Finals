@@ -4166,6 +4166,8 @@ function selectAnswer(idx){
 /* Finals 3892–3926 + STEPPED: moves never land on a locked step. */
 function stepTo(i){
   if(typeof clearKbAdvance==='function') clearKbAdvance();
+  /* a drag-selection on the stem survives the question swap and paints the next stem blue */
+  try{ const sel=window.getSelection && window.getSelection(); if(sel && sel.rangeCount) sel.removeAllRanges(); }catch(er){}
   const from=current;
   current=i;
   locked=isAnswered(answers[current], questions[current]);

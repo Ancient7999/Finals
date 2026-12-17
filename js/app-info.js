@@ -4,7 +4,15 @@
    pop-up, Settings → Changelog and the "new update" notice all read from here.
    Keep each block's version and date written the same way as below (the update check reads the first block). */
 var APP_INFO = {
-	releases: [
+  releases: [
+    {
+      version: '0.91',
+      date: '17/12/2026',
+      changes: [
+        'Grammar Unit 2: fixed questions whose wording, length, or topic made the answer unclear. The Draft badge is removed.',
+        'Moving to the next or previous question clears a highlighted selection, so it no longer stays blue on the next question.'
+      ]
+    },
     {
       version: '0.90',
       date: '17/12/2026',
