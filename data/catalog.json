@@ -478,14 +478,6 @@
               "group": "ESE"
             },
             {
-              "id": "lec13a",
-              "title": "Lecture 13 – Medical Student Assessment",
-              "bank": "banks/iths/finals/lecture-13-medical-student-assessment.json",
-              "status": "ready",
-              "draft": false,
-              "group": "ESE"
-            },
-            {
               "id": "lec14",
               "title": "Lecture 14 – Introduction to Integrated Scientific Drawing Software (ChemDraw)",
               "bank": "banks/iths/finals/lecture-14-chemdraw.json",
