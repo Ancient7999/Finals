@@ -2925,8 +2925,9 @@ function renderMathIn(el){
 }
 
 /* MULTI: checkbox-style options (each toggles), a "Select all that apply" hint and a Check
-   button. Keys: ↑ ↓ highlight, 1–n toggle (never submit), Space toggles the highlighted one,
-   Enter checks. A wrong check shakes and marks the wrong picks and says how many picks are
+   button. Keys: ↑ ↓ highlight, 1–n toggle (never submit), Space toggles the highlighted one.
+   Enter selects the highlighted choice; Enter again, or Enter with nothing highlighted, checks.
+   A wrong check shakes and marks the wrong picks and says how many picks are
    right, wrong and missed, without naming the missed ones (retry like a choice question). */
 function multiState(i){
   let a=answers[i];
@@ -4603,10 +4604,20 @@ document.addEventListener('keydown', e=>{
   if(!typing && runKeysActive() && !e.ctrlKey && !e.metaKey && !e.altKey && kbLinkKey(e)) return;
   if(e.key==='f'||e.key==='F'){ if(!typing && !e.ctrlKey && !e.metaKey && !e.altKey){ e.preventDefault(); toggleFullscreen(); } }
   /* keyboard answering for choice questions / steps: ↑ ↓ or 1–n highlight (same look as hover), same number again or Enter chooses */
-  /* MULTI: 1–n (and Space on the highlighted option) toggle, Enter checks; ↑ ↓ fall through to the shared highlight */
+  /* MULTI: 1–n (and Space on the highlighted option) toggle. Enter selects the highlighted choice first;
+     once that choice is selected, or nothing is highlighted, Enter checks. ↑ ↓ fall through to the shared highlight */
   if(!typing && runKeysActive() && !e.ctrlKey && !e.metaKey && !e.altKey && !locked && isMulti(questions[current])){
     const opts=kbOptions();
-    if(e.key==='Enter'){ e.preventDefault(); kbHighlight(null); submitMulti._kb=true; try{ submitMulti(); } finally { submitMulti._kb=false; } return; }
+    if(e.key==='Enter'){
+      const hl=opts.find(b=>b.classList.contains('kb-hl'));
+      if(hl && !hl.classList.contains('selected')){
+        e.preventDefault();
+        toggleMulti(+hl.dataset.idx, true);
+        if(hl.classList.contains('selected')) kbHighlight(null);
+        return;
+      }
+      e.preventDefault(); kbHighlight(null); submitMulti._kb=true; try{ submitMulti(); } finally { submitMulti._kb=false; } return;
+    }
     // digit N is always choice N (top row or numpad), even when earlier choices are locked in
     const dm=/^(?:Digit|Numpad)([1-9])$/.exec(e.code||''), dk=dm ? dm[1] : (/^[1-9]$/.test(e.key) ? e.key : null);
     if(dk){ const all=[...document.querySelectorAll('#options .opt')].filter(b=>b.offsetParent!==null); const btn=all[+dk-1]; e.preventDefault(); if(!btn) return; kbHighlight(btn); toggleMulti(+btn.dataset.idx, true); return; }

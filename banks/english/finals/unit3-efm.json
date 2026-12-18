@@ -1175,10 +1175,10 @@
     "cat": "Unit 3 – Medical Word Building",
     "q": "Intake is an amount of food, air, or another substance ___.",
     "options": [
-     "taken into the body",
-     "produced by the liver",
-     "carried by the veins",
-     "filtered by the kidneys"
+     "Taken into the body",
+     "Produced by the liver",
+     "Carried by the veins",
+     "Filtered by the kidneys"
     ],
     "correct": 0,
     "explain": "Intake refers to an amount of food, air, or another substance taken into the body. The liver produces bile, veins carry blood, and kidneys filter waste, but none of these define intake."
@@ -1857,7 +1857,7 @@
     "id": "FN-ENU3EFM-092",
     "type": "mcq",
     "cat": "Unit 3 – Respiratory System",
-    "q": "Oxygen is the gas from the air we mix with nutrients to make what?",
+    "q": "Oxygen from the air mixes with nutrients to give the body what useful product?",
     "options": [
      "Energy",
      "Feces",
@@ -1865,7 +1865,7 @@
      "Carbon dioxide"
     ],
     "correct": 0,
-    "explain": "Oxygen from air mixes with nutrients to make energy. Feces and bile are waste or digestive fluids, and carbon dioxide is an exhaled waste gas; none is the energy product."
+    "explain": "Mixing oxygen with nutrients gives the body energy. Carbon dioxide is the waste gas breathed out, not the useful product. Feces and bile are digestive wastes, not this product."
    },
    {
     "id": "FN-ENU3EFM-093",
@@ -2053,7 +2053,7 @@
     "id": "FN-ENU3EFM-106",
     "type": "mcq",
     "cat": "Unit 3 – Digestive System",
-    "q": "What do hunger pangs result from?",
+    "q": "What do Hunger pangs result from?",
     "options": [
      "Stomach contractions",
      "Breathing patterns",
@@ -2605,10 +2605,10 @@
     "cat": "Unit 3 – Digestive System",
     "q": "Food can take how long to pass through the digestive tract?",
     "options": [
-     "many hours",
-     "a few seconds",
-     "one minute",
-     "no time"
+     "Many hours",
+     "A few seconds",
+     "One minute",
+     "No time"
     ],
     "correct": 0,
     "explain": "Food can take many hours to pass through the digestive tract. It is not digested instantly."
@@ -2689,10 +2689,10 @@
     "cat": "Unit 3 – Respiratory System",
     "q": "Besides the nose, which opening can let air enter the respiratory system?",
     "options": [
-     "mouth",
-     "stomach",
-     "liver",
-     "kidney"
+     "Mouth",
+     "Stomach",
+     "Liver",
+     "Kidney"
     ],
     "correct": 0,
     "explain": "Air can enter the respiratory system through the mouth and the nose. The stomach, liver, and kidney are not openings for inhaled air."
@@ -2717,10 +2717,10 @@
     "cat": "Unit 3 – Respiratory System",
     "q": "Which structure carries air from the mouth and nose to the trachea?",
     "options": [
-     "pharynx",
-     "esophagus",
-     "bronchus",
-     "diaphragm"
+     "Pharynx",
+     "Esophagus",
+     "Bronchus",
+     "Diaphragm"
     ],
     "correct": 0,
     "explain": "The pharynx, or throat, delivers air from the mouth and nose to the trachea. The esophagus carries food to the stomach, the bronchus leads into the lung, and the diaphragm is the breathing muscle."

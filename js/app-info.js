@@ -6,6 +6,14 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.94',
+      date: '18/12/2026',
+      changes: [
+        'English for Medicine Unit 3 was updated, and its Draft badge was removed.',
+        'Adjusted behavior of the Enter key for Select-all questions.'
+      ]
+    },
+    {
       version: '0.93',
       date: '18/12/2026',
       changes: [

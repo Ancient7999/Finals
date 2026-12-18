@@ -335,7 +335,7 @@
               "title": "English for Medicine Unit 3: Basic Principles in Medicine + Digestive, Respiratory & Circulatory Systems",
               "bank": "banks/english/finals/unit3-efm.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "PT2 & ESE"
             },
             {
