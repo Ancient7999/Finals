@@ -9,7 +9,7 @@ var APP_INFO = {
       version: '0.93',
       date: '18/12/2026',
       changes: [
-        'Updates on Grammar Units 3, 4, & 5, and their Draft badge were removed.',
+        'Grammar Units 3, 4 and 5 were updated, and their Draft badges were removed.',
         'More mood emojis to unlock, up to 8,000 questions solved. 😊'
       ]
     },
