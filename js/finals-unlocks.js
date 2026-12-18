@@ -106,7 +106,31 @@
     { emoji: '\uD83D\uDE0D', at: 2900, label: 'Heart Eyes', fam: 'mood-happy', cls: 'mood-starstruck' },
     { emoji: '\uD83D\uDC7B', at: 3000, label: 'Ghost', fam: 'mood-neutral', cls: 'mood-ghost' },
     { emoji: '\uD83D\uDE08', at: 3150, label: 'Devil', fam: 'mood-fierce', cls: 'mood-devil' },
-    { emoji: '\uD83E\uDEE0', at: 3300, label: 'Melting', fam: 'mood-sleepy', cls: 'mood-cozy' }
+    { emoji: '\uD83E\uDEE0', at: 3300, label: 'Melting', fam: 'mood-sleepy', cls: 'mood-cozy' },
+    { emoji: '\uD83D\uDE34', at: 3500, label: 'Sleepy', fam: 'mood-sleepy', cls: 'mood-doze' },
+    { emoji: '\uD83D\uDE1C', at: 3700, label: 'Playful', fam: 'mood-happy', cls: 'mood-playful' },
+    { emoji: '\uD83E\uDD2A', at: 3900, label: 'Zany', fam: 'mood-happy', cls: 'mood-zany' },
+    { emoji: '\uD83E\uDD2D', at: 4100, label: 'Shy', fam: 'mood-happy', cls: 'mood-shy' },
+    { emoji: '\uD83E\uDD2B', at: 4300, label: 'Quiet', fam: 'mood-calm', cls: 'mood-hush' },
+    { emoji: '\uD83D\uDE44', at: 4500, label: 'Eye Roll', fam: 'mood-neutral', cls: 'mood-eyeroll' },
+    { emoji: '\uD83D\uDE2E', at: 4700, label: 'Wow', fam: 'mood-happy', cls: 'mood-wow' },
+    { emoji: '\uD83E\uDD7A', at: 4900, label: 'Pleading', fam: 'mood-calm', cls: 'mood-pleading' },
+    { emoji: '\uD83D\uDE21', at: 5100, label: 'Mad', fam: 'mood-fierce', cls: 'mood-rage' },
+    { emoji: '\uD83D\uDC80', at: 5300, label: 'Skull', fam: 'mood-neutral', cls: 'mood-skull' },
+    { emoji: '\uD83D\uDC7D', at: 5500, label: 'Alien', fam: 'mood-calm', cls: 'mood-alien' },
+    { emoji: '\uD83E\uDD16', at: 5700, label: 'Robot', fam: 'mood-neutral', cls: 'mood-robot' },
+    { emoji: '\uD83D\uDE48', at: 5900, label: 'See No Evil', fam: 'mood-happy', cls: 'mood-seeno' },
+    { emoji: '\uD83D\uDD25', at: 6100, label: 'Fire', fam: 'mood-fierce', cls: 'mood-blaze' },
+    { emoji: '\u2744\uFE0F', at: 6300, label: 'Snowflake', fam: 'mood-calm', cls: 'mood-flake' },
+    { emoji: '\uD83C\uDF40', at: 6500, label: 'Lucky', fam: 'mood-calm', cls: 'mood-clover' },
+    { emoji: '\uD83C\uDFE5', at: 6700, label: 'Hospital', fam: 'mood-calm', cls: 'mood-ward' },
+    { emoji: '\uD83E\uDE7A', at: 6900, label: 'Stethoscope', fam: 'mood-calm', cls: 'mood-scope' },
+    { emoji: '\uD83D\uDC8A', at: 7100, label: 'Pill', fam: 'mood-calm', cls: 'mood-capsule' },
+    { emoji: '\uD83E\uDDEC', at: 7300, label: 'DNA', fam: 'mood-fierce', cls: 'mood-helix' },
+    { emoji: '\uD83E\uDDEA', at: 7500, label: 'Lab', fam: 'mood-neutral', cls: 'mood-beaker' },
+    { emoji: '\uD83D\uDCA1', at: 7700, label: 'Idea', fam: 'mood-happy', cls: 'mood-bulb' },
+    { emoji: '\uD83C\uDF1F', at: 7900, label: 'Star', fam: 'mood-happy', cls: 'mood-glowstar' },
+    { emoji: '\uD83D\uDCAF', at: 8000, label: 'Legend', fam: 'mood-happy', cls: 'mood-legend' }
   ] };
   TOTAL.unlocks.forEach(function (u) { u.w = TOTAL; UNLOCKS.push(u); });
   function lsGet(k) { try { return global.localStorage.getItem(k); } catch (e) { return null; } }

@@ -6,10 +6,18 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.93',
+      date: '18/12/2026',
+      changes: [
+        'Updates on Grammar Units 3, 4, & 5, and their Draft badge were removed.',
+        'More mood emojis to unlock, up to 8,000 questions solved. 😊'
+      ]
+    },
+    {
       version: '0.92',
       date: '18/12/2026',
       changes: [
-        'English for Medicine Unit 1 section updates and Draft badge removed.'
+        'English for Medicine Unit 1: reworded questions whose length or wording gave the answer away. The Draft badge is removed.'
       ]
     },
     {

@@ -311,7 +311,7 @@
               "title": "Grammar Unit 3: Imperatives and Let’s",
               "bank": "banks/english/finals/unit3-imperatives.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "PT2 & ESE"
             },
             {
@@ -319,7 +319,7 @@
               "title": "Grammar Unit 4: Simple Past and Time Clauses",
               "bank": "banks/english/finals/unit4-past-simple.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "PT2 & ESE"
             },
             {
@@ -327,7 +327,7 @@
               "title": "Grammar Unit 5: Simple Past / Used to",
               "bank": "banks/english/finals/unit5-used-to.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "PT2 & ESE"
             },
             {

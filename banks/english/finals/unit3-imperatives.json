@@ -85,13 +85,13 @@
     "cat": "Unit 3 – Imperatives",
     "q": "Which pattern expresses a suggestion or order with a time clause?",
     "options": [
-     "Time word + you + Simple Present, imperative",
-     "Time word + you + Simple Present, Simple Present",
-     "Time word + you + Past Simple, Past Simple",
-     "Time word + you + Continuous, Continuous"
+     "Time word + you + Simple Present, Imperative",
+     "Time word + you + Past Simple, Imperative",
+     "Time word + you + Present Continuous, Imperative",
+     "Time word + you + Simple Present, Present Continuous"
     ],
     "correct": 0,
-    "explain": "An imperative can follow a time clause or an 'if' clause. Use a comma when the imperative main clause comes second."
+    "explain": "A suggestion or order uses a Simple Present time clause and an imperative main clause, as in 'When you feel bored, go to the cinema.' Use a comma when the imperative comes second. Past Simple or Present Continuous in the time clause is wrong, and Present Continuous in the main clause is not an order. A habit uses Simple Present in both clauses."
    },
    {
     "id": "FN-ENU3IMP-007",
@@ -127,7 +127,7 @@
     "cat": "Unit 3 – Imperatives",
     "q": "Which structure does affirmative 'Let's' use?",
     "options": [
-     "'Let's' + base verb",
+     "'Let's' + Base Verb",
      "'Let's' + Past Simple",
      "'Let's' + Present Continuous",
      "'Let's' + Present Simple"
