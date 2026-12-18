@@ -287,7 +287,7 @@ function finalsCursorOn(){ var root=document.documentElement; return (typeof cus
 })();
 
 /* Finals 2258 — correct-answer reward is a canvas firework burst */
-function finalsConfetti(){ spawnFireworkBurst(W*.5,H*.16,26); }
+function finalsConfetti(){ spawnFireworkBurst(W*.5,H*.04,26); }
 
 /* —— bank + sets (Finals 2405, 2582–2949) —— */
 let BANK=null, BANK_PATH='', BANK_KEY='';
@@ -3204,14 +3204,14 @@ function celebrateLink(x,y){
   const bits=['😊','😄','🤩','🥳','🌸','🌺','🌼','🌷','💮','✨','🌻','💐'];
   for(let i=0;i<16;i++){
     const el=document.createElement('span'); el.className='float-bit'; el.textContent=bits[i%bits.length];
-    el.style.left=(x+(Math.random()*24-12))+'px'; el.style.top=y+'px';
+    el.style.left=(x+(Math.random()*24-12))+'px'; el.style.top=Math.max(8,y-56)+'px';
     el.style.setProperty('--dx',(Math.random()*120-60)+'px');
     el.style.setProperty('--dur',(900+Math.random()*800)+'ms');
     el.style.setProperty('--scale',(0.75+Math.random()*0.9).toFixed(2));
     el.style.setProperty('--spin',((Math.random()*50)-20)+'deg');
     if(!hideBurst){ document.body.appendChild(el); setTimeout(()=>el.remove(),1900); }
   }
-  spawnFireworkBurst(x, Math.max(40,y-40), 18);
+  spawnFireworkBurst(x, Math.max(8,y-56), 18);
 }
 
 function isLockedMatchWire(q, ans, wire){
@@ -3266,12 +3266,17 @@ function clearRandomMatchDrawings(q){
   renderQuestion();
   saveRunState();
 }
-/* Drawing Lines palette, opened from the pencil icon on the linking question. */
+/* Drawing Lines palette, opened from the pencil icon on the linking question.
+   The palette stays locked until Drawing Lines unlocks at 240 solved questions. */
 function mountLinePalette(icon){
   const L=window.FinalsLines; if(!L || !L.palettes) return;
+  const linesOpen=window.FinalsUnlocks && typeof FinalsUnlocks.medphysCount==='function' && FinalsUnlocks.medphysCount()>=240;
   icon.classList.add('question-link-lines');
   icon.setAttribute('role','button'); icon.setAttribute('tabindex','0');
-  icon.setAttribute('aria-label','Drawing line colours'); icon.setAttribute('aria-expanded','false'); icon.title='Drawing line colours';
+  icon.setAttribute('aria-label', linesOpen?'Drawing line colours':'Drawing line colours, locked until 240 questions are solved');
+  icon.setAttribute('aria-expanded','false');
+  icon.title=linesOpen?'Drawing line colours':'Solve 240 questions to unlock Drawing Lines';
+  if(!linesOpen) icon.classList.add('is-locked');
   icon.removeAttribute('aria-hidden');
   const pop=document.createElement('div'); pop.className='match-lines-pop'; pop.setAttribute('role','menu'); pop.hidden=true;
   function swatches(id){ return L.colors(id).map(c=>'<span class="finals-ln-sw" style="background:'+c+'"></span>').join(''); }
@@ -3293,8 +3298,8 @@ function mountLinePalette(icon){
   }
   pop.addEventListener('wheel', e=>{ const d=pop.scrollHeight-pop.clientHeight; if(d<=0){ e.preventDefault(); return; } if((e.deltaY<0&&pop.scrollTop<=0)||(e.deltaY>0&&pop.scrollTop>=d-1)) e.preventDefault(); }, {passive:false});
   function open(on){ pop.hidden=!on; icon.setAttribute('aria-expanded', on?'true':'false'); if(on){ paint(); place(); } }
-  icon.addEventListener('click', e=>{ e.preventDefault(); e.stopPropagation(); open(pop.hidden); });
-  icon.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(pop.hidden); } else if(e.key==='Escape') open(false); });
+  icon.addEventListener('click', e=>{ e.preventDefault(); e.stopPropagation(); if(!linesOpen) return; open(pop.hidden); });
+  icon.addEventListener('keydown', e=>{ if(!linesOpen) return; if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(pop.hidden); } else if(e.key==='Escape') open(false); });
   document.addEventListener('pointerdown', e=>{ if(pop.hidden || e.target===icon || icon.contains(e.target) || pop.contains(e.target)) return; setTimeout(()=>open(false), 0); }, true);
   document.body.appendChild(pop); paint();
 }

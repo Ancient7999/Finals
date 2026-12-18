@@ -359,7 +359,7 @@
               "title": "Grammar Unit 8: Articles",
               "bank": "banks/english/finals/unit8-articles.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -367,7 +367,7 @@
               "title": "English for Medicine Unit 6: Biology, Biochemistry and Pharmacology",
               "bank": "banks/english/finals/unit6-efm.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -375,7 +375,7 @@
               "title": "Grammar Unit 13: Adjectives",
               "bank": "banks/english/finals/unit13-adjectives.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -383,7 +383,7 @@
               "title": "Writing Skills: Sentence Structure and Present Simple",
               "bank": "banks/english/finals/writing-skills-sentence-structure-present-simple.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             }
           ]

@@ -3,7 +3,7 @@
  "subject": "English for Medicine",
  "subjectId": "engl101",
  "title": "Unit 6: Biology, Biochemistry & Pharmacology",
- "formSize": 54,
+ "formSize": 46,
  "forms": [
   "A"
  ],
@@ -11,59 +11,34 @@
   "A": [
    {
     "id": "FN-ENM6-001",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What is biology?",
-    "options": [
-     "The study of living organisms.",
-     "The study of chemical processes of living organisms.",
-     "The study of interactions of drugs with living organisms.",
-     "The science that studies how drugs work."
+    "q": "Biology, biochemistry and pharmacology.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What is biology?",
+      "options": [
+       "The study of living organisms.",
+       "The study of chemical processes of living organisms.",
+       "The study of interactions of drugs with living organisms.",
+       "The science that studies how drugs work."
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "What is biochemistry?",
+      "options": [
+       "The study of chemical processes of living organisms.",
+       "The study of living organisms.",
+       "The study of interactions of drugs with living organisms.",
+       "The science that studies how drugs affect the body."
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Biology is the study of living organisms. Biochemistry studies chemical processes of living organisms, and pharmacology studies interactions of drugs with living organisms."
-   },
-   {
-    "id": "FN-ENM6-002",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What is biochemistry?",
-    "options": [
-     "The study of living organisms.",
-     "The study of chemical processes of living organisms.",
-     "The study of interactions of drugs with living organisms.",
-     "The science that studies how drugs affect the body."
-    ],
-    "correct": 1,
-    "explain": "Biochemistry is the study of chemical processes of living organisms. Biology studies living organisms, and pharmacology studies drug interactions."
-   },
-   {
-    "id": "FN-ENM6-003",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What is pharmacology?",
-    "options": [
-     "The study of interactions of drugs with living organisms",
-     "The study of the chemical processes of living organisms, without drugs",
-     "The study of living organisms and their body systems in general",
-     "The smallest unit of the body, such as a cell"
-    ],
-    "correct": 0,
-    "explain": "Pharmacology is the study of interactions of drugs with living organisms. It is also the science that studies how drugs work and how they affect the body."
-   },
-   {
-    "id": "FN-ENM6-004",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What does pharmacology study?",
-    "options": [
-     "How drugs work and how they affect the body",
-     "The structure of the human body and its organs",
-     "The chemical processes of the body and its cells",
-     "The structure of living organisms and their parts"
-    ],
-    "correct": 0,
-    "explain": "Pharmacology is the science that studies how drugs work and how they affect the body. Anatomy studies structure, biochemistry studies the chemical processes of the body, and biology studies living organisms; autonomic pharmacology studies the effects of drugs on the autonomic nervous system."
+    "explain": "Biology is the study of living organisms. Biochemistry is the study of their chemical processes."
    },
    {
     "id": "FN-ENM6-005",
@@ -134,20 +109,6 @@
     ],
     "correct": 0,
     "explain": "Synthesize means to make or form something by combining parts or elements. Synthetic means man-made and is the opposite of natural."
-   },
-   {
-    "id": "FN-ENM6-010",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What does synthetic mean?",
-    "options": [
-     "Man-made.",
-     "Natural.",
-     "Unable to move.",
-     "Related to body structure."
-    ],
-    "correct": 0,
-    "explain": "Synthetic means man-made and is the opposite of natural. It relates to the verb synthesize."
    },
    {
     "id": "FN-ENM6-011",
@@ -227,31 +188,34 @@
    },
    {
     "id": "FN-ENM6-012",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What are painkillers?",
-    "options": [
-     "Medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains",
-     "Agents that eliminate all sensation in the whole body completely and for a very long time afterwards",
-     "Drugs that are used for treating viral infections such as influenza, measles and the common cold",
-     "Substances that are applied to clean surfaces, disinfected medical tools and other hospital equipment"
+    "q": "Painkillers and anesthetics.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What are painkillers?",
+      "options": [
+       "Medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains",
+       "Agents that eliminate all sensation in the whole body completely and for a very long time afterwards",
+       "Drugs that are used for treating viral infections such as influenza, measles and the common cold",
+       "Substances that are applied to clean surfaces, disinfected medical tools and other hospital equipment"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "How do analgesics differ from anesthetics?",
+      "options": [
+       "Analgesics relieve pain while anesthetics temporarily affect and may eliminate sensation",
+       "Both of them eliminate all sensation in the same way, at the same speed and for the same length of time",
+       "Analgesics are creams and ointments, while anesthetics are pills and capsules",
+       "They serve the same purpose and work on the body in the same way"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Painkillers are medicines that reduce or relieve headaches, sore muscles, arthritis, or other aches and pains. An analgesic achieves analgesia, relief from pain."
-   },
-   {
-    "id": "FN-ENM6-013",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "How do analgesics differ from anesthetics?",
-    "options": [
-     "Analgesics relieve pain while anesthetics temporarily affect and may eliminate sensation",
-     "Both of them eliminate all sensation in the same way, at the same speed and for the same length of time",
-     "Analgesics are creams and ointments, while anesthetics are pills and capsules",
-     "They serve the same purpose and work on the body in the same way"
-    ],
-    "correct": 0,
-    "explain": "Painkillers or analgesics are different from anesthetics, which temporarily affect and in some instances completely eliminate sensation."
+    "explain": "Painkillers, or analgesics, reduce or relieve headaches, sore muscles, arthritis, and other aches and pains. Anesthetics are different: they temporarily affect sensation and may eliminate it."
    },
    {
     "id": "FN-ENM6-014",
@@ -426,26 +390,12 @@
     "q": "What is a safety tip for taking medicines?",
     "options": [
      "Never share medicine with anyone.",
-     "Share medicine if someone has the same problem.",
-     "Split pills to save money.",
-     "Store medicines in a steamy bathroom."
+     "Ask your pharmacy how to dispose of old medicine.",
+     "Store medicines in a cool, dry, dark place.",
+     "Tell your doctor if you have an allergy to a medicine."
     ],
     "correct": 0,
-    "explain": "Never share medicine with anyone. Also, do not split pills to save money, store in a cool dry dark place, and tell providers about allergies or other medicines."
-   },
-   {
-    "id": "FN-ENM6-027",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "Where should medicines be stored?",
-    "options": [
-     "In a cool, dry, dark place",
-     "In a hot area near a radiator or a heater",
-     "In a steamy bathroom where the air is damp",
-     "In direct sunlight on a sunny window sill"
-    ],
-    "correct": 0,
-    "explain": "Store medicines in a cool, dry, dark place. Do not store them in a steamy bathroom."
+    "explain": "Never share medicine with anyone. Asking how to dispose of old medicine, storing it in a cool, dry, dark place, and telling your doctor about an allergy are also safety tips, but they are not this one."
    },
    {
     "id": "FN-ENM6-028",
@@ -468,12 +418,12 @@
     "q": "What should you do about old or expired medicine?",
     "options": [
      "Ask your pharmacy how you should dispose of it",
-     "Throw it in the ordinary household trash without asking anyone about it",
-     "Share it with friends or family who take the same medicine",
-     "Keep it in the cupboard indefinitely in case you need it again"
+     "Give it back to the pharmacy with your other old medicines",
+     "Keep a note of the expiry date and ask before you use it",
+     "Tell your doctor that the medicine has expired"
     ],
     "correct": 0,
-    "explain": "Ask your pharmacy how you should dispose of old or expired medicine."
+    "explain": "Ask your pharmacy how you should dispose of old or expired medicine. The other actions still involve the pharmacy or the doctor, but the reading names the pharmacy for disposal."
    },
    {
     "id": "FN-ENM6-030",
@@ -531,31 +481,45 @@
    },
    {
     "id": "FN-ENM6-034",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What is athlete's foot?",
-    "options": [
-     "A fungal infection that is contagious and affects the skin on the foot and sometimes the hands",
-     "A beneficial condition that every athlete develops from hard training and that does not need treatment",
-     "A type of strong painkiller that is used for muscle aches, joint pain and other everyday aches",
-     "An anesthetic drug that is used for skin biopsies, small operations and many other hospital procedures"
+    "q": "Athlete's foot.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What is Athlete's foot?",
+      "options": [
+       "A fungal infection of the skin on the foot, and sometimes the hands",
+       "A condition that every athlete develops from hard training",
+       "A painkiller used for muscle aches and joint pain",
+       "An anesthetic used for skin biopsies"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "What should you do once Athlete's foot is identified?",
+      "options": [
+       "Follow the doctor's instructions",
+       "Keep walking on the infected foot",
+       "Wait for the infection to clear on its own",
+       "Treat it with a painkiller"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "What is recommended regarding people who have Athlete's foot?",
+      "options": [
+       "Reduce contact, because the infection can pass on",
+       "Spend more time with them to build immunity",
+       "Share shoes, socks and towels with them",
+       "Leave the infection untreated"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Athlete's foot is a fungal infection that is contagious and affects the skin on the foot, and sometimes the hands. It often occurs due to moisture or contaminated public pools and locker rooms."
-   },
-   {
-    "id": "FN-ENM6-035",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What should you do once athlete's foot is identified?",
-    "options": [
-     "Follow the doctor's instructions.",
-     "Ignore the treatment.",
-     "Increase interaction with others who have it.",
-     "Walk around recklessly."
-    ],
-    "correct": 0,
-    "explain": "Once it is identified, following the doctor's instructions is crucial as ignoring the treatment can cause a lot of pain and swelling. It is not as serious as death, but one cannot walk around recklessly. Reduce interaction with those who have the infection."
+    "explain": "Athlete's foot is a contagious fungal infection of the skin on the foot, and sometimes the hands. Once it is identified, follow the doctor's instructions. Reduce contact with people who have it, because it can pass on."
    },
    {
     "id": "FN-ENM6-036",
@@ -563,10 +527,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "Walking on wet grass in the morning is described as what?",
     "options": [
-     "Therapeutic.",
-     "Special.",
-     "Toxic.",
-     "Contaminated."
+     "Therapeutic",
+     "Special",
+     "Toxic",
+     "Contaminated"
     ],
     "correct": 0,
     "explain": "It is therapeutic to walk on wet grass as the morning begins. It can relax your mind."
@@ -603,7 +567,7 @@
     "id": "FN-ENM6-039",
     "type": "mcq",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "Kidney stone is a serious what of holding the urine in too long?",
+    "q": "A kidney stone is a serious ___ of holding urine in too long.",
     "options": [
      "Side effect.",
      "Paralysis.",
@@ -617,12 +581,12 @@
     "id": "FN-ENM6-040",
     "type": "mcq",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "Any material with specific harmful properties is called a what?",
+    "q": "In this reading, any material with specific harmful properties is called a what?",
     "options": [
-     "Contaminant.",
-     "Substance without harm.",
-     "Relaxant.",
-     "Suppressant."
+     "Contaminant",
+     "Relaxant",
+     "Suppressant",
+     "Analgesic"
     ],
     "correct": 0,
     "explain": "Any material with specific harmful properties is called a contaminant. If consumed, it can cause several negative effects on the body."
@@ -633,10 +597,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What is a cell?",
     "options": [
-     "The smallest body unit",
-     "A type of drug that is used in hospitals",
+     "The smallest unit of the body",
+     "A drug used in a hospital",
      "A chemical process inside the body",
-     "A pain reliever sold in pharmacies"
+     "A pain reliever sold in a pharmacy"
     ],
     "correct": 0,
     "explain": "A cell is the smallest body unit. The related adjective is cellular."
@@ -661,10 +625,10 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "What are contaminants also called in the word forms?",
     "options": [
-     "Pollutants.",
-     "Analgesics.",
-     "Anesthetics.",
-     "Relaxants."
+     "Pollutants",
+     "Analgesics",
+     "Anesthetics",
+     "Relaxants"
     ],
     "correct": 0,
     "explain": "Contaminants are also called pollutants. The verb is contaminate and the adjective is contaminated."
@@ -729,20 +693,6 @@
     "explain": "Do not split your pills to save money. Talk to your doctor if you are having trouble paying for your medicine."
    },
    {
-    "id": "FN-ENM6-047",
-    "type": "mcq",
-    "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
-    "q": "What is recommended regarding interaction with people who have athlete's foot?",
-    "options": [
-     "Reduce interaction because it can pass on if you are not careful",
-     "Increase interaction with them so that you build up immunity to the infection",
-     "Ignore the infection completely and carry on as if nothing were wrong",
-     "Share your shoes, socks, towels and anything else that touches the feet"
-    ],
-    "correct": 0,
-    "explain": "It is recommended to reduce interaction with those with the infection as it can pass on to you if you are not careful. The infection is contagious."
-   },
-   {
     "id": "FN-ENM6-048",
     "type": "saq",
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
@@ -802,12 +752,12 @@
     "q": "What should you tell your healthcare providers?",
     "options": [
      "If you are taking any other supplements or over-the-counter medicines",
-     "The names of the medicines that your doctor has stopped",
-     "Nothing at all about any of the other products that you take at home or buy yourself",
-     "About the medicines that you plan to share with a friend or family member"
+     "If you have any allergies to a medicine or to its ingredients",
+     "If you need a fact sheet before you start a new medicine",
+     "If you are having trouble paying for your medicine each month"
     ],
     "correct": 0,
-    "explain": "Make sure you tell your healthcare providers if you are taking any other supplements or medicines over the counter."
+    "explain": "Tell your healthcare providers if you are taking any other supplements or medicines over the counter. Allergies, a fact sheet and trouble paying are things you tell your doctor or pharmacist, but they are not this tip."
    },
    {
     "id": "FN-ENM6-053",

@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Unit 13: Adjectives",
- "formSize": 78,
+ "formSize": 62,
  "forms": [
   "A"
  ],
@@ -39,31 +39,56 @@
    },
    {
     "id": "FN-ENU13-003",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 13 – Adjectives",
-    "q": "Where does an adjective usually go in a phrase?",
-    "options": [
-     "Before the noun",
-     "After the noun",
-     "After the object",
-     "Before the verb"
+    "q": "Where does the adjective go in each case?",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Where does an adjective usually go in a phrase?",
+      "options": [
+       "Before the noun",
+       "After the noun",
+       "After the object",
+       "Before the verb"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which phrase places the adjective correctly?",
+      "options": [
+       "The happy patient",
+       "The patient happy",
+       "Patient the happy",
+       "The happy is patient"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which sentence puts the adjective after a linking verb?",
+      "options": [
+       "The nurse is kind.",
+       "The kind nurse works.",
+       "The nurse kind is.",
+       "Kind the nurse is."
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Which sentence places an adjective before the noun?",
+      "options": [
+       "They have a beautiful house.",
+       "They have a house beautiful.",
+       "They have beautiful a house.",
+       "Beautiful they have a house."
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "An adjective usually comes before the noun it describes, as in the happy patient. It can also follow a linking verb such as be, seem, feel or look."
-   },
-   {
-    "id": "FN-ENU13-004",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which phrase places the adjective correctly?",
-    "options": [
-     "The happy patient",
-     "The patient happy",
-     "Patient the happy",
-     "The happy is patient"
-    ],
-    "correct": 0,
-    "explain": "The adjective happy comes before the noun patient. The other phrases put the adjective after the noun or break the word order of the phrase."
+    "explain": "An adjective usually comes before the noun, as in the happy patient and a beautiful house. After a linking verb such as be, it follows the verb: the nurse is kind."
    },
    {
     "id": "FN-ENU13-005",
@@ -78,20 +103,6 @@
     ],
     "correct": 0,
     "explain": "Adjectives follow linking verbs such as be, seem, feel and look, as in the nurse is kind. The other verbs are action verbs and take adverbs."
-   },
-   {
-    "id": "FN-ENU13-006",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which sentence puts the adjective after a linking verb?",
-    "options": [
-     "The nurse is kind.",
-     "The kind nurse works.",
-     "The nurse kind is.",
-     "Kind the nurse is."
-    ],
-    "correct": 0,
-    "explain": "The adjective kind follows the linking verb is, so the nurse is kind is correct. The second sentence places it before the noun, and the last two are ungrammatical."
    },
    {
     "id": "FN-ENU13-007",
@@ -122,20 +133,6 @@
     "explain": "Beautiful follows the linking verb is and describes the house. The other sentences misplace the adjective or use the wrong pronoun."
    },
    {
-    "id": "FN-ENU13-009",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which sentence places an adjective before the noun?",
-    "options": [
-     "They have a beautiful house.",
-     "They have a house beautiful.",
-     "They have beautiful a house.",
-     "Beautiful they have a house."
-    ],
-    "correct": 0,
-    "explain": "The adjective beautiful stands between the article and the noun. The other options put it after the noun or move it to the front of the sentence."
-   },
-   {
     "id": "FN-ENU13-010",
     "type": "mcq",
     "cat": "Unit 13 – Adjectives",
@@ -162,20 +159,6 @@
     ],
     "correct": 0,
     "explain": "A noun used as an adjective stays singular, as in a shoe shop or sport pants. Only the main noun takes the plural."
-   },
-   {
-    "id": "FN-ENU13-012",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which phrase is correct?",
-    "options": [
-     "An eight-hour work day",
-     "An eight-hours work day",
-     "An eights-hour work day",
-     "An eight-hour works day"
-    ],
-    "correct": 0,
-    "explain": "The noun hour used as an adjective stays singular, so eight-hour work day is correct. The plural belongs only to the main noun day."
    },
    {
     "id": "FN-ENU13-013",
@@ -235,73 +218,67 @@
    },
    {
     "id": "FN-ENU13-017",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 13 – Adjectives",
-    "q": "Which adjective is the opposite of 'careful'?",
-    "options": [
-     "Careless",
-     "Carefully",
-     "Caring",
-     "Cared"
+    "q": "Opposites.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which adjective is the opposite of careful?",
+      "options": [
+       "Careless",
+       "Carefully",
+       "Caring",
+       "Cared"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which adjective is the opposite of outgoing?",
+      "options": [
+       "Shy",
+       "Friendly",
+       "Happy",
+       "Strong"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which adjective is the opposite of hard-working?",
+      "options": [
+       "Lazy",
+       "Busy",
+       "Tired",
+       "Serious"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Which adjective is the opposite of ordinary?",
+      "options": [
+       "Special",
+       "Serious",
+       "Smart",
+       "Silly"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "Which adjective is the opposite of weak?",
+      "options": [
+       "Strong",
+       "Thin",
+       "Short",
+       "Sick"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Careless means without care, so it is the opposite of careful. Carefully is an adverb, and caring and cared have different meanings."
-   },
-   {
-    "id": "FN-ENU13-018",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which adjective is the opposite of 'hard-working'?",
-    "options": [
-     "Lazy",
-     "Busy",
-     "Tired",
-     "Serious"
-    ],
-    "correct": 0,
-    "explain": "Lazy means unwilling to work, so it is the opposite of hard-working. Busy and tired describe other states, and serious describes an attitude."
-   },
-   {
-    "id": "FN-ENU13-019",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which adjective is the opposite of 'outgoing'?",
-    "options": [
-     "Shy",
-     "Friendly",
-     "Happy",
-     "Strong"
-    ],
-    "correct": 0,
-    "explain": "Shy means reserved with other people, so it is the opposite of outgoing. Friendly is close in meaning to outgoing, and happy and strong describe other qualities."
-   },
-   {
-    "id": "FN-ENU13-020",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which adjective is the opposite of 'weak'?",
-    "options": [
-     "Strong",
-     "Thin",
-     "Short",
-     "Sick"
-    ],
-    "correct": 0,
-    "explain": "Strong is the direct opposite of weak. Thin, short and sick describe other physical states."
-   },
-   {
-    "id": "FN-ENU13-021",
-    "type": "mcq",
-    "cat": "Unit 13 – Adjectives",
-    "q": "Which adjective is the opposite of 'ordinary'?",
-    "options": [
-     "Special",
-     "Serious",
-     "Smart",
-     "Silly"
-    ],
-    "correct": 0,
-    "explain": "Special means not ordinary, so it is the opposite. Serious, smart and silly describe other qualities."
+    "explain": "Careless is the opposite of careful, shy of outgoing, lazy of hard-working, special of ordinary, and strong of weak."
    },
    {
     "id": "FN-ENU13-022",
@@ -359,59 +336,56 @@
    },
    {
     "id": "FN-ENU13-025",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "What does an adjective ending in -ed describe?",
-    "options": [
-     "How a person feels",
-     "What a thing is like",
-     "What a thing causes",
-     "Where something is"
+    "q": "Adjectives ending in -ed and -ing.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "What does an adjective ending in -ed describe?",
+      "options": [
+       "How a person feels",
+       "What a thing is like",
+       "What a thing causes",
+       "Where something is"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which ending is used after objects, activities or ideas?",
+      "options": [
+       "-ing",
+       "-ed",
+       "-s",
+       "-er"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "What does an adjective ending in -ing describe?",
+      "options": [
+       "Things, activities and ideas",
+       "A person's feelings",
+       "A finished action in the past",
+       "A state that has already ended"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Which ending is used after people or animals?",
+      "options": [
+       "-ed",
+       "-ing",
+       "-ly",
+       "-est"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "An -ed adjective names a feeling, as in I felt relaxed. An -ing adjective describes the thing or situation that causes the feeling."
-   },
-   {
-    "id": "FN-ENU13-026",
-    "type": "mcq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "What does an adjective ending in -ing describe?",
-    "options": [
-     "Things, activities and ideas",
-     "A person's feelings",
-     "A finished action in the past",
-     "A state that has already ended"
-    ],
-    "correct": 0,
-    "explain": "An -ing adjective describes the thing that causes the feeling, such as an interesting book or a boring film. An -ed adjective describes how a person feels."
-   },
-   {
-    "id": "FN-ENU13-027",
-    "type": "mcq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Which ending is used after people or animals?",
-    "options": [
-     "-ed",
-     "-ing",
-     "-ly",
-     "-est"
-    ],
-    "correct": 0,
-    "explain": "People and animals feel things, so they take the -ed adjective, as in the tired nurse. The -ing form describes the cause of the feeling."
-   },
-   {
-    "id": "FN-ENU13-028",
-    "type": "mcq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Which ending is used after objects, activities or ideas?",
-    "options": [
-     "-ing",
-     "-ed",
-     "-s",
-     "-er"
-    ],
-    "correct": 0,
-    "explain": "Objects and activities cause feelings, so they take the -ing adjective, as in a tiring exercise. The -ed form describes the person who feels it."
+    "explain": "An -ed adjective describes how a person or an animal feels, as in tired or bored. An -ing adjective describes the thing, activity or idea that causes the feeling, as in tiring or boring."
    },
    {
     "id": "FN-ENU13-029",
@@ -440,20 +414,6 @@
     ],
     "correct": 0,
     "explain": "The massage causes the feeling, so the -ing form relaxing is correct. Relaxed would describe the person who feels calm."
-   },
-   {
-    "id": "FN-ENU13-031",
-    "type": "mcq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Complete the sentence: 'The patient is ___.'",
-    "options": [
-     "tired",
-     "tiring",
-     "tire",
-     "tires"
-    ],
-    "correct": 0,
-    "explain": "The patient feels the tiredness, so the -ed form is correct. Tiring would describe the activity that caused it."
    },
    {
     "id": "FN-ENU13-032",
@@ -537,7 +497,7 @@
      "annoys"
     ],
     "correct": 0,
-    "explain": "The neighbours feel irritated by the noise, which is made by someone else, so the -ed form fits. Annoying would describe the neighbours as the cause."
+    "explain": "The neighbours feel irritated by the noise, so the -ed form fits. The word they can be read as the neighbours, but the sentence means that other people make the noise. Annoying would describe the people who cause it. Neighbours is the British spelling. The American spelling is neighbors."
    },
    {
     "id": "FN-ENU13-038",
@@ -733,7 +693,7 @@
      "surprises"
     ],
     "correct": 0,
-    "explain": "The speaker feels the surprise, so the -ed form is correct. Surprising would describe the shout that caused it."
+    "explain": "The speaker feels the surprise, so surprised fits. Boo is written with a capital because it is the word the son shouted, not because it starts the sentence."
    },
    {
     "id": "FN-ENU13-052",
@@ -767,7 +727,7 @@
     "id": "FN-ENU13-054",
     "type": "mcq",
     "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Which adjective corrects the sentence 'The boy was boring, so he could not see out of the window'?",
+    "q": "Which adjective corrects the sentence 'The boy was boring because he could not see out of the window'?",
     "options": [
      "Bored",
      "Boring",
@@ -775,7 +735,7 @@
      "Bores"
     ],
     "correct": 0,
-    "explain": "The boy felt bored because there was nothing to do, so the -ed form is needed. Boring would say that the boy himself was dull."
+    "explain": "The boy feels the boredom because he cannot see out, so bored fits. Boring would make the boy the cause of the feeling. Because gives the reason, while so would make the boredom the cause of not seeing."
    },
    {
     "id": "FN-ENU13-055",
@@ -1032,38 +992,6 @@
     "explain": "Healthy describes a person in good physical condition. Its opposite is sick."
    },
    {
-    "id": "FN-ENU13-064",
-    "type": "saq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Type the -ed adjective from the pair 'tiring' and 'tired'.",
-    "answer": "Tired",
-    "explain": "Tired names the feeling, so it is the -ed form of the pair. Tiring describes the activity that causes the feeling."
-   },
-   {
-    "id": "FN-ENU13-065",
-    "type": "saq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Type the -ing adjective from the pair 'exhausted' and 'exhausting'.",
-    "answer": "Exhausting",
-    "explain": "Exhausting describes the cause of the feeling, so it is the -ing form. Exhausted names how a person feels."
-   },
-   {
-    "id": "FN-ENU13-066",
-    "type": "saq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Complete the sentence: 'The film was ___ (bored or boring).' Type the missing word.",
-    "answer": "Boring",
-    "explain": "The film is the cause of the feeling, so the -ing form is correct. Bored would describe the audience."
-   },
-   {
-    "id": "FN-ENU13-067",
-    "type": "saq",
-    "cat": "Unit 13 – -ed and -ing Adjectives",
-    "q": "Complete the sentence: 'The students felt ___ (confused or confusing).' Type the missing word.",
-    "answer": "Confused",
-    "explain": "The students feel the confusion, so the -ed form is correct. Confusing would describe the instructions that caused it."
-   },
-   {
     "id": "FN-ENU13-068",
     "type": "stepped",
     "cat": "Unit 13 – -ed and -ing Adjectives",
@@ -1113,7 +1041,7 @@
     "steps": [
      {
       "id": "1",
-      "prompt": "Which ending describes the cause of a feeling?",
+      "prompt": "Which ending is used after a thing, an activity or an idea?",
       "options": [
        "-ing",
        "-ed",
@@ -1219,14 +1147,15 @@
      },
      {
       "id": "3",
-      "prompt": "Why does the plural appear on workers?",
+      "prompt": "In the phrase unhappy workers, why is workers plural?",
       "options": [
        "It is the main noun",
        "It is the adjective",
        "It follows are",
        "It follows some"
       ],
-      "correct": 0
+      "correct": 0,
+      "explain": ""
      }
     ],
     "explain": "An adjective can follow be or stand before a noun, as in some workers are unhappy and unhappy workers. Only the main noun takes the plural."

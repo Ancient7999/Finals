@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Writing Skills: Sentence Structure and Present Simple",
- "formSize": 68,
+ "formSize": 62,
  "forms": [
   "A"
  ],
@@ -447,7 +447,7 @@
     "id": "FN-ENWS-018",
     "type": "stepped",
     "cat": "Writing Skills - Sentence Structure",
-    "q": "Which negative present simple sentence is correct?",
+    "q": "Which negative sentence is correct?",
     "steps": [
      {
       "id": "I",
@@ -473,7 +473,7 @@
      },
      {
       "id": "you",
-      "prompt": "(3/4)",
+      "prompt": "Which sentence is the negative imperative with you?",
       "options": [
        "You do not move the cart.",
        "You are not move the cart.",
@@ -494,7 +494,7 @@
       "correct": 3
      }
     ],
-    "explain": "Negative present simple uses do not with I, you, and plural subjects. It uses does not with third-person singular subjects, followed by the base verb. The emphasized command pattern is 'You do not' plus the base verb."
+    "explain": "The worksheet asks for a negative statement with you in the imperative form, so You do not move the cart is the imperative. Do not move the cart is the same order without you. I do not come early and She does not miss lunch are present simple. He does not rest at noon is the present simple negative the worksheet asks for with he."
    },
    {
     "id": "FN-ENWS-019",
@@ -954,87 +954,89 @@
    },
    {
     "id": "FN-ENWS-036",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Writing Skills - Present Simple",
-    "q": "The surgeon ___ the wound and the nurse ___ the tools.",
-    "options": [
-     "clean / dry",
-     "cleans / dries",
-     "cleans / dry",
-     "clean / dries"
+    "q": "Choose the present simple verb.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The surgeon ___ the wound and the nurse ___ the tools.",
+      "options": [
+       "cleans / dries",
+       "clean / dry",
+       "cleans / dry",
+       "clean / dries"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Nurses ___ and ___ the carts after each shift.",
+      "options": [
+       "wash / dry",
+       "washes / dries",
+       "wash / dries",
+       "washes / dry"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "The nurse ___ the tray after the cook ___ the meal.",
+      "options": [
+       "washes / prepares",
+       "washes / prepare",
+       "wash / prepares",
+       "wash / prepare"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "The nurse ___ at six and ___ her shift at seven.",
+      "options": [
+       "arrives / starts",
+       "arrives / start",
+       "arrive / starts",
+       "arrive / start"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "The nurse ___ charts every shift.",
+      "options": [
+       "checks",
+       "check",
+       "checking",
+       "do check"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "The nurse ___ the doctor during rounds.",
+      "options": [
+       "assists",
+       "assist",
+       "assisting",
+       "do assist"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "7",
+      "prompt": "Nurses ___ patients with morning care.",
+      "options": [
+       "assist",
+       "assists",
+       "assisting",
+       "does assist"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 1,
-    "explain": "Both subjects are singular. Therefore, both verbs take '-s': 'cleans' and 'dries'."
-   },
-   {
-    "id": "FN-ENWS-037",
-    "type": "mcq",
-    "cat": "Writing Skills - Present Simple",
-    "q": "Nurses ___ and ___ the carts after each shift.",
-    "options": [
-     "wash / dry",
-     "washes / dries",
-     "wash / dries",
-     "washes / dry"
-    ],
-    "correct": 0,
-    "explain": "The subject 'nurses' is plural. Both verbs use the base forms 'wash' and 'dry'."
-   },
-   {
-    "id": "FN-ENWS-038",
-    "type": "mcq",
-    "cat": "Writing Skills - Present Simple",
-    "q": "The nurse ___ the tray after the cook ___ the meal.",
-    "options": [
-     "washes / prepare",
-     "wash / prepares",
-     "washes / prepares",
-     "wash / prepare"
-    ],
-    "correct": 2,
-    "explain": "Both subjects are singular. Therefore, both verbs take '-s': 'washes' and 'prepares'."
-   },
-   {
-    "id": "FN-ENWS-039",
-    "type": "mcq",
-    "cat": "Writing Skills - Present Simple",
-    "q": "The nurse ___ at six and ___ her shift at seven.",
-    "options": [
-     "arrives / start",
-     "arrive / starts",
-     "arrives / starts",
-     "arrive / start"
-    ],
-    "correct": 2,
-    "explain": "The nurse is a singular subject. Both verbs take '-s': 'arrives' and 'starts'."
-   },
-   {
-    "id": "FN-ENWS-040",
-    "type": "mcq",
-    "cat": "Writing Skills - Present Simple",
-    "q": "The nurse ___ charts every shift.",
-    "options": [
-     "check",
-     "checks",
-     "checking",
-     "do check"
-    ],
-    "correct": 1,
-    "explain": "The nurse is a singular subject. The verb takes '-s': 'checks'."
-   },
-   {
-    "id": "FN-ENWS-041",
-    "type": "mcq",
-    "cat": "Writing Skills - Present Simple",
-    "q": "The nurse ___ the doctor during rounds.",
-    "options": [
-     "assist",
-     "assists",
-     "assisting",
-     "do assist"
-    ],
-    "correct": 1,
-    "explain": "The nurse is a singular subject. The verb takes '-s': 'assists'."
+    "explain": "A third-person singular subject takes the -s form: the surgeon cleans, the nurse dries, checks and assists. A plural subject does not: nurses wash and dry, and nurses assist. Both verbs in one sentence follow their own subject."
    },
    {
     "id": "FN-ENWS-042",
@@ -1323,20 +1325,6 @@
      "7": "G"
     },
     "explain": "'For' gives a reason, and 'so' introduces a result. 'And' joins similar ideas, 'but' shows contrast, 'or' presents a choice, 'yet' signals surprise, and 'nor' adds a negative."
-   },
-   {
-    "id": "FN-ENWS-053",
-    "type": "mcq",
-    "cat": "Writing Skills - Present Simple",
-    "q": "Nurses ___ patients with morning care.",
-    "options": [
-     "assists",
-     "assist",
-     "assisting",
-     "does assist"
-    ],
-    "correct": 1,
-    "explain": "The plural subject 'nurses' takes the base form 'assist'. 'Assists' is singular, 'assisting' is non-finite, and 'does assist' uses a singular auxiliary."
    },
    {
     "id": "FN-ENWS-054",

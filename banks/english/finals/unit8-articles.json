@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Unit 8: Articles",
- "formSize": 94,
+ "formSize": 45,
  "forms": [
   "A"
  ],
@@ -11,59 +11,89 @@
   "A": [
    {
     "id": "FN-ENU8-001",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 8 – A, An and The",
-    "q": "Which article is an indefinite article?",
-    "options": [
-     "A",
-     "The",
-     "This",
-     "My"
+    "q": "The indefinite articles a and an.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which article is an indefinite article?",
+      "options": [
+       "A",
+       "The",
+       "This",
+       "My"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "An indefinite article is used with which kind of noun?",
+      "options": [
+       "A singular count noun",
+       "A plural count noun",
+       "A non-count noun",
+       "Any kind of noun"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "What do the articles a and an mean?",
+      "options": [
+       "One",
+       "Many",
+       "All",
+       "None"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Why does a speaker choose a or an before a noun?",
+      "options": [
+       "The noun is not specific for the listener",
+       "The noun is one of a kind in the world",
+       "The noun has already been mentioned before",
+       "The noun happens to follow a superlative"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "A is used before a word that begins with which kind of sound?",
+      "options": [
+       "A consonant sound",
+       "A vowel sound",
+       "A silent letter",
+       "A number"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "An is used before a word that begins with which kind of sound?",
+      "options": [
+       "A vowel sound",
+       "A consonant sound",
+       "Any letter a",
+       "A plural ending"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "7",
+      "prompt": "A and an must not be used with which nouns?",
+      "options": [
+       "Plural count and non-count nouns",
+       "Singular count nouns",
+       "Nouns used after a linking verb",
+       "Nouns already carrying an adjective"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "A and an are the two indefinite articles. The is the definite article, and this and my are determiners that point to a particular noun."
-   },
-   {
-    "id": "FN-ENU8-002",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "An indefinite article is used with which kind of noun?",
-    "options": [
-     "A singular count noun",
-     "A plural count noun",
-     "A non-count noun",
-     "Any kind of noun"
-    ],
-    "correct": 0,
-    "explain": "A and an go with one singular count noun, as in a book or an apple. They cannot go with plural or non-count nouns."
-   },
-   {
-    "id": "FN-ENU8-003",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "What do the articles a and an mean?",
-    "options": [
-     "One",
-     "Many",
-     "All",
-     "None"
-    ],
-    "correct": 0,
-    "explain": "A and an mean one, as in a cup means one cup. That is why they cannot be used with plurals or with non-count nouns."
-   },
-   {
-    "id": "FN-ENU8-004",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Why does a speaker choose a or an before a noun?",
-    "options": [
-     "The noun is not specific for the listener",
-     "The noun is one of a kind in the world",
-     "The noun has already been mentioned before",
-     "The noun happens to follow a superlative"
-    ],
-    "correct": 0,
-    "explain": "A or an shows that the listener does not have a particular one in mind, or that the name is not important. The and superlatives point to something specific."
+    "explain": "A and an are the indefinite articles. They mean one, so they go with a singular count noun that the listener does not have in mind. A comes before a consonant sound and an before a vowel sound. They cannot go with a plural or a non-count noun."
    },
    {
     "id": "FN-ENU8-005",
@@ -81,87 +111,78 @@
    },
    {
     "id": "FN-ENU8-006",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'He needs ___ umbrella'?",
-    "options": [
-     "an",
-     "a",
-     "the",
-     "no article"
+    "q": "Choose the article.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "He needs ___ umbrella",
+      "options": [
+       "an",
+       "a",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "There is ___ house for sale",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "He needs ___ hour to finish his work",
+      "options": [
+       "an",
+       "a",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "He eats ___ banana every day",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "She has never had ___ accident",
+      "options": [
+       "an",
+       "a",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "He is wearing ___ uniform",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Umbrella begins with a vowel sound, so the indefinite article is an. A would need a consonant sound, and the article cannot be left out before a singular count noun."
-   },
-   {
-    "id": "FN-ENU8-007",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'He needs ___ hour to finish his work'?",
-    "options": [
-     "an",
-     "a",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The h in hour is silent, so the word begins with a vowel sound and takes an. The choice depends on the sound, not on the first letter."
-   },
-   {
-    "id": "FN-ENU8-008",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'There is ___ house for sale'?",
-    "options": [
-     "a",
-     "an",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "House begins with a consonant sound, so a is correct for this first mention. An would need a vowel sound."
-   },
-   {
-    "id": "FN-ENU8-009",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'He eats ___ banana every day'?",
-    "options": [
-     "a",
-     "an",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Banana begins with a consonant sound and names one countable item, so a fits. An would need a vowel sound, and the noun cannot stand bare."
-   },
-   {
-    "id": "FN-ENU8-010",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "A is used before a word that begins with which kind of sound?",
-    "options": [
-     "A consonant sound",
-     "A vowel sound",
-     "A silent letter",
-     "A number"
-    ],
-    "correct": 0,
-    "explain": "A comes before a consonant sound, as in a house and a uniform. Vowel sounds take an, whatever the spelling of the first letter."
-   },
-   {
-    "id": "FN-ENU8-011",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "An is used before a word that begins with which kind of sound?",
-    "options": [
-     "A vowel sound",
-     "A consonant sound",
-     "Any letter a",
-     "A plural ending"
-    ],
-    "correct": 0,
-    "explain": "An comes before a vowel sound, as in an apple and an hour. The rule follows the sound, so a word spelled with a consonant can still take an."
+    "explain": "Choose a or an from the first sound, not the first letter. Umbrella, hour and accident start with a vowel sound, so they take an. House, banana and uniform start with a consonant sound, so they take a."
    },
    {
     "id": "FN-ENU8-012",
@@ -206,20 +227,6 @@
     "explain": "Milk is a non-count noun, so it takes some in this request. A and an need a singular count noun, and many needs a plural."
    },
    {
-    "id": "FN-ENU8-015",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "A and an must not be used with which nouns?",
-    "options": [
-     "Plural count and non-count nouns",
-     "Singular count nouns",
-     "Nouns used after a linking verb",
-     "Nouns already carrying an adjective"
-    ],
-    "correct": 0,
-    "explain": "A and an mean one, so they cannot go with a plural or a non-count noun. They are used with singular count nouns, with or without an adjective."
-   },
-   {
     "id": "FN-ENU8-016",
     "type": "mcq",
     "cat": "Unit 8 – A, An and The",
@@ -232,62 +239,6 @@
     ],
     "correct": 0,
     "explain": "European begins with the consonant sound y, so a European city is correct despite the letter e. An would need a vowel sound."
-   },
-   {
-    "id": "FN-ENU8-017",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'She waited for ___ hour at the clinic'?",
-    "options": [
-     "an",
-     "a",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Hour starts with a vowel sound, so an hour is correct. The sentence names a length of time, not one particular hour."
-   },
-   {
-    "id": "FN-ENU8-018",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'He is wearing ___ uniform'?",
-    "options": [
-     "a",
-     "an",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Uniform begins with the consonant sound y, so a uniform is correct. The letter u does not make the sound a vowel here."
-   },
-   {
-    "id": "FN-ENU8-019",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'It costs five dollars ___ day'?",
-    "options": [
-     "a",
-     "an",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "A day expresses a rate, meaning each day, so the indefinite article is correct. The other choices would not express a rate."
-   },
-   {
-    "id": "FN-ENU8-020",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'She has never had ___ accident'?",
-    "options": [
-     "an",
-     "a",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Accident begins with a vowel sound, so an is correct. It is one countable thing, so the article cannot be left out."
    },
    {
     "id": "FN-ENU8-021",
@@ -330,14 +281,6 @@
     "explain": "Hour, umbrella and idea start with vowel sounds, so they take an. House, uniform and university start with consonant sounds, so they take a."
    },
    {
-    "id": "FN-ENU8-023",
-    "type": "saq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Type the indefinite article used before the word 'hour'.",
-    "answer": "An",
-    "explain": "The h in hour is silent, so the word begins with a vowel sound and takes an. It is the sound, not the first letter, that decides the article."
-   },
-   {
     "id": "FN-ENU8-024",
     "type": "saq",
     "cat": "Unit 8 – A, An and The",
@@ -355,17 +298,52 @@
    },
    {
     "id": "FN-ENU8-026",
-    "type": "mcq",
+    "type": "matching",
     "cat": "Unit 8 – A, An and The",
-    "q": "Which article is the definite article?",
-    "options": [
-     "The",
-     "A",
-     "An",
-     "No article"
+    "q": "Link each article to what it does.",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "A"
+     },
+     {
+      "id": "2",
+      "text": "An"
+     },
+     {
+      "id": "3",
+      "text": "The"
+     },
+     {
+      "id": "4",
+      "text": "no article"
+     }
     ],
-    "correct": 0,
-    "explain": "The is the definite article. A and an are indefinite, and leaving the article out is not a definite form."
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "One new count noun with a consonant sound"
+     },
+     {
+      "id": "B",
+      "text": "One new count noun with a vowel sound"
+     },
+     {
+      "id": "C",
+      "text": "One particular thing the listener knows"
+     },
+     {
+      "id": "D",
+      "text": "A general plural or a general mass"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "A marks one new count noun with a consonant sound, and an does the same before a vowel sound. The marks one particular thing the listener knows. A general plural or a general mass takes no article."
    },
    {
     "id": "FN-ENU8-027",
@@ -376,7 +354,7 @@
      "The",
      "A",
      "An",
-     "No article"
+     "no article"
     ],
     "correct": 0,
     "explain": "The can come before a singular count noun, a plural count noun and a non-count noun, so it is the only article used with all four noun types. A and an mean one, so they cannot go with a plural or a non-count noun."
@@ -411,31 +389,122 @@
    },
    {
     "id": "FN-ENU8-030",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'Who's ___ girl in the car over there with John'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
+    "q": "Choose the article.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Who's ___ girl in the car over there with John",
+      "options": [
+       "the",
+       "a",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "It costs five dollars ___ day",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Could you please pass ___ salt",
+      "options": [
+       "the",
+       "a",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "She has been ___ detective for thirty years",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "The northern half of ___ equator",
+      "options": [
+       "the",
+       "a",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "Solving mysteries is ___ piece of cake for her",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "7",
+      "prompt": "Ali is ___ tallest boy in the class",
+      "options": [
+       "the",
+       "a",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "8",
+      "prompt": "She has been offered up to ___ thousand dollars",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "9",
+      "prompt": "She is ___ only person in the world to have performed it",
+      "options": [
+       "the",
+       "a",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "10",
+      "prompt": "I like ___ gift that you gave me",
+      "options": [
+       "the",
+       "a",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "The car over there makes the girl clear to both speakers, so the is used. A would name someone unknown, and an needs a vowel sound."
-   },
-   {
-    "id": "FN-ENU8-031",
-    "type": "mcq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Which article completes 'Could you please pass ___ salt'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The salt is clear from the situation at the table, so the is correct. This is a request about a particular thing in front of the speakers."
+    "explain": "The points to one known thing, as with the girl, the salt, the equator, the only person and the gift you gave me. A superlative such as tallest also takes the. A introduces one new thing, as with a detective, a piece of cake and a thousand dollars, and a rate such as five dollars a day uses a."
    },
    {
     "id": "FN-ENU8-032",
@@ -553,7 +622,7 @@
     "id": "FN-ENU8-040",
     "type": "mcq",
     "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which correction does 'they are very useful method' need?",
+    "q": "Which correction does 'They are very useful method' need?",
     "options": [
      "Add a before useful",
      "Delete very",
@@ -561,413 +630,298 @@
      "Add the after method"
     ],
     "correct": 0,
-    "explain": "Method is a singular count noun, so it needs a determiner: a very useful method. Useful begins with a consonant sound, so a is the right article."
+    "explain": "Method is a singular count noun, so it needs a determiner: They are a very useful method. Useful begins with a consonant sound, so a is the right article."
    },
    {
     "id": "FN-ENU8-041",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'Ms Parrot is ___ most famous lady detective of the century'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
+    "q": "Choose the article for each sentence.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Ms Parrot is ___ most famous lady detective of the century",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "2",
+      "prompt": "She has travelled to many countries, including ___ Portugal",
+      "options": [
+       "no article",
+       "the",
+       "a",
+       "an"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "The beginning of ___ twenty-first century",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "4",
+      "prompt": "She speaks ___ English, French and Portuguese",
+      "options": [
+       "no article",
+       "the",
+       "a",
+       "an"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "She grew up in ___ 1960s",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "6",
+      "prompt": "She plays ___ violin",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "7",
+      "prompt": "She was born in ___ United Kingdom",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "8",
+      "prompt": "She practises up to five times ___ day",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "9",
+      "prompt": "She has never been to ___ Philippines",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "10",
+      "prompt": "With great ___ modesty, she declined the fee",
+      "options": [
+       "no article",
+       "the",
+       "a",
+       "an"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "A superlative such as most famous takes the definite article. A and an would not mark the highest degree."
-   },
-   {
-    "id": "FN-ENU8-042",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'the beginning of ___ twenty-first century'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Ordinal numbers such as twenty-first take the definite article. A and an cannot mark a position in a series."
-   },
-   {
-    "id": "FN-ENU8-043",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she was born in ___ United Kingdom'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Country names containing United take the. Most single country names, such as Portugal, take no article."
-   },
-   {
-    "id": "FN-ENU8-044",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she grew up in ___ 1960s'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Decades take the definite article, as in the 1960s. A and an cannot mark a period of years."
-   },
-   {
-    "id": "FN-ENU8-045",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she has travelled to many countries, including ___ Portugal'?",
-    "options": [
-     "no article",
-     "the",
-     "a",
-     "an"
-    ],
-    "correct": 0,
-    "explain": "A single country name such as Portugal takes no article. The would be needed for a plural name such as the Philippines."
-   },
-   {
-    "id": "FN-ENU8-046",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'the northern half of ___ equator'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The equator is a unique line around the earth, so it takes the. Unique places such as the equator and the world follow the same rule."
-   },
-   {
-    "id": "FN-ENU8-047",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'She has never been to ___ Philippines'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The Philippines is a plural country name, so it takes the. Single country names such as Portugal take no article."
-   },
-   {
-    "id": "FN-ENU8-048",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she speaks ___ English, French and Portuguese'?",
-    "options": [
-     "no article",
-     "the",
-     "a",
-     "an"
-    ],
-    "correct": 0,
-    "explain": "Language names take no article, as in she speaks English. The would be used for a particular variety, as in the English of Scotland."
-   },
-   {
-    "id": "FN-ENU8-049",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she plays ___ violin'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Musical instruments take the definite article after play, as in play the violin. A would suggest one physical instrument rather than the skill."
-   },
-   {
-    "id": "FN-ENU8-050",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she practises up to five times ___ day'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "A day expresses a rate, meaning each day, so the indefinite article is correct. The would point to one particular day."
-   },
-   {
-    "id": "FN-ENU8-051",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she is ___ only person in the world to have performed it'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Only person identifies one unique individual, so the definite article is used. A and an would suggest that others exist."
-   },
-   {
-    "id": "FN-ENU8-052",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'She has been ___ detective for thirty years'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Detective is a singular count noun naming a job, so a is correct. The would need a particular detective, and an needs a vowel sound."
-   },
-   {
-    "id": "FN-ENU8-053",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'solving mysteries is ___ piece of cake for her'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Piece is a singular count noun in this fixed expression, so a piece of cake is correct. An would need a vowel sound."
-   },
-   {
-    "id": "FN-ENU8-054",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she has been offered up to ___ thousand dollars'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "A is used with numbers in the sense of one, as in a thousand dollars. The would point to a particular thousand, and an needs a vowel sound."
+    "explain": "The goes with a superlative, an ordinal, a decade, the violin, and country names that are plural or unions, such as the Philippines and the United Kingdom. Portugal and the language names need no article, and neither does the abstract noun modesty. A rate such as five times a day uses a."
    },
    {
     "id": "FN-ENU8-055",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'the bird laid ___ egg in the nest'?",
-    "options": [
-     "an",
-     "a",
-     "the",
-     "no article"
+    "q": "Choose the article for each sentence.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "The bird laid ___ egg in the nest",
+      "options": [
+       "an",
+       "a",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "The bird laid an egg in ___ European nest",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "She either declined such ___ fee or donated the money",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "She donated the money to ___ poor",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     }
     ],
-    "correct": 0,
-    "explain": "Egg begins with a vowel sound and is mentioned for the first time, so an is correct. The would need an egg already known to the listener."
-   },
-   {
-    "id": "FN-ENU8-056",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'the bird laid an egg in ___ European nest'?",
-    "options": [
-     "a",
-     "an",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "European begins with the consonant sound y, so the article is a. The letter e does not make a vowel sound here."
-   },
-   {
-    "id": "FN-ENU8-057",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'with great ___ modesty, she declined the fee'?",
-    "options": [
-     "no article",
-     "the",
-     "a",
-     "an"
-    ],
-    "correct": 0,
-    "explain": "Modesty is an abstract non-count noun used in a general sense, so it takes no article. A and an cannot precede a non-count noun."
-   },
-   {
-    "id": "FN-ENU8-058",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she either declined such ___ fee or donated the money'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Such a is followed by a singular count noun, so such a fee is correct. The would point to a fee already named, and an needs a vowel sound."
-   },
-   {
-    "id": "FN-ENU8-059",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'she donated the money to ___ poor'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "An adjective used as a noun for a group of people takes the, as in the poor. A and an cannot turn an adjective into a group noun."
+    "explain": "Egg starts with a vowel sound, so it takes an. European starts with a consonant sound, so it takes a, and such a fee does too. The poor means poor people as a group, so it takes the."
    },
    {
     "id": "FN-ENU8-060",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'there has never been a more exciting time to produce ___ new dictionary'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
+    "q": "Choose the article for each sentence.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "There has never been a more exciting time to produce ___ new dictionary",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "For ___ needs and goals of those learning English",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "3",
+      "prompt": "___ 1980s saw the first large corpora",
+      "options": [
+       "The",
+       "A",
+       "An",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Both were created from ___ same database",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "5",
+      "prompt": "One for learners whose main target is ___ American English",
+      "options": [
+       "no article",
+       "the",
+       "a",
+       "an"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "___ other was a corpus of British English",
+      "options": [
+       "The",
+       "A",
+       "An",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "7",
+      "prompt": "It has been ___ privilege to work with such a team",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "8",
+      "prompt": "Such ___ excellent book",
+      "options": [
+       "an",
+       "a",
+       "the",
+       "no article"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "9",
+      "prompt": "I hope you enjoy ___ results of our hard work",
+      "options": [
+       "a",
+       "an",
+       "the",
+       "no article"
+      ],
+      "correct": 2
+     },
+     {
+      "id": "10",
+      "prompt": "And find the dictionary ___ pleasure to use",
+      "options": [
+       "a",
+       "the",
+       "an",
+       "no article"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "New dictionary is a singular count noun, and a is the indefinite article before a consonant sound. The would need one particular dictionary."
-   },
-   {
-    "id": "FN-ENU8-061",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'for ___ needs and goals of those learning English'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The plural noun is followed by of and a defining phrase, so the definite article is used. A and an never go with plurals."
-   },
-   {
-    "id": "FN-ENU8-062",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes '___ 1980s saw the first large corpora'?",
-    "options": [
-     "The",
-     "A",
-     "An",
-     "No article"
-    ],
-    "correct": 0,
-    "explain": "Decades take the definite article, as in the 1980s. A and an cannot mark a period of years."
-   },
-   {
-    "id": "FN-ENU8-063",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'both were created from ___ same database'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Same always takes the definite article, as in the same database. A and an would suggest a different database."
-   },
-   {
-    "id": "FN-ENU8-064",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'one for learners whose main target is ___ American English'?",
-    "options": [
-     "no article",
-     "the",
-     "a",
-     "an"
-    ],
-    "correct": 0,
-    "explain": "A language name used in a general sense takes no article, as in American English. The would point to one particular variety."
-   },
-   {
-    "id": "FN-ENU8-065",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes '___ other was a corpus of British English'?",
-    "options": [
-     "The",
-     "A",
-     "An",
-     "No article"
-    ],
-    "correct": 0,
-    "explain": "The other refers to the second of two things already known, so the definite article is used. A would introduce something new."
-   },
-   {
-    "id": "FN-ENU8-066",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'it has been ___ privilege to work with such a team'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Privilege is a singular count noun here, so a is correct. An would need a vowel sound, and the would point to a particular privilege."
-   },
-   {
-    "id": "FN-ENU8-067",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'such ___ excellent book'?",
-    "options": [
-     "an",
-     "a",
-     "the",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Excellent begins with a vowel sound, so an is used before the singular count noun. The would point to a book already known."
-   },
-   {
-    "id": "FN-ENU8-068",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'I hope you enjoy ___ results of our hard work'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The plural results is made specific by of our hard work, so the is used. A and an cannot precede a plural noun."
-   },
-   {
-    "id": "FN-ENU8-069",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'and find the dictionary ___ pleasure to use'?",
-    "options": [
-     "a",
-     "the",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "Pleasure is a singular count noun in this phrase, so a pleasure to use is correct. The would need a particular pleasure already named."
+    "explain": "A new dictionary, a privilege and a pleasure introduce one thing, and such an excellent book uses an because excellent starts with a vowel sound. The needs, the same database, the other and the results point to something already known. A decade takes the, and the language name American English takes no article."
    },
    {
     "id": "FN-ENU8-070",
@@ -984,20 +938,6 @@
     "explain": "The sun is unique and the west names a fixed direction, so both take the. A would suggest more than one sun or more than one west."
    },
    {
-    "id": "FN-ENU8-071",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which sentence needs no article before the noun?",
-    "options": [
-     "I need help.",
-     "I need a help.",
-     "I need an help.",
-     "I need the helps."
-    ],
-    "correct": 0,
-    "explain": "Help is a non-count abstract noun used in a general sense, so it takes no article. A, an and a plural all break the non-count rule."
-   },
-   {
     "id": "FN-ENU8-072",
     "type": "mcq",
     "cat": "Unit 8 – Article Rules in Context",
@@ -1010,34 +950,6 @@
     ],
     "correct": 0,
     "explain": "Earth and sun are unique in this context, so both take the. Leaving out the articles or using a suggests that more than one exists."
-   },
-   {
-    "id": "FN-ENU8-073",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'Ali is ___ tallest boy in the class'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "A superlative such as tallest takes the definite article. The class makes the comparison specific as well."
-   },
-   {
-    "id": "FN-ENU8-074",
-    "type": "mcq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which article completes 'I like ___ gift that you gave me'?",
-    "options": [
-     "the",
-     "a",
-     "an",
-     "no article"
-    ],
-    "correct": 0,
-    "explain": "The relative clause that you gave me identifies one particular gift, so the is used. A would suggest an unknown gift."
    },
    {
     "id": "FN-ENU8-075",
@@ -1066,27 +978,6 @@
     ],
     "correct": 0,
     "explain": "Milk is a non-count noun in a general statement, so it takes no article. The makes it specific, and a and an cannot precede a non-count noun."
-   },
-   {
-    "id": "FN-ENU8-077",
-    "type": "multi",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which sentences are correct?",
-    "options": [
-     "She plays the violin.",
-     "She plays a violin.",
-     "She speaks English.",
-     "She speaks the English of Scotland.",
-     "Gold is expensive.",
-     "The gold is expensive."
-    ],
-    "correct": [
-     0,
-     2,
-     3,
-     4
-    ],
-    "explain": "Instruments take the after play, and languages take no article unless a variety is named. A general non-count noun such as gold takes no article, while a violin suggests one physical object."
    },
    {
     "id": "FN-ENU8-078",
@@ -1133,11 +1024,11 @@
     "id": "FN-ENU8-080",
     "type": "multi",
     "cat": "Unit 8 – Article Rules in Context",
-    "q": "Which country names take the?",
+    "q": "Which of these country names need the word the before them?",
     "options": [
-     "The Philippines",
-     "The United States",
-     "The United Kingdom",
+     "Philippines",
+     "United States",
+     "United Kingdom",
      "Portugal",
      "Australia",
      "France"
@@ -1210,55 +1101,6 @@
      "5": "E"
     },
     "explain": "Superlatives, ordinals and decades all take the, and so do plural country names. Language names take no article. The equator is a unique place and takes the."
-   },
-   {
-    "id": "FN-ENU8-082",
-    "type": "matching",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Link each article to the use it marks.",
-    "leftItems": [
-     {
-      "id": "1",
-      "text": "A"
-     },
-     {
-      "id": "2",
-      "text": "An"
-     },
-     {
-      "id": "3",
-      "text": "The"
-     },
-     {
-      "id": "4",
-      "text": "No article"
-     }
-    ],
-    "rightItems": [
-     {
-      "id": "A",
-      "text": "One new count noun with a consonant sound"
-     },
-     {
-      "id": "B",
-      "text": "One new count noun with a vowel sound"
-     },
-     {
-      "id": "C",
-      "text": "Something both speakers already know"
-     },
-     {
-      "id": "D",
-      "text": "General plurals and masses"
-     }
-    ],
-    "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D"
-    },
-    "explain": "A marks one new count noun with a consonant sound, and an does the same before a vowel sound. The marks shared or particular reference, while general plurals and masses take no article."
    },
    {
     "id": "FN-ENU8-083",
@@ -1396,7 +1238,7 @@
       "id": "1",
       "prompt": "Which country name takes the?",
       "options": [
-       "The Philippines",
+       "Philippines",
        "Portugal",
        "Singapore",
        "Australia"
@@ -1489,7 +1331,7 @@
      },
      {
       "id": "2",
-      "prompt": "Which article completes 'five dollars ___ day'?",
+      "prompt": "Five dollars ___ day",
       "options": [
        "a",
        "the",
@@ -1513,36 +1355,12 @@
     "explain": "A before day or week expresses a rate, meaning each day or each week. The would point to one particular day."
    },
    {
-    "id": "FN-ENU8-089",
-    "type": "saq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Type the definite article.",
-    "answer": "The",
-    "explain": "The is the definite article and points to a particular person or thing. A and an are the two indefinite articles."
-   },
-   {
-    "id": "FN-ENU8-090",
-    "type": "saq",
-    "cat": "Unit 8 – A, An and The",
-    "q": "Complete the sentence: 'My grandmother told me ___ story.' Type the missing article.",
-    "answer": "A",
-    "explain": "Story is a singular count noun mentioned for the first time, so a is correct. An would need a vowel sound."
-   },
-   {
     "id": "FN-ENU8-091",
     "type": "saq",
     "cat": "Unit 8 – Article Rules in Context",
     "q": "Complete the sentence: 'I need ___ help with this exercise.' Type X if no article is needed.",
     "answer": "X",
     "explain": "Help is a non-count noun used in a general sense, so it takes no article. X marks the empty article slot in the same way as in I need help."
-   },
-   {
-    "id": "FN-ENU8-092",
-    "type": "saq",
-    "cat": "Unit 8 – Article Rules in Context",
-    "q": "Complete the sentence: 'She has never been to ___ Philippines.' Type the missing article.",
-    "answer": "The",
-    "explain": "The Philippines is a plural country name, so it takes the definite article. Single country names such as Portugal take no article."
    },
    {
     "id": "FN-ENU8-093",

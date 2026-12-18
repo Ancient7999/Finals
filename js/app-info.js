@@ -6,6 +6,15 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.96',
+      date: '18/12/2026',
+      changes: [
+        'The remaining English ESE sections were updated, and their Draft badges were removed.',
+        'The emoji burst now appears higher on the screen.',
+        'The line-colour pencil stays locked until Drawing Lines is unlocked.'
+      ]
+    },
+    {
       version: '0.95',
       date: '18/12/2026',
       changes: [
