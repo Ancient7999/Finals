@@ -343,7 +343,7 @@
               "title": "English for Medicine Unit 5: Causes and Effects of Disease",
               "bank": "banks/english/finals/unit5-efm.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {
@@ -351,7 +351,7 @@
               "title": "Grammar Unit 7: Count and Non-Count Nouns",
               "bank": "banks/english/finals/unit7-count-noncount.json",
               "status": "ready",
-              "draft": true,
+              "draft": false,
               "group": "ESE"
             },
             {

@@ -3,7 +3,7 @@
  "subject": "English for Medicine",
  "subjectId": "engl101",
  "title": "Unit 5: Causes and Effects of Disease",
- "formSize": 126,
+ "formSize": 119,
  "forms": [
   "A"
  ],
@@ -16,8 +16,8 @@
     "q": "What is a disease?",
     "options": [
      "Variations in normal structure or function",
-     "Normal body processes without change",
-     "External factors that never cause issues",
+     "Normal body processes without any change",
+     "External factors that never cause any issues",
      "Internal factors that always improve health"
     ],
     "correct": 0,
@@ -410,15 +410,15 @@
     "id": "FN-ENM5-022",
     "type": "mcq",
     "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What causes HIV infection?",
+    "q": "How can HIV infection be transmitted?",
     "options": [
-     "The human immunodeficiency virus",
-     "A parasitic organism from insects",
-     "Abnormal cell growth patterns",
-     "Failed tissue renewal processes"
+     "Infected blood or unprotected sex",
+     "A parasite carried by an insect",
+     "Abnormal growth of body cells",
+     "Failed renewal of body tissue"
     ],
     "correct": 0,
-    "explain": "HIV infection is caused by the human immunodeficiency virus. Parasite is parasitic, cell growth is neoplastic, and failed renewal is degenerative."
+    "explain": "HIV infection can be transmitted through infected blood or unprotected sex with someone who has HIV. A parasite carried by an insect is a parasitic disease, abnormal cell growth is neoplastic, and failed tissue renewal is degenerative."
    },
    {
     "id": "FN-ENM5-023",
@@ -473,15 +473,15 @@
     "id": "FN-ENM5-024",
     "type": "mcq",
     "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What is AIDS?",
+    "q": "What is acquired immunodeficiency syndrome (AIDS)?",
     "options": [
-     "Chronic life-threatening condition from HIV",
-     "Parasitic disease transmitted by insects",
-     "Abnormal growth of cells in tissues",
-     "Loss of memory and thinking abilities"
+     "A chronic, potentially life-threatening condition caused by HIV",
+     "A parasitic disease transmitted by insects or contaminated water",
+     "A condition that causes abnormal growth of cells in the tissues",
+     "A loss of memory and thinking abilities severe enough for daily life"
     ],
     "correct": 0,
-    "explain": "AIDS is a chronic, potentially life-threatening condition caused by the human immunodeficiency virus (HIV). Parasitic is parasite, abnormal growth is neoplastic, and memory loss is dementia."
+    "explain": "Acquired immunodeficiency syndrome (AIDS) is a chronic, potentially life-threatening condition caused by the human immunodeficiency virus (HIV). A parasitic disease is transmitted by a parasite, abnormal cell growth is neoplastic, and loss of memory and thinking abilities is dementia."
    },
    {
     "id": "FN-ENM5-025",
@@ -495,7 +495,7 @@
      "Fails normal tissue renewal processes"
     ],
     "correct": 0,
-    "explain": "By damaging your immune system, HIV interferes with your body's ability to fight infection and disease. Abnormal growth is neoplastic, inflammation is inflammatory, and failed renewal is degenerative."
+    "explain": "Acquired immunodeficiency syndrome (AIDS) is caused by the human immunodeficiency virus (HIV). By damaging the immune system, HIV interferes with the body's ability to fight infection and disease. Abnormal cell growth is neoplastic, inflammation is inflammatory, and failed tissue renewal is degenerative."
    },
    {
     "id": "FN-ENM5-026",
@@ -510,20 +510,6 @@
     ],
     "correct": 0,
     "explain": "Abnormal means unnatural or unusual. Usual, normal, natural, and typical are opposites."
-   },
-   {
-    "id": "FN-ENM5-027",
-    "type": "mcq",
-    "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "Which synonym matches categories?",
-    "options": [
-     "Groups or types",
-     "Variations or differences",
-     "Factors or reasons",
-     "Functions or roles"
-    ],
-    "correct": 0,
-    "explain": "Categories means groups or types. Variations are differences, factors are reasons, and functions are roles."
    },
    {
     "id": "FN-ENM5-028",
@@ -636,13 +622,13 @@
     "cat": "Unit 5: Causes and Effects of Disease",
     "q": "Which synonym matches happen?",
     "options": [
-     "Occur or happen",
-     "Find or discover",
-     "Grow or increase",
-     "Cause or reason"
+     "Occur",
+     "Discover",
+     "Increase",
+     "Cause"
     ],
     "correct": 0,
-    "explain": "Happen means occur. Find is detect, grow is development, and cause is factor."
+    "explain": "Happen means occur. Discover matches detect, increase matches development, and cause matches factor."
    },
    {
     "id": "FN-ENM5-034",
@@ -684,7 +670,7 @@
      "Young, teenage, youthful, or child"
     ],
     "correct": 0,
-    "explain": "Affluent is the opposite of poor, underprivileged, or deprived. Inactive describes a sedentary lifestyle, unwell describes poor health, and young is an age word."
+    "explain": "Affluent means rich, wealthy, or well-off. Its opposite is poor, underprivileged, or deprived. Inactive describes a sedentary lifestyle, unwell describes poor health, and young is an age word."
    },
    {
     "id": "FN-ENM5-037",
@@ -796,7 +782,7 @@
      "Coronary artery disease"
     ],
     "correct": 0,
-    "explain": "AIDS is infectious and can be transmitted from one person to another. Alzheimer's is degenerative, lung cancer is neoplastic, and coronary is heart disease."
+    "explain": "Acquired immunodeficiency syndrome (AIDS) is infectious and can be transmitted from one person to another. Alzheimer's is degenerative, lung cancer is neoplastic, and coronary artery disease is a heart disease."
    },
    {
     "id": "FN-ENM5-045",
@@ -839,34 +825,6 @@
     ],
     "correct": 0,
     "explain": "Cases of malaria are more prevalent in rural areas. Urban, developed, and modern areas are different demography terms."
-   },
-   {
-    "id": "FN-ENM5-048",
-    "type": "mcq",
-    "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What do mortality rates show?",
-    "options": [
-     "Number of fatalities in a time period",
-     "Extent of disease spread among all people",
-     "Groups who share a characteristic",
-     "Benefits of healthy food choices"
-    ],
-    "correct": 0,
-    "explain": "Mortality rates determine the number of fatalities in a specific time period. Extent is prevalence, groups are population groups, and benefits are advantages."
-   },
-   {
-    "id": "FN-ENM5-049",
-    "type": "mcq",
-    "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What is disease prevalence?",
-    "options": [
-     "Extent of spread at a given time",
-     "Number of deaths from a disease",
-     "People sharing a common factor",
-     "Important points in a study"
-    ],
-    "correct": 0,
-    "explain": "Prevalence is the extent of its spread among a certain population at a specific time. Mortality is deaths, population groups share factors, and key concepts are important points."
    },
    {
     "id": "FN-ENM5-050",
@@ -1078,48 +1036,6 @@
     "explain": "Vaccination means inoculation or immunization. Infection is transmission, diagnosis is identification, and prevalence and mortality are epidemiology terms."
    },
    {
-    "id": "FN-ENM5-063",
-    "type": "mcq",
-    "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What does congenital mean?",
-    "options": [
-     "From birth or inborn",
-     "Passed on by parents",
-     "Around the time of birth",
-     "Related to the mother"
-    ],
-    "correct": 0,
-    "explain": "Congenital means from birth or inborn. Hereditary means passed on by parents, perinatal means around birth, and maternal relates to the mother."
-   },
-   {
-    "id": "FN-ENM5-064",
-    "type": "mcq",
-    "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What does hereditary mean?",
-    "options": [
-     "Passed on by parents",
-     "From birth or inborn",
-     "Around the time of birth",
-     "Related to the mother"
-    ],
-    "correct": 0,
-    "explain": "Hereditary means passed on by parents. Congenital means from birth or inborn, perinatal means around birth, and maternal relates to the mother."
-   },
-   {
-    "id": "FN-ENM5-065",
-    "type": "mcq",
-    "cat": "Unit 5: Causes and Effects of Disease",
-    "q": "What does perinatal mean?",
-    "options": [
-     "Around birth",
-     "From birth or inborn",
-     "Passed on by parents",
-     "Related to the mother"
-    ],
-    "correct": 0,
-    "explain": "Perinatal means around birth. Congenital means from birth or inborn, hereditary means passed on by parents, and maternal relates to the mother."
-   },
-   {
     "id": "FN-ENM5-066",
     "type": "mcq",
     "cat": "Unit 5: Causes and Effects of Disease",
@@ -1139,13 +1055,13 @@
     "cat": "Unit 5: Causes and Effects of Disease",
     "q": "What is nausea?",
     "options": [
-     "Wanting to vomit",
-     "Pain in the head",
-     "High temperature",
-     "Having no energy"
+     "Feeling like you want to vomit",
+     "Feeling pain in your head",
+     "Having a high temperature",
+     "Having very little energy"
     ],
     "correct": 0,
-    "explain": "Nausea is feeling like you want to vomit. Headache is pain in the head, fever is high temperature, and tiredness is having no energy."
+    "explain": "Nausea is feeling like you want to vomit. Pain in the head is a headache, a high temperature is a fever, and a lack of energy is tiredness."
    },
    {
     "id": "FN-ENM5-068",
@@ -1522,15 +1438,15 @@
     "id": "FN-ENM5B-004",
     "type": "mcq",
     "cat": "Unit 5: Sinusitis",
-    "q": "Which durations match acute, chronic and subacute sinusitis?",
+    "q": "Which set of durations matches acute, subacute, and chronic sinusitis?",
     "options": [
-     "Acute ≤4 weeks; chronic >3 months",
-     "Acute and chronic both last long",
-     "Chronic lasts 4 weeks or less",
-     "Subacute lasts longer than 3 months"
+     "Acute ≤4 weeks; subacute 1–3 months; chronic >3 months",
+     "Acute >3 months; subacute ≤4 weeks; chronic 1–3 months",
+     "Acute 1–3 months; subacute >3 months; chronic ≤4 weeks",
+     "Acute >3 months; subacute >3 months; chronic ≤4 weeks"
     ],
     "correct": 0,
-    "explain": "Acute sinusitis: symptoms for 4 weeks or less. Chronic: longer than 3 months. Subacute: 1 to 3 months. Acute and chronic do not both last a long time."
+    "explain": "Acute sinusitis lasts 4 weeks or less. Subacute lasts from 1 to 3 months. Chronic lasts longer than 3 months."
    },
    {
     "id": "FN-ENM5B-005",
@@ -1578,15 +1494,15 @@
     "id": "FN-ENM5B-008",
     "type": "mcq",
     "cat": "Unit 5: Sinusitis",
-    "q": "The meaning of the prefix ab- is not. Abnormal sinus structures is listed as a risk factor. Which statement aligns?",
+    "q": "What does the prefix ab- mean in this subject? [Medical Terminology]: Ab- means away from.",
     "options": [
-     "The prefix ab- means not",
-     "The prefix ab- means with",
-     "The prefix ab- means after",
-     "The prefix ab- means before"
+     "Not",
+     "With",
+     "After",
+     "Before"
     ],
     "correct": 0,
-    "explain": "The meaning of the prefix ab- is not. Abnormal sinus structures means structures that are not normal."
+    "explain": "In this subject the prefix ab- means not, so abnormal sinus structures are structures that are not normal. Medical Terminology uses Ab- for away from. With, after, and before are not the meaning in either subject."
    },
    {
     "id": "FN-ENM5B-009",
@@ -1684,20 +1600,6 @@
     "explain": "Neoplastic means conditions that cause abnormal growth of cells. Degenerative means a body part gradually slows down and stops working, congenital means present at birth but not necessarily inherited, and hereditary means passed from parent to child."
    },
    {
-    "id": "FN-ENM5B-012",
-    "type": "mcq",
-    "cat": "Unit 5: Types of Disease",
-    "q": "Which term means 'suffering from inflammation'?",
-    "options": [
-     "Inflammatory",
-     "Congenital",
-     "Maternal",
-     "Perinatal"
-    ],
-    "correct": 0,
-    "explain": "Inflammatory means a condition in which the patient suffers from inflammation. Congenital means present at birth but not necessarily inherited from the parents, maternal relates to a mother, and perinatal is the period immediately before and after birth."
-   },
-   {
     "id": "FN-ENM5B-013",
     "type": "mcq",
     "cat": "Unit 5: Types of Disease",
@@ -1757,7 +1659,7 @@
     "id": "FN-ENM5B-017",
     "type": "mcq",
     "cat": "Unit 5: Diarrhea",
-    "q": "Which statement about Rotavirus and viral vs bacterial diarrhea is true?",
+    "q": "Which statement about Rotavirus and viral or bacterial diarrhea is true?",
     "options": [
      "Rotavirus is a common cause of diarrhea in children",
      "Rotavirus is a rare cause of diarrhea in children",
@@ -1925,12 +1827,12 @@
     "id": "FN-ENM5B-029",
     "type": "mcq",
     "cat": "Unit 5: Degenerative Diseases",
-    "q": "Rheumatoid arthritis predominantly strikes women between 20 and 60. Rheumatic fever primarily affects younger people. Which pair aligns?",
+    "q": "Which pair matches who rheumatic fever and rheumatoid arthritis mainly affect?",
     "options": [
-     "Fever younger; arthritis 20–60",
-     "Fever older; arthritis children",
-     "Both primarily affect teenagers",
-     "Both primarily affect males"
+     "Fever: younger people. Arthritis: women aged 20 to 60.",
+     "Fever: older adults. Arthritis: children aged 5 to 15.",
+     "Fever: adult males. Arthritis: adult males aged 20 to 60.",
+     "Fever: older women. Arthritis: women aged 20 to 60."
     ],
     "correct": 0,
     "explain": "Rheumatic fever occurs mostly in children or teenagers. Rheumatoid arthritis predominantly strikes women between 20 and 60."
@@ -2009,29 +1911,25 @@
     "id": "FN-ENM5B-035",
     "type": "mcq",
     "cat": "Unit 5: Sinusitis",
-    "q": "Sinusitis is an inflammatory problem that mainly affects the eyes. (True or false)",
+    "q": "Sinusitis is an inflammatory problem that mainly affects the eyes.",
     "options": [
      "False",
-     "True",
-     "Partially true",
-     "Not mentioned"
+     "True"
     ],
     "correct": 0,
-    "explain": "Sinusitis affects the sinuses located behind the forehead, nasal bones, cheeks, and eyes. It does not mainly affect the eyes."
+    "explain": "False. The sinuses sit behind the forehead, nasal bones, cheeks, and eyes. Sinusitis affects the sinuses, not mainly the eyes."
    },
    {
     "id": "FN-ENM5B-036",
     "type": "mcq",
     "cat": "Unit 5: Sinusitis",
-    "q": "Chronic sinusitis is very similar to acute sinusitis as both last for a long time. (True or false)",
+    "q": "Chronic sinusitis is very similar to acute sinusitis because both last for a long time.",
     "options": [
      "False",
-     "True",
-     "Partially true",
-     "Not mentioned"
+     "True"
     ],
     "correct": 0,
-    "explain": "Acute lasts 4 weeks or less. Chronic lasts longer than 3 months. They do not both last a long time."
+    "explain": "False. Acute sinusitis lasts 4 weeks or less. Chronic sinusitis lasts longer than 3 months. They do not both last a long time."
    },
    {
     "id": "FN-ENM5B-037",
@@ -2081,13 +1979,13 @@
     "cat": "Unit 5: Diarrhea",
     "q": "Which of these can cause diarrhea after an operation?",
     "options": [
-     "Abdominal surgery",
-     "Viral infection",
-     "Traveler’s diarrhea",
-     "Lactose intolerance"
+     "Abdominal surgery or gallbladder removal",
+     "A viral infection or traveler's diarrhea",
+     "Lactose intolerance or too much fructose",
+     "An irritable bowel syndrome or parasites"
     ],
     "correct": 0,
-    "explain": "Some people have diarrhea after abdominal surgery or gallbladder removal. Viral infection, traveler’s diarrhea and lactose intolerance are other causes, but they do not follow an operation."
+    "explain": "Some people have diarrhea after abdominal surgery or gallbladder removal. A viral infection, traveler's diarrhea, lactose intolerance, excess fructose, and irritable bowel syndrome or a parasite are other causes of diarrhea, but they are not tied to an operation."
    },
    {
     "id": "FN-ENM5B-041",

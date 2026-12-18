@@ -287,7 +287,7 @@ function finalsCursorOn(){ var root=document.documentElement; return (typeof cus
 })();
 
 /* Finals 2258 — correct-answer reward is a canvas firework burst */
-function finalsConfetti(){ spawnFireworkBurst(W*.5,H*.28,26); }
+function finalsConfetti(){ spawnFireworkBurst(W*.5,H*.16,26); }
 
 /* —— bank + sets (Finals 2405, 2582–2949) —— */
 let BANK=null, BANK_PATH='', BANK_KEY='';
@@ -4613,7 +4613,7 @@ document.addEventListener('keydown', e=>{
       if(hl && !hl.classList.contains('selected')){
         e.preventDefault();
         toggleMulti(+hl.dataset.idx, true);
-        if(hl.classList.contains('selected')) kbHighlight(null);
+        if(hl.isConnected) kbHighlight(hl);
         return;
       }
       e.preventDefault(); kbHighlight(null); submitMulti._kb=true; try{ submitMulti(); } finally { submitMulti._kb=false; } return;

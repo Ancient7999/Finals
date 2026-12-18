@@ -3,7 +3,7 @@
  "subject": "English L1",
  "subjectId": "engl101",
  "title": "Unit 7: Count and Non-Count Nouns",
- "formSize": 86,
+ "formSize": 76,
  "forms": [
   "A"
  ],
@@ -11,59 +11,67 @@
   "A": [
    {
     "id": "FN-ENU7-001",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 7 – Count and Non-Count Nouns",
-    "q": "Which noun can be counted with numbers?",
-    "options": [
-     "Car",
-     "Money",
-     "Advice",
-     "Information"
+    "q": "Count nouns and non-count nouns.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which noun can be counted with numbers?",
+      "options": [
+       "Car",
+       "Money",
+       "Advice",
+       "Information"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which set lists only non-count nouns?",
+      "options": [
+       "Advice, information and software",
+       "Fridges, tables and counters",
+       "Passports, documents and computers",
+       "Apples, books and credit cards"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which noun is a non-count noun?",
+      "options": [
+       "Furniture",
+       "Apple",
+       "Credit card",
+       "Passport"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Which set lists only count nouns?",
+      "options": [
+       "Banks, cars and lines",
+       "Advice, money and damage",
+       "Information, software and homework",
+       "Milk, coffee and furniture"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "Which noun cannot take a plural form?",
+      "options": [
+       "Research",
+       "Document",
+       "Computer",
+       "Passport"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Car is a count noun, so it takes numbers and a plural form: three cars. Money, advice and information cannot be counted with numbers."
-   },
-   {
-    "id": "FN-ENU7-002",
-    "type": "mcq",
-    "cat": "Unit 7 – Count and Non-Count Nouns",
-    "q": "Which noun is a non-count noun?",
-    "options": [
-     "Furniture",
-     "Apple",
-     "Credit card",
-     "Passport"
-    ],
-    "correct": 0,
-    "explain": "Furniture is a non-count noun, so it has no plural and takes no number. Apple, credit card and passport are count nouns."
-   },
-   {
-    "id": "FN-ENU7-003",
-    "type": "mcq",
-    "cat": "Unit 7 – Count and Non-Count Nouns",
-    "q": "Which set lists only count nouns?",
-    "options": [
-     "Banks, cars and lines",
-     "Advice, money and damage",
-     "Information, software and homework",
-     "Milk, coffee and furniture"
-    ],
-    "correct": 0,
-    "explain": "Banks, cars and lines are all count nouns: one bank, ten lines, three cars. The other sets mix non-count nouns such as advice, software and milk."
-   },
-   {
-    "id": "FN-ENU7-004",
-    "type": "mcq",
-    "cat": "Unit 7 – Count and Non-Count Nouns",
-    "q": "Which set lists only non-count nouns?",
-    "options": [
-     "Advice, information and software",
-     "Fridges, tables and counters",
-     "Passports, documents and computers",
-     "Apples, books and credit cards"
-    ],
-    "correct": 0,
-    "explain": "Advice, information and software cannot be counted with numbers. The other sets name objects that take a number and a plural."
+    "explain": "Car is a count noun, so it takes a number and a plural. Advice, information, software and furniture do not, unlike apple, credit card and passport. Banks, cars and lines are count nouns. Research has no plural, unlike document, computer and passport."
    },
    {
     "id": "FN-ENU7-005",
@@ -270,20 +278,6 @@
     "explain": "News ends in s but is a non-count noun, so it takes the singular verb is. Are and were are plural, and have good is not a correct verb phrase."
    },
    {
-    "id": "FN-ENU7-019",
-    "type": "mcq",
-    "cat": "Unit 7 – Count and Non-Count Nouns",
-    "q": "Which noun cannot take a plural form?",
-    "options": [
-     "Research",
-     "Document",
-     "Computer",
-     "Passport"
-    ],
-    "correct": 0,
-    "explain": "Research is a non-count noun, so researches is not used. Document, computer and passport are count nouns with the plurals documents, computers and passports."
-   },
-   {
     "id": "FN-ENU7-020",
     "type": "mcq",
     "cat": "Unit 7 – Count and Non-Count Nouns",
@@ -425,73 +419,78 @@
    },
    {
     "id": "FN-ENU7-027",
-    "type": "mcq",
+    "type": "stepped",
     "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which determiners fit non-count nouns in affirmative sentences?",
-    "options": [
-     "Some, a little, a lot of",
-     "Some, a few, many, several",
-     "Many, much, a few, several",
-     "Much, a few, many, several"
+    "q": "Determiners for count nouns and non-count nouns.",
+    "steps": [
+     {
+      "id": "1",
+      "prompt": "Which determiners fit non-count nouns in affirmative sentences?",
+      "options": [
+       "Some, a little, a lot of",
+       "Some, a few, many, several",
+       "Many, much, a few, several",
+       "Much, a few, many, several"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "2",
+      "prompt": "Which question phrase pairs with count nouns?",
+      "options": [
+       "How many",
+       "How much",
+       "How little",
+       "How a lot"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "3",
+      "prompt": "Which determiner fits non-count nouns in negative sentences?",
+      "options": [
+       "Much",
+       "Many",
+       "A few",
+       "Several"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "4",
+      "prompt": "Which determiners fit count nouns in affirmative sentences?",
+      "options": [
+       "Some, a few, many",
+       "Some, a little, much",
+       "Much, a little, a lot of",
+       "Any, much, a little"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "5",
+      "prompt": "Which question phrase pairs with non-count nouns?",
+      "options": [
+       "How much",
+       "How many",
+       "How few",
+       "How several"
+      ],
+      "correct": 0
+     },
+     {
+      "id": "6",
+      "prompt": "Which determiner fits both count and non-count nouns?",
+      "options": [
+       "A lot of",
+       "A few",
+       "A little",
+       "Many"
+      ],
+      "correct": 0
+     }
     ],
-    "correct": 0,
-    "explain": "Non-count nouns take some, a little and a lot of in affirmative sentences. A few, many and several belong with count nouns."
-   },
-   {
-    "id": "FN-ENU7-028",
-    "type": "mcq",
-    "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which determiner fits non-count nouns in negative sentences?",
-    "options": [
-     "Much",
-     "Many",
-     "A few",
-     "Several"
-    ],
-    "correct": 0,
-    "explain": "Much goes with non-count nouns in negatives, as in there isn't much juice. Many, a few and several belong with count nouns."
-   },
-   {
-    "id": "FN-ENU7-029",
-    "type": "mcq",
-    "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which question phrase pairs with non-count nouns?",
-    "options": [
-     "How much",
-     "How many",
-     "How few",
-     "How several"
-    ],
-    "correct": 0,
-    "explain": "How much asks about an amount, as in how much money. How many asks about count nouns, and the other two are not question phrases in English."
-   },
-   {
-    "id": "FN-ENU7-030",
-    "type": "mcq",
-    "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which question phrase pairs with count nouns?",
-    "options": [
-     "How many",
-     "How much",
-     "How little",
-     "How a lot"
-    ],
-    "correct": 0,
-    "explain": "How many asks about a number of separate items, as in how many students. How much asks about an amount of a non-count noun."
-   },
-   {
-    "id": "FN-ENU7-031",
-    "type": "mcq",
-    "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which determiners fit count nouns in affirmative sentences?",
-    "options": [
-     "Some, a few, many",
-     "Some, a little, much",
-     "Much, a little, a lot of",
-     "Any, much, a little"
-    ],
-    "correct": 0,
-    "explain": "Count nouns take some, a few and many in affirmative sentences. A little and much belong with non-count nouns."
+    "explain": "Non-count nouns take some, a little and a lot of in affirmative sentences, much in negatives, and how much in questions. Count nouns take some, a few and many in affirmative sentences, and how many in questions. A lot of fits both."
    },
    {
     "id": "FN-ENU7-032",
@@ -576,20 +575,6 @@
     ],
     "correct": 0,
     "explain": "Books is a plural count noun, so a few fits. A little, much and little belong with non-count nouns."
-   },
-   {
-    "id": "FN-ENU7-038",
-    "type": "mcq",
-    "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which determiner fits both count and non-count nouns?",
-    "options": [
-     "A lot of",
-     "A few",
-     "A little",
-     "Many"
-    ],
-    "correct": 0,
-    "explain": "A lot of works with both types, as in a lot of books and a lot of sugar. A few and many need count nouns, and a little needs a non-count noun."
    },
    {
     "id": "FN-ENU7-039",
@@ -856,20 +841,6 @@
     ],
     "correct": 0,
     "explain": "Sugar in a cup comes as cubes, so three cubes of sugar is correct. Loaves, tubes and sheets measure bread, cream and paper."
-   },
-   {
-    "id": "FN-ENU7-058",
-    "type": "mcq",
-    "cat": "Unit 7 – Quantifiers and Measurement Words",
-    "q": "Which measurement word completes 'a ___ of cereal'?",
-    "options": [
-     "box",
-     "slice",
-     "scoop",
-     "bar"
-    ],
-    "correct": 0,
-    "explain": "Cereal is sold in a box, so a box of cereal is correct. Slice, scoop and bar measure pizza, ice cream and chocolate."
    },
    {
     "id": "FN-ENU7-059",

@@ -6,6 +6,16 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.95',
+      date: '18/12/2026',
+      changes: [
+        'English for Medicine Unit 5 was updated, and its Draft badge was removed.',
+        'Grammar Unit 7 was updated, and its Draft badge was removed.',
+        'On a Select-all question, the highlight stays on the choice you just picked.',
+        'The emoji burst now appears higher on the screen.'
+      ]
+    },
+    {
       version: '0.94',
       date: '18/12/2026',
       changes: [
