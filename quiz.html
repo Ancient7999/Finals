@@ -272,7 +272,7 @@ html.mood-playful { /* 😜 */
   --border:rgba(251,113,133,.4); --mood-glow:rgba(251,113,133,.26); --gold:#fecdd3;
   --anim-speed:.72; --pulse-ms:2000ms; --transition-ms:340ms; --particle-speed:.7;
 }
-html.mood-zany { /* 🤪 */
+html.mood-cheerful { /* 🤪 */
   --bg:#12041c; --bg2:#1e0828; --bg-glow:rgba(217,70,239,.08); --grid-tint:transparent;
   --accent:#d946ef; --accent-2:#f0abfc; --cyan:#d946ef; --cyan-bright:#fae8ff; --teal:#a21caf;
   --border:rgba(217,70,239,.42); --mood-glow:rgba(217,70,239,.28); --gold:#f5d0fe;
@@ -2189,7 +2189,7 @@ const MOODS = [
 ];
 const FOCUS_MOOD_POOL = ['😊','🤩','😎','🙂','🥳','😄','🤔','🤓','🧐','🎯','😌','😤','💪','⚡','😭'];
 const BREAK_MOOD_POOL = ['😌','🌿','☕','🌙','✨','🧸','💭','🫧','☁️','🎧','🚿'];
-const MOOD_CLASSES = ['mood-locked', 'mood-devil', 'mood-frozen', 'mood-hot', 'mood-ghost', 'mood-happy', 'mood-neutral', 'mood-calm', 'mood-fierce', 'mood-mad', 'mood-sad', 'mood-crying', 'mood-sleepy', 'mood-bubbles', 'mood-cloud', 'mood-coffee', 'mood-cool', 'mood-cozy', 'mood-daydream', 'mood-electric', 'mood-firedup', 'mood-focus', 'mood-grin', 'mood-headphones', 'mood-moon', 'mood-nature', 'mood-nerd', 'mood-party', 'mood-reset', 'mood-sleep', 'mood-smile', 'mood-sparkle', 'mood-starstruck', 'mood-strong', 'mood-study', 'mood-thinking', 'mood-zen', 'mood-doze', 'mood-playful', 'mood-zany', 'mood-shy', 'mood-hush', 'mood-eyeroll', 'mood-wow', 'mood-pleading', 'mood-rage', 'mood-skull', 'mood-alien', 'mood-robot', 'mood-seeno', 'mood-blaze', 'mood-flake', 'mood-clover', 'mood-ward', 'mood-scope', 'mood-capsule', 'mood-helix', 'mood-beaker', 'mood-bulb', 'mood-glowstar', 'mood-legend'];
+const MOOD_CLASSES = ['mood-locked', 'mood-devil', 'mood-frozen', 'mood-hot', 'mood-ghost', 'mood-happy', 'mood-neutral', 'mood-calm', 'mood-fierce', 'mood-mad', 'mood-sad', 'mood-crying', 'mood-sleepy', 'mood-bubbles', 'mood-cloud', 'mood-coffee', 'mood-cool', 'mood-cozy', 'mood-daydream', 'mood-electric', 'mood-firedup', 'mood-focus', 'mood-grin', 'mood-headphones', 'mood-moon', 'mood-nature', 'mood-nerd', 'mood-party', 'mood-reset', 'mood-sleep', 'mood-smile', 'mood-sparkle', 'mood-starstruck', 'mood-strong', 'mood-study', 'mood-thinking', 'mood-zen', 'mood-doze', 'mood-playful', 'mood-cheerful', 'mood-shy', 'mood-hush', 'mood-eyeroll', 'mood-wow', 'mood-pleading', 'mood-rage', 'mood-skull', 'mood-alien', 'mood-robot', 'mood-seeno', 'mood-blaze', 'mood-flake', 'mood-clover', 'mood-ward', 'mood-scope', 'mood-capsule', 'mood-helix', 'mood-beaker', 'mood-bulb', 'mood-glowstar', 'mood-legend'];
 let currentMoodEmoji = '😊';
 let moodAutoMode = true; // auto-rotate each focus/break unless user just picked
 const moodWrap = document.getElementById('moodWrapLive');
