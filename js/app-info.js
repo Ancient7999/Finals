@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: `0.961`,
+      date: `19/12/2026`,
+      changes: [
+        `Fix to "Which negative sentence is correct?" showing two correct choices`
+      ]
+    },
+    {
       version: '0.96',
       date: '18/12/2026',
       changes: [
