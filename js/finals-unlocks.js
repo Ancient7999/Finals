@@ -109,7 +109,7 @@
     { emoji: '\uD83E\uDEE0', at: 3300, label: 'Melting', fam: 'mood-sleepy', cls: 'mood-cozy' },
     { emoji: '\uD83D\uDE34', at: 3500, label: 'Sleepy', fam: 'mood-sleepy', cls: 'mood-doze' },
     { emoji: '\uD83D\uDE1C', at: 3700, label: 'Playful', fam: 'mood-happy', cls: 'mood-playful' },
-    { emoji: '\uD83E\uDD2A', at: 3900, label: 'Zany', fam: 'mood-happy', cls: 'mood-zany' },
+    { emoji: '\uD83E\uDD2A', at: 3900, label: 'Cheerful', fam: 'mood-happy', cls: 'mood-cheerful' },
     { emoji: '\uD83E\uDD2D', at: 4100, label: 'Shy', fam: 'mood-happy', cls: 'mood-shy' },
     { emoji: '\uD83E\uDD2B', at: 4300, label: 'Quiet', fam: 'mood-calm', cls: 'mood-hush' },
     { emoji: '\uD83D\uDE44', at: 4500, label: 'Eye Roll', fam: 'mood-neutral', cls: 'mood-eyeroll' },
