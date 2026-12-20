@@ -445,8 +445,8 @@
     "cat": "Unit 6: Biology, Biochemistry & Pharmacology",
     "q": "Should you stop other medications when taking a new drug?",
     "options": [
-     "No.",
-     "Yes."
+     "No",
+     "Yes"
     ],
     "correct": 0,
     "explain": "When taking a new drug, you should not automatically stop the other medications. Review all medicines and ask your healthcare provider."
