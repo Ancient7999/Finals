@@ -9,7 +9,7 @@ var APP_INFO = {
       version: `0.961`,
       date: `19/12/2026`,
       changes: [
-        `Fix to "Which negative sentence is correct?" showing two correct choices`
+        `Fix to "Which negative sentence is correct?" showing two correct choices.`
       ]
     },
     {
