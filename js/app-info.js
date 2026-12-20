@@ -5,16 +5,23 @@
    Keep each block's version and date written the same way as below (the update check reads the first block). */
 var APP_INFO = {
   releases: [
-    {
+     {
+      version: `0.962`,
+      date: `20/12/2016`,
+      changes: [
+       `Grammar Unit 13 question with 2 correct choices fixed.`
+      ]
+     },
+     {
       version: `0.961`,
-      date: `19/12/2026`,
+      date: `20/12/2026`,
       changes: [
         `Fix to "Which negative sentence is correct?" showing two correct choices.`
       ]
     },
     {
       version: '0.96',
-      date: '18/12/2026',
+      date: '20/12/2026',
       changes: [
         'The remaining English ESE sections were updated, and their Draft badges were removed.',
         'The emoji burst now appears higher on the screen.',
