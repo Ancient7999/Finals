@@ -2,21 +2,21 @@
    For each update: add a new block at the TOP of `releases` (newest first) with the new version, the date
    (dd/mm/yyyy) and a few short, plain lines for students. Nothing else needs changing: the What's New
    pop-up, Settings → Changelog and the "new update" notice all read from here.
-   Keep each block's version and date written the same way as below (the update check reads the first block). */
+   Keep each block's version and date in single quotes, the same way as below (the update check reads the first block). */
 var APP_INFO = {
   releases: [
-     {
-      version: `0.962`,
-      date: `20/12/2016`,
+    {
+      version: '0.962',
+      date: '20/12/2026',
       changes: [
-       `Grammar Unit 13 question with 2 correct choices fixed.`
+        'Grammar Unit 13 question with 2 correct choices fixed.'
       ]
-     },
-     {
-      version: `0.961`,
-      date: `20/12/2026`,
+    },
+    {
+      version: '0.961',
+      date: '20/12/2026',
       changes: [
-        `Fix to "Which negative sentence is correct?" showing two correct choices.`
+        'Fix to "Which negative sentence is correct?" showing two correct choices.'
       ]
     },
     {

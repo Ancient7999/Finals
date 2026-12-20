@@ -90,7 +90,10 @@
     // no-cache: always asks the server, and refreshes the browser's copy that the script tag uses
     g.fetch(SRC, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
       if (!t) return;
-      var v = (t.match(/version:\s*'([^']+)'/) || [])[1], d = (t.match(/date:\s*'([^']+)'/) || [])[1];
+      // first release block only: later blocks are older, and GitHub's editor writes `backticks` instead of 'quotes'
+      var head = t.slice(0, t.search(/version\s*:/) + 400);
+      var v = (head.match(/version\s*:\s*['"`]([^'"`]+)['"`]/) || [])[1];
+      var d = (head.match(/date\s*:\s*['"`]([^'"`]+)['"`]/) || [])[1];
       if (v && (v !== V || (d && d !== D)) && (v + '|' + (d || '')) !== dismissed) showNotice(v + '|' + (d || ''));
     }).catch(function () {});
   }
