@@ -6,6 +6,16 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.97',
+      date: '22/12/2026',
+      changes: [
+        'Backgrounds were refined to look distinct.',
+        'UI fixes.',
+        'Underlined letters now display correctly.',
+        'The Pomodoro timer no longer covers OSPE pages.'
+      ]
+    },
+    {
       version: '0.962',
       date: '20/12/2026',
       changes: [

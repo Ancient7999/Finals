@@ -369,6 +369,15 @@ html.finals-no-grid:not([data-skin]) #fxCanvas {
   display: none !important;
 }
 
+/* Animated unlockable skin scenes (js/finals-bg-scenes.js): the canvas is the only backdrop. */
+html.finals-bg-scene body{background-image:none!important}
+html.finals-bg-scene body::before{opacity:0!important;background-image:none!important;content:none!important}
+html.finals-bg-scene #el-arquitecto-bg-layer,
+html.finals-bg-scene #fxCanvas{display:none!important}
+html.finals-bg-scene:not(.finals-basic)::before,
+html.finals-bg-scene:not(.finals-basic)::after{content:none!important}
+html.finals-basic #finals-bg-scene-canvas{display:none!important}
+
 /* subject cards without week sections: two columns on wide screens, one on phones */
 #materialCards.portal-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:640px){#materialCards.portal-cards{grid-template-columns:1fr}}

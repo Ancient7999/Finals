@@ -1,23 +1,24 @@
 /* Finals site-wide backgrounds (Settings → Backgrounds).
    Default = current look (mood colours + existing skin/effects).
-   Unlocks add Bubbles (RSO), Orbit particles (ATC-Math / Med Physics formulas excl. ch3),
-   and theme-selector skins. Auto-enable on unlock applies across the whole site. */
+   Unlocks add Bubbles, Orbit particles, and eight animated skin scenes
+   (js/finals-bg-scenes.js). Every solved question counts, in any subject.
+   Auto-enable on unlock applies across the whole site. */
 (function (global) {
   'use strict';
 
   var KEY = 'finals_bg_v1';
   var root = document.documentElement;
 
-  /* Theme-selector skins available as unlockable backgrounds (grid-haze stays with Default). */
+  /* Animated skin backgrounds (grid-haze stays with Default). */
   var SKIN_BGS = [
-    { id: 'aurora', label: 'Aurora', hint: 'Soft cyan dots' },
-    { id: 'violet-mist', label: 'Violet Mist', hint: 'Lavender haze' },
-    { id: 'copper-ember', label: 'Copper Ember', hint: 'Warm grid' },
-    { id: 'deep-ink', label: 'Deep Ink', hint: 'Dark diagonal wash' },
-    { id: 'teal-rift', label: 'Teal Rift', hint: 'Teal and gold lines' },
-    { id: 'amber-tide', label: 'Amber Tide', hint: 'Gold lattice' },
-    { id: 'summit-amber', label: 'Summit Amber', hint: 'Warm gold field' },
-    { id: 'rib-haze', label: 'Rib Haze', hint: 'Vertical ribs' }
+    { id: 'aurora', label: 'Aurora', hint: 'Shimmering light curtains' },
+    { id: 'violet-mist', label: 'Violet Mist', hint: 'Drifting banks of lavender fog' },
+    { id: 'copper-ember', label: 'Copper Ember', hint: 'Rising sparks from a forge glow' },
+    { id: 'deep-ink', label: 'Deep Ink', hint: 'Slow midnight ink clouds' },
+    { id: 'teal-rift', label: 'Teal Rift', hint: 'Pulsing electric fissures' },
+    { id: 'amber-tide', label: 'Amber Tide', hint: 'Rolling waves of liquid gold' },
+    { id: 'summit-amber', label: 'Summit Amber', hint: 'A warm dawn over mountain ridges' },
+    { id: 'rib-haze', label: 'Rib Haze', hint: 'Quiet bands of dusk cloud drifting sideways' }
   ];
 
   var FX_BGS = [
@@ -61,6 +62,7 @@
   function stopFx() {
     try { if (global.FinalsBgBubbles) FinalsBgBubbles.stop(); } catch (e) {}
     try { if (global.FinalsBgOrbit) FinalsBgOrbit.stop(); } catch (e) {}
+    try { if (global.FinalsBgScenes) FinalsBgScenes.stop(); } catch (e) {}
   }
 
 function apply(id, opts) {
@@ -76,7 +78,7 @@ function apply(id, opts) {
 
     stopFx();
     root.removeAttribute('data-finals-bg');
-    root.classList.remove('finals-bg-bubbles', 'finals-bg-particles', 'finals-bg-skin');
+    root.classList.remove('finals-bg-bubbles', 'finals-bg-particles', 'finals-bg-skin', 'finals-bg-scene');
     root.removeAttribute('data-skin');
 
 if (st.id === 'default' || st.id === 'bubbles' || st.id === 'particles') {
@@ -104,6 +106,7 @@ if (st.id === 'default' || st.id === 'bubbles' || st.id === 'particles') {
     } else {
       root.classList.add('finals-bg-skin');
       root.setAttribute('data-skin', st.id);
+      if (global.FinalsBgScenes && FinalsBgScenes.start(st.id)) root.classList.add('finals-bg-scene');
     }
   }
 
@@ -155,7 +158,7 @@ if (st.id === 'default' || st.id === 'bubbles' || st.id === 'particles') {
       btn.disabled = !open;
       btn.setAttribute('aria-pressed', o.id === cur ? 'true' : 'false');
       btn.innerHTML = '<span class="finals-bg-opt-name">' + o.label + (open ? '' : ' 🔒') + '</span>'
-        + '<span class="finals-bg-opt-hint">' + (open ? o.hint : 'Solve Medical Physics questions to unlock') + '</span>';
+        + '<span class="finals-bg-opt-hint">' + (open ? o.hint : 'Solve questions in any subject to unlock') + '</span>';
       if (open) {
         btn.addEventListener('click', function () { select(o.id); });
       }
@@ -182,7 +185,7 @@ if (st.id === 'default' || st.id === 'bubbles' || st.id === 'particles') {
     panel.className = 'settings-panel';
     panel.id = 'settings-panel-backgrounds';
     panel.innerHTML = '<div class="settings-panel-title">Backgrounds</div>'
-      + '<p class="setting-item-desc" style="margin:0 0 14px;">Default keeps your current look. Unlocks from Medical Physics add more backgrounds for the whole site.</p>'
+      + '<p class="setting-item-desc" style="margin:0 0 14px;">Default keeps your current look. Backgrounds unlock from questions solved in any subject.</p>'
       + '<div class="finals-bg-list" id="finalsBgList" role="listbox" aria-label="Backgrounds"></div>';
     panels.appendChild(panel);
   }

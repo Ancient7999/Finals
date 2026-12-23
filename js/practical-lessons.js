@@ -93,20 +93,7 @@
     const src = d.src + '?embed=' + encodeURIComponent(d.view) + '&v=1';
     if (fr.getAttribute('src') !== src) fr.setAttribute('src', src);
     if (typeof showView === 'function') showView('practicalView');
-    fitDock();
   }
-  // keep the device clear of the fixed timer dock (it spans the bottom of the screen on phones)
-  function fitDock() {
-    const v = document.getElementById('practicalView'); if (!v || !v.classList.contains('active')) return;
-    const dk = document.getElementById('timerDock'); let pad = 0;
-    if (dk && getComputedStyle(dk).display !== 'none') {
-      const r = dk.getBoundingClientRect(); const fr = document.querySelector('#practicalView .practical-frame-wrap').getBoundingClientRect();
-      if (r.width && r.left < fr.right && r.right > fr.left && r.top < innerHeight) pad = Math.max(0, innerHeight - r.top + 6);
-      if (innerWidth > 600) pad = 0; // on wide screens the dock sits in a corner; let the device use the full height
-    }
-    v.style.paddingBottom = pad ? pad + 'px' : '';
-  }
-  addEventListener('resize', fitDock);
   function closeDevice() {
     document.documentElement.classList.remove('finals-cursor-over-device');
     if (typeof showView === 'function') showView('setsView');

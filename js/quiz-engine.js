@@ -3926,7 +3926,7 @@ function stepRecapHTML(i, inReview){
   let h='<div class="step-recap'+(inReview?' in-review':'')+'"'+(inReview?'':' id="stepRecap"')+' role="group" aria-label="Series recap"><div class="step-recap-title">Series recap</div><ol class="step-recap-list">';
   for(let j=a;j<=b;j++){
     const s=questions[j], ans=s.__name?saqAccepts(s.__name)[0]:(isTypedStep(s)?saqShownAnswer(s):(s.options||[])[s.correct]);
-    h+='<li class="step-recap-item'+(j===i?' is-current':'')+'"><div class="step-recap-label"><span class="step-recap-num">Step '+(s.__stepIdx+1)+'</span><span class="step-recap-prompt">'+escapeHtml(s.__name?s.__name.prompt:(s.prompt||''))+'</span></div>'
+    h+='<li class="step-recap-item'+(j===i?' is-current':'')+'"><div class="step-recap-label"><span class="step-recap-num">Step '+(s.__stepIdx+1)+'</span><span class="step-recap-prompt">'+underlineHTML(s.__name?s.__name.prompt:(s.prompt||''))+'</span></div>'
       +'<div class="step-recap-answer"><span class="step-recap-check" aria-hidden="true">✓</span><span class="step-recap-text">'+escapeHtml(ans==null?'':String(ans))+'</span></div></li>';
     if(j<b) h+='<li class="step-recap-arrow" aria-hidden="true"><svg viewBox="0 0 16 22" width="16" height="22"><path d="M8 1v17M3 13l5 6 5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>';
   }
@@ -4081,7 +4081,7 @@ function renderQuestion(){
     if(q.image) qText.insertAdjacentHTML('beforeend', stepFigureHTML(q,false));
     const stem=document.createElement('div'); stem.className='step-stem'; applyUnderline(stem, q.q||'');
     const pr=document.createElement('div'); pr.className='step-prompt';
-    const txt=document.createElement('span'); txt.textContent=q.prompt||'';
+    const txt=document.createElement('span'); applyUnderline(txt, q.prompt||'');
     // a one-step question reads like a normal question: no "Step 1 / 1" badge
     if(!isSingleStep(q)){ const badge=document.createElement('span'); badge.className='step-badge'; badge.textContent='Step '+(q.__stepIdx+1)+' / '+q.__stepCount; pr.append(badge); }
     pr.append(txt);
@@ -4254,14 +4254,14 @@ function resultItemHTML(q,i){
   }
   if(isSaq(q)){
     const a=answers[i], ok=!!(a&&a.correct);
-    const sh=isTypedStep(q)?'<div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+escapeHtml(q.prompt||'')+'</div>':'';
+    const sh=isTypedStep(q)?'<div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+underlineHTML(q.prompt||'')+'</div>':'';
     const ex=(!isTypedStep(q) || q.__stepIdx===q.__stepCount-1)?'<div class="rex">'+escapeHtml(q.explain||'')+'</div>':'';
     return '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>'+sh+(isTypedStep(q)&&q.__stepIdx===0?stepFigureHTML(q,true):'')+'<div class="rline '+(ok?'rok':'rbad')+'">Your answer: '+(ok?(isSaqMulti(q)?a.parts.map(escapeHtml).join(' · '):saqDoneHTML(a)):'—')+'</div><div class="rline rok">Answer: '+escapeHtml(saqShownAnswer(q))+'</div>'+ex;
   }
   const pick=answers[i], ok=pick===q.correct;
   const opts=q.options||[];
   const head=(isStep(q) && !isSingleStep(q))
-    ? '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+escapeHtml(q.prompt||'')+'</div>'
+    ? '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div><div class="rstep">Step '+(q.__stepIdx+1)+' / '+q.__stepCount+' · '+underlineHTML(q.prompt||'')+'</div>'
     : '<div class="rq">'+(i+1)+'. '+underlineHTML(q.q)+'</div>';
   const showEx=!isStep(q) || q.__stepIdx===q.__stepCount-1;
   return head+'<div class="rline '+(ok?'rok':'rbad')+'">Your pick: '+(pick==null?'—':escapeHtml(opts[pick]))+'</div><div class="rline rok">Correct: '+escapeHtml(opts[q.correct]==null?'':opts[q.correct])+'</div>'+(showEx?'<div class="rex">'+escapeHtml(q.explain||'')+'</div>':'')+((isStep(q) && q.__stepIdx===q.__stepCount-1)?stepRecapHTML(i,true):'');

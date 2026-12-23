@@ -73,9 +73,9 @@
     var box = $('changelog-releases'); if (!box) return;
     var v = $('about-version'), d = $('about-revision-date');
     if (v) v.textContent = V; if (d) d.textContent = D;
-    // newest first, whatever order the blocks were written in
-    var vnum = function (r) { return String(r.version).split('.').map(Number); };
-    var list = releases.slice().sort(function (a, b) { var x = vnum(a), y = vnum(b); for (var i = 0; i < Math.max(x.length, y.length); i++) { var d = (y[i] || 0) - (x[i] || 0); if (d) return d; } return 0; });
+    // newest first, whatever order the blocks were written in; decimal-style numbers put 0.97 above 0.963
+    var vnum = function (r) { var n = parseFloat(String(r.version)); return isFinite(n) ? n : 0; };
+    var list = releases.slice().sort(function (a, b) { return vnum(b) - vnum(a); });
     box.innerHTML = list.map(function (r) {
       return '<div class="cl-release"><div class="cl-ver">v' + esc(r.version) + ' — ' + esc(r.date) + '</div><ul class="changelog-list">' +
         (r.changes || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';

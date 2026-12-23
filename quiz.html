@@ -10,7 +10,7 @@
 <link rel="icon" type="image/x-icon" href="icons/neutral.ico">
 <link rel="apple-touch-icon" href="icons/neutral.ico">
 
-<script src="js/app-info.js?v=1"></script>
+<script src="js/app-info.js?v=10"></script>
 <script src="js/finals-offline.js?v=11"></script>
 <script src="js/finals-dock-stack.js"></script>
 <script src="js/finals-look.js?v=4"></script>
@@ -1375,14 +1375,14 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
   text-shadow: none !important;
 }
 </style>
-<link rel="stylesheet" href="css/quiz-finals.css?v=31">
+<link rel="stylesheet" href="css/quiz-finals.css?v=33">
 <link rel="stylesheet" href="css/formula-practice.css?v=6">
 <link rel="stylesheet" href="css/study-finals.css?v=18">
 <link rel="stylesheet" href="css/local-fonts.css">
 <link rel="stylesheet" href="finals-theme/fonts.css">
 <link rel="stylesheet" href="finals-theme/theme-vars.css">
 <link rel="stylesheet" href="finals-theme/colorizer.css">
-<link rel="stylesheet" href="css/finals.css?v=10">
+<link rel="stylesheet" href="css/finals.css?v=11">
 <link rel="stylesheet" href="css/controls.css?v=6">
 <link rel="stylesheet" href="css/finals-look.css?v=5">
 <link rel="stylesheet" href="css/finals-site.css?v=6">
@@ -3300,6 +3300,12 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
   const labelEl = document.getElementById('materialsLabel');
   let catalog = null;
   let activeSubjectId = null;
+  let catalogSignature = '';
+  let featuresStarted = false;
+  let loadSeq = 0;
+  let pendingLoad = null;
+  let lastRefreshAt = 0;
+  let bootPageShowPending = true;
 
   function portalToast(msg){
     if(typeof showToast === 'function'){ showToast(msg, 2600); return; }
@@ -3552,58 +3558,120 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
   const backBtn = document.getElementById('portalBackBtn');
   if(backBtn) backBtn.addEventListener('click', ()=>{ goPortal(); });
 
-  fetch('data/catalog.json', { cache: 'no-store' })
-    .then(r=>{ if(!r.ok) throw new Error('catalog ' + r.status); return r.json(); })
-    .then(data=>{
-      catalog = data;
-      const firstOpen = (catalog.subjects||[]).find(s=>!s.locked) || (catalog.subjects||[])[0];
+  function startPortalFeatures(){
+    if(featuresStarted) return;
+    featuresStarted = true;
+    showView('portalView');
+    if(location.hash === '#study'){
+      const sub = (catalog.subjects||[]).find(s=>(s.materials||[]).some(x=>x.id==='medphys-finals')) || (catalog.subjects||[])[0];
+      const mm = sub && (sub.materials||[]).find(x=>x.id==='medphys-finals');
+      if(mm && window.StudyNotes) StudyNotes.open(Object.assign({}, mm, { subjectName: sub.name }), { from:'portalView', openQuiz: ()=> openMaterial(mm, sub) });
+    } else if(location.hash === '#pictures'){
+      const sub = (catalog.subjects||[])[0], mm = sub && sub.materials.find(x=>x.study && x.study.images);
+      if(mm && window.StudyNotes) StudyNotes.open(Object.assign({}, mm, { subjectName: sub.name }), { from:'portalView', openQuiz: ()=> openMaterial(mm, sub) });
+    }
+    if(window.StudyProfiles){
+      StudyProfiles.start().then(()=>{
+        if(window.StudyProgress && typeof StudyProgress.getPomodoroEnabled==='function'){
+          setPomodoroEnabled(StudyProgress.getPomodoroEnabled(), { fromSync:true });
+        }
+        if(window.StudyChat) return StudyChat.start();
+      }).then(()=>{
+        if(window.StudyCursors) StudyCursors.syncFromParty();
+        if(window.StudyPartyTimers) StudyPartyTimers.syncFromParty();
+        if(window.StudyParty && StudyParty.applyNavLock) StudyParty.applyNavLock();
+      }).catch(err=>{
+        console.warn(err);
+        portalToast('Profile sign-in failed — check Anonymous Auth');
+      });
+    } else if(window.StudyChat){
+      StudyChat.start().catch(err=>console.warn(err));
+    }
+    // Now it will actually run!
+    if(window.StudyNetStatus) StudyNetStatus.start();
+  }
+
+  function applyCatalog(data, initial){
+    if(!data || typeof data !== 'object' || !Array.isArray(data.subjects)) throw new Error('Invalid catalog.json');
+    const signature = JSON.stringify(data);
+    const subjects = data.subjects;
+    // Keep the student's chosen subject across a refresh; fall back only if it has gone.
+    if(initial || activeSubjectId == null || !subjects.some(s=>s && s.id===activeSubjectId)){
+      const firstOpen = subjects.find(s=>s && !s.locked) || subjects[0];
       activeSubjectId = firstOpen ? firstOpen.id : null;
+    }
+    catalog = data;
+    if(signature !== catalogSignature){
       renderTabs();
       renderMaterials();
       renderOnline();
-      showView('portalView');
-      if(location.hash === '#study'){
-        const sub = (catalog.subjects||[]).find(s=>(s.materials||[]).some(x=>x.id==='medphys-finals')) || (catalog.subjects||[])[0];
-        const mm = sub && (sub.materials||[]).find(x=>x.id==='medphys-finals');
-        if(mm && window.StudyNotes) StudyNotes.open(Object.assign({}, mm, { subjectName: sub.name }), { from:'portalView', openQuiz: ()=> openMaterial(mm, sub) });
-      } else if(location.hash === '#pictures'){
-        const sub = (catalog.subjects||[])[0], mm = sub && sub.materials.find(x=>x.study && x.study.images);
-        if(mm && window.StudyNotes) StudyNotes.open(Object.assign({}, mm, { subjectName: sub.name }), { from:'portalView', openQuiz: ()=> openMaterial(mm, sub) });
-      }
-      if(window.StudyProfiles){
-        StudyProfiles.start().then(()=>{
-          if(window.StudyProgress && typeof StudyProgress.getPomodoroEnabled==='function'){
-            setPomodoroEnabled(StudyProgress.getPomodoroEnabled(), { fromSync:true });
-          }
-          if(window.StudyChat) return StudyChat.start();
-        }).then(()=>{
-          if(window.StudyCursors) StudyCursors.syncFromParty();
-          if(window.StudyPartyTimers) StudyPartyTimers.syncFromParty();
-          if(window.StudyParty && StudyParty.applyNavLock) StudyParty.applyNavLock();
-        }).catch(err=>{
-          console.warn(err);
-          portalToast('Profile sign-in failed — check Anonymous Auth');
-        });
-      } else if(window.StudyChat){
-        StudyChat.start().catch(err=>console.warn(err));
-      }
-      // Now it will actually run!
-      if(window.StudyNetStatus) StudyNetStatus.start();
-    })
-    .catch(err=>{
-      console.error(err);
-      cardsEl.innerHTML = '<p class="portal-sub" style="color:#f88">Could not load catalog.json. ' + esc(err.message) + '</p>';
-    });
+      catalogSignature = signature;
+    }
+    startPortalFeatures();
+  }
+
+  // cache: 'no-store' bypasses the HTTP cache. The changing query also avoids a shared cache
+  // handing back the old catalog after a deploy. Never clear the rendered cards until the new
+  // catalog has parsed, and never leave the current view (a quiz may be in progress).
+  function loadCatalog(initial, replace){
+    if(pendingLoad && !replace) return pendingLoad;
+    const seq = ++loadSeq;
+    const url = 'data/catalog.json?fresh=' + Date.now();
+    pendingLoad = fetch(url, { cache: 'no-store' })
+      .then(r=>{ if(!r.ok) throw new Error('catalog ' + r.status); return r.json(); })
+      .then(data=>{
+        if(seq !== loadSeq) return false;
+        applyCatalog(data, initial);
+        lastRefreshAt = Date.now();
+        return true;
+      })
+      .catch(err=>{
+        if(seq !== loadSeq) return false;
+        console.error(err);
+        // A refresh failure keeps the last working catalog on screen; only an empty portal
+        // shows the load error. The next restore/visibility retry can recover it.
+        if(!catalog) cardsEl.innerHTML = '<p class="portal-sub" style="color:#f88">Could not load catalog.json. ' + esc(err.message) + '</p>';
+        return false;
+      })
+      .finally(()=>{ if(seq === loadSeq) pendingLoad = null; });
+    return pendingLoad;
+  }
+
+  function refreshCatalog(force){
+    const now = Date.now();
+    if(!force && now - lastRefreshAt < 3000) return;
+    if(pendingLoad && !catalog) return; // initial load is already in flight
+    lastRefreshAt = now;
+    loadCatalog(false, force);
+  }
+
+  // A tab restored from the back/forward cache keeps its old DOM and does not rerun this
+  // initial load. Refresh the catalog on that pageshow. Also cover the first pageshow of a
+  // restored document that reports persisted === false, and retry on tab reactivation.
+  window.addEventListener('pageshow', e=>{
+    if(bootPageShowPending){
+      bootPageShowPending = false;
+      if(!e.persisted) return; // this document's normal first load; loadCatalog(true) started it
+    }
+    refreshCatalog(true);
+  });
+  document.addEventListener('visibilitychange', ()=>{
+    if(document.hidden) return;
+    refreshCatalog(false);
+  });
+  window.addEventListener('online', ()=>{ refreshCatalog(false); });
+
+  loadCatalog(true);
 
 
 })();
 
 </script>
 <script src="js/subscripts.js"></script>
-<script src="js/quiz-engine.js?v=59"></script>
+<script src="js/quiz-engine.js?v=60"></script>
 <script src="js/formula-gen-finals.js?v=5"></script>
 <script src="js/formula-gen-practical.js?v=1"></script>
-<script src="js/practical-lessons.js?v=2"></script>
+<script src="js/practical-lessons.js?v=3"></script>
 <script src="js/finals-exams.js"></script>
 <script src="js/formula-diagram.js?v=2"></script>
 <script src="js/formula-practice.js?v=14"></script>
@@ -3663,9 +3731,10 @@ document.getElementById('studyNotesBtn').addEventListener('click', ()=>{
 <script src="js/finals-unlocks.js?v=22"></script>
 <script src="js/finals-bg-bubbles.js?v=1"></script>
 <script src="js/finals-bg-orbit.js?v=1"></script>
-<script src="js/finals-bg.js?v=2"></script>
+<script src="js/finals-bg-scenes.js?v=3"></script>
+<script src="js/finals-bg.js?v=4"></script>
 <script src="js/finals-lines.js?v=2"></script>
-<script src="js/app-update.js?v=4"></script>
+<script src="js/app-update.js?v=5"></script>
 <script>
 function setFavicon(subjectId) {
   const map = {
