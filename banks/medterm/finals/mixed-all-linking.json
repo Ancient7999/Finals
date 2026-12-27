@@ -4158,7 +4158,7 @@
     "leftItems": [
      {
       "id": "1",
-      "text": "Test/o or Testicul/o or Orchi/o or Orchid/o"
+      "text": "Test/o or Testicul/o or Orchi/o or Orch/o or Orchid/o"
      },
      {
       "id": "2",
@@ -4215,7 +4215,7 @@
      "5": "E",
      "6": "F"
     },
-    "explain": "Test/o, Testicul/o, Orchi/o, and Orchid/o mean testis; Sperm/o, Spermat/o, and Sperm/i mean sperm; Balan/o means glans penis; Epididym/o means epididymis; Perine/o means perineum; Prostat/o means prostate gland."
+    "explain": "Test/o, Testicul/o, Orchi/o, Orch/o, and Orchid/o mean testis; Sperm/o, Spermat/o, and Sperm/i mean sperm; Balan/o means glans penis; Epididym/o means epididymis; Perine/o means perineum; Prostat/o means prostate gland."
    },
    {
     "id": "FN-MTXDL-007",

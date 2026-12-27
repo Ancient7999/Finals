@@ -6,6 +6,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: '0.98',
+      date: '28/12/2026',
+      changes: [
+        'Medical Terminology: the testis question now has five fields (Test/o, Testicul/o, Orchi/o, Orch/o, Orchid/o) and every explanation lists all five.',
+      ]
+    },
+    {
       version: '0.97',
       date: '22/12/2026',
       changes: [

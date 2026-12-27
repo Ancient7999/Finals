@@ -501,7 +501,7 @@
     ],
     "anyOrder": true,
     "fieldLabel": "combining form",
-    "explain": "Hepat/o and Hepatic/o both mean liver, as in hepatitis."
+    "explain": "Hepat/o and Hepatic/o both mean liver, as in hepatitis and hepaticotomy."
    },
    {
     "id": "FN-MTX917-053",
@@ -3066,7 +3066,9 @@
       "Testicul/o"
      ],
      [
-      "Orchi/o",
+      "Orchi/o"
+     ],
+     [
       "Orch/o"
      ],
      [
@@ -3075,7 +3077,7 @@
     ],
     "anyOrder": true,
     "fieldLabel": "combining form",
-    "explain": "Test/o, Testicul/o, Orchi/o and Orchid/o all mean testis, and Orchi/o also appears as Orch/o, as in orchidopexy and monorchism."
+    "explain": "Test/o, Testicul/o, Orchi/o, Orch/o and Orchid/o all mean testis, as in orchidopexy and monorchism."
    },
    {
     "id": "FN-MTXD-026",

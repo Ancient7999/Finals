@@ -227,11 +227,11 @@
     "options": [
      "Test/o, Prostat/o, Orchi/o, Balan/o.",
      "Epididym/o, Testicul/o, Vas/o, Orchid/o.",
-     "Test/o, Testicul/o, Orchi/o, Orchid/o.",
+     "Test/o, Testicul/o, Orchi/o, Orch/o, Orchid/o.",
      "Test/o, Vas/o, Perine/o, Orchid/o."
     ],
     "correct": 2,
-    "explain": "Test/o, Testicul/o, Orchi/o, and Orchid/o are the four combining forms that mean testis. \"Test/o, Prostat/o, Orchi/o, Balan/o\" includes Prostat/o (prostate gland) and Balan/o (glans penis). \"Epididym/o, Testicul/o, Vas/o, Orchid/o\" includes Epididym/o (epididymis) and Vas/o (vessel). \"Test/o, Vas/o, Perine/o, Orchid/o\" includes Vas/o (vessel) and Perine/o (region between the scrotum and anus)."
+    "explain": "Test/o, Testicul/o, Orchi/o, Orch/o, and Orchid/o are the five combining forms that mean testis. \"Test/o, Prostat/o, Orchi/o, Balan/o\" includes Prostat/o (prostate gland) and Balan/o (glans penis). \"Epididym/o, Testicul/o, Vas/o, Orchid/o\" includes Epididym/o (epididymis) and Vas/o (vessel). \"Test/o, Vas/o, Perine/o, Orchid/o\" includes Vas/o (vessel) and Perine/o (region between the scrotum and anus)."
    },
    {
     "id": "FN-MT2526-017",
@@ -259,7 +259,7 @@
      "Bladder, the hollow organ that stores urine before it is released from the body."
     ],
     "correct": 1,
-    "explain": "Prostat/o means prostate gland. \"Testis, the male gonad that produces sperm and hormones\" is denoted by Test/o, Testicul/o, Orchi/o, or Orchid/o. \"Sperm, the male reproductive cell or gamete produced in the testis\" is denoted by Sperm/o, Spermat/o, or Sperm/i. \"Bladder, the organ that stores urine before it leaves the body\" is denoted by Cyst/o or Vesic/o."
+    "explain": "Prostat/o means prostate gland. \"Testis, the male gonad that produces sperm and hormones\" is denoted by Test/o, Testicul/o, Orchi/o, Orch/o, or Orchid/o. \"Sperm, the male reproductive cell or gamete produced in the testis\" is denoted by Sperm/o, Spermat/o, or Sperm/i. \"Bladder, the organ that stores urine before it leaves the body\" is denoted by Cyst/o or Vesic/o."
    },
    {
     "id": "FN-MT2526-019",
@@ -301,7 +301,7 @@
      "Testis, the male gonad producing sperm and hormones."
     ],
     "correct": 1,
-    "explain": "Balan/o means glans penis, the head of the penis. \"Vessel, as in the vas deferens duct\" is Vas/o. \"Epididymis, the coiled duct on the testis\" is Epididym/o. \"Testis, the male gonad producing sperm and hormones\" is Test/o, Testicul/o, Orchi/o, or Orchid/o."
+    "explain": "Balan/o means glans penis, the head of the penis. \"Vessel, as in the vas deferens duct\" is Vas/o. \"Epididymis, the coiled duct on the testis\" is Epididym/o. \"Testis, the male gonad producing sperm and hormones\" is Test/o, Testicul/o, Orchi/o, Orch/o, or Orchid/o."
    },
    {
     "id": "FN-MT2526-022",
