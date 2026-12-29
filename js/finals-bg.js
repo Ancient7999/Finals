@@ -1,6 +1,6 @@
 /* Finals site-wide backgrounds (Settings → Backgrounds).
    Default = current look (mood colours + existing skin/effects).
-   Unlocks add Bubbles, Orbit particles, and eight animated skin scenes
+   Unlocks add Bubbles, Orbit particles, and four animated skin scenes
    (js/finals-bg-scenes.js). Every solved question counts, in any subject.
    Auto-enable on unlock applies across the whole site. */
 (function (global) {
