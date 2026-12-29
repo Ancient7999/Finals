@@ -82,56 +82,10 @@
     }).join('');
   }
 
-  /* —— new update notice —— */
-  var last = 0, shown = false, dismissed = '', SRC = 'js/app-info.js';
-  function check() {
-    if (shown || !g.fetch || g.location.protocol === 'file:') return;
-    var now = Date.now(); if (now - last < 60000) return; last = now;
-    // no-cache: always asks the server, and refreshes the browser's copy that the script tag uses
-    g.fetch(SRC, { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
-      if (!t) return;
-      // first release block only: later blocks are older, and GitHub's editor writes `backticks` instead of 'quotes'
-      var head = t.slice(0, t.search(/version\s*:/) + 400);
-      var v = (head.match(/version\s*:\s*['"`]([^'"`]+)['"`]/) || [])[1];
-      var d = (head.match(/date\s*:\s*['"`]([^'"`]+)['"`]/) || [])[1];
-      if (v && (v !== V || (d && d !== D)) && (v + '|' + (d || '')) !== dismissed) showNotice(v + '|' + (d || ''));
-    }).catch(function () {});
-  }
-  function showNotice(key) {
-    if (shown || !document.body) return; shown = true;
-    var n = document.createElement('div'); n.className = 'finals-upd'; n.id = 'finalsUpdateNotice'; n.setAttribute('role', 'status'); n.setAttribute('aria-live', 'polite');
-    n.innerHTML = '<div class="finals-upd-card"><span class="finals-upd-text">A new update is available.</span><span class="finals-upd-acts"><button type="button" class="finals-upd-btn finals-upd-dismiss">Dismiss</button><button type="button" class="finals-upd-btn finals-upd-go">Update</button></span></div>';
-    document.body.appendChild(n);
-    // Dismiss: hide it for this page session only; a newer version than the dismissed one shows it again
-    n.querySelector('.finals-upd-dismiss').addEventListener('click', function () { dismissed = key || dismissed || '*'; shown = false; if (n.parentNode) n.parentNode.removeChild(n); });
-    n.querySelector('.finals-upd-go').addEventListener('click', function () {
-      this.disabled = true; this.textContent = 'Updating…';
-      var here = g.location.href.split('#')[0];
-      var go = function () { try { var u = new URL(g.location.href); u.searchParams.set('u', Date.now()); g.location.replace(u.toString()); } catch (e) { g.location.reload(); } };
-      // refresh the cached page, version file and every same-origin script and stylesheet on this page first, then load the page past the cache
-      var jobs = [g.fetch(here, { cache: 'reload' }), g.fetch(SRC, { cache: 'reload' })], seen = {};
-      seen[new URL(here, g.location.href).href] = seen[new URL(SRC, g.location.href).href] = true;
-      var els = document.querySelectorAll('script[src], link[rel~="stylesheet"][href]');
-      for (var i = 0; i < els.length; i++) {
-        var raw = els[i].getAttribute(els[i].tagName === 'SCRIPT' ? 'src' : 'href'); if (!raw) continue;
-        try {
-          var u = new URL(raw, g.location.href);
-          if (u.origin !== g.location.origin || !/^https?:$/.test(u.protocol) || seen[u.href]) continue;
-          seen[u.href] = true;
-          jobs.push(g.fetch(u.href, { cache: 'reload' }).catch(function () {}));
-        } catch (e) {}
-      }
-      Promise.all(jobs.map(function (j) { return Promise.resolve(j).catch(function () {}); })).then(go, go);
-    });
-  }
-  g.FinalsUpdate = { check: function () { last = 0; check(); }, show: showNotice, version: V };
+  /* Auto-update notice disabled: the app is final and no longer pings js/app-info.js. */
 
   function start() {
     fillChangelog(); checkWelcomePopup();
-    setTimeout(check, 6000);
-    setInterval(function () { if (!document.hidden) check(); }, 10 * 60000);
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) check(); });
-    g.addEventListener('pageshow', function (e) { if (e.persisted) { last = 0; check(); } });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })(window);

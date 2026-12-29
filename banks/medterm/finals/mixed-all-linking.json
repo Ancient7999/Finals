@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medterm",
  "title": "Mixed Medical Terminology - All Lectures: Linking",
- "formSize": 69,
+ "formSize": 83,
  "forms": [
   "A"
  ],
@@ -1170,7 +1170,7 @@
     "id": "FN-MTX917-134",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1178,35 +1178,19 @@
      },
      {
       "id": "2",
-      "text": "Dermal"
-     },
-     {
-      "id": "3",
       "text": "Dermatologist"
      },
      {
-      "id": "4",
-      "text": "Cutaneous"
+      "id": "3",
+      "text": "Dermal"
      },
      {
-      "id": "5",
+      "id": "4",
       "text": "Enterocele"
      },
      {
-      "id": "6",
-      "text": "Esophagoscopy"
-     },
-     {
-      "id": "7",
-      "text": "Gastroptosis"
-     },
-     {
-      "id": "8",
-      "text": "Hepatectomy"
-     },
-     {
-      "id": "9",
-      "text": "Carcinoma"
+      "id": "5",
+      "text": "Cutaneous"
      }
     ],
     "rightItems": [
@@ -1221,34 +1205,63 @@
      {
       "id": "C",
       "text": "CF+S"
-     },
-     {
-      "id": "D",
-      "text": "P+R+S"
-     },
-     {
-      "id": "E",
-      "text": "P+CF+S"
      }
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "B",
-     "5": "C",
-     "6": "C",
-     "7": "C",
-     "8": "B",
-     "9": "B"
+     "2": "C",
+     "3": "B",
+     "4": "C",
+     "5": "B"
     },
-    "explain": "Cytotoxic is CF+R+S; Dermal, Cutaneous, Hepatectomy, and Carcinoma are R+S; Dermatologist, Enterocele, Esophagoscopy, and Gastroptosis are CF+S."
+    "explain": "Cytotoxic → CF+R+S. Dermatologist, Enterocele → CF+S. Dermal, Cutaneous → R+S."
+   },
+   {
+    "id": "FN-MTX917-154",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Esophagoscopy"
+     },
+     {
+      "id": "2",
+      "text": "Hepatectomy"
+     },
+     {
+      "id": "3",
+      "text": "Gastroptosis"
+     },
+     {
+      "id": "4",
+      "text": "Carcinoma"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "R+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A",
+     "3": "B",
+     "4": "A"
+    },
+    "explain": "Esophagoscopy, Gastroptosis → CF+S. Hepatectomy, Carcinoma → R+S."
    },
    {
     "id": "FN-MTX917-135",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1269,22 +1282,6 @@
      {
       "id": "5",
       "text": "Gynecologist"
-     },
-     {
-      "id": "6",
-      "text": "Lithotripsy"
-     },
-     {
-      "id": "7",
-      "text": "Necrosis"
-     },
-     {
-      "id": "8",
-      "text": "Oncology"
-     },
-     {
-      "id": "9",
-      "text": "Orthopedist"
      }
     ],
     "rightItems": [
@@ -1307,10 +1304,6 @@
      {
       "id": "E",
       "text": "CF+S"
-     },
-     {
-      "id": "F",
-      "text": "R+S"
      }
     ],
     "correct_pairs": {
@@ -1318,31 +1311,72 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "E",
-     "7": "F",
-     "8": "E",
-     "9": "C"
+     "5": "E"
     },
-    "explain": "Endocrinology is P+CF+S; Anesthesia is P+R+S; Fibroadenoma and Orthopedist are CF+R+S; Genogram is CF+R; Gynecologist, Lithotripsy, and Oncology are CF+S; Necrosis is R+S."
+    "explain": "Endocrinology → P+CF+S; Anesthesia → P+R+S; Fibroadenoma → CF+R+S; Genogram → CF+R; Gynecologist → CF+S."
+   },
+   {
+    "id": "FN-MTX917-155",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Lithotripsy"
+     },
+     {
+      "id": "2",
+      "text": "Necrosis"
+     },
+     {
+      "id": "3",
+      "text": "Oncology"
+     },
+     {
+      "id": "4",
+      "text": "Orthopedist"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "CF+R+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+S"
+     },
+     {
+      "id": "C",
+      "text": "R+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "C",
+     "3": "B",
+     "4": "A"
+    },
+    "explain": "Lithotripsy → CF+S; Necrosis → R+S; Oncology → CF+S; Orthopedist → CF+R+S."
    },
    {
     "id": "FN-MTX917-136",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
-      "text": "Morphometry"
-     },
-     {
-      "id": "2",
       "text": "Toxicoderma"
      },
      {
-      "id": "3",
+      "id": "2",
       "text": "Hydrophobia"
+     },
+     {
+      "id": "3",
+      "text": "Morphometry"
      },
      {
       "id": "4",
@@ -1354,31 +1388,66 @@
      },
      {
       "id": "6",
+      "text": "Arterionecrosis"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "CF+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+R"
+     },
+     {
+      "id": "C",
+      "text": "CF+R+S"
+     },
+     {
+      "id": "D",
+      "text": "R+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "C",
+     "3": "A",
+     "4": "D",
+     "5": "B",
+     "6": "C"
+    },
+    "explain": "Toxicoderma, Scleroderma → CF+R. Hydrophobia, Arterionecrosis → CF+R+S. Morphometry → CF+S. Stenosis → R+S. Read each term root by root: CF (combining form), R (root), and S (suffix) in the written order."
+   },
+   {
+    "id": "FN-MTX917-156",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
       "text": "Sonographer"
      },
      {
-      "id": "7",
-      "text": "Angiogram"
-     },
-     {
-      "id": "8",
-      "text": "Vasospasm"
-     },
-     {
-      "id": "9",
-      "text": "Vasculopath"
-     },
-     {
-      "id": "10",
+      "id": "2",
       "text": "Aortalgia"
      },
      {
-      "id": "11",
-      "text": "Arterionecrosis"
+      "id": "3",
+      "text": "Vasculopath"
      },
      {
-      "id": "12",
+      "id": "4",
       "text": "Atherosclerosis"
+     },
+     {
+      "id": "5",
+      "text": "Angiogram"
+     },
+     {
+      "id": "6",
+      "text": "Vasospasm"
      }
     ],
     "rightItems": [
@@ -1401,29 +1470,23 @@
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "B",
-     "3": "C",
-     "4": "D",
-     "5": "B",
-     "6": "A",
-     "7": "A",
-     "8": "A",
-     "9": "B",
-     "10": "D",
-     "11": "C",
-     "12": "C"
+     "2": "D",
+     "3": "B",
+     "4": "C",
+     "5": "A",
+     "6": "A"
     },
-    "explain": "Morphometry, Sonographer, Angiogram, and Vasospasm are CF+S; Toxicoderma, Scleroderma, and Vasculopath are CF+R; Hydrophobia, Arterionecrosis, and Atherosclerosis are CF+R+S; Stenosis and Aortalgia are R+S."
+    "explain": "Sonographer, Angiogram, Vasospasm → CF+S. Aortalgia → R+S. Vasculopath → CF+R. Atherosclerosis → CF+R+S. Read each term root by root: CF (combining form), R (root), and S (suffix) in the written order."
    },
    {
     "id": "FN-MTX917-137",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
-      "text": "Atherectomy"
+      "text": "Cardioangiology"
      },
      {
       "id": "2",
@@ -1431,31 +1494,15 @@
      },
      {
       "id": "3",
-      "text": "Cardioangiology"
-     },
-     {
-      "id": "6",
-      "text": "Myocardial"
-     },
-     {
-      "id": "7",
-      "text": "Pectoral"
-     },
-     {
-      "id": "8",
       "text": "Stethoscope"
      },
      {
-      "id": "9",
+      "id": "4",
+      "text": "Atherectomy"
+     },
+     {
+      "id": "5",
       "text": "Sphygmomanometer"
-     },
-     {
-      "id": "10",
-      "text": "Thrombosis"
-     },
-     {
-      "id": "11",
-      "text": "Venosclerosis"
      }
     ],
     "rightItems": [
@@ -1477,23 +1524,60 @@
      }
     ],
     "correct_pairs": {
-     "1": "A",
+     "1": "C",
      "2": "B",
-     "3": "C",
-     "6": "B",
-     "7": "A",
-     "8": "D",
-     "9": "C",
-     "10": "A",
-     "11": "B"
+     "3": "D",
+     "4": "A",
+     "5": "C"
     },
-    "explain": "Atherectomy, Pectoral, and Thrombosis are R+S; Atrioventricular, Myocardial, and Venosclerosis are CF+R+S; Cardioangiology and Sphygmomanometer are CF+CF+S; Stethoscope is CF+S."
+    "explain": "Cardioangiology, Sphygmomanometer → CF+CF+S. Atrioventricular → CF+R+S. Stethoscope → CF+S. Atherectomy → R+S."
+   },
+   {
+    "id": "FN-MTX917-157",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Myocardial"
+     },
+     {
+      "id": "2",
+      "text": "Pectoral"
+     },
+     {
+      "id": "3",
+      "text": "Venosclerosis"
+     },
+     {
+      "id": "4",
+      "text": "Thrombosis"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "R+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+R+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A",
+     "3": "B",
+     "4": "A"
+    },
+    "explain": "Myocardial, Venosclerosis → CF+R+S. Pectoral, Thrombosis → R+S."
    },
    {
     "id": "FN-MTX917-138",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1501,11 +1585,11 @@
      },
      {
       "id": "2",
-      "text": "Hemochromatosis"
+      "text": "Lymphoduct"
      },
      {
       "id": "3",
-      "text": "Hematocytopenia"
+      "text": "Hemochromatosis"
      },
      {
       "id": "4",
@@ -1513,22 +1597,6 @@
      },
      {
       "id": "5",
-      "text": "Thrombophlebitis"
-     },
-     {
-      "id": "6",
-      "text": "Immunopharmacology"
-     },
-     {
-      "id": "7",
-      "text": "Lymphoduct"
-     },
-     {
-      "id": "8",
-      "text": "Thymocyte"
-     },
-     {
-      "id": "9",
       "text": "Athymism"
      }
     ],
@@ -1556,70 +1624,87 @@
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "B",
-     "3": "A",
+     "2": "E",
+     "3": "B",
      "4": "C",
-     "5": "B",
-     "6": "A",
-     "7": "E",
-     "8": "C",
-     "9": "D"
+     "5": "D"
     },
-    "explain": "Ventriculoatriostomy, Hematocytopenia, and Immunopharmacology are CF+CF+S; Hemochromatosis and Thrombophlebitis are CF+R+S; Splenomegaly and Thymocyte (Thym/o + -cyte) are CF+S; Athymism is P+R+S; Lymphoduct is CF+R."
+    "explain": "Ventriculoatriostomy → CF+CF+S. Lymphoduct → CF+R. Hemochromatosis → CF+R+S. Splenomegaly → CF+S. Athymism → P+R+S."
+   },
+   {
+    "id": "FN-MTX917-158",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Hematocytopenia"
+     },
+     {
+      "id": "2",
+      "text": "Thrombophlebitis"
+     },
+     {
+      "id": "3",
+      "text": "Thymocyte"
+     },
+     {
+      "id": "4",
+      "text": "Immunopharmacology"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "CF+CF+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+R+S"
+     },
+     {
+      "id": "C",
+      "text": "CF+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "A"
+    },
+    "explain": "Hematocytopenia, Immunopharmacology → CF+CF+S. Thrombophlebitis → CF+R+S. Thymocyte → CF+S."
    },
    {
     "id": "FN-MTX917-139",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
-      "text": "Alveolar"
-     },
-     {
-      "id": "2",
-      "text": "Bronchoscopy"
-     },
-     {
-      "id": "3",
-      "text": "Bronchitis"
-     },
-     {
-      "id": "4",
-      "text": "Bronchiolectasis"
-     },
-     {
-      "id": "5",
-      "text": "Capnography"
-     },
-     {
-      "id": "6",
-      "text": "Carbohemia"
-     },
-     {
-      "id": "7",
-      "text": "Laryngomalacia"
-     },
-     {
-      "id": "8",
       "text": "Nasopharyngolaryngoscopy"
      },
      {
-      "id": "9",
+      "id": "2",
+      "text": "Carbohemia"
+     },
+     {
+      "id": "3",
+      "text": "Bronchoscopy"
+     },
+     {
+      "id": "4",
       "text": "Rhinesthesia"
      },
      {
-      "id": "10",
+      "id": "5",
+      "text": "Alveolar"
+     },
+     {
+      "id": "6",
       "text": "Oromandibular"
-     },
-     {
-      "id": "11",
-      "text": "Lobectomy"
-     },
-     {
-      "id": "12",
-      "text": "Oximeter"
      }
     ],
     "rightItems": [
@@ -1645,70 +1730,95 @@
      }
     ],
     "correct_pairs": {
-     "1": "A",
-     "2": "B",
-     "3": "A",
+     "1": "D",
+     "2": "C",
+     "3": "B",
+     "4": "E",
+     "5": "A",
+     "6": "C"
+    },
+    "explain": "Nasopharyngolaryngoscopy → CF+CF+CF+S. Carbohemia, Oromandibular → CF+R+S. Bronchoscopy → CF+S. Rhinesthesia → R+R+S. Alveolar → R+S. Read each term root by root: CF (combining form), R (root), and S (suffix) in the written order."
+   },
+   {
+    "id": "FN-MTX917-159",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Capnography"
+     },
+     {
+      "id": "2",
+      "text": "Bronchitis"
+     },
+     {
+      "id": "3",
+      "text": "Laryngomalacia"
+     },
+     {
+      "id": "4",
+      "text": "Bronchiolectasis"
+     },
+     {
+      "id": "5",
+      "text": "Oximeter"
+     },
+     {
+      "id": "6",
+      "text": "Lobectomy"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "R+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "A",
+     "3": "B",
      "4": "A",
      "5": "B",
-     "6": "C",
-     "7": "B",
-     "8": "D",
-     "9": "E",
-     "10": "C",
-     "11": "A",
-     "12": "B"
+     "6": "A"
     },
-    "explain": "Alveolar, Bronchitis, Bronchiolectasis, and Lobectomy are R+S; Bronchoscopy, Capnography, Laryngomalacia, and Oximeter are CF+S; Carbohemia and Oromandibular are CF+R+S; Nasopharyngolaryngoscopy is CF+CF+CF+S; Rhinesthesia is R+R+S."
+    "explain": "Capnography, Laryngomalacia, Oximeter → CF+S. Bronchitis, Bronchiolectasis, Lobectomy → R+S. Read each term root by root: CF (combining form), R (root), and S (suffix) in the written order."
    },
    {
     "id": "FN-MTX917-140",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its word-part pattern.",
+    "q": "Match each medical term to its word-part pattern. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
-      "text": "Pneumonectomy"
-     },
-     {
-      "id": "2",
-      "text": "Pulmonary"
-     },
-     {
-      "id": "3",
       "text": "Tonsillopathy"
      },
      {
-      "id": "4",
+      "id": "2",
       "text": "Spirometry"
      },
      {
-      "id": "5",
+      "id": "3",
       "text": "Dyspnea"
+     },
+     {
+      "id": "4",
+      "text": "Pneumonectomy"
+     },
+     {
+      "id": "5",
+      "text": "Pectorophony"
      },
      {
       "id": "6",
       "text": "Tracheostomy"
-     },
-     {
-      "id": "7",
-      "text": "Thoracocentesis"
-     },
-     {
-      "id": "8",
-      "text": "Pectorophony"
-     },
-     {
-      "id": "9",
-      "text": "Phrenoptosis"
-     },
-     {
-      "id": "10",
-      "text": "Palatal"
-     },
-     {
-      "id": "11",
-      "text": "Uvulectomy"
      }
     ],
     "rightItems": [
@@ -1730,25 +1840,66 @@
      }
     ],
     "correct_pairs": {
-     "1": "A",
-     "2": "A",
-     "3": "B",
-     "4": "C",
-     "5": "D",
-     "6": "C",
-     "7": "C",
-     "8": "B",
-     "9": "C",
-     "10": "A",
-     "11": "A"
+     "1": "B",
+     "2": "C",
+     "3": "D",
+     "4": "A",
+     "5": "B",
+     "6": "C"
     },
-    "explain": "Pneumonectomy, Pulmonary, Palatal, and Uvulectomy are R+S; Tonsillopathy and Pectorophony are CF+R+S; Spirometry, Tracheostomy, Thoracocentesis, and Phrenoptosis are CF+S; Dyspnea is P+S."
+    "explain": "Tonsillopathy, Pectorophony → CF+R+S. Spirometry, Tracheostomy → CF+S. Dyspnea → P+S. Pneumonectomy → R+S. Read each term root by root: CF (combining form), R (root), P (prefix), and S (suffix) in the written order."
+   },
+   {
+    "id": "FN-MTX917-160",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its word-part pattern. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Pulmonary"
+     },
+     {
+      "id": "2",
+      "text": "Thoracocentesis"
+     },
+     {
+      "id": "3",
+      "text": "Palatal"
+     },
+     {
+      "id": "4",
+      "text": "Phrenoptosis"
+     },
+     {
+      "id": "5",
+      "text": "Uvulectomy"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "R+S"
+     },
+     {
+      "id": "B",
+      "text": "CF+S"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "A",
+     "4": "B",
+     "5": "A"
+    },
+    "explain": "Pulmonary, Palatal, Uvulectomy → R+S. Thoracocentesis, Phrenoptosis → CF+S. Read each term root by root: CF (combining form), R (root), P (prefix), and S (suffix) in the written order."
    },
    {
     "id": "FN-MTX917-141",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its meaning.",
+    "q": "Match each medical term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1769,22 +1920,6 @@
      {
       "id": "5",
       "text": "Chondromalacia"
-     },
-     {
-      "id": "6",
-      "text": "Intercostal"
-     },
-     {
-      "id": "7",
-      "text": "Craniotomy"
-     },
-     {
-      "id": "8",
-      "text": "Dactylitis"
-     },
-     {
-      "id": "9",
-      "text": "Fascial"
      }
     ],
     "rightItems": [
@@ -1807,22 +1942,6 @@
      {
       "id": "E",
       "text": "Softening of cartilage"
-     },
-     {
-      "id": "F",
-      "text": "Between the ribs"
-     },
-     {
-      "id": "G",
-      "text": "Surgical opening of the skull"
-     },
-     {
-      "id": "H",
-      "text": "Swelling of a finger or toe"
-     },
-     {
-      "id": "I",
-      "text": "Relating to fascia (connective tissue)"
      }
     ],
     "correct_pairs": {
@@ -1830,19 +1949,64 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I"
+     "5": "E"
     },
-    "explain": "Arthrodynia is joint pain; Articulus is a joint; Brachioplasty reshapes the upper arm; Cervicobrachial relates to neck and arm; Chondromalacia is cartilage softening; Intercostal is between ribs; Craniotomy opens the skull; Dactylitis is digit swelling; Fascial relates to fascia."
+    "explain": "Arthrodynia → Pain in a joint; Articulus → Joint; Brachioplasty → Surgical reshaping of the upper arm; Cervicobrachial → Relating to the neck and arm; Chondromalacia → Softening of cartilage."
+   },
+   {
+    "id": "FN-MTX917-161",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Intercostal"
+     },
+     {
+      "id": "2",
+      "text": "Craniotomy"
+     },
+     {
+      "id": "3",
+      "text": "Dactylitis"
+     },
+     {
+      "id": "4",
+      "text": "Fascial"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Between the ribs"
+     },
+     {
+      "id": "B",
+      "text": "Surgical opening of the skull"
+     },
+     {
+      "id": "C",
+      "text": "Swelling of a finger or toe"
+     },
+     {
+      "id": "D",
+      "text": "Relating to fascia (connective tissue)"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Intercostal → Between the ribs; Craniotomy → Surgical opening of the skull; Dactylitis → Swelling of a finger or toe; Fascial → Relating to fascia (connective tissue)."
    },
    {
     "id": "FN-MTX917-142",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its meaning.",
+    "q": "Match each medical term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1863,22 +2027,6 @@
      {
       "id": "5",
       "text": "Myeloma"
-     },
-     {
-      "id": "6",
-      "text": "Myoma"
-     },
-     {
-      "id": "7",
-      "text": "Myositis"
-     },
-     {
-      "id": "8",
-      "text": "Sarcoma"
-     },
-     {
-      "id": "9",
-      "text": "Pelvimetry"
      }
     ],
     "rightItems": [
@@ -1901,22 +2049,6 @@
      {
       "id": "E",
       "text": "Tumor of bone marrow"
-     },
-     {
-      "id": "F",
-      "text": "Benign tumor of muscle"
-     },
-     {
-      "id": "G",
-      "text": "Inflammation of muscle"
-     },
-     {
-      "id": "H",
-      "text": "Malignant tumor of connective tissue"
-     },
-     {
-      "id": "I",
-      "text": "Measurement of the pelvis"
      }
     ],
     "correct_pairs": {
@@ -1924,19 +2056,64 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I"
+     "5": "E"
     },
-    "explain": "Femoral relates to the femur; Lumbar relates to the lower back; Osteoarthrotomy removes a joint end of bone; Fibrocartilage has collagen fibers; Myeloma is a bone marrow tumor; Myoma is a benign muscle tumor; Myositis is muscle inflammation; Sarcoma is a connective tissue cancer; Pelvimetry measures the pelvis."
+    "explain": "Femoral → Relating to the thigh bone; Lumbar → Relating to the lower back; Osteoarthrotomy → Surgical removal of a joint end of bone; Fibrocartilage → Cartilage with abundant collagen fibers; Myeloma → Tumor of bone marrow."
+   },
+   {
+    "id": "FN-MTX917-162",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Myoma"
+     },
+     {
+      "id": "2",
+      "text": "Myositis"
+     },
+     {
+      "id": "3",
+      "text": "Sarcoma"
+     },
+     {
+      "id": "4",
+      "text": "Pelvimetry"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Benign tumor of muscle"
+     },
+     {
+      "id": "B",
+      "text": "Inflammation of muscle"
+     },
+     {
+      "id": "C",
+      "text": "Malignant tumor of connective tissue"
+     },
+     {
+      "id": "D",
+      "text": "Measurement of the pelvis"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Myoma → Benign tumor of muscle; Myositis → Inflammation of muscle; Sarcoma → Malignant tumor of connective tissue; Pelvimetry → Measurement of the pelvis."
    },
    {
     "id": "FN-MTX917-143",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its meaning.",
+    "q": "Match each medical term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1957,22 +2134,6 @@
      {
       "id": "5",
       "text": "Tenotomy"
-     },
-     {
-      "id": "6",
-      "text": "Tendinitis"
-     },
-     {
-      "id": "7",
-      "text": "Thoracolumbar"
-     },
-     {
-      "id": "8",
-      "text": "Thoracicoabdominal"
-     },
-     {
-      "id": "9",
-      "text": "Dystonia"
      }
     ],
     "rightItems": [
@@ -1995,22 +2156,6 @@
      {
       "id": "E",
       "text": "Surgical division of a tendon"
-     },
-     {
-      "id": "F",
-      "text": "Inflammation of a tendon"
-     },
-     {
-      "id": "G",
-      "text": "Relating to the thorax and lumbar region"
-     },
-     {
-      "id": "H",
-      "text": "Relating to the thorax and abdomen"
-     },
-     {
-      "id": "I",
-      "text": "Movement disorder with sustained muscle contractions"
      }
     ],
     "correct_pairs": {
@@ -2018,19 +2163,64 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I"
+     "5": "E"
     },
-    "explain": "Pelvofemoral relates to pelvis and femur; Radioulnar relates to radius and ulna; Spondylosis is spinal degeneration; Sternocostal relates to sternum and ribs; Tenotomy divides a tendon; Tendinitis is tendon inflammation; Thoracolumbar relates to thorax and lumbar region; Thoracicoabdominal relates to thorax and abdomen; Dystonia is a movement disorder."
+    "explain": "Pelvofemoral → Relating to the pelvis and femur; Radioulnar → Relating to the radius and ulna; Spondylosis → Degenerative spinal disease; Sternocostal → Relating to the sternum and ribs; Tenotomy → Surgical division of a tendon."
+   },
+   {
+    "id": "FN-MTX917-163",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Tendinitis"
+     },
+     {
+      "id": "2",
+      "text": "Thoracolumbar"
+     },
+     {
+      "id": "3",
+      "text": "Thoracicoabdominal"
+     },
+     {
+      "id": "4",
+      "text": "Dystonia"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Inflammation of a tendon"
+     },
+     {
+      "id": "B",
+      "text": "Relating to the thorax and lumbar region"
+     },
+     {
+      "id": "C",
+      "text": "Relating to the thorax and abdomen"
+     },
+     {
+      "id": "D",
+      "text": "Movement disorder with sustained muscle contractions"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Tendinitis → Inflammation of a tendon; Thoracolumbar → Relating to the thorax and lumbar region; Thoracicoabdominal → Relating to the thorax and abdomen; Dystonia → Movement disorder with sustained muscle contractions."
    },
    {
     "id": "FN-MTX917-144",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each medical term to its meaning.",
+    "q": "Match each medical term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -2051,22 +2241,6 @@
      {
       "id": "5",
       "text": "Diagnosis"
-     },
-     {
-      "id": "6",
-      "text": "Etiology"
-     },
-     {
-      "id": "7",
-      "text": "Localized"
-     },
-     {
-      "id": "8",
-      "text": "Systemic"
-     },
-     {
-      "id": "9",
-      "text": "Prognosis"
      }
     ],
     "rightItems": [
@@ -2089,22 +2263,6 @@
      {
       "id": "E",
       "text": "Identification of disease from symptoms and tests"
-     },
-     {
-      "id": "F",
-      "text": "Study of causes of a disease"
-     },
-     {
-      "id": "G",
-      "text": "Limited to a definite area"
-     },
-     {
-      "id": "H",
-      "text": "Relating to the whole body"
-     },
-     {
-      "id": "I",
-      "text": "Prediction of the likely outcome"
      }
     ],
     "correct_pairs": {
@@ -2112,13 +2270,58 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I"
+     "5": "E"
     },
-    "explain": "Acute is severe and short; Chronic is slow and long; Benign is mild or non-cancerous; Malignant is harmful or cancerous; Diagnosis identifies disease; Etiology studies causes; Localized is limited to an area; Systemic relates to the whole body; Prognosis predicts outcome."
+    "explain": "Acute → Severe symptoms - short period; Chronic → Slow development of symptoms - long period; Benign → Mild or non-cancerous; Malignant → Harmful or cancerous; Diagnosis → Identification of disease from symptoms and tests."
+   },
+   {
+    "id": "FN-MTX917-164",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each medical term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Etiology"
+     },
+     {
+      "id": "2",
+      "text": "Localized"
+     },
+     {
+      "id": "3",
+      "text": "Systemic"
+     },
+     {
+      "id": "4",
+      "text": "Prognosis"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Study of causes of a disease"
+     },
+     {
+      "id": "B",
+      "text": "Limited to a definite area"
+     },
+     {
+      "id": "C",
+      "text": "Relating to the whole body"
+     },
+     {
+      "id": "D",
+      "text": "Prediction of the likely outcome"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Etiology → Study of causes of a disease; Localized → Limited to a definite area; Systemic → Relating to the whole body; Prognosis → Prediction of the likely outcome."
    },
    {
     "id": "FN-MTX917-145",
@@ -2267,7 +2470,7 @@
     "id": "FN-MTX917-147",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each treatment term to its meaning.",
+    "q": "Match each treatment term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -2288,22 +2491,6 @@
      {
       "id": "5",
       "text": "yr"
-     },
-     {
-      "id": "6",
-      "text": "Rx"
-     },
-     {
-      "id": "7",
-      "text": "Sx"
-     },
-     {
-      "id": "8",
-      "text": "Dx"
-     },
-     {
-      "id": "9",
-      "text": "Tx"
      }
     ],
     "rightItems": [
@@ -2326,22 +2513,6 @@
      {
       "id": "E",
       "text": "Year"
-     },
-     {
-      "id": "F",
-      "text": "Prescription"
-     },
-     {
-      "id": "G",
-      "text": "Symptoms"
-     },
-     {
-      "id": "H",
-      "text": "Diagnosis"
-     },
-     {
-      "id": "I",
-      "text": "Treatment"
      }
     ],
     "correct_pairs": {
@@ -2349,19 +2520,64 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I"
+     "5": "E"
     },
-    "explain": "bid is twice a day; tid is three times a day; pp is after meals; wk is week; yr is year; Rx is prescription; Sx is symptoms; Dx is diagnosis; Tx is treatment."
+    "explain": "bid → Twice a day; tid → Three times a day; pp → After meals; wk → Week; yr → Year."
+   },
+   {
+    "id": "FN-MTX917-165",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each treatment term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Rx"
+     },
+     {
+      "id": "2",
+      "text": "Sx"
+     },
+     {
+      "id": "3",
+      "text": "Dx"
+     },
+     {
+      "id": "4",
+      "text": "Tx"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Prescription"
+     },
+     {
+      "id": "B",
+      "text": "Symptoms"
+     },
+     {
+      "id": "C",
+      "text": "Diagnosis"
+     },
+     {
+      "id": "D",
+      "text": "Treatment"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Rx → Prescription; Sx → Symptoms; Dx → Diagnosis; Tx → Treatment."
    },
    {
     "id": "FN-MTX917-148",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each dental term to its meaning.",
+    "q": "Match each dental term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -2382,22 +2598,6 @@
      {
       "id": "5",
       "text": "Premolars"
-     },
-     {
-      "id": "6",
-      "text": "Molars"
-     },
-     {
-      "id": "7",
-      "text": "Plaque"
-     },
-     {
-      "id": "8",
-      "text": "Cavity"
-     },
-     {
-      "id": "9",
-      "text": "Enamel"
      }
     ],
     "rightItems": [
@@ -2420,22 +2620,6 @@
      {
       "id": "E",
       "text": "Teeth for chewing"
-     },
-     {
-      "id": "F",
-      "text": "Grinding teeth"
-     },
-     {
-      "id": "G",
-      "text": "Sticky deposit of food and bacteria on teeth"
-     },
-     {
-      "id": "H",
-      "text": "Tooth decay caused by caries"
-     },
-     {
-      "id": "I",
-      "text": "Hard outer part of tooth"
      }
     ],
     "correct_pairs": {
@@ -2443,19 +2627,64 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I"
+     "5": "E"
     },
-    "explain": "Maxilla is upper jaw; Mandible is lower jaw; Incisors cut; Canines tear; Premolars chew; Molars grind; Plaque is a sticky deposit; Cavity is tooth decay; Enamel is the hard outer part."
+    "explain": "Maxilla → Upper jaw; Mandible → Lower jaw; Incisors → Front teeth for cutting; Canines → Pointed teeth for tearing; Premolars → Teeth for chewing."
+   },
+   {
+    "id": "FN-MTX917-166",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each dental term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Molars"
+     },
+     {
+      "id": "2",
+      "text": "Plaque"
+     },
+     {
+      "id": "3",
+      "text": "Cavity"
+     },
+     {
+      "id": "4",
+      "text": "Enamel"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Grinding teeth"
+     },
+     {
+      "id": "B",
+      "text": "Sticky deposit of food and bacteria on teeth"
+     },
+     {
+      "id": "C",
+      "text": "Tooth decay caused by caries"
+     },
+     {
+      "id": "D",
+      "text": "Hard outer part of tooth"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Molars → Grinding teeth; Plaque → Sticky deposit of food and bacteria on teeth; Cavity → Tooth decay caused by caries; Enamel → Hard outer part of tooth."
    },
    {
     "id": "FN-MTX917-149",
     "type": "matching",
     "cat": "Mixed All Lectures: Linking",
-    "q": "Match each dental term to its meaning.",
+    "q": "Match each dental term to its meaning. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -2480,26 +2709,6 @@
      {
       "id": "6",
       "text": "Apex"
-     },
-     {
-      "id": "7",
-      "text": "Denture"
-     },
-     {
-      "id": "8",
-      "text": "Endodontist"
-     },
-     {
-      "id": "9",
-      "text": "Orthodontist"
-     },
-     {
-      "id": "10",
-      "text": "Pedodontist"
-     },
-     {
-      "id": "11",
-      "text": "Prosthodontist"
      }
     ],
     "rightItems": [
@@ -2526,26 +2735,6 @@
      {
       "id": "F",
       "text": "Tip of the root"
-     },
-     {
-      "id": "G",
-      "text": "Artificial substitute for natural teeth"
-     },
-     {
-      "id": "H",
-      "text": "Specialist in pulp related treatment"
-     },
-     {
-      "id": "I",
-      "text": "Specialist in teeth straightening"
-     },
-     {
-      "id": "J",
-      "text": "Specialist in treating children's teeth"
-     },
-     {
-      "id": "K",
-      "text": "Specialist in replacing missing teeth"
      }
     ],
     "correct_pairs": {
@@ -2554,14 +2743,67 @@
      "3": "C",
      "4": "D",
      "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I",
-     "10": "J",
-     "11": "K"
+     "6": "F"
     },
-    "explain": "Dentin is below enamel; Pulp has blood and nerve supply; Gingiva is gums; Canal is a narrow passage; Root is fixed in the jaws; Apex is the root tip; Denture is artificial teeth; Endodontist treats pulp; Orthodontist straightens teeth; Pedodontist treats children's teeth; Prosthodontist replaces missing teeth."
+    "explain": "Dentin → Part below enamel; Pulp → Tissue containing blood and nerve supply; Gingiva → Gums; Canal → Narrow tubular passage inside tooth; Root → Part fixed in the jaws; Apex → Tip of the root. Terms for tooth structure take the description of that part; the -dentist terms name the specialist's focus."
+   },
+   {
+    "id": "FN-MTX917-167",
+    "type": "matching",
+    "cat": "Mixed All Lectures: Linking",
+    "q": "Match each dental term to its meaning. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Denture"
+     },
+     {
+      "id": "2",
+      "text": "Endodontist"
+     },
+     {
+      "id": "3",
+      "text": "Orthodontist"
+     },
+     {
+      "id": "4",
+      "text": "Pedodontist"
+     },
+     {
+      "id": "5",
+      "text": "Prosthodontist"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Artificial substitute for natural teeth"
+     },
+     {
+      "id": "B",
+      "text": "Specialist in pulp related treatment"
+     },
+     {
+      "id": "C",
+      "text": "Specialist in teeth straightening"
+     },
+     {
+      "id": "D",
+      "text": "Specialist in treating children's teeth"
+     },
+     {
+      "id": "E",
+      "text": "Specialist in replacing missing teeth"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Denture → Artificial substitute for natural teeth; Endodontist → Specialist in pulp related treatment; Orthodontist → Specialist in teeth straightening; Pedodontist → Specialist in treating children's teeth; Prosthodontist → Specialist in replacing missing teeth. Terms for tooth structure take the description of that part; the -dentist terms name the specialist's focus."
    },
    {
     "id": "FN-MTX917-150",

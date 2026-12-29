@@ -3114,7 +3114,7 @@
     "id": "FN-MT11-104",
     "type": "mcq",
     "cat": "MT_lec11",
-    "q": "From the outer surface inward, which order of bone layers is shown?",
+    "q": "From the outer surface inward, which order of bone layers is correct?",
     "options": [
      "Outer surface, red marrow, yellow marrow",
      "Outer surface, yellow marrow, red marrow",
@@ -3122,7 +3122,7 @@
      "Yellow marrow, red marrow, outer surface"
     ],
     "correct": 0,
-    "explain": "The bone-marrow diagram shows the outer surface of the bone, then red marrow, then yellow marrow toward the center."
+    "explain": "Reading from the outer surface inward, the bone is covered by its outer surface (compact bone), then red marrow, with yellow marrow toward the center; red marrow makes blood cells and yellow marrow stores fat."
    },
    {
     "id": "FN-MT11-105",

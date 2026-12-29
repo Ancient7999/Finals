@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 14 and 15 - Blood and Lymphatic System",
- "formSize": 109,
+ "formSize": 110,
  "forms": [
   "A"
  ],
@@ -844,7 +844,7 @@
     "id": "FN-MT1415-044",
     "type": "matching",
     "cat": "MT_lec14-15",
-    "q": "Match each blood cell to its lifespan.",
+    "q": "Match each blood cell to its lifespan. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -865,22 +865,6 @@
      {
       "id": "5",
       "text": "Eosinophil"
-     },
-     {
-      "id": "6",
-      "text": "Thrombocyte (platelet)"
-     },
-     {
-      "id": "7",
-      "text": "T cell"
-     },
-     {
-      "id": "8",
-      "text": "B cell"
-     },
-     {
-      "id": "9",
-      "text": "NK cell"
      }
     ],
     "rightItems": [
@@ -899,22 +883,6 @@
      {
       "id": "D",
       "text": "About 2 to 5 days"
-     },
-     {
-      "id": "E",
-      "text": "About 7 to 10 days"
-     },
-     {
-      "id": "F",
-      "text": "About 30 to 160 days"
-     },
-     {
-      "id": "G",
-      "text": "About 5 to 6 weeks"
-     },
-     {
-      "id": "H",
-      "text": "Up to about 2 weeks"
      }
     ],
     "correct_pairs": {
@@ -922,13 +890,58 @@
      "2": "B",
      "3": "B",
      "4": "C",
-     "5": "D",
-     "6": "E",
-     "7": "F",
-     "8": "G",
-     "9": "H"
+     "5": "D"
     },
-    "explain": "The erythrocyte lives about 110 to 120 days. The neutrophil and the monocyte both live up to about 24 hours, so they share one answer. The basophil usually lives under 2 days, and the eosinophil about 2 to 5 days. The thrombocyte lives about 7 to 10 days. The T cell lives about 30 to 160 days, the B cell about 5 to 6 weeks, and the NK cell up to about 2 weeks."
+    "explain": "Erythrocyte (RBC) → About 110 to 120 days; Neutrophil → Up to about 24 hours; Monocyte → Up to about 24 hours; Basophil → Usually under 2 days; Eosinophil → About 2 to 5 days. The neutrophil and the monocyte share the same answer (up to about 24 hours); all other cells have distinct lifespans."
+   },
+   {
+    "id": "FN-MT1415-111",
+    "type": "matching",
+    "cat": "MT_lec14-15",
+    "q": "Match each blood cell to its lifespan. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Thrombocyte (platelet)"
+     },
+     {
+      "id": "2",
+      "text": "T cell"
+     },
+     {
+      "id": "3",
+      "text": "B cell"
+     },
+     {
+      "id": "4",
+      "text": "NK cell"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "About 7 to 10 days"
+     },
+     {
+      "id": "B",
+      "text": "About 30 to 160 days"
+     },
+     {
+      "id": "C",
+      "text": "About 5 to 6 weeks"
+     },
+     {
+      "id": "D",
+      "text": "Up to about 2 weeks"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D"
+    },
+    "explain": "Thrombocyte (platelet) → About 7 to 10 days; T cell → About 30 to 160 days; B cell → About 5 to 6 weeks; NK cell → Up to about 2 weeks. The neutrophil and the monocyte share the same answer (up to about 24 hours); all other cells have distinct lifespans."
    },
    {
     "id": "FN-MT1415-045",

@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 2 – Spelling Rules",
- "formSize": 62,
+ "formSize": 66,
  "forms": [
   "A"
  ],
@@ -545,21 +545,21 @@
     "id": "FN-MT02-039",
     "type": "mcq",
     "cat": "MT_lec2",
-    "q": "Which suffix means pertaining to, as in parenteral and cardioesophageal?",
+    "q": "Which pair of suffixes both mean pertaining to?",
     "options": [
      "-al and -eal",
-     "-ar and -ic",
      "-ia and -logy",
-     "-megaly and -stomy"
+     "-megaly and -stomy",
+     "-ism and -ation"
     ],
     "correct": 0,
-    "explain": "-al and -eal both mean pertaining to, as in parenteral (pertaining to alongside of the small intestine) and cardioesophageal (pertaining to the heart and esophagus). -ar and -ic also mean pertaining to; -ia and -logy mean condition of and study of; -megaly and -stomy mean enlargement and creation of an opening."
+    "explain": "-al and -eal both mean pertaining to, as in parenteral and cardioesophageal. -ar and -ic also mean pertaining to, so those pairs are not offered here. -ia and -logy mean condition of and study of; -megaly and -stomy mean enlargement and creation of an opening; -ism and -ation are noun endings meaning condition of and process."
    },
    {
     "id": "FN-MT02-040",
     "type": "matching",
     "cat": "MT_lec2",
-    "q": "Match each medical term to the spelling rule that governs its construction.",
+    "q": "Match each medical term to the spelling rule that governs its construction. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -567,43 +567,23 @@
      },
      {
       "id": "2",
-      "text": "Hematology"
-     },
-     {
-      "id": "3",
       "text": "Vasectomy"
      },
      {
-      "id": "4",
-      "text": "Leukemia"
-     },
-     {
-      "id": "5",
-      "text": "Neuralgia"
-     },
-     {
-      "id": "6",
+      "id": "3",
       "text": "Carditis"
      },
      {
-      "id": "7",
-      "text": "Meningitis"
-     },
-     {
-      "id": "8",
+      "id": "4",
       "text": "Cardioesophageal"
      },
      {
-      "id": "9",
-      "text": "Gastroenterostomy"
-     },
-     {
-      "id": "10",
+      "id": "5",
       "text": "Parenteral"
      },
      {
-      "id": "11",
-      "text": "Oliguria"
+      "id": "6",
+      "text": "Hematology"
      }
     ],
     "rightItems": [
@@ -630,24 +610,73 @@
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "A",
-     "3": "B",
-     "4": "B",
-     "5": "B",
-     "6": "C",
-     "7": "C",
-     "8": "D",
-     "9": "D",
-     "10": "E",
-     "11": "E"
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E",
+     "6": "A"
     },
-    "explain": "Hepatomegaly and hematology both place a consonant-final root before a consonant-initial suffix, so each adds the combining vowel o. Vasectomy, leukemia, and neuralgia each place a consonant-final root before a vowel-initial suffix, so each uses no combining vowel. Carditis and meningitis bring a root and a suffix that begin with the same vowel, so the root vowel is dropped. Cardioesophageal and gastroenterostomy join two roots, and because the second root begins with a vowel, each inserts a combining vowel o between the roots. Parenteral and oliguria place a vowel-final prefix before a vowel-initial root, so each drops the prefix vowel. The five rules are distinguished by which boundary the vowel sits at: root-to-suffix, root-to-root, or prefix-to-root."
+    "explain": "Hepatomegaly, Hematology → Consonant-final root plus consonant-initial suffix: add o. Vasectomy → Consonant-final root plus vowel-initial suffix: use no combining vowel. Carditis → Root and suffix begin with the same vowel: drop the root vowel. Cardioesophageal → Two roots with a vowel-initial second root: add o between the roots. Parenteral → Vowel-final prefix plus vowel-initial root: drop the prefix vowel. The five rules are distinguished by which boundary the vowel sits at: root-to-suffix, root-to-root, or prefix-to-root."
+   },
+   {
+    "id": "FN-MT02-063",
+    "type": "matching",
+    "cat": "MT_lec2",
+    "q": "Match each medical term to the spelling rule that governs its construction. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Leukemia"
+     },
+     {
+      "id": "2",
+      "text": "Meningitis"
+     },
+     {
+      "id": "3",
+      "text": "Gastroenterostomy"
+     },
+     {
+      "id": "4",
+      "text": "Oliguria"
+     },
+     {
+      "id": "5",
+      "text": "Neuralgia"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Consonant-final root plus vowel-initial suffix: use no combining vowel"
+     },
+     {
+      "id": "B",
+      "text": "Root and suffix begin with the same vowel: drop the root vowel"
+     },
+     {
+      "id": "C",
+      "text": "Two roots with a vowel-initial second root: add o between the roots"
+     },
+     {
+      "id": "D",
+      "text": "Vowel-final prefix plus vowel-initial root: drop the prefix vowel"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "A"
+    },
+    "explain": "Leukemia, Neuralgia → Consonant-final root plus vowel-initial suffix: use no combining vowel. Meningitis → Root and suffix begin with the same vowel: drop the root vowel. Gastroenterostomy → Two roots with a vowel-initial second root: add o between the roots. Oliguria → Vowel-final prefix plus vowel-initial root: drop the prefix vowel. The five rules are distinguished by which boundary the vowel sits at: root-to-suffix, root-to-root, or prefix-to-root."
    },
    {
     "id": "FN-MT02-041",
     "type": "matching",
     "cat": "MT_lec2",
-    "q": "Match each term to its correct meaning. Each term is shown with its word form.",
+    "q": "Match each term to its correct meaning. Each term is shown with its word form. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -668,26 +697,6 @@
      {
       "id": "5",
       "text": "Abduction (R)"
-     },
-     {
-      "id": "6",
-      "text": "Adduction (R)"
-     },
-     {
-      "id": "7",
-      "text": "Hepatoma (R)"
-     },
-     {
-      "id": "8",
-      "text": "Hematoma (R)"
-     },
-     {
-      "id": "9",
-      "text": "Aphagia (R)"
-     },
-     {
-      "id": "10",
-      "text": "Aphasia (R)"
      }
     ],
     "rightItems": [
@@ -710,25 +719,63 @@
      {
       "id": "E",
       "text": "Move away"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "C",
+     "4": "D",
+     "5": "E"
+    },
+    "explain": "Ileum (R) → Part of the intestine; Ilium (R) → Part of the hip bone; Sitology (R) → Study of food; Cytology (R) → Study of cells; Abduction (R) → Move away. These words form sound-alike pairs that differ in spelling and meaning."
+   },
+   {
+    "id": "FN-MT02-064",
+    "type": "matching",
+    "cat": "MT_lec2",
+    "q": "Match each term to its correct meaning. Each term is shown with its word form. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Adduction (R)"
      },
      {
-      "id": "F",
+      "id": "2",
+      "text": "Hepatoma (R)"
+     },
+     {
+      "id": "3",
+      "text": "Hematoma (R)"
+     },
+     {
+      "id": "4",
+      "text": "Aphagia (R)"
+     },
+     {
+      "id": "5",
+      "text": "Aphasia (R)"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
       "text": "Move toward"
      },
      {
-      "id": "G",
+      "id": "B",
       "text": "Liver tumor"
      },
      {
-      "id": "H",
+      "id": "C",
       "text": "Blood tumor (mass)"
      },
      {
-      "id": "I",
+      "id": "D",
       "text": "Inability to swallow"
      },
      {
-      "id": "J",
+      "id": "E",
       "text": "Inability to speak"
      }
     ],
@@ -737,20 +784,15 @@
      "2": "B",
      "3": "C",
      "4": "D",
-     "5": "E",
-     "6": "F",
-     "7": "G",
-     "8": "H",
-     "9": "I",
-     "10": "J"
+     "5": "E"
     },
-    "explain": "These ten words form five sound-alike pairs that differ in spelling and meaning. Ileum is part of the intestine while ilium is part of the hip bone; sitology studies food while cytology studies cells; abduction moves away while adduction moves toward; hepatoma is a liver tumor while hematoma is a blood mass; aphagia is the inability to swallow while aphasia is the inability to speak."
+    "explain": "Adduction (R) → Move toward; Hepatoma (R) → Liver tumor; Hematoma (R) → Blood tumor (mass); Aphagia (R) → Inability to swallow; Aphasia (R) → Inability to speak. These words form sound-alike pairs that differ in spelling and meaning."
    },
    {
     "id": "FN-MT02-042",
     "type": "matching",
     "cat": "MT_lec2",
-    "q": "Match each component combination to its correctly spelled term and word form. Note that some options are misspellings produced by applying the wrong rule.",
+    "q": "Match each component combination to its correctly spelled term and word form. Note that some options are misspellings produced by applying the wrong rule. (part 1 of 3)",
     "leftItems": [
      {
       "id": "1",
@@ -767,30 +809,6 @@
      {
       "id": "4",
       "text": "Leuk/o + emia"
-     },
-     {
-      "id": "5",
-      "text": "Cardi/o + itis"
-     },
-     {
-      "id": "6",
-      "text": "Meningi/o + itis"
-     },
-     {
-      "id": "7",
-      "text": "Cardi/o + esophag/o + eal"
-     },
-     {
-      "id": "8",
-      "text": "Gastr/o + enter/o + stomy"
-     },
-     {
-      "id": "9",
-      "text": "Para + enter/o + al"
-     },
-     {
-      "id": "10",
-      "text": "Oligo + ur/o + ia"
      }
     ],
     "rightItems": [
@@ -816,78 +834,128 @@
      },
      {
       "id": "F",
-      "text": "Vasoectomy (CF+S)"
-     },
-     {
-      "id": "G",
       "text": "Leukemia (R+S)"
      },
      {
-      "id": "H",
+      "id": "G",
       "text": "Leukoemia (CF+S)"
-     },
-     {
-      "id": "I",
-      "text": "Carditis (R+S)"
-     },
-     {
-      "id": "J",
-      "text": "Cardioitis (CF+S)"
-     },
-     {
-      "id": "K",
-      "text": "Meningitis (R+S)"
-     },
-     {
-      "id": "L",
-      "text": "Meningiitis (R+S)"
-     },
-     {
-      "id": "M",
-      "text": "Cardioesophageal (CF+R+S)"
-     },
-     {
-      "id": "N",
-      "text": "Cardioesophageal (CF+CF+S)"
-     },
-     {
-      "id": "O",
-      "text": "Gastroenterostomy (CF+CF+S)"
-     },
-     {
-      "id": "P",
-      "text": "Gastroenterstomy (CF+R+S)"
-     },
-     {
-      "id": "Q",
-      "text": "Parenteral (P+R+S)"
-     },
-     {
-      "id": "R",
-      "text": "Paraenteral (P+R+S)"
-     },
-     {
-      "id": "S",
-      "text": "Oliguria (P+R+S)"
-     },
-     {
-      "id": "T",
-      "text": "Oligouria (P+R+S)"
      }
     ],
     "correct_pairs": {
      "1": "A",
      "2": "C",
      "3": "E",
-     "4": "G",
-     "5": "I",
-     "6": "K",
-     "7": "M",
-     "8": "O",
-     "9": "Q",
-     "10": "S"
+     "4": "F"
     },
-    "explain": "Each incorrect spelling corresponds to misapplying one rule, so applying the rule correctly yields the single right form. A consonant-final root plus a consonant-initial suffix adds o: hepat/o + megaly gives hepatomegaly (CF+S) and hemat/o + logy gives hematology (CF+S), so dropping the o (hepatmegaly, hematlogy) is wrong. A consonant-final root plus a vowel-initial suffix drops the o: vas/o + ectomy gives vasectomy (R+S) and leuk/o + emia gives leukemia (R+S), so keeping the o (vasoectomy, leukoemia) is wrong. The same vowel on both sides drops the root vowel: cardi/o + itis gives carditis (R+S) and meningi/o + itis gives meningitis (R+S), so retaining or adding a vowel (cardioitis, meningiitis) is wrong. Two roots with a vowel-initial second root add o: cardi/o + esophag/o + eal gives cardioesophageal (CF+R+S) and gastr/o + enter/o + stomy gives gastroenterostomy (CF+CF+S). A vowel-final prefix plus a vowel-initial root drops the prefix vowel: para + enter/o + al gives parenteral (P+R+S) and oligo + ur/o + ia gives oliguria (P+R+S), so keeping the prefix vowel (paraenteral, oligouria) is wrong. Across these terms the suffixes carry their usual senses: -megaly enlargement, -logy study of, -ectomy excision, -stomy creation of an opening, -ia condition of, -al and -eal pertaining to, and -itis inflammation."
+    "explain": "Hepat/o + megaly → Hepatomegaly (CF+S); Hemat/o + logy → Hematology (CF+S); Vas/o + ectomy → Vasectomy (R+S); Leuk/o + emia → Leukemia (R+S). Each wrong spelling in the options misapplies one spelling rule; the correct option applies the rule to the given components."
+   },
+   {
+    "id": "FN-MT02-065",
+    "type": "matching",
+    "cat": "MT_lec2",
+    "q": "Match each component combination to its correctly spelled term and word form. Note that some options are misspellings produced by applying the wrong rule. (part 2 of 3)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Cardi/o + itis"
+     },
+     {
+      "id": "2",
+      "text": "Meningi/o + itis"
+     },
+     {
+      "id": "3",
+      "text": "Cardi/o + esophag/o + eal"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Carditis (R+S)"
+     },
+     {
+      "id": "B",
+      "text": "Cardioitis (CF+S)"
+     },
+     {
+      "id": "C",
+      "text": "Meningitis (R+S)"
+     },
+     {
+      "id": "D",
+      "text": "Meningiitis (R+S)"
+     },
+     {
+      "id": "E",
+      "text": "Cardioesophageal (CF+R+S)"
+     },
+     {
+      "id": "F",
+      "text": "Cardioesophageal (CF+CF+S)"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "C",
+     "3": "E"
+    },
+    "explain": "Cardi/o + itis → Carditis (R+S); Meningi/o + itis → Meningitis (R+S); Cardi/o + esophag/o + eal → Cardioesophageal (CF+R+S). Each wrong spelling in the options misapplies one spelling rule; the correct option applies the rule to the given components."
+   },
+   {
+    "id": "FN-MT02-066",
+    "type": "matching",
+    "cat": "MT_lec2",
+    "q": "Match each component combination to its correctly spelled term and word form. Note that some options are misspellings produced by applying the wrong rule. (part 3 of 3)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Gastr/o + enter/o + stomy"
+     },
+     {
+      "id": "2",
+      "text": "Para + enter/o + al"
+     },
+     {
+      "id": "3",
+      "text": "Oligo + ur/o + ia"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Vasoectomy (CF+S)"
+     },
+     {
+      "id": "B",
+      "text": "Gastroenterostomy (CF+CF+S)"
+     },
+     {
+      "id": "C",
+      "text": "Gastroenterstomy (CF+R+S)"
+     },
+     {
+      "id": "D",
+      "text": "Parenteral (P+R+S)"
+     },
+     {
+      "id": "E",
+      "text": "Paraenteral (P+R+S)"
+     },
+     {
+      "id": "F",
+      "text": "Oliguria (P+R+S)"
+     },
+     {
+      "id": "G",
+      "text": "Oligouria (P+R+S)"
+     }
+    ],
+    "correct_pairs": {
+     "1": "B",
+     "2": "D",
+     "3": "F"
+    },
+    "explain": "Gastr/o + enter/o + stomy → Gastroenterostomy (CF+CF+S); Para + enter/o + al → Parenteral (P+R+S); Oligo + ur/o + ia → Oliguria (P+R+S). Each wrong spelling in the options misapplies one spelling rule; the correct option applies the rule to the given components."
    },
    {
     "id": "FN-MT02-043",

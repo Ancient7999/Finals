@@ -1,10 +1,25 @@
-/* Finals version and changelog: the one file to edit for a new update.
-   For each update: add a new block at the TOP of `releases` (newest first) with the new version, the date
-   (dd/mm/yyyy) and a few short, plain lines for students. Nothing else needs changing: the What's New
-   pop-up, Settings → Changelog and the "new update" notice all read from here.
-   Keep each block's version and date in single quotes, the same way as below (the update check reads the first block). */
 var APP_INFO = {
   releases: [
+    {
+      version: '1.00',
+      date: '29/12/2026',
+      changes: [
+        'Medical Terminology Lecture 7: the suffix question that showed both -iatry and -iatrics as correct now has a single correct choice (-iatry).',
+        'Lectures 2 & 4 stems had clear answer giveaways, roots explained for paranoia.',
+        'Linking questions with too many items were split into shorter parts (about 5 to 7 links each), so they fit on screen and stay readable.',
+        'Progress saving no longer stops when the browser storage is full: old matching-line drawings and finished runs are trimmed automatically, and a clear message appears if space runs out.',
+        'Removed the unpolished backgrounds: Aurora, Copper Ember, Amber Tide, Summit Amber and Rib Haze.',
+        'Background unlock points spread out: Orbit at 200, Violet Mist at 450, Deep Ink at 750 and Teal Rift at 1130 solved.',
+        'Medical Terminology Lectures 12 & 13 heart diagram: the Aortic Valve and Pulmonary Semilunar Valve labels were swapped; both now point at the structure named, matching the printed arrows.',
+        'Lecture 11 bone-layers question standalone.',
+        'Combining-form other synonyms show in explanations.',
+        'Page optimized to disable the need for the auto-check of catalog integrity after tab restore.',
+        'End of Semester Confetti background: an accent-tinted confetti shower that unlocks right after the Medical Terminology exam (Wed 30 Dec, 2:31 PM), switches on by itself and stays in the background list after 14 January as the default background; the Enjoy Vacation! note shows on the main page with an animated shimmer, floating glow and sparkles while the event runs.',
+        'Done badges and the grey look now stay on finished subjects until 14 January; Anatomy and Medical Terminology are both shown as Done from 2:31 PM on 30 December.',
+        'The automatic update check has been turned off: the app no longer looks for a newer version in the background.',
+        'The Pomodoro parks at a blinking 00:00 after the Medical Terminology test hour to show the post-exam state, then runs normally again from 14 January.'
+      ]
+    },
     {
       version: '0.98',
       date: '28/12/2026',

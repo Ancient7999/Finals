@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 4 – Prefixes (Part 1 of 2)",
- "formSize": 58,
+ "formSize": 62,
  "forms": [
   "A"
  ],
@@ -175,7 +175,7 @@
      "Cheek"
     ],
     "correct": 1,
-    "explain": "Noos means mind. Neur- (nerve, as in neuralgia) and gnos- (knowledge, as in diagnosis) are easy to mishear for noos because of the similar opening sounds, and bucc- (cheek) is likewise a genuine root, as in retrobuccal."
+    "explain": "Paranoia breaks down into para- (beside/abnormal) + no- (from Greek noos, meaning mind) + -ia (condition), meaning \"beside one's mind.\" The other choices belong to different roots: neur- (nerve), gnos- (knowledge), and bucc- (cheek)."
    },
    {
     "id": "FN-MT04-013",
@@ -265,7 +265,7 @@
     "id": "FN-MT04-019",
     "type": "mcq",
     "cat": "MT_lec4",
-    "q": "Which prefix means within, as in encephalitis?",
+    "q": "Which prefix means within?",
     "options": [
      "En-",
      "Epi-",
@@ -279,7 +279,7 @@
     "id": "FN-MT04-020",
     "type": "mcq",
     "cat": "MT_lec4",
-    "q": "Which prefix means out or away, as in eccentric?",
+    "q": "Which prefix means out or away?",
     "options": [
      "Ec-",
      "En-",
@@ -293,7 +293,7 @@
     "id": "FN-MT04-021",
     "type": "mcq",
     "cat": "MT_lec4",
-    "q": "Which prefix means upon, as in epidermal?",
+    "q": "Which prefix means upon?",
     "options": [
      "Epi-",
      "Endo-",
@@ -307,7 +307,7 @@
     "id": "FN-MT04-022",
     "type": "mcq",
     "cat": "MT_lec4",
-    "q": "Which prefix means beyond, after, or change, as in metamorphosis?",
+    "q": "Which prefix means beyond, after, or change?",
     "options": [
      "Meta-",
      "Para-",
@@ -321,7 +321,7 @@
     "id": "FN-MT04-023",
     "type": "mcq",
     "cat": "MT_lec4",
-    "q": "Which prefix means below or under, as in sublingual and infraumbilical?",
+    "q": "Which prefix pair means below or under?",
     "options": [
      "Sub- and Infra-",
      "Super- and Supra-",
@@ -405,7 +405,7 @@
     "id": "FN-MT04-029",
     "type": "matching",
     "cat": "MT_lec4",
-    "q": "Match each prefix to the category it belongs to: Negative Association or Position/Direction.",
+    "q": "Match each prefix to the category it belongs to: Negative Association or Position/Direction. (part 1 of 5)",
     "leftItems": [
      {
       "id": "1",
@@ -413,127 +413,27 @@
      },
      {
       "id": "2",
-      "text": "An-"
-     },
-     {
-      "id": "3",
-      "text": "Anti-"
-     },
-     {
-      "id": "4",
-      "text": "Contra-"
-     },
-     {
-      "id": "5",
-      "text": "De-"
-     },
-     {
-      "id": "6",
-      "text": "Ab-"
-     },
-     {
-      "id": "7",
-      "text": "Ad-"
-     },
-     {
-      "id": "8",
-      "text": "Circum-"
-     },
-     {
-      "id": "9",
-      "text": "Peri-"
-     },
-     {
-      "id": "10",
-      "text": "Dia-"
-     },
-     {
-      "id": "11",
-      "text": "Trans-"
-     },
-     {
-      "id": "12",
-      "text": "E-"
-     },
-     {
-      "id": "13",
-      "text": "Ec-"
-     },
-     {
-      "id": "14",
-      "text": "Ex-"
-     },
-     {
-      "id": "15",
-      "text": "Ecto-"
-     },
-     {
-      "id": "16",
-      "text": "Exo-"
-     },
-     {
-      "id": "17",
-      "text": "Extra-"
-     },
-     {
-      "id": "18",
-      "text": "En-"
-     },
-     {
-      "id": "19",
-      "text": "Endo-"
-     },
-     {
-      "id": "20",
-      "text": "Intra-"
-     },
-     {
-      "id": "21",
-      "text": "Epi-"
-     },
-     {
-      "id": "22",
-      "text": "Inter-"
-     },
-     {
-      "id": "23",
-      "text": "Meso-"
-     },
-     {
-      "id": "24",
-      "text": "Meta-"
-     },
-     {
-      "id": "25",
-      "text": "Para-"
-     },
-     {
-      "id": "26",
-      "text": "Retro-"
-     },
-     {
-      "id": "27",
-      "text": "Sub-"
-     },
-     {
-      "id": "28",
-      "text": "Infra-"
-     },
-     {
-      "id": "29",
       "text": "Aphagia"
      },
      {
-      "id": "30",
-      "text": "Eccentric"
+      "id": "3",
+      "text": "Dia-"
      },
      {
-      "id": "31",
+      "id": "4",
+      "text": "Ecto-"
+     },
+     {
+      "id": "5",
+      "text": "Intra-"
+     },
+     {
+      "id": "6",
+      "text": "Para-"
+     },
+     {
+      "id": "7",
       "text": "Endoscope"
-     },
-     {
-      "id": "32",
-      "text": "Adrenal"
      }
     ],
     "rightItems": [
@@ -549,38 +449,222 @@
     "correct_pairs": {
      "1": "A",
      "2": "A",
-     "3": "A",
-     "4": "A",
-     "5": "A",
+     "3": "B",
+     "4": "B",
+     "5": "B",
      "6": "B",
-     "7": "B",
-     "8": "B",
-     "9": "B",
-     "10": "B",
-     "11": "B",
-     "12": "B",
-     "13": "B",
-     "14": "B",
-     "15": "B",
-     "16": "B",
-     "17": "B",
-     "18": "B",
-     "19": "B",
-     "20": "B",
-     "21": "B",
-     "22": "B",
-     "23": "B",
-     "24": "B",
-     "25": "B",
-     "26": "B",
-     "27": "B",
-     "28": "B",
-     "29": "A",
-     "30": "B",
-     "31": "B",
-     "32": "B"
+     "7": "B"
     },
-    "explain": "The Negative Association group covers A- and An- (without, as in aphagia and anesthesia), Anti- and Contra- (against or opposed to, as in antitoxic), and De- (from, down, or not, as in dementia). Every other prefix in the bank is positional, so all of Ab-, Ad-, Circum-, Peri-, Dia-, Trans-, E-, Ec-, Ex-, Ecto-, Exo-, Extra-, En-, Endo-, Intra-, Epi-, Inter-, Meso-, Meta-, Para-, Retro-, Sub-, and Infra- belong to Position/Direction. The four terms at the end are placed by the prefix each carries: Aphagia carries a- (without), so it belongs to the negative group; Eccentric carries ec- (out or away), Endoscope carries endo- (within), and Adrenal carries ad- (toward or near), so each belongs to the positional group. The category is fixed by the prefix's function, not by whether the item appears as a bare prefix or inside a completed term."
+    "explain": "A-, Aphagia → Negative Association. Dia-, Ecto-, Intra-, Para-, Endoscope → Position / Direction. The category is fixed by the prefix's function: A-/An-/Anti-/Contra-/De- negate or oppose, while every other prefix in this set marks a position or direction."
+   },
+   {
+    "id": "FN-MT04-059",
+    "type": "matching",
+    "cat": "MT_lec4",
+    "q": "Match each prefix to the category it belongs to: Negative Association or Position/Direction. (part 2 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "An-"
+     },
+     {
+      "id": "2",
+      "text": "Ab-"
+     },
+     {
+      "id": "3",
+      "text": "Trans-"
+     },
+     {
+      "id": "4",
+      "text": "Exo-"
+     },
+     {
+      "id": "5",
+      "text": "Epi-"
+     },
+     {
+      "id": "6",
+      "text": "Retro-"
+     },
+     {
+      "id": "7",
+      "text": "Adrenal"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Negative Association"
+     },
+     {
+      "id": "B",
+      "text": "Position / Direction"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "B",
+     "4": "B",
+     "5": "B",
+     "6": "B",
+     "7": "B"
+    },
+    "explain": "An- → Negative Association. Ab-, Trans-, Exo-, Epi-, Retro-, Adrenal → Position / Direction. The category is fixed by the prefix's function: A-/An-/Anti-/Contra-/De- negate or oppose, while every other prefix in this set marks a position or direction."
+   },
+   {
+    "id": "FN-MT04-060",
+    "type": "matching",
+    "cat": "MT_lec4",
+    "q": "Match each prefix to the category it belongs to: Negative Association or Position/Direction. (part 3 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Anti-"
+     },
+     {
+      "id": "2",
+      "text": "Ad-"
+     },
+     {
+      "id": "3",
+      "text": "E-"
+     },
+     {
+      "id": "4",
+      "text": "Extra-"
+     },
+     {
+      "id": "5",
+      "text": "Inter-"
+     },
+     {
+      "id": "6",
+      "text": "Sub-"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Negative Association"
+     },
+     {
+      "id": "B",
+      "text": "Position / Direction"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "B",
+     "4": "B",
+     "5": "B",
+     "6": "B"
+    },
+    "explain": "Anti- → Negative Association. Ad-, E-, Extra-, Inter-, Sub- → Position / Direction. The category is fixed by the prefix's function: A-/An-/Anti-/Contra-/De- negate or oppose, while every other prefix in this set marks a position or direction."
+   },
+   {
+    "id": "FN-MT04-061",
+    "type": "matching",
+    "cat": "MT_lec4",
+    "q": "Match each prefix to the category it belongs to: Negative Association or Position/Direction. (part 4 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Contra-"
+     },
+     {
+      "id": "2",
+      "text": "Circum-"
+     },
+     {
+      "id": "3",
+      "text": "Ec-"
+     },
+     {
+      "id": "4",
+      "text": "En-"
+     },
+     {
+      "id": "5",
+      "text": "Meso-"
+     },
+     {
+      "id": "6",
+      "text": "Infra-"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Negative Association"
+     },
+     {
+      "id": "B",
+      "text": "Position / Direction"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "B",
+     "4": "B",
+     "5": "B",
+     "6": "B"
+    },
+    "explain": "Contra- → Negative Association. Circum-, Ec-, En-, Meso-, Infra- → Position / Direction. The category is fixed by the prefix's function: A-/An-/Anti-/Contra-/De- negate or oppose, while every other prefix in this set marks a position or direction."
+   },
+   {
+    "id": "FN-MT04-062",
+    "type": "matching",
+    "cat": "MT_lec4",
+    "q": "Match each prefix to the category it belongs to: Negative Association or Position/Direction. (part 5 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "De-"
+     },
+     {
+      "id": "2",
+      "text": "Peri-"
+     },
+     {
+      "id": "3",
+      "text": "Ex-"
+     },
+     {
+      "id": "4",
+      "text": "Endo-"
+     },
+     {
+      "id": "5",
+      "text": "Meta-"
+     },
+     {
+      "id": "6",
+      "text": "Eccentric"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Negative Association"
+     },
+     {
+      "id": "B",
+      "text": "Position / Direction"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "B",
+     "3": "B",
+     "4": "B",
+     "5": "B",
+     "6": "B"
+    },
+    "explain": "De- → Negative Association. Peri-, Ex-, Endo-, Meta-, Eccentric → Position / Direction. The category is fixed by the prefix's function: A-/An-/Anti-/Contra-/De- negate or oppose, while every other prefix in this set marks a position or direction."
    },
    {
     "id": "FN-MT04-030",

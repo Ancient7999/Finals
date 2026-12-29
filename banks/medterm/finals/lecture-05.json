@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 5 – Prefixes (Part 2 of 2)",
- "formSize": 85,
+ "formSize": 89,
  "forms": [
   "A"
  ],
@@ -1007,7 +1007,67 @@
     "id": "FN-MT05-072",
     "type": "matching",
     "cat": "MT_lec5",
-    "q": "Match each prefix to the category it belongs to: quantity of measurement, time indicator, or general prefix.",
+    "q": "Match each prefix to the category it belongs to: quantity of measurement, time indicator, or general prefix. (part 1 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Ultra-"
+     },
+     {
+      "id": "2",
+      "text": "Poly-"
+     },
+     {
+      "id": "3",
+      "text": "Multi-"
+     },
+     {
+      "id": "4",
+      "text": "Re-"
+     },
+     {
+      "id": "5",
+      "text": "Pro-"
+     },
+     {
+      "id": "6",
+      "text": "Con-"
+     },
+     {
+      "id": "7",
+      "text": "Sym-"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Quantity of measurement"
+     },
+     {
+      "id": "B",
+      "text": "Time indicator"
+     },
+     {
+      "id": "C",
+      "text": "General prefix"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "A",
+     "4": "B",
+     "5": "B",
+     "6": "C",
+     "7": "C"
+    },
+    "explain": "Ultra-, Poly-, Multi- → Quantity of measurement. Re-, Pro- → Time indicator. Con-, Sym- → General prefix. Each prefix is classed by what it contributes: quantity of measurement (number, size, degree), time indicator (when or how fast), or a general prefix that qualifies the term in another way."
+   },
+   {
+    "id": "FN-MT05-086",
+    "type": "matching",
+    "cat": "MT_lec5",
+    "q": "Match each prefix to the category it belongs to: quantity of measurement, time indicator, or general prefix. (part 2 of 5)",
     "leftItems": [
      {
       "id": "1",
@@ -1015,123 +1075,23 @@
      },
      {
       "id": "2",
-      "text": "Hyper-"
-     },
-     {
-      "id": "3",
-      "text": "Oligo-"
-     },
-     {
-      "id": "4",
-      "text": "Quadri-"
-     },
-     {
-      "id": "5",
-      "text": "Ultra-"
-     },
-     {
-      "id": "6",
-      "text": "Ante-"
-     },
-     {
-      "id": "7",
-      "text": "Brady-"
-     },
-     {
-      "id": "8",
-      "text": "Post-"
-     },
-     {
-      "id": "9",
-      "text": "Re-"
-     },
-     {
-      "id": "10",
-      "text": "Con-"
-     },
-     {
-      "id": "11",
-      "text": "Dys-"
-     },
-     {
-      "id": "12",
-      "text": "Eu-"
-     },
-     {
-      "id": "13",
-      "text": "Neo-"
-     },
-     {
-      "id": "14",
       "text": "Hemi-"
      },
      {
-      "id": "15",
-      "text": "Macro-"
-     },
-     {
-      "id": "16",
-      "text": "Mono-"
-     },
-     {
-      "id": "17",
-      "text": "Pan-"
-     },
-     {
-      "id": "18",
-      "text": "Poly-"
-     },
-     {
-      "id": "19",
+      "id": "3",
       "text": "Super-"
      },
      {
-      "id": "20",
-      "text": "Tri-"
-     },
-     {
-      "id": "21",
-      "text": "Pre-"
-     },
-     {
-      "id": "22",
-      "text": "Tachy-"
-     },
-     {
-      "id": "23",
-      "text": "Syn-"
-     },
-     {
-      "id": "24",
-      "text": "Sym-"
-     },
-     {
-      "id": "25",
-      "text": "Hypo-"
-     },
-     {
-      "id": "26",
-      "text": "Micro-"
-     },
-     {
-      "id": "27",
-      "text": "Multi-"
-     },
-     {
-      "id": "28",
+      "id": "4",
       "text": "Semi-"
      },
      {
-      "id": "29",
-      "text": "Uni-"
+      "id": "5",
+      "text": "Pre-"
      },
      {
-      "id": "30",
-      "text": "Supra-"
-     },
-     {
-      "id": "31",
-      "text": "Pro-"
+      "id": "6",
+      "text": "Dys-"
      }
     ],
     "rightItems": [
@@ -1153,35 +1113,175 @@
      "2": "A",
      "3": "A",
      "4": "A",
-     "5": "A",
-     "6": "B",
-     "7": "B",
-     "8": "B",
-     "9": "B",
-     "10": "C",
-     "11": "C",
-     "12": "C",
-     "13": "C",
-     "14": "A",
-     "15": "A",
-     "16": "A",
-     "17": "A",
-     "18": "A",
-     "19": "A",
-     "20": "A",
-     "21": "B",
-     "22": "B",
-     "23": "C",
-     "24": "C",
-     "25": "A",
-     "26": "A",
-     "27": "A",
-     "28": "A",
-     "29": "A",
-     "30": "A",
-     "31": "B"
+     "5": "B",
+     "6": "C"
     },
-    "explain": "Quantity of measurement states how many or how large: Bi- two, Hemi- and Semi- half, Hyper- and Hypo- above and below, Macro- large, Micro- small, Mono- and Uni- one, Oligo- few, Pan- all, Poly- and Multi- many, Quadri- four, Super- and Supra- above or excessive, Tri- three, and Ultra- beyond or excessive. Time indicators place the act in time or rate: Ante-, Pre-, and Pro- before; Brady- slow; Tachy- fast; Post- after or behind; and Re- again or back. General prefixes qualify the whole term in other ways: Con-, Syn-, and Sym- together or with; Dys- painful, difficult, or faulty; Eu- good, normal, or true; and Neo- new. The several look-alike pairs inside the quantity group, such as Hyper- with Hypo-, Macro- with Micro-, Mono- and Uni- with Bi-, Tri-, and Quadri-, Oligo- with Pan- and Poly-, and Super- and Supra- with Ultra-, are separated only by their specific senses, so the category header does not by itself decide the match."
+    "explain": "Bi-, Hemi-, Super-, Semi- → Quantity of measurement. Pre- → Time indicator. Dys- → General prefix. Each prefix is classed by what it contributes: quantity of measurement (number, size, degree), time indicator (when or how fast), or a general prefix that qualifies the term in another way."
+   },
+   {
+    "id": "FN-MT05-087",
+    "type": "matching",
+    "cat": "MT_lec5",
+    "q": "Match each prefix to the category it belongs to: quantity of measurement, time indicator, or general prefix. (part 3 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Hyper-"
+     },
+     {
+      "id": "2",
+      "text": "Macro-"
+     },
+     {
+      "id": "3",
+      "text": "Tri-"
+     },
+     {
+      "id": "4",
+      "text": "Uni-"
+     },
+     {
+      "id": "5",
+      "text": "Ante-"
+     },
+     {
+      "id": "6",
+      "text": "Eu-"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Quantity of measurement"
+     },
+     {
+      "id": "B",
+      "text": "Time indicator"
+     },
+     {
+      "id": "C",
+      "text": "General prefix"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "A",
+     "4": "A",
+     "5": "B",
+     "6": "C"
+    },
+    "explain": "Hyper-, Macro-, Tri-, Uni- → Quantity of measurement. Ante- → Time indicator. Eu- → General prefix. Each prefix is classed by what it contributes: quantity of measurement (number, size, degree), time indicator (when or how fast), or a general prefix that qualifies the term in another way."
+   },
+   {
+    "id": "FN-MT05-088",
+    "type": "matching",
+    "cat": "MT_lec5",
+    "q": "Match each prefix to the category it belongs to: quantity of measurement, time indicator, or general prefix. (part 4 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Oligo-"
+     },
+     {
+      "id": "2",
+      "text": "Mono-"
+     },
+     {
+      "id": "3",
+      "text": "Hypo-"
+     },
+     {
+      "id": "4",
+      "text": "Supra-"
+     },
+     {
+      "id": "5",
+      "text": "Brady-"
+     },
+     {
+      "id": "6",
+      "text": "Neo-"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Quantity of measurement"
+     },
+     {
+      "id": "B",
+      "text": "Time indicator"
+     },
+     {
+      "id": "C",
+      "text": "General prefix"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "A",
+     "4": "A",
+     "5": "B",
+     "6": "C"
+    },
+    "explain": "Oligo-, Mono-, Hypo-, Supra- → Quantity of measurement. Brady- → Time indicator. Neo- → General prefix. Each prefix is classed by what it contributes: quantity of measurement (number, size, degree), time indicator (when or how fast), or a general prefix that qualifies the term in another way."
+   },
+   {
+    "id": "FN-MT05-089",
+    "type": "matching",
+    "cat": "MT_lec5",
+    "q": "Match each prefix to the category it belongs to: quantity of measurement, time indicator, or general prefix. (part 5 of 5)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Quadri-"
+     },
+     {
+      "id": "2",
+      "text": "Pan-"
+     },
+     {
+      "id": "3",
+      "text": "Micro-"
+     },
+     {
+      "id": "4",
+      "text": "Post-"
+     },
+     {
+      "id": "5",
+      "text": "Tachy-"
+     },
+     {
+      "id": "6",
+      "text": "Syn-"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Quantity of measurement"
+     },
+     {
+      "id": "B",
+      "text": "Time indicator"
+     },
+     {
+      "id": "C",
+      "text": "General prefix"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "A",
+     "4": "B",
+     "5": "B",
+     "6": "C"
+    },
+    "explain": "Quadri-, Pan-, Micro- → Quantity of measurement. Post-, Tachy- → Time indicator. Syn- → General prefix. Each prefix is classed by what it contributes: quantity of measurement (number, size, degree), time indicator (when or how fast), or a general prefix that qualifies the term in another way."
    },
    {
     "id": "FN-MT05-073",

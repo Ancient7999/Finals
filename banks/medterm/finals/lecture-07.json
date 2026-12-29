@@ -673,13 +673,13 @@
     "cat": "MT_lec7",
     "q": "Which suffix means treatment?",
     "options": [
-     "-iatry",
-     "-iatrics",
+     "-ist",
      "-logy",
-     "-logist"
+     "-logist",
+     "-iatry"
     ],
-    "correct": 0,
-    "explain": "-iatry means treatment, as in psychiatry. -iatrics also means treatment, as in pediatrics; -logy means study, and -logist means one who specializes."
+    "correct": 3,
+    "explain": "-iatry means treatment, as in psychiatry. -ist and -logist name a person who specializes (dentist, biologist), and -logy means study (cytopathology). -iatrics also carries the treatment sense (pediatrics), but it is not among these choices."
    },
    {
     "id": "FN-MT07-049",

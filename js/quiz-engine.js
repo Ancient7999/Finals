@@ -815,7 +815,9 @@ function serializeAnswers(){
        && !(isLabel(q) && a && ((a.slots && Object.keys(a.slots).length) || a.name))
        && !(isOrder(q) && a && Array.isArray(a.order))
        && !(isSaqMulti(q) && a && Array.isArray(a.parts) && a.parts.some(x=>x!=null))) return;
-    if(isMatching(q)) out[entryKey(q)]={pairs:Object.assign({},a.pairs||{}), correct:!!a.correct, wires:(a.wires||[]).map(w=>Object.assign({},w,{points:(w.points||[]).map(p=>({x:+p.x.toFixed(1),y:+p.y.toFixed(1)}))}))};
+    // matching answers keep their pairs only: the drawn wire paths are huge (they filled the
+    // 5 MiB localStorage quota) and the quiz rebuilds straight lines from the pairs on resume
+    if(isMatching(q)) out[entryKey(q)]={pairs:Object.assign({},a.pairs||{}), correct:!!a.correct};
     else if(isSaqMulti(q)) out[entryKey(q)]={parts:a.parts.slice(), correct:!!a.correct}; // solved blanks too
     else if(isSaq(q)) out[entryKey(q)]=Object.assign({text:String(a.text||''), correct:true}, a.fill?{fill:a.fill}:{});
     else if(isLabel(q)) out[entryKey(q)]=Object.assign({slots:Object.assign({},a.slots||{}), correct:!!a.correct}, a.name?{name:Object.assign({}, a.name)}:{}); // partial progress too, per label id (and the name under the diagram)
@@ -852,10 +854,14 @@ function saveRunState(extra){
   if(!runCard || !questions.length || !window.StudyStore) return;
   const st=StudyStore.load(bankId());
   const el=runElapsedSec();
-  st.runs[runCard.id]=Object.assign({
-    v:2, card:runCard.id, deck:serializeDeck(runDeck||[]), ans:serializeAnswers(),
-    cur:current, el, uv:!!unansweredMarkersVisible, finished:!!runComplete, updated:Date.now()
-  }, extra||{});
+  // a finished run is never resumed, so only a small marker is kept (the card state carries the score)
+  const fin=runComplete || !!(extra && extra.finished);
+  st.runs[runCard.id]=fin
+    ? {v:2, card:runCard.id, finished:true, el, updated:Date.now()}
+    : Object.assign({
+        v:2, card:runCard.id, deck:serializeDeck(runDeck||[]), ans:serializeAnswers(),
+        cur:current, el, uv:!!unansweredMarkersVisible, finished:false, updated:Date.now()
+      }, extra||{});
   StudyStore.save(bankId(), st);
 }
 function clearRunState(cardId){

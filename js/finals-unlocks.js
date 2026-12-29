@@ -5,6 +5,12 @@
 (function (global) {
   'use strict';
   var GOT = 'finals_emoji_unlocked_v1', PREFIX = 'sp_bank_v1:';
+  var PARTY_AT = Date.parse('2026-12-30T14:31:00+03:00'), PARTY_END = Date.parse('2027-01-14T00:00:00+03:00');
+  /* Testing aid: quiz.html?now=2026-12-30T14:31:00%2B03:00 pretends the clock is that moment (timed unlocks included). */
+  try {
+    var _nowP = new URLSearchParams(location.search).get('now');
+    if (_nowP && !isNaN(Date.parse(_nowP))) { var _fixedT = Date.parse(_nowP); Date.now = function () { return _fixedT; }; }
+  } catch (e) {}
   var Q = global.__FINALS_QIDS || { banks: {}, weeks: {} };
   /* The week lists are read fresh (no-store) from data/catalog.json only; bank question ids come from registerBank. */
   var PICS = [], PICLAB = {}, PIC_STORE = 'sp_study_images_v1';
@@ -35,45 +41,51 @@
   var MEDPHYS_BANK = 'medphys/finals';
   var MEDPHYS_COUNT = 'finals_medphys_solves_v1';
   var MEDPHYS_SKINS = [
-    { emoji: '\uD83D\uDD2C', at: 150, label: 'Microscope', fam: 'mood-calm', cls: 'mood-calm', bg: 'aurora',
+    { emoji: '\uD83D\uDD2C', at: 150, label: 'Microscope', fam: 'mood-calm', cls: 'mood-calm',
       quote: { text: 'The important thing in science is not so much to obtain new facts as to discover new ways of thinking about them.', author: 'William Lawrence Bragg' },
       restQuote: { text: 'Curiosity is the lust of the mind.', author: 'Thomas Hobbes' } },
-    { emoji: '\u269B\uFE0F', at: 280, label: 'Atom', fam: 'mood-fierce', cls: 'mood-electric', bg: 'violet-mist',
+    { emoji: '\u269B\uFE0F', at: 450, label: 'Atom', fam: 'mood-fierce', cls: 'mood-electric', bg: 'violet-mist',
       quote: { text: 'If I have seen further it is by standing on the shoulders of Giants.', author: 'Isaac Newton' },
       restQuote: { text: 'Truth is ever to be found in simplicity, and not in the multiplicity and confusion of things.', author: 'Isaac Newton' } },
-    { emoji: '\uD83E\uDDF2', at: 400, label: 'Magnet', fam: 'mood-fierce', cls: 'mood-fierce', bg: 'copper-ember',
+    { emoji: '\uD83E\uDDF2', at: 400, label: 'Magnet', fam: 'mood-fierce', cls: 'mood-fierce',
       quote: { text: 'Nothing is too wonderful to be true, if it be consistent with the laws of nature.', author: 'Michael Faraday' },
       restQuote: { text: 'Work, finish, publish.', author: 'Michael Faraday' } },
-    { emoji: '\u2622\uFE0F', at: 500, label: 'Radioactive', fam: 'mood-fierce', cls: 'mood-hot', bg: 'deep-ink',
+    { emoji: '\u2622\uFE0F', at: 750, label: 'Radioactive', fam: 'mood-fierce', cls: 'mood-hot', bg: 'deep-ink',
       quote: { text: 'Nothing in life is to be feared, it is only to be understood.', author: 'Marie Curie' },
       restQuote: { text: 'Be less curious about people and more curious about ideas.', author: 'Marie Curie' } },
-    { emoji: '\uD83D\uDCE1', at: 600, label: 'Signal', fam: 'mood-calm', cls: 'mood-focus', bg: 'teal-rift',
+    { emoji: '\uD83D\uDCE1', at: 1130, label: 'Signal', fam: 'mood-calm', cls: 'mood-focus', bg: 'teal-rift',
       quote: { text: 'What we know is a drop, what we don\u2019t know is an ocean.', author: 'Isaac Newton' },
       restQuote: { text: 'Silence is a source of great strength.', author: 'Lao Tzu' } },
-    { emoji: '\uD83C\uDF21\uFE0F', at: 720, label: 'Thermometer', fam: 'mood-calm', cls: 'mood-cozy', bg: 'amber-tide',
+    { emoji: '\uD83C\uDF21\uFE0F', at: 720, label: 'Thermometer', fam: 'mood-calm', cls: 'mood-cozy',
       quote: { text: 'The energy of the universe is constant; the entropy of the universe tends to a maximum.', author: 'Rudolf Clausius' },
       restQuote: { text: 'Take rest; a field that has rested gives a beautiful crop.', author: 'Ovid' } },
-    { emoji: '\uD83D\uDD2D', at: 850, label: 'Telescope', fam: 'mood-calm', cls: 'mood-daydream', bg: 'summit-amber',
+    { emoji: '\uD83D\uDD2D', at: 850, label: 'Telescope', fam: 'mood-calm', cls: 'mood-daydream',
       quote: { text: 'Astronomy compels the soul to look upwards and leads us from this world to another.', author: 'Plato' },
       restQuote: { text: 'Look deep into nature, and then you will understand everything better.', author: 'Albert Einstein' } },
-    { emoji: '\uD83C\uDF0C', at: 1000, label: 'Galaxy', fam: 'mood-calm', cls: 'mood-sparkle', bg: 'rib-haze',
+    { emoji: '\uD83C\uDF0C', at: 1000, label: 'Galaxy', fam: 'mood-calm', cls: 'mood-sparkle',
       quote: { text: 'We are a way for the cosmos to know itself.', author: 'Carl Sagan' },
       restQuote: { text: 'For small creatures such as we, the vastness is bearable only through love.', author: 'Carl Sagan' } }
+  ];
+  /* Timed unlock: End of Semester Confetti background opens at a fixed moment (Asia/Riyadh), no question count. */
+  var TIMED_FEATURES = [
+    { key: 'bg:skin:party-stripes', atTime: Date.parse('2026-12-30T14:31:00+03:00'), icon: '\uD83C\uDF89', emoji: '\uD83C\uDF89', label: 'End of Semester Confetti background', title: 'New background unlocked',
+      desc: 'Right as the Medical Terminology exam wraps up \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-party-open', bg: 'party-stripes',
+      quote: { text: 'Celebrate the finish, then rest.', author: '' } }
   ];
   var MEDPHYS_FEATURES = [
     { key: 'bg:bubbles', at: 5, icon: '\uD83E\uDEE7', emoji: '\uD83E\uDEE7', label: 'Bubble background', title: 'New background unlocked',
       desc: '5 questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-bubbles-open', bg: 'bubbles',
       quote: { text: 'In all things of nature there is something of the marvelous.', author: 'Aristotle' },
       restQuote: { text: 'Adopt the pace of nature: her secret is patience.', author: 'Ralph Waldo Emerson' } },
-    { key: 'bg:particles', at: 50, icon: '\u2728', emoji: '\u2728', label: 'Orbit background', title: 'New background unlocked',
-      desc: '50 questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-particles-open', bg: 'particles',
+    { key: 'bg:particles', at: 200, icon: '\u2728', emoji: '\u2728', label: 'Orbit background', title: 'New background unlocked',
+      desc: '200 questions solved \u00b7 Settings \u2192 Backgrounds', cls: 'finals-bg-particles-open', bg: 'particles',
       quote: { text: 'Dwell on the beauty of life. Watch the stars, and see yourself running with them.', author: 'Marcus Aurelius' },
       restQuote: { text: 'The night is more alive and more richly colored than the day.', author: 'Vincent van Gogh' } }
   ];
   MEDPHYS_SKINS.forEach(function (u) {
     u.w = { week: 'medphys', done: 'Medical Physics' };
-    u.desc = u.at + ' questions solved \u00b7 Settings \u2192 Backgrounds';
-    u.bgKey = 'bg:skin:' + u.bg;
+    u.desc = u.at + ' questions solved' + (u.bg ? ' \u00b7 Settings \u2192 Backgrounds' : '');
+    if (u.bg) u.bgKey = 'bg:skin:' + u.bg;
     UNLOCKS.push(u);
   });
   MEDPHYS_FEATURES.forEach(function (f) { FEATURES.push(f); });
@@ -373,6 +385,11 @@
   function decorate() { decorate0(); paginate(false); }
   function decorate0() {
     var got = unlocked();
+    /* Party event window: 30 Dec 2026 14:31 -> 14 Jan 2027 00:00 (+03:00). */
+    try {
+      var _t = Date.now();
+      document.documentElement.classList.toggle('finals-party-on', _t >= PARTY_AT && _t < PARTY_END);
+    } catch (err) {}
     FEATURES.concat(EXTRAS).forEach(function (f) { document.documentElement.classList.toggle(f.cls, !!got[f.key]); });
     document.documentElement.classList.toggle('finals-lock-open', !!got['\uD83D\uDD12']); // Settings → Lock emoji
     // the results screen (the end-of-set "how did that set feel?" stamp row) and the answer review screen offer an
@@ -459,6 +476,7 @@
       }
     });
     TOTAL.unlocks.forEach(function (u) { if (!got[u.emoji] && t.n >= u.at) { got[u.emoji] = Date.now(); fresh.push(u); } });
+    TIMED_FEATURES.forEach(function (f) { if (!got[f.key] && Date.now() >= f.atTime && !(f.endTime && Date.now() >= f.endTime)) { got[f.key] = Date.now(); fresh.push(f); } });
     if (fresh.length) {
       lsSet(GOT, JSON.stringify(got));
       if (!quiet) fresh.forEach(function (u) { if (!u.silent) popup(u); });

@@ -17,7 +17,64 @@
   var LEGACY_FLAG = 'sp_legacy_migrated_v1';
 
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
-  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } }
+  /* The origin's localStorage has a small quota (~5 MiB). Saved runs keep the
+     drawn matching wires (points arrays), which are by far the biggest part of
+     a bank's entry (often 90%+). When a write fails because the store is full,
+     drop those paths from every bank; the quiz rebuilds clean straight lines
+     from the saved pairs (rebuildMissingWires / __needWires), so nothing is
+     lost except the hand-drawn shape of old lines. */
+  function dropWiresFromRuns(st) {
+    var changed = false;
+    if (!st || !st.runs || typeof st.runs !== 'object') return false;
+    Object.keys(st.runs).forEach(function (cid) {
+      var r = st.runs[cid]; if (!r || !r.ans || typeof r.ans !== 'object') return;
+      Object.keys(r.ans).forEach(function (k) {
+        var a = r.ans[k];
+        if (a && typeof a === 'object' && 'wires' in a) { delete a.wires; changed = true; }
+      });
+    });
+    return changed;
+  }
+  /* Finished runs are never resumed (a complete card opens the reset dialog,
+     not the run), so their deck/answers are dead weight. Second pass: drop
+     them when removing wire paths was not enough. */
+  function dropFinishedRuns(st) {
+    var changed = false;
+    if (!st || !st.runs || typeof st.runs !== 'object') return false;
+    Object.keys(st.runs).forEach(function (cid) {
+      var r = st.runs[cid];
+      // keep a tiny marker so a finished card is still known to have been played; big payloads go
+      if (r && r.finished && (r.deck || r.ans || r.cur || r.mp || r.uv || !r.slim)) { st.runs[cid] = { v:2, card:r.card||cid, finished:true, el:r.el||0, updated:r.updated||0, slim:1 }; changed = true; }
+    });
+    return changed;
+  }
+  function slimBanks(fn) {
+    var freed = 0;
+    bankKeys().forEach(function (bk) {
+      var key = PREFIX + bk, raw = lsGet(key); if (!raw) return;
+      var st; try { st = JSON.parse(raw); } catch (e) { return; }
+      if (!fn(st)) return;
+      var lean = JSON.stringify(st);
+      if (lean.length < raw.length && lsSet(key, lean)) freed += raw.length - lean.length;
+    });
+    return freed;
+  }
+  function recoverSpace() {
+    return compactAll();
+  }
+  /* One-time compaction on every page load: strip the drawn wire paths that
+     older runs stored, and shrink finished runs to tiny markers. Frees most of
+     the localStorage the site holds, so the next solve can be saved again. */
+  function compactAll() {
+    var freed = slimBanks(dropFinishedRuns);
+    freed += slimBanks(dropWiresFromRuns);
+    if (freed > 0) { try { console.info('[StudyStore] storage compacted, freed ' + freed + ' chars'); } catch (e) {} }
+    return freed;
+  }
+  function notifyFull() {
+    try { if (typeof global.finalsToast === 'function') global.finalsToast('Device storage is full — trim older items to keep saving progress', 3200); } catch (e) {}
+  }
 
   function hash(s) {
     var h = 2166136261 >>> 0;
@@ -49,7 +106,21 @@
     try { return norm(JSON.parse(raw)); } catch (e) { return blank(); }
   }
   function save(bankKey, st, opts) {
-    lsSet(PREFIX + bankKey, JSON.stringify(norm(st)));
+    var key = PREFIX + bankKey;
+    var json = JSON.stringify(norm(st));
+    if (!lsSet(key, json)) {
+      recoverSpace();
+      if (!lsSet(key, json)) {
+        // this write alone is still too big: save it without the drawn wire paths
+        var lean = JSON.parse(json);
+        dropWiresFromRuns(lean);
+        json = JSON.stringify(lean);
+        if (!lsSet(key, json)) {
+          recoverSpace();
+          if (!lsSet(key, json)) notifyFull();
+        }
+      }
+    }
     if (!(opts && opts.skipCloud) && global.StudyProgress && typeof StudyProgress.syncFormsFromLocal === 'function') {
       StudyProgress.syncFormsFromLocal();
     }
@@ -375,9 +446,14 @@
     cloudKey: cloudKey,
     safeKey: safeKey,
     stripWires: stripWires,
+    dropWiresFromRuns: dropWiresFromRuns,
+    compactAll: compactAll,
+    recoverSpace: recoverSpace,
     remapIds: remapIds,
     importFrom: importFrom
   };
+  // compact old oversized saves as soon as the page is idle
+  try { setTimeout(function () { compactAll(); }, 800); } catch (e) {}
   global.StudyMigrate = {
     migrateLegacy: migrateLegacy,
     runAll: runAll,

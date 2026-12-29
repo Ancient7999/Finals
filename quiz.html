@@ -10,7 +10,7 @@
 <link rel="icon" type="image/x-icon" href="icons/neutral.ico">
 <link rel="apple-touch-icon" href="icons/neutral.ico">
 
-<script src="js/app-info.js?v=10"></script>
+<script src="js/app-info.js?v=19"></script>
 <script src="js/finals-offline.js?v=11"></script>
 <script src="js/finals-dock-stack.js"></script>
 <script src="js/finals-look.js?v=4"></script>
@@ -539,16 +539,6 @@ body::before{
   -webkit-mask-image:radial-gradient(ellipse at 50% 42%, black 28%, transparent 88%);
 }
 /* —— Pomodoro skins (mood palette + cycle design) —— */
-html[data-skin="aurora"]{
-  --skin-pos-a:18% -8%; --skin-glow-a:70% 55%;
-  --skin-pos-b:88% 108%; --skin-glow-b:55% 45%;
-  --skin-pos-c:48% 48%; --skin-glow-c:42% 38%;
-  --skin-mid:color-mix(in srgb, var(--mood-glow) 55%, transparent);
-  --skin-pattern-opacity:.55;
-  --skin-pattern:
-    radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--cyan) 12%, transparent) 0 1.1px, transparent 1.7px);
-  --skin-pattern-size:28px 28px;
-}
 html[data-skin="grid-haze"]{
   --skin-pos-a:12% -10%; --skin-glow-a:65% 50%;
   --skin-pos-b:92% 110%; --skin-glow-b:50% 42%;
@@ -560,31 +550,6 @@ html[data-skin="grid-haze"]{
     linear-gradient(90deg, color-mix(in srgb, var(--cyan) 8%, transparent) 1px, transparent 1px);
   --skin-pattern-size:64px 64px;
 }
-html[data-skin="amber-tide"]{
-  --skin-pos-a:15% -5%; --skin-glow-a:72% 52%;
-  --skin-pos-b:88% 105%; --skin-glow-b:52% 48%;
-  --skin-pos-c:50% 50%; --skin-glow-c:45% 40%;
-  --skin-mid:rgba(14,42,61,.35);
-  --skin-pattern-opacity:.5;
-  --skin-pattern:
-    repeating-linear-gradient(0deg, color-mix(in srgb, var(--gold) 10%, transparent) 0 1px, transparent 1px 60px),
-    repeating-linear-gradient(90deg, color-mix(in srgb, var(--gold) 10%, transparent) 0 1px, transparent 1px 60px);
-  --skin-pattern-size:auto;
-}
-html[data-skin="summit-amber"]{
-  /* from Summit Lattice sample — warm gold→orange happy family */
-  --bg:#0a0703; --bg2:#140a04;
-  --bg-glow:rgba(251,191,36,.14);
-  --mood-glow:rgba(249,115,22,.22);
-  --skin-pos-a:22% -12%; --skin-glow-a:75% 58%;
-  --skin-pos-b:78% 100%; --skin-glow-b:60% 50%;
-  --skin-pos-c:45% 55%; --skin-glow-c:40% 36%;
-  --skin-mid:rgba(251,146,60,.08);
-  --skin-pattern-opacity:.35;
-  --skin-pattern:
-    repeating-linear-gradient(125deg, rgba(251,191,36,.04) 0 1px, transparent 1px 48px);
-  --skin-pattern-size:auto;
-}
 html[data-skin="violet-mist"]{
   --skin-pos-a:20% -10%; --skin-glow-a:68% 54%;
   --skin-pos-b:85% 108%; --skin-glow-b:55% 46%;
@@ -594,17 +559,6 @@ html[data-skin="violet-mist"]{
   --skin-pattern:
     radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--lavender, #82b1ff) 14%, transparent) 0 1.2px, transparent 1.8px);
   --skin-pattern-size:32px 32px;
-}
-html[data-skin="copper-ember"]{
-  --skin-pos-a:12% -8%; --skin-glow-a:66% 50%;
-  --skin-pos-b:92% 108%; --skin-glow-b:52% 46%;
-  --skin-pos-c:50% 50%; --skin-glow-c:40% 35%;
-  --skin-mid:rgba(232,160,76,.07);
-  --skin-pattern-opacity:.45;
-  --skin-pattern:
-    linear-gradient(color-mix(in srgb, var(--gold) 9%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--teal) 7%, transparent) 1px, transparent 1px);
-  --skin-pattern-size:64px 64px;
 }
 html[data-skin="deep-ink"]{
   --skin-pos-a:50% -30%; --skin-glow-a:80% 40%;
@@ -625,16 +579,6 @@ html[data-skin="teal-rift"]{
   --skin-pattern:
     repeating-linear-gradient(0deg, color-mix(in srgb, var(--teal) 8%, transparent) 0 1px, transparent 1px 40px),
     repeating-linear-gradient(90deg, color-mix(in srgb, var(--gold) 6%, transparent) 0 1px, transparent 1px 40px);
-  --skin-pattern-size:auto;
-}
-html[data-skin="rib-haze"]{
-  --skin-pos-a:30% -15%; --skin-glow-a:85% 50%;
-  --skin-pos-b:70% 110%; --skin-glow-b:60% 45%;
-  --skin-pos-c:20% 60%; --skin-glow-c:35% 40%;
-  --skin-mid:color-mix(in srgb, var(--bg-glow) 60%, transparent);
-  --skin-pattern-opacity:.3;
-  --skin-pattern:
-    repeating-linear-gradient(90deg, color-mix(in srgb, var(--cyan) 5%, transparent) 0 2px, transparent 2px 28px);
   --skin-pattern-size:auto;
 }
 /* gloomy moods stay darker regardless of skin */
@@ -1379,13 +1323,13 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
 <link rel="stylesheet" href="css/formula-practice.css?v=6">
 <link rel="stylesheet" href="css/study-finals.css?v=18">
 <link rel="stylesheet" href="css/local-fonts.css">
-<link rel="stylesheet" href="finals-theme/fonts.css">
+<link rel="stylesheet" href="finals-theme/fonts.css?v=2">
 <link rel="stylesheet" href="finals-theme/theme-vars.css">
 <link rel="stylesheet" href="finals-theme/colorizer.css">
-<link rel="stylesheet" href="css/finals.css?v=11">
+<link rel="stylesheet" href="css/finals.css?v=17">
 <link rel="stylesheet" href="css/controls.css?v=6">
 <link rel="stylesheet" href="css/finals-look.css?v=5">
-<link rel="stylesheet" href="css/finals-site.css?v=6">
+<link rel="stylesheet" href="css/finals-site.css?v=8">
 <link rel="stylesheet" href="css/vendor/calculator.css?v=1">
 <link rel="stylesheet" href="css/finals-calculator.css?v=10">
 <!-- Study Interface math (KaTeX): \( \) inline, \[ \] display -->
@@ -1469,6 +1413,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
       <div class="online-grid" id="onlineGrid"></div>
     </section>
     <div class="foot" id="portalFoot">Finals · progress saved on this device</div>
+    <p class="portal-vacation">Enjoy Vacation!</p>
   </div>
 </div>
 
@@ -2031,7 +1976,7 @@ html.finals-hide-quotes .timer-dock.is-pomo-off{min-width:auto;width:auto;max-wi
 </div>
 
 
-<script src="js/study-store.js?v=1"></script>
+<script src="js/study-store.js?v=2"></script>
 <script src="js/prefs.js?v=1"></script>
 <script src="js/confirm.js?v=3"></script>
 <script src="js/cursors.js?v=10"></script>
@@ -2283,28 +2228,7 @@ document.addEventListener('keydown', (e)=>{
   if(e.key==='Escape') openMoodTray(false);
 });
 
-/* —— Session text above the Pomodoro box (no sound, no modal) —— */
-try{ localStorage.removeItem('finals_pomo_muted'); }catch(e){}
-function pomoPhaseEl(){
-  var el = document.getElementById('pomoPhaseMsg');
-  if(el) return el;
-  el = document.createElement('p');
-  el.id = 'pomoPhaseMsg';
-  el.className = 'pomo-phase-msg';
-  el.setAttribute('role', 'status');
-  el.hidden = true;
-  el.addEventListener('click', function(e){ e.stopPropagation(); clearPomoPhaseMsg(); });
-  return el;
-}
-function showPomoPhaseMsg(text){
-  var el = pomoPhaseEl();
-  el.textContent = text;
-  el.hidden = false;
-  if(window.FinalsDockStack && typeof FinalsDockStack.adopt === 'function') FinalsDockStack.adopt(el);
-  else {
-    (document.body || document.documentElement).appendChild(el);
-  }
-}
+/* —— Pomodoro: no phase text; at 00:00 the clock itself blinks —— */
 function clearPomoPhaseMsg(){
   var el = document.getElementById('pomoPhaseMsg');
   if(!el) return;
@@ -2314,6 +2238,22 @@ function clearPomoPhaseMsg(){
 }
 
 /* —— Global auto timer + persist + mood quotes —— */
+/* The Pomodoro timer always runs on the real clock; quiz.html?now= only fakes exam/party state. */
+const POMO_REAL_NOW = Date.now.bind(Date);
+function timerNow(){ return POMO_REAL_NOW(); }
+/* Post-exam state: after the Medical Terminology test hour (30 Dec 2:31 PM) until 14 Jan, the study timer is
+   over, so it parks at 00:00 blinking instead of ticking. quiz.html?now=... simulates that moment. */
+function postExamClock(){
+  try {
+    const p = new URLSearchParams(location.search).get('now') || new URLSearchParams(location.search).get('examNow');
+    if (p && !isNaN(Date.parse(p))) return Date.parse(p);
+  } catch (e) {}
+  return POMO_REAL_NOW();
+}
+function inPostExam(){
+  const t = postExamClock();
+  return t >= Date.parse('2026-12-30T14:31:00+03:00') && t < Date.parse('2027-01-14T00:00:00+03:00');
+}
 const FOCUS_SEC = 25*60, BREAK_SEC = 5*60, LONG_BREAK_SEC = 15*60;
 /* Long break: after two normal breaks, the third is 15 minutes, as long as those two both started within the
    last 5 hours. A long break starts the count again. Break start times are kept in finals_break_log_v1. */
@@ -2321,12 +2261,12 @@ const BREAK_LOG_LS = 'finals_break_log_v1', LONG_BREAK_WINDOW_MS = 5*60*60*1000;
 let breakIsLong = false;
 function readBreakLog(){ try{ const a = JSON.parse(localStorage.getItem(BREAK_LOG_LS)||'[]'); return Array.isArray(a) ? a.filter(x=>x && typeof x.t==='number') : []; }catch(e){ return []; } }
 function nextBreakIsLong(now){
-  now = now || Date.now();
+  now = now || timerNow();
   const last = readBreakLog().slice(-2);
   return last.length === 2 && !last[0].long && !last[1].long && last.every(x => now - x.t <= LONG_BREAK_WINDOW_MS && x.t <= now);
 }
 function logBreakStart(at){
-  at = at || Date.now();
+  at = at || timerNow();
   const long = nextBreakIsLong(at);
   const log = readBreakLog(); log.push({ t: at, long: long });
   try{ localStorage.setItem(BREAK_LOG_LS, JSON.stringify(log.slice(-6))); }catch(e){}
@@ -2353,6 +2293,8 @@ let pomodoroCycle = 0;
 let lastQuoteThreshold = null; // number (focus) or 'break'
 let quoteMeta = { threshold: null, text: '', mood: '', mode: 'focus' };
 const timerDisplay = document.getElementById('globalTimerDisplay');
+let timerZeroAt = 0; // epoch ms when the current phase first reached 00:00 (blink hold)
+const ZERO_BLINK_MS = 3600;
 const timerModeLabel = document.getElementById('globalTimerMode');
 const timerDock = document.getElementById('timerDock');
 const timerResetBtn = document.getElementById('timerResetBtn');
@@ -2708,14 +2650,14 @@ let quotePoolUsed = {};
 
 /* —— Skins by mood family + pomodoro cycle —— */
 const SKINS_BY_FAMILY = {
-  'mood-happy': ['summit-amber','amber-tide','aurora','copper-ember'],
-  'mood-calm': ['teal-rift','aurora','rib-haze','grid-haze'],
-  'mood-neutral': ['grid-haze','violet-mist','aurora','rib-haze'],
-  'mood-fierce': ['copper-ember','amber-tide','deep-ink','rib-haze'],
-  'mood-mad': ['deep-ink','copper-ember','amber-tide'],
-  'mood-sad': ['deep-ink','violet-mist','teal-rift','rib-haze'],
-  'mood-crying': ['deep-ink','violet-mist','aurora'],
-  'mood-sleepy': ['violet-mist','deep-ink','grid-haze','rib-haze']
+  'mood-happy': ['teal-rift','violet-mist','deep-ink','grid-haze'],
+  'mood-calm': ['teal-rift','violet-mist','deep-ink','grid-haze'],
+  'mood-neutral': ['grid-haze','violet-mist','teal-rift','deep-ink'],
+  'mood-fierce': ['deep-ink','teal-rift','violet-mist','grid-haze'],
+  'mood-mad': ['deep-ink','teal-rift'],
+  'mood-sad': ['deep-ink','violet-mist','teal-rift','grid-haze'],
+  'mood-crying': ['deep-ink','violet-mist','teal-rift'],
+  'mood-sleepy': ['violet-mist','deep-ink','grid-haze','teal-rift']
 };
 const CURSOR_SKINS = ['ring-screen','ring-tight','ring-gold','pill','beam-v','beam-h','diamond','comma','system'];
 window.__skinsReady = false;
@@ -2937,7 +2879,7 @@ function fmt(sec){
   return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
 }
 function syncSecondsFromDeadline(){
-  secondsLeft = Math.max(0, Math.ceil((phaseEndsAt - Date.now())/1000));
+  secondsLeft = Math.max(0, Math.ceil((phaseEndsAt - timerNow())/1000));
 }
 function persistTimer(){
   try{
@@ -2991,9 +2933,20 @@ function maybeAdvanceQuoteOnTick(){
 function setPhase(mode, durationSec, announceQuote){
   const prev = timerMode;
   timerMode = mode;
+  if(inPostExam()){
+    phaseEndsAt = timerNow(); secondsLeft = 0;
+    timerZeroAt = 0;
+    timerDisplay.classList.add('timer-zero');
+    if(typeof applySkin==='function') applySkin();
+    if(typeof applyCursorSkin==='function') applyCursorSkin();
+    renderTimer();
+    return;
+  }
   if(mode !== 'break') breakIsLong = false;
   syncBreakLabels();
-  phaseEndsAt = Date.now() + durationSec*1000;
+  phaseEndsAt = timerNow() + durationSec*1000;
+  timerZeroAt = 0;
+  timerDisplay.classList.remove('timer-zero');
   syncSecondsFromDeadline();
   // reset threshold tracking on phase change so break/focus get fresh quote
   if(prev !== mode){
@@ -3008,7 +2961,8 @@ function setPhase(mode, durationSec, announceQuote){
   if(window.StudyPartyTimers && StudyPartyTimers.onLocalChange) StudyPartyTimers.onLocalChange();
 }
 function renderTimer(){
-  syncSecondsFromDeadline();
+  if(inPostExam()){ secondsLeft = 0; phaseEndsAt = timerNow(); }
+  else syncSecondsFromDeadline();
   const timeEl=document.getElementById('globalTimerTime');
   if(timeEl) timeEl.textContent = fmt(secondsLeft);
   else timerDisplay.textContent = fmt(secondsLeft);
@@ -3029,14 +2983,12 @@ function enterBreak(){
   breakIsLong = logBreakStart();
   setPhase('break', breakSecNow(), true);
   syncBreakLabels();
-  showPomoPhaseMsg(breakIsLong ? 'Take a long break' : 'Take a break');
 }
 function enterFocus(fromBreak){
   bumpFocusCycle();
   randomizeFocusMood();
   setPhase('focus', FOCUS_SEC, true);
-  if(fromBreak) showPomoPhaseMsg('Time to focus');
-  else clearPomoPhaseMsg();
+  clearPomoPhaseMsg();
 }
 function resetTimer(){
   clearPomoPhaseMsg();
@@ -3046,26 +2998,54 @@ function resetTimer(){
 }
 function tickTimer(){
   if(!pomodoroEnabled) return;
+  if(inPostExam()){
+    secondsLeft = 0;
+    phaseEndsAt = timerNow();
+    timerDisplay.classList.add('timer-zero');
+    renderTimer();
+    return;
+  }
   syncSecondsFromDeadline();
   renderTimer();
   if(secondsLeft<=0){
-    timerDisplay.style.color='var(--gold)';
-    setTimeout(()=>{timerDisplay.style.color='';},900);
-    if(timerMode==='focus') enterBreak();
-    else enterFocus(true);
-  } else {
-    if(Date.now() % 15000 < 1000) persistTimer();
+    // Hold 00:00 and let the clock blink on and off, then move to the next phase.
+    if(!timerZeroAt){
+      timerZeroAt = timerNow();
+      timerDisplay.classList.add('timer-zero');
+    }
+    if(timerNow() - timerZeroAt >= ZERO_BLINK_MS){
+      timerZeroAt = 0;
+      timerDisplay.classList.remove('timer-zero');
+      if(timerMode==='focus') enterBreak();
+      else enterFocus(true);
+    }
+    return;
   }
+  if(timerZeroAt){
+    timerZeroAt = 0;
+    timerDisplay.classList.remove('timer-zero');
+  }
+  if(timerNow() % 15000 < 1000) persistTimer();
 }
 function restoreTimer(){
+  if(inPostExam()){
+    timerMode = 'focus'; phaseEndsAt = timerNow(); secondsLeft = 0;
+    timerDisplay.classList.add('timer-zero');
+    renderTimer();
+    if(window.__timerUiReady) refreshTimerQuote(false);
+    return;
+  }
   try{
     const raw = localStorage.getItem(TIMER_LS);
     if(raw){
       const data = JSON.parse(raw);
       if(data && data.endsAt){
         timerMode = (data.mode==='break') ? 'break' : 'focus';
-        phaseEndsAt = data.endsAt;
         breakIsLong = timerMode==='break' && !!data.longBreak;
+        const maxMs = (timerMode==='break' ? breakSecNow() : FOCUS_SEC) * 1000;
+        const savedEndsAt = Number(data.endsAt);
+        // A deadline more than one full phase away cannot be real (leftover from a faked ?now= clock or clock change): restart the phase.
+        phaseEndsAt = (isFinite(savedEndsAt) && savedEndsAt <= timerNow() + maxMs) ? savedEndsAt : (timerNow() + maxMs);
         if(typeof data.cycle==='number'){ pomodoroCycle = data.cycle; saveCycle(); }
         if(data.quoteThreshold!=null) lastQuoteThreshold = data.quoteThreshold;
         syncSecondsFromDeadline();
@@ -3075,10 +3055,10 @@ function restoreTimer(){
           if(timerMode==='focus'){
             timerMode='break';
             breakIsLong = logBreakStart();
-            phaseEndsAt = Date.now() + breakSecNow()*1000;
+            phaseEndsAt = timerNow() + breakSecNow()*1000;
           } else {
             timerMode='focus';
-            phaseEndsAt = Date.now() + FOCUS_SEC*1000;
+            phaseEndsAt = timerNow() + FOCUS_SEC*1000;
             bumpFocusCycle();
           }
           crossedPhases++;
@@ -3218,7 +3198,7 @@ function getPomodoroState(){
     phaseEndsAt: phaseEndsAt || 0,
     secondsLeft: secondsLeft,
     displayName: name,
-    updatedAt: Date.now()
+    updatedAt: timerNow()
   };
 }
 function applyPomodoroState(state, opts){
@@ -3237,7 +3217,7 @@ function applyPomodoroState(state, opts){
   if(typeof state.phaseEndsAt === 'number' && state.phaseEndsAt > 0){
     phaseEndsAt = state.phaseEndsAt;
   } else if(typeof state.secondsLeft === 'number'){
-    phaseEndsAt = Date.now() + Math.max(0, state.secondsLeft) * 1000;
+    phaseEndsAt = timerNow() + Math.max(0, state.secondsLeft) * 1000;
   }
   lastQuoteThreshold = null;
   if(quoteMeta) quoteMeta.threshold = null;
@@ -3302,10 +3282,8 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
   let activeSubjectId = null;
   let catalogSignature = '';
   let featuresStarted = false;
-  let loadSeq = 0;
-  let pendingLoad = null;
-  let lastRefreshAt = 0;
-  let bootPageShowPending = true;
+  const ACTIVE_SUBJECT_LS = 'finals_active_subject';
+  try{ activeSubjectId = localStorage.getItem(ACTIVE_SUBJECT_LS); }catch(e) {}
 
   function portalToast(msg){
     if(typeof showToast === 'function'){ showToast(msg, 2600); return; }
@@ -3331,6 +3309,7 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
         : esc(s.name);
       btn.addEventListener('click', ()=>{
         activeSubjectId = s.id;
+        try{ localStorage.setItem(ACTIVE_SUBJECT_LS, s.id); }catch(e) {}
         renderTabs();
         renderMaterials();
       });
@@ -3595,10 +3574,11 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
     if(!data || typeof data !== 'object' || !Array.isArray(data.subjects)) throw new Error('Invalid catalog.json');
     const signature = JSON.stringify(data);
     const subjects = data.subjects;
-    // Keep the student's chosen subject across a refresh; fall back only if it has gone.
+    // Keep the student's chosen subject across a restore; fall back only if it has gone.
     if(initial || activeSubjectId == null || !subjects.some(s=>s && s.id===activeSubjectId)){
       const firstOpen = subjects.find(s=>s && !s.locked) || subjects[0];
       activeSubjectId = firstOpen ? firstOpen.id : null;
+      try{ if(activeSubjectId) localStorage.setItem(ACTIVE_SUBJECT_LS, activeSubjectId); }catch(e) {}
     }
     catalog = data;
     if(signature !== catalogSignature){
@@ -3610,74 +3590,37 @@ if(!document.getElementById('globalTimerMode').dataset.q) refreshTimerQuote(true
     startPortalFeatures();
   }
 
-  // cache: 'no-store' bypasses the HTTP cache. The changing query also avoids a shared cache
-  // handing back the old catalog after a deploy. Never clear the rendered cards until the new
-  // catalog has parsed, and never leave the current view (a quiz may be in progress).
-  function loadCatalog(initial, replace){
-    if(pendingLoad && !replace) return pendingLoad;
-    const seq = ++loadSeq;
-    const url = 'data/catalog.json?fresh=' + Date.now();
-    pendingLoad = fetch(url, { cache: 'no-store' })
+  // The catalog is fetched once on a normal page load. A restored tab (browser "restore previous
+  // session" / back-forward cache) keeps its parsed catalog and DOM, so no extra background
+  // fetches run on pageshow, tab reactivation or reconnect; the layout stays exactly as it was.
+  function loadCatalog(){
+    return fetch('data/catalog.json', { cache: 'no-store' })
       .then(r=>{ if(!r.ok) throw new Error('catalog ' + r.status); return r.json(); })
-      .then(data=>{
-        if(seq !== loadSeq) return false;
-        applyCatalog(data, initial);
-        lastRefreshAt = Date.now();
-        return true;
-      })
+      .then(data=>{ applyCatalog(data, true); return true; })
       .catch(err=>{
-        if(seq !== loadSeq) return false;
         console.error(err);
-        // A refresh failure keeps the last working catalog on screen; only an empty portal
-        // shows the load error. The next restore/visibility retry can recover it.
         if(!catalog) cardsEl.innerHTML = '<p class="portal-sub" style="color:#f88">Could not load catalog.json. ' + esc(err.message) + '</p>';
         return false;
-      })
-      .finally(()=>{ if(seq === loadSeq) pendingLoad = null; });
-    return pendingLoad;
+      });
   }
 
-  function refreshCatalog(force){
-    const now = Date.now();
-    if(!force && now - lastRefreshAt < 3000) return;
-    if(pendingLoad && !catalog) return; // initial load is already in flight
-    lastRefreshAt = now;
-    loadCatalog(false, force);
-  }
-
-  // A tab restored from the back/forward cache keeps its old DOM and does not rerun this
-  // initial load. Refresh the catalog on that pageshow. Also cover the first pageshow of a
-  // restored document that reports persisted === false, and retry on tab reactivation.
-  window.addEventListener('pageshow', e=>{
-    if(bootPageShowPending){
-      bootPageShowPending = false;
-      if(!e.persisted) return; // this document's normal first load; loadCatalog(true) started it
-    }
-    refreshCatalog(true);
-  });
-  document.addEventListener('visibilitychange', ()=>{
-    if(document.hidden) return;
-    refreshCatalog(false);
-  });
-  window.addEventListener('online', ()=>{ refreshCatalog(false); });
-
-  loadCatalog(true);
+  loadCatalog();
 
 
 })();
 
 </script>
 <script src="js/subscripts.js"></script>
-<script src="js/quiz-engine.js?v=60"></script>
+<script src="js/quiz-engine.js?v=61"></script>
 <script src="js/formula-gen-finals.js?v=5"></script>
 <script src="js/formula-gen-practical.js?v=1"></script>
 <script src="js/practical-lessons.js?v=3"></script>
-<script src="js/finals-exams.js"></script>
+<script src="js/finals-exams.js?v=4"></script>
 <script src="js/formula-diagram.js?v=2"></script>
 <script src="js/formula-practice.js?v=14"></script>
 <script src="js/vendor/calculator-core.js?v=3"></script>
 <script src="js/finals-calculator.js?v=7"></script>
-<script src="js/study-images.js?v=16"></script>
+<script src="js/study-images.js?v=17"></script>
 <script src="js/label-zoom.js?v=3"></script>
 <script src="js/study-symbols.js?v=2"></script>
 <script src="js/study-bone-table.js?v=1"></script>
@@ -3728,13 +3671,13 @@ document.getElementById('studyNotesBtn').addEventListener('click', ()=>{
 <script src="finals-theme/particles.js?v=2"></script>
 <script src="finals-theme/colorizer-theme.js?v=3"></script>
 <script src="js/finals-color.js?v=2"></script>
-<script src="js/finals-unlocks.js?v=22"></script>
+<script src="js/finals-unlocks.js?v=26"></script>
 <script src="js/finals-bg-bubbles.js?v=1"></script>
 <script src="js/finals-bg-orbit.js?v=1"></script>
-<script src="js/finals-bg-scenes.js?v=3"></script>
-<script src="js/finals-bg.js?v=4"></script>
+<script src="js/finals-bg-scenes.js?v=8"></script>
+<script src="js/finals-bg.js?v=8"></script>
 <script src="js/finals-lines.js?v=2"></script>
-<script src="js/app-update.js?v=5"></script>
+<script src="js/app-update.js?v=6"></script>
 <script>
 function setFavicon(subjectId) {
   const map = {

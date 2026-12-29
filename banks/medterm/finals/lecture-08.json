@@ -161,7 +161,7 @@
           "Aer/o"
         ],
         "correct": 1,
-        "explain": "Lip/o means fat, as in lipoid, resembling fat. Py/o means pus, Hydr/o means water, and Aer/o means air or gas."
+        "explain": "Lip/o means fat, as in lipoid, resembling fat. Lipid/o and Steat/o are the other combining forms for fat. Py/o means pus, Hydr/o means water, and Aer/o means air or gas."
       },
       {
         "id": "FN-MT08-012",
@@ -259,7 +259,7 @@
           "Aden/o"
         ],
         "correct": 0,
-        "explain": "Arthr/o means joint, as in arthrogram and arthritis. Cardi/o means heart, Hist/o means tissue, and Aden/o means gland."
+        "explain": "Arthr/o means joint, as in arthrogram and arthritis. Articul/o is the other combining form for joint. Cardi/o means heart, Hist/o means tissue, and Aden/o means gland."
       },
       {
         "id": "FN-MT08-019",
@@ -343,7 +343,7 @@
           "Cephal/o"
         ],
         "correct": 1,
-        "explain": "Or/o means mouth, as in orofacial. Neur/o means nerve, Oste/o means bone, and Cephal/o means head."
+        "explain": "Or/o means mouth, as in orofacial. Stomat/o is the other combining form for mouth. Neur/o means nerve, Oste/o means bone, and Cephal/o means head."
       },
       {
         "id": "FN-MT08-025",

@@ -43,7 +43,15 @@
 
   /* —— storage —— */
   function loadJSON(k) { try { return JSON.parse(localStorage.getItem(k) || '{}') || {}; } catch (e) { return {}; } }
-  function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function saveJSON(k, v) {
+    const s = JSON.stringify(v);
+    try { localStorage.setItem(k, s); return true; } catch (e) {}
+    // storage full: free space from the quiz runs (drawn wire paths / finished runs) and retry once
+    try { if (window.StudyStore && StudyStore.recoverSpace) StudyStore.recoverSpace(); } catch (e) {}
+    try { localStorage.setItem(k, s); return true; } catch (e) {}
+    try { if (typeof finalsToast === 'function') finalsToast('Device storage is full — trim older items to keep saving progress', 3200); } catch (e) {}
+    return false;
+  }
   function setKey() { return (MAT && (MAT.studyKey || ('medterm/' + MAT.id))) || 'study'; }
   function recOf(key) { const s = loadJSON(STORE)[setKey()] || {}; return s[key] || {}; }
   // older saves kept one {slots} per picture (typed only) → that is the Type mode's progress

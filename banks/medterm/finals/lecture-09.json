@@ -3,7 +3,7 @@
  "subject": "Medical Terminology",
  "subjectId": "medical_terminology",
  "title": "Lecture 9 - Combining Form Part 2",
- "formSize": 88,
+ "formSize": 90,
  "forms": [
   "A"
  ],
@@ -105,7 +105,7 @@
      "Esophag/o"
     ],
     "correct": 0,
-    "explain": "Hepat/o means liver, as in hepatectomy. Gastr/o means stomach, Enter/o means small intestine, and Esophag/o means esophagus."
+    "explain": "Hepat/o means liver, as in hepatectomy. Hepatic/o is the other combining form for liver. Gastr/o means stomach, Enter/o means small intestine, and Esophag/o means esophagus."
    },
    {
     "id": "FN-MT09-008",
@@ -1697,7 +1697,58 @@
     "id": "FN-MT09-086",
     "type": "matching",
     "cat": "MT_lec9",
-    "q": "Match each combining form to its category.",
+    "q": "Match each combining form to its category. (part 1 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Derm/o"
+     },
+     {
+      "id": "2",
+      "text": "Esophag/o"
+     },
+     {
+      "id": "3",
+      "text": "Hepat/o"
+     },
+     {
+      "id": "4",
+      "text": "Carcin/o"
+     },
+     {
+      "id": "5",
+      "text": "Esthesi/o"
+     },
+     {
+      "id": "6",
+      "text": "Gen/o"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Organs / Structures"
+     },
+     {
+      "id": "B",
+      "text": "General"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "A",
+     "4": "B",
+     "5": "B",
+     "6": "B"
+    },
+    "explain": "Derm/o, Esophag/o, Hepat/o → Organs / Structures. Carcin/o, Esthesi/o, Gen/o → General. The category is fixed by what the combining form names: a body organ or structure, or a general concept."
+   },
+   {
+    "id": "FN-MT09-089",
+    "type": "matching",
+    "cat": "MT_lec9",
+    "q": "Match each combining form to its category. (part 2 of 2)",
     "leftItems": [
      {
       "id": "1",
@@ -1705,11 +1756,11 @@
      },
      {
       "id": "2",
-      "text": "Carcin/o"
+      "text": "Enter/o"
      },
      {
       "id": "3",
-      "text": "Derm/o"
+      "text": "Gastr/o"
      },
      {
       "id": "4",
@@ -1717,34 +1768,10 @@
      },
      {
       "id": "5",
-      "text": "Enter/o"
-     },
-     {
-      "id": "6",
-      "text": "Esthesi/o"
-     },
-     {
-      "id": "7",
-      "text": "Esophag/o"
-     },
-     {
-      "id": "8",
       "text": "Fibr/o"
      },
      {
-      "id": "9",
-      "text": "Gastr/o"
-     },
-     {
-      "id": "10",
-      "text": "Gen/o"
-     },
-     {
-      "id": "11",
-      "text": "Hepat/o"
-     },
-     {
-      "id": "12",
+      "id": "6",
       "text": "Gynec/o"
      }
     ],
@@ -1760,29 +1787,23 @@
     ],
     "correct_pairs": {
      "1": "A",
-     "2": "B",
+     "2": "A",
      "3": "A",
      "4": "B",
-     "5": "A",
-     "6": "B",
-     "7": "A",
-     "8": "B",
-     "9": "A",
-     "10": "B",
-     "11": "A",
-     "12": "B"
+     "5": "B",
+     "6": "B"
     },
-    "explain": "Cyt/o, Derm/o, Enter/o, Esophag/o, Gastr/o and Hepat/o are Organs / Structures. Carcin/o, Crin/o, Esthesi/o, Fibr/o, Gen/o and Gynec/o are General."
+    "explain": "Cyt/o, Enter/o, Gastr/o → Organs / Structures. Crin/o, Fibr/o, Gynec/o → General. The category is fixed by what the combining form names: a body organ or structure, or a general concept."
    },
    {
     "id": "FN-MT09-087",
     "type": "matching",
     "cat": "MT_lec9",
-    "q": "Match each combining form to its category.",
+    "q": "Match each combining form to its category. (part 1 of 2)",
     "leftItems": [
      {
       "id": "1",
-      "text": "Dermat/o"
+      "text": "Cutane/o"
      },
      {
       "id": "2",
@@ -1790,42 +1811,18 @@
      },
      {
       "id": "3",
-      "text": "Cutane/o"
-     },
-     {
-      "id": "4",
-      "text": "Morph/o"
-     },
-     {
-      "id": "5",
-      "text": "Aden/o"
-     },
-     {
-      "id": "6",
       "text": "Necr/o"
      },
      {
-      "id": "7",
-      "text": "Onc/o"
-     },
-     {
-      "id": "8",
+      "id": "4",
       "text": "Orth/o"
      },
      {
-      "id": "9",
-      "text": "Path/o"
-     },
-     {
-      "id": "10",
+      "id": "5",
       "text": "Ped/o"
      },
      {
-      "id": "11",
-      "text": "Phag/o"
-     },
-     {
-      "id": "12",
+      "id": "6",
       "text": "Phas/o"
      }
     ],
@@ -1842,18 +1839,63 @@
     "correct_pairs": {
      "1": "A",
      "2": "B",
-     "3": "A",
+     "3": "B",
      "4": "B",
-     "5": "A",
-     "6": "B",
-     "7": "B",
-     "8": "B",
-     "9": "B",
-     "10": "B",
-     "11": "B",
-     "12": "B"
+     "5": "B",
+     "6": "B"
     },
-    "explain": "Dermat/o, Cutane/o and Aden/o are Organs / Structures. Lith/o, Morph/o, Necr/o, Onc/o, Orth/o, Path/o, Ped/o, Phag/o and Phas/o are General."
+    "explain": "Cutane/o → Organs / Structures. Lith/o, Necr/o, Orth/o, Ped/o, Phas/o → General. The category is fixed by what the combining form names: a body organ or structure, or a general concept."
+   },
+   {
+    "id": "FN-MT09-090",
+    "type": "matching",
+    "cat": "MT_lec9",
+    "q": "Match each combining form to its category. (part 2 of 2)",
+    "leftItems": [
+     {
+      "id": "1",
+      "text": "Dermat/o"
+     },
+     {
+      "id": "2",
+      "text": "Aden/o"
+     },
+     {
+      "id": "3",
+      "text": "Morph/o"
+     },
+     {
+      "id": "4",
+      "text": "Onc/o"
+     },
+     {
+      "id": "5",
+      "text": "Path/o"
+     },
+     {
+      "id": "6",
+      "text": "Phag/o"
+     }
+    ],
+    "rightItems": [
+     {
+      "id": "A",
+      "text": "Organs / Structures"
+     },
+     {
+      "id": "B",
+      "text": "General"
+     }
+    ],
+    "correct_pairs": {
+     "1": "A",
+     "2": "A",
+     "3": "B",
+     "4": "B",
+     "5": "B",
+     "6": "B"
+    },
+    "explain": "Dermat/o, Aden/o → Organs / Structures. Morph/o, Onc/o, Path/o, Phag/o → General. The category is fixed by what the combining form names: a body organ or structure, or a general concept."
    },
    {
     "id": "FN-MT09-088",
