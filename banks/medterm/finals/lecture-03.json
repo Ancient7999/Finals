@@ -41,15 +41,15 @@
     "id": "FN-MT03-003",
     "type": "mcq",
     "cat": "MT_lec3",
-    "q": "In the term nephroptosis, the p sits between two other consonants. How is it pronounced?",
+    "q": "In the medical term nephroptosis, how is the p in the root/suffix -ptosis pronounced?",
     "options": [
-     "It is silent, as in pneumonia.",
-     "It is sounded, as in the p in nephron.",
-     "It is sounded as an f, as in diaphragm.",
-     "It is sounded as a t, as in ptosis."
+     "It is pronounced as /f/, as in diaphragm.",
+     "It is pronounced as /p/, as in pan or port",
+     "It is silent, as in pneumonia",
+     "It is pronounced as /t/, as in ptosis"
     ],
     "correct": 1,
-    "explain": "In nephroptosis, the p follows the r of nephr and precedes the t of ptosis, and in this middle position it is pronounced, unlike the silent initial p in pneumonia or ptosis. The silent-p option is the natural trap because the learner has just learned that initial p before t is silent, but here the p is not initial. The f option would require the digraph ph, but the p and h are separated by the r in this word, so they do not form the digraph. The t option assigns the pt sound of the second element to the p, which is not what is happening."
+    "explain": "Nephroptosis is pronounced nef-rop-TOH-sis, so the p before t stays audible as a standalone /p/ sound (matching words like pan or port). In compound medical terms, a normally silent initial pt- often becomes sounded once attached to a combining form."
    },
    {
     "id": "FN-MT03-004",
