@@ -1,6 +1,13 @@
 var APP_INFO = {
   releases: [
     {
+      version: `1.01`,
+      date: `30/12/2026`,
+      changes: [
+        `Nephroptosis question was in bad quality at Lecture 3 of Medical Terminology.`
+        ]
+    },
+    {
       version: '1.00',
       date: '29/12/2026',
       changes: [
